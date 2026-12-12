@@ -44,8 +44,8 @@ author-meta: Robert Kowalski
     <div class="drawing">
       <div class="viewbar">
         <span class="micro">F01 &nbsp; / &nbsp; Façade</span>
-        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Joint detail</button>
-        <button id="reset">Reset view ↺</button></span>
+        <span class="view-actions"><button id="detail" aria-pressed="false" hidden><span>Joint detail</span><span>Back to bay</span></button>
+        <button id="reset" aria-label="Reset view" title="Reset view" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 .7 6"/></svg></button></span>
       </div>
       <div id="space">
         <canvas aria-label="Interactive façade bay. Use left and right arrow keys to rotate." tabindex="0"></canvas>
@@ -53,10 +53,18 @@ author-meta: Robert Kowalski
         <div class="measure" id="height">3.60 m</div>
         <div class="joint-notes" aria-hidden="true" hidden>
           <svg width="100%" height="100%"><path/><circle r="3"/><path/><circle r="3"/></svg>
-          <span class="count-note"></span>
-          <span class="bolt-note">Bolts not counted</span>
+          <span class="count-note">1 bracket</span>
+          <span class="bolt-note">Bolt excluded</span>
         </div>
       </div>
+      <button type="button" class="joint-count" hidden>
+        <svg aria-hidden="true" width="37" height="62" viewBox="0 0 37 62" fill="none" stroke="currentColor">
+          <path d="M5 8h13v6H5zm0 40h13v6H5zM24 2h7v58h-7zM5 2v58"/>
+          <path d="M18 11h10M18 51h10" stroke-width="3"/>
+          <circle cx="23" cy="11" r="8"/><circle cx="23" cy="11" r="4"/><circle cx="23" cy="51" r="4"/>
+        </svg>
+        <span><strong class="mobile-count"></strong><span class="show-pair">Show both brackets</span><span class="show-joint">Zoom in on top bracket</span></span>
+      </button>
       <div class="modes">
         <button aria-pressed="true" data-mode="0">Assembly</button>
         <button aria-pressed="false" data-mode="1">Exploded</button>
@@ -76,13 +84,13 @@ author-meta: Robert Kowalski
         <a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
       </div>
       <noscript>
-        <p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets.</p>
+        <p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets. Each fin has one bracket at the top and one at the bottom. Bolts and anchors are excluded.</p>
         <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
       </noscript>
     </div>
   </section>
 </div>
-<script defer src="js/facade-bay.js"></script>
+<script defer src="js/facade-bay.js?v=20261212c"></script>
 
 <section id="case" class="home-section case-study" aria-labelledby="case-title">
   <div class="case-copy">

@@ -32,38 +32,45 @@
   const width = 6;
   const height = 3.6;
   const fins = 12;
-  const rails = 2;
-  const bracketsPerFin = 2;
+  const railLevels = [-1.55, 1.55];
+  const rails = railLevels.length;
+  const bracketsPerFin = rails;
   const area = decimal.format(width * height);
   const railLength = decimal.format(rails * width);
   const bracketCount = fins * bracketsPerFin;
   const jointNotes = find('.joint-notes');
   const countNote = find('.count-note');
   const boltNote = find('.bolt-note');
-  countNote.textContent = `${fins} × ${bracketsPerFin} = ${bracketCount} ${polish ? 'wsporniki' : 'brackets'}`;
+  const closeLabels = [countNote.textContent, boltNote.textContent];
+  const finLabels = polish ? ['Górny wspornik', 'Dolny wspornik'] : ['Top bracket', 'Bottom bracket'];
+  const jointCount = find('.joint-count');
+  const bracketCalc = polish
+    ? `${fins} lameli × ${bracketsPerFin} wsporniki = ${bracketCount} szt.`
+    : `${fins} fins × ${bracketsPerFin} brackets = ${bracketCount} brackets`;
+  find('.mobile-count').textContent = bracketCalc;
   const wallCalculation = `${metres(width)} × ${metres(height)}`;
-  const finLength = `${metres(height)} = ${metres(fins * height)}`;
+  const finLength = metres(fins * height);
   const rows = polish ? [
     ['Ściana osłonowa', area, 'm²', wallCalculation,
       'Powierzchnia brutto według zewnętrznego obrysu ramy. Obejmuje przeszklenie i profile. Bez odliczania otworów.'],
-    ['Lamele pionowe', fins, 'szt.', `${fins} × ${finLength}`,
-      'Rozstaw lameli wynosi 500 mm. Pierwsza lamela znajduje się 250 mm od krawędzi. Każda lamela ma wysokość całego pola.'],
+    ['Lamele pionowe', fins, 'szt.', `${fins} szt. po ${metres(height)}`,
+      `Łączna długość lameli wynosi ${finLength}. Rozstaw osiowy to 500 mm. Oś pierwszej lameli leży 250 mm od krawędzi.`],
     ['Szyny wsporcze', railLength, 'm', `${rails} × ${metres(width)}`,
       'Po jednej poziomej szynie u góry i u dołu lameli. Pomiar nie obejmuje zakładów ani odpadu.'],
-    ['Wsporniki lameli', bracketCount, 'szt.', `${fins} × ${bracketsPerFin} szt.`,
-      'Jeden wspornik na każde połączenie lameli z szyną. Śruby i kotwy są poza obmiarem.']
+    ['Wsporniki lameli', bracketCount, 'szt.', bracketCalc,
+      'Każda lamela ma po jednym wsporniku przy górnej i dolnej szynie. Przedmiar nie obejmuje śrub ani kotew.']
   ] : [
     ['Curtain wall', area, 'm²', wallCalculation,
       'Gross area to the frame perimeter. Includes glazing and framing. No openings deducted.'],
-    ['Vertical fins', fins, 'nr', `${fins} fins × ${finLength}`,
-      'One fin every 500 mm, starting 250 mm from the edge. Each fin runs the full height.'],
+    ['Vertical fins', fins, 'nr', `${fins} fins at ${metres(height)} each`,
+      `Total length of fins is ${finLength}. Fins are at 500 mm centres, starting 250 mm from the edge.`],
     ['Support rails', railLength, 'm', `${rails} runs × ${metres(width)}`,
       'One horizontal support rail at each end of the fins. No allowance for laps or waste.'],
-    ['Fin brackets', bracketCount, 'nr', `${fins} fins × ${bracketsPerFin} brackets`,
-      'One bracket at each rail connection. Bolts and anchors are excluded from this count.']
+    ['Fin brackets', bracketCount, 'nr', bracketCalc,
+      'Each fin has one bracket at the top rail and one at the bottom rail. The count excludes bolts and anchors.']
   ];
   const csvHeader = polish
-    ? ['Przykładowe pole elewacji F01', 'Ilość', 'Jednostka', 'Obliczenie', 'Podstawa obmiaru']
+    ? ['Przykładowe pole elewacji F01', 'Ilość', 'Jednostka', 'Obliczenie', 'Podstawa przedmiaru']
     : ['Illustrative bay F01', 'Quantity', 'Unit', 'Calculation', 'Basis'];
   const csv = [csvHeader, ...rows]
     .map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(polish ? ';' : ','))
@@ -187,7 +194,8 @@
       : 'Select a bill item to highlight it on the elevation.';
     modes.hidden = true;
     modes.style.display = 'none';
-    detail.hidden = reset.hidden = jointNotes.hidden = true;
+    drawing.classList.remove('in-detail', 'one-fin');
+    detail.hidden = reset.hidden = jointNotes.hidden = jointCount.hidden = true;
     widthLabel.hidden = false;
     heightLabel.hidden = false;
     resize = drawElevation;
@@ -213,25 +221,25 @@
       return group;
     });
     renderer.toneMapping = T.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.05;
+    renderer.toneMappingExposure = 1.06;
 
-    const light = new T.DirectionalLight(0xfff0da, 2.1);
-    light.position.set(-3.8, 6, 8);
+    const light = new T.DirectionalLight(0xfff1de, 2.45);
+    light.position.set(-2.2, 5.4, 6);
     scene.add(light);
-    const edge = new T.DirectionalLight(0xe0ebff, 1.75);
-    edge.position.set(6, 2, -3.2);
+    const edge = new T.DirectionalLight(0xe0ebff, 2.8);
+    edge.position.set(6, 3.2, -3.2);
     scene.add(edge);
-    const fill = new T.DirectionalLight(0xe7eeff, .55);
-    fill.position.set(4, -2, 6);
+    const fill = new T.DirectionalLight(0xe7eeff, .8);
+    fill.position.set(5, -.8, 4);
     scene.add(fill);
-    scene.add(new T.HemisphereLight(0xf7f7ff, 0x726456, .95));
+    scene.add(new T.HemisphereLight(0xf7f7ff, 0x726456, .68));
     renderer.shadowMap.enabled = true;
     renderer.shadowMap.type = T.PCFSoftShadowMap;
     light.castShadow = true;
     light.shadow.mapSize.set(1024, 1024);
     Object.assign(light.shadow.camera, {left: -5, right: 5, bottom: -5, top: 5, near: 1, far: 20});
     light.shadow.camera.updateProjectionMatrix();
-    light.shadow.normalBias = .016;
+    light.shadow.bias = -.00012;
 
     function canvasTexture(w, h, draw) {
       const canvas = document.createElement('canvas');
@@ -244,18 +252,22 @@
     const environment = canvasTexture(512, 256, (ctx) => {
       const gradient = ctx.createLinearGradient(0, 0, 0, 256);
       for (const [stop, color] of [
-        [0, '#f3f5fa'], [.25, '#a8bdd3'], [.46, '#485867'],
-        [.53, '#30373f'], [.7, '#221f1c'], [1, '#635b52']
+        [0, '#f8fafc'], [.26, '#b8c8d7'], [.43, '#506070'],
+        [.48, '#24292e'], [.54, '#11151b'], [.67, '#54504c'], [1, '#a19c92']
       ]) gradient.addColorStop(stop, color);
       ctx.fillStyle = gradient;
       ctx.fillRect(0, 0, 512, 256);
-      ctx.fillStyle = '#fff6e8';
-      ctx.fillRect(26, 45, 98, 102);
-      ctx.fillRect(134, 54, 6, 77);
-      ctx.fillStyle = '#d7e6fb';
-      ctx.fillRect(272, 25, 68, 122);
-      ctx.fillStyle = '#f1ebdf';
-      ctx.fillRect(429, 84, 23, 91);
+      // Narrow light sources give the folds and machined edges distinct reflections.
+      for (const [x, y, w, h, color] of [
+        [14, 58, 60, 83, '#fffaf1'], [84, 70, 5, 92, '#fff'],
+        [122, 64, 18, 123, '#101720'], [158, 96, 28, 89, '#f4f4f1'],
+        [230, 32, 96, 75, '#fff'], [342, 72, 10, 106, '#eef7ff'],
+        [367, 40, 31, 135, '#15191f'], [412, 54, 59, 117, '#e1ebf3'],
+        [478, 56, 6, 116, '#fff']
+      ]) {
+        ctx.fillStyle = color;
+        ctx.fillRect(x, y, w, h);
+      }
     });
     environment.colorSpace = T.SRGBColorSpace;
     environment.mapping = T.EquirectangularReflectionMapping;
@@ -282,18 +294,91 @@
     aggregate.wrapT = T.RepeatWrapping;
     aggregate.repeat.set(2, 2);
 
-    const reflections = canvasTexture(8, 128, (ctx) => {
-      const gradient = ctx.createLinearGradient(0, 0, 0, 128);
+    const reflections = canvasTexture(256, 256, (ctx) => {
+      const gradient = ctx.createLinearGradient(0, 0, 30, 256);
       for (const [stop, color] of [
-        [0, '#c7d9e8'], [.19, '#a8c0d0'], [.46, '#708b9d'],
-        [.68, '#5d788a'], [.83, '#74828e'], [1, '#a4a8a4']
+        [0, '#5d768f'], [.28, '#aecbda'], [.53, '#e1e6e5'],
+        [.61, '#7b97a7'], [.73, '#385064'], [1, '#18232f']
       ]) gradient.addColorStop(stop, color);
       ctx.fillStyle = gradient;
-      ctx.fillRect(0, 0, 8, 128);
+      ctx.fillRect(0, 0, 256, 256);
+      // Soft oblique reflections across the two panes on either side of the transom.
+      const band = ctx.createLinearGradient(0, 0, 256, 75);
+      for (const [u, color] of [[0,'#0e203366'], [.22,'#fff0'], [.23,'#fff4'],
+        [.38,'#fff1'], [.39,'#0d1d2c22'], [.69,'#0d2033aa'], [.7,'#fff2'], [1,'#fff0']]) {
+        band.addColorStop(u, color);
+      }
+      ctx.fillStyle = band;
+      ctx.fillRect(0, 0, 256, 256);
     });
     reflections.colorSpace = T.SRGBColorSpace;
 
-    const frameMetal = material(0, 0x777975, .68, .34);
+    // Grain follows the extrusion, with contact shading in the part's own UV space.
+    // Generate the finishes once so the detail needs no image download or post-processing.
+    function satin(w, h, vertical, shade) {
+      const map = canvasTexture(w, h, (ctx) => {
+        let seed = 9847;
+        function noise() {
+          seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+          return (seed >>> 24) / 255 - .5;
+        }
+        const streaks = Array.from({length: vertical ? w : h}, noise);
+        const pixels = ctx.createImageData(w, h);
+        for (let y = 0, k = 0; y < h; y++) {
+          for (let x = 0; x < w; x++, k += 4) {
+            const value = 225 + streaks[vertical ? x : y] * 38 + noise() * 32;
+            pixels.data[k] = pixels.data[k + 1] = pixels.data[k + 2] = value;
+            pixels.data[k + 3] = 255;
+          }
+        }
+        ctx.putImageData(pixels, 0, 0);
+        ctx.scale(w, h);
+        shade?.(ctx);
+      });
+      map.anisotropy = Math.min(4, renderer.capabilities.getMaxAnisotropy());
+      return map;
+    }
+
+    function contact(ctx, x, y, rx, ry) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.scale(rx, ry);
+      const shadow = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+      shadow.addColorStop(0, '#000e');
+      shadow.addColorStop(.55, '#000a');
+      shadow.addColorStop(1, '#0000');
+      ctx.fillStyle = shadow;
+      ctx.fillRect(-1, -1, 2, 2);
+      ctx.restore();
+    }
+    const bladeMap = satin(384, 1024, true, (ctx) => {
+      for (const level of railLevels) contact(ctx, .105, .5 - level / height, .16, .019);
+      const reflection = ctx.createLinearGradient(0, 0, 1, .06);
+      for (const [u, color] of [[0,'#0008'], [.17,'#0003'], [.55,'#fff6'], [1,'#0004']]) {
+        reflection.addColorStop(u, color);
+      }
+      ctx.fillStyle = reflection;
+      ctx.fillRect(0, 0, 1, 1);
+    });
+    const channelMap = satin(512, 256, false);
+    channelMap.wrapS = channelMap.wrapT = T.RepeatWrapping;
+    channelMap.repeat.set(3, 5);
+    const plateMap = satin(384, 256, false, (ctx) => {
+      for (const sign of [-1, 1]) {
+        contact(ctx, .5 + sign * .09 / .228, .51, .12, .18);
+        contact(ctx, .5 + sign * .048 / .228, .51, .14, .74);
+      }
+    });
+    const cheekMap = satin(320, 256, false, (ctx) => {
+      contact(ctx, .23, .51, .196, .204);
+      const shade = ctx.createLinearGradient(.66, 0, 1, 0);
+      shade.addColorStop(0, '#0000');
+      shade.addColorStop(1, '#0009');
+      ctx.fillStyle = shade;
+      ctx.fillRect(0, 0, 1, 1);
+    });
+
+    const frameMetal = material(0, 0x64686a, .68, .34);
     const frameCap = material(0, 0xb5b3a9, .74, .29);
     const gasket = material(0, 0x22272b, .08, .73);
     const concrete = material(-1, 0xbeb9ad, .02, .89, {
@@ -304,13 +389,15 @@
       side: T.DoubleSide, envMapIntensity: .8
     });
     glass.forceSinglePass = true;
-    const fin = material(1, 0xb8ac93, .77, .31);
-    const finEdge = material(1, 0xd7cbb4, .79, .25);
-    const finSeal = material(1, 0x827d70, .5, .42);
-    const rail = material(2, 0x9a9c98, .73, .36);
-    const bracket = material(3, 0xb0aaa0, .66, .32);
-    const washer = material(3, 0x747c7c, .73, .36);
-    const bolt = material(3, 0xd1d2c8, .75, .28);
+    const fin = material(1, 0xc3b9a7, .82, .32, {map: bladeMap});
+    const finEdge = material(1, 0xe7dcc5, .82, .23);
+    const finSeal = material(-1, 0x39362f, .5, .42);
+    const rail = material(2, 0xb8c3ce, .83, .3, {map: channelMap});
+    const plate = material(3, 0xc7c8c8, .68, .31, {map: plateMap});
+    const bracket = material(3, 0xc7c8c8, .68, .31, {map: cheekMap});
+    const spacer = material(-1, 0x343b40, .52, .43);
+    const washer = material(-1, 0xb2b9c3, .92, .23);
+    const bolt = material(-1, 0xe5e7eb, .91, .21);
 
     const transform = new T.Object3D();
     function matrix(x, y, z, rx = 0, rz = 0) {
@@ -335,11 +422,23 @@
       boxes.get(surface).matrices.push(new T.Matrix4().makeScale(w, h, depth).setPosition(x, y, z));
     }
 
-    function extrusion(profile, depth) {
+    function extrusion(profile, depth, bevel = 0) {
       const shape = new T.Shape();
       profile.forEach(([x, y], i) => i ? shape.lineTo(x, y) : shape.moveTo(x, y));
       shape.closePath();
-      return new T.ExtrudeGeometry(shape, {depth, bevelEnabled: false});
+      return new T.ExtrudeGeometry(shape, {
+        depth: depth - 2 * bevel, bevelEnabled: bevel > 0,
+        bevelSize: bevel, bevelThickness: bevel, bevelOffset: -bevel, bevelSegments: 3
+      }).translate(0, 0, bevel);
+    }
+
+    function mapFaces(geometry, u, v) {
+      const {uv, position} = geometry.attributes;
+      const p = new T.Vector3();
+      for (let i = 0; i < position.count; i++) {
+        p.fromBufferAttribute(position, i);
+        uv.setXY(i, u(p), v(p));
+      }
     }
 
     // Coordinates in metres relative to the centre of the façade bay.
@@ -353,11 +452,14 @@
 
     // Lipped channels open towards the bracket so the lips and end sections remain visible.
     const railGeometry = extrusion([
-      [-.143, -.058], [-.303, -.058], [-.303, -.033], [-.292, -.033],
-      [-.292, -.046], [-.155, -.046], [-.155, .046], [-.292, .046],
-      [-.292, .033], [-.303, .033], [-.303, .058], [-.143, .058]
-    ], width).rotateY(Math.PI / 2);
-    const railLevels = [-1.55, 1.55];
+      [-.143, -.055], [-.146, -.058], [-.300, -.058], [-.303, -.055],
+      [-.303, -.034], [-.302, -.033], [-.293, -.033], [-.292, -.034],
+      [-.292, -.044], [-.290, -.046], [-.158, -.046], [-.155, -.043],
+      [-.155, .043], [-.158, .046], [-.290, .046], [-.292, .044],
+      [-.292, .034], [-.293, .033], [-.302, .033], [-.303, .034],
+      [-.303, .055], [-.300, .058], [-.146, .058], [-.143, .055]
+    ], width, .0008).rotateY(Math.PI / 2);
+    mapFaces(railGeometry, p => p.x, p => p.y + p.z);
     instance(2, rail, railGeometry, railLevels.map((y) => matrix(-width / 2, y, 0)));
 
     for (const side of [-1, 1]) {
@@ -405,20 +507,41 @@
       [.031, -.724], [-.031, -.724], [-.036, -.699], [-.039, -.418],
       [-.036, -.418], [-.036, -.405], [-.039, -.405], [-.039, -.383]
     ], height).rotateX(-Math.PI / 2);
+    mapFaces(finGeometry, p => (p.z - .376) / .366, p => p.y / height);
     const noseGeometry = extrusion([
       [-.031, -.718], [.031, -.718], [.036, -.727], [.035, -.735],
       [.028, -.742], [-.028, -.742], [-.035, -.735], [-.036, -.727]
     ], height).rotateX(-Math.PI / 2);
     const bladeMatrices = [];
+    const plateMatrices = [];
     const gussetMatrices = [];
     const washerMatrices = [];
     const boltMatrices = [];
+    const plateGeometry = extrusion([
+      [-.114, -.068], [-.108, -.074], [.108, -.074], [.114, -.068],
+      [.114, .068], [.108, .074], [-.108, .074], [-.114, .068]
+    ], .012, .0014);
+    mapFaces(plateGeometry, p => .5 + p.x / .228, p => .5 + p.y / .148);
     const cheek = extrusion([
-      [-.294, -.064], [-.319, -.064], [-.438, -.027], [-.446, -.018],
-      [-.446, .018], [-.438, .027], [-.319, .064], [-.294, .064]
-    ], .008).rotateY(Math.PI / 2);
-    const headGeometry = new T.CylinderGeometry(.0105, .0115, .008, 6);
-    const washerGeometry = new T.CylinderGeometry(.015, .015, .004, 12);
+      [-.318, -.064], [-.329, -.064], [-.436, -.031], [-.446, -.024],
+      [-.45, -.014], [-.45, .014], [-.446, .024], [-.436, .031],
+      [-.329, .064], [-.318, .064]
+    ], .01, .0013).rotateY(Math.PI / 2);
+    mapFaces(cheek, p => (.45 - p.z) / .132, p => .5 + p.y / .128);
+
+    // Closed radial sections: a steel washer and a chamfered six-sided head.
+    function turnedPart(profile, segments) {
+      return new T.LatheGeometry(profile.map(([r, y]) => new T.Vector2(r, y)), segments);
+    }
+    const washerGeometry = turnedPart([
+      [.007, 0], [.016, 0], [.0166, .0006], [.0166, .0034],
+      [.016, .004], [.007, .004], [.007, 0]
+    ], 48);
+    const headGeometry = turnedPart([
+      [0, -.004], [.007, -.004], [.007, 0], [.011, 0], [.0128, .0011],
+      [.0128, .0084], [.0108, .01], [.0094, .01], [.009, .0096], [0, .0096]
+    ], 6).toNonIndexed();
+    headGeometry.computeVertexNormals();
 
     for (let i = 0; i < fins; i++) {
       const x = -width / 2 + (i + .5) * width / fins;
@@ -427,23 +550,25 @@
         box(1, finSeal, x + side * .036, 0, .411, .002, height, .005);
       }
       for (const y of railLevels) {
-        box(3, bracket, x, y, .305, .228, .148, .012);
-        box(3, bracket, x, y, .357, .092, .021, .107);
+        box(3, spacer, x, y, .3045, .216, .121, .003);
+        plateMatrices.push(matrix(x, y, .306));
+        box(3, spacer, x, y, .402, .086, .044, .052);
         for (const side of [-1, 1]) {
-          gussetMatrices.push(matrix(x + side * .048 - .004, y, 0));
-          washerMatrices.push(matrix(x + side * .09, y, .313, Math.PI / 2));
-          boltMatrices.push(matrix(x + side * .09, y, .319, Math.PI / 2));
-          washerMatrices.push(matrix(x + side * .055, y, .416, 0, Math.PI / 2));
-          boltMatrices.push(matrix(x + side * .061, y, .416, 0, Math.PI / 2));
+          gussetMatrices.push(matrix(x + side * .048 - .005, y, 0));
+          washerMatrices.push(matrix(x + side * .09, y, .318, Math.PI / 2));
+          boltMatrices.push(matrix(x + side * .09, y, .322, Math.PI / 2));
+          washerMatrices.push(matrix(x + side * .053, y, .419, 0, -side * Math.PI / 2));
+          boltMatrices.push(matrix(x + side * .057, y, .419, 0, -side * Math.PI / 2));
         }
       }
     }
 
     instance(1, fin, finGeometry, bladeMatrices);
     instance(1, finEdge, noseGeometry, bladeMatrices);
+    instance(3, plate, plateGeometry, plateMatrices);
     instance(3, bracket, cheek, gussetMatrices);
-    instance(3, washer, washerGeometry, washerMatrices, false);
-    instance(3, bolt, headGeometry, boltMatrices, false);
+    instance(3, washer, washerGeometry, washerMatrices);
+    instance(3, bolt, headGeometry, boltMatrices);
     const unitBox = new T.BoxGeometry(1, 1, 1);
     for (const [surface, {layer, matrices}] of boxes) instance(layer, surface, unitBox, matrices);
 
@@ -465,10 +590,12 @@
       segment(3 * side - .06, -2.42, 3 * side + .06, -2.3);
     }
 
-    // Camera yaw, pitch, layer separation and joint magnification.
-    const views = [[.55, .22, 0, 0], [-.78, .31, 1, 0], [0, 0, 0, 0], [-.99, .32, 0, 1]];
+    // Yaw, pitch, layer separation and progress from bay to fin to joint.
+    const views = [[.55, .22, 0, 0], [-.78, .31, 1, 0], [0, 0, 0, 0], [-.89, .29, 0, 1]];
+    const finView = [-.78, .12, 0, .5];
     const offsets = [0, 2.35, .68, 1.5];
-    const joint = new T.Vector3(2.75, 1.55, .35);
+    const finCentre = new T.Vector3((width - width / fins) / 2, 0, .53);
+    const joint = new T.Vector3(finCentre.x + .042, railLevels[1] - .012, .37);
     const pivot = new T.Vector3();
     const controlListeners = new AbortController();
     const controls = {signal: controlListeners.signal};
@@ -485,13 +612,14 @@
     // Place leaders in screen coordinates, anchored on the visible cheek and bolt.
     const leaders = jointNotes.querySelectorAll('path');
     const dots = jointNotes.querySelectorAll('circle');
-    const cheekPoint = new T.Vector3(joint.x + .052, joint.y + .025, .358);
-    const boltPoint = new T.Vector3(joint.x + .09, joint.y, .323);
+    const cheekPoint = new T.Vector3(finCentre.x + .053, railLevels[1] + .025, .364);
+    const boltPoint = new T.Vector3(finCentre.x + .09, railLevels[1], .332);
+    const lowerPoint = new T.Vector3(cheekPoint.x, railLevels[0] + .025, cheekPoint.z);
     function leader(i, point, label) {
       const tip = layers[3].localToWorld(point.clone()).project(camera);
       const x = (1 + tip.x) * space.clientWidth / 2;
       const y = (1 - tip.y) * space.clientHeight / 2;
-      const labelX = label.offsetLeft + label.offsetWidth * (i === 0 ? .8 : .2);
+      const labelX = label.offsetLeft + label.offsetWidth * (label.offsetLeft < x ? .85 : .15);
       const labelY = label.offsetTop + label.offsetHeight * .5;
       leaders[i].setAttribute('d', `M${labelX} ${labelY} L${x} ${y}`);
       dots[i].setAttribute('cx', x);
@@ -502,9 +630,13 @@
       const viewHeight = space.clientHeight;
       if (!viewWidth || !viewHeight) return;
 
-      const fullSize = Math.max(8.65, 7.25 * viewWidth / viewHeight) + spread * 1.25;
-      const closeSize = Math.max(.56, .48 * viewWidth / viewHeight);
-      const size = T.MathUtils.lerp(fullSize, closeSize, zoom);
+      const ratio = viewWidth / viewHeight;
+      const fullSize = Math.max(8.65, (viewHeight < 465 ? 7.95 : 7.25) * ratio) + spread * 1.25;
+      const finSize = Math.max(3.4, 5.85 * ratio);
+      const closeSize = Math.max(.418, (viewHeight < 460 ? .485 : .408) * ratio);
+      const focus = Math.min(1, zoom * 2);
+      const close = Math.max(0, zoom * 2 - 1);
+      const size = T.MathUtils.lerp(fullSize, finSize, focus) * (closeSize / finSize) ** close;
       camera.left = -size / 2;
       camera.right = size / 2;
       camera.top = size * viewHeight / viewWidth / 2;
@@ -513,19 +645,35 @@
       camera.updateProjectionMatrix();
       layers.forEach((layer, i) => { layer.position.z = (introLayers?.[i] ?? spread) * offsets[i]; });
       bay.rotation.set(tilt, angle, 0, 'XYZ');
-      pivot.set(0, 0, spread * 1.05).lerp(joint, zoom);
+      pivot.set(0, 0, spread * 1.05).lerp(finCentre, focus);
+      if (close) pivot.lerp(joint, (finSize - size) / (finSize - closeSize));
       bay.position.copy(pivot.negate().applyEuler(bay.rotation));
       dimensions.visible = !introLayers && spread < .1 && zoom < .04;
       widthLabel.hidden = !dimensions.visible;
       heightLabel.hidden = !dimensions.visible;
+      // Concentrate the same shadow map on the millimetre-scale fixings in the close-up.
+      const span = Math.max(.35, size * .72);
+      Object.assign(light.shadow.camera, {left: -span, right: span, top: span, bottom: -span});
+      light.shadow.camera.updateProjectionMatrix();
+      light.shadow.normalBias = span * .002;
       renderer.render(scene, camera);
-      placeLabel(widthLabel, 0, -2.36);
-      placeLabel(heightLabel, -3.4, 0);
-      // Hide the notes if rotation takes the indicated face out of view.
-      jointNotes.hidden = mode !== 3 || zoom < .995 || angle > -.52;
+      if (dimensions.visible) {
+        placeLabel(widthLabel, 0, -2.36);
+        placeLabel(heightLabel, -3.4, 0);
+      }
+      const oneFin = mode === 3 && Math.abs(zoom - .5) < .01;
+      const atJoint = mode === 3 && zoom >= .998;
+      drawing.classList.toggle('one-fin', oneFin);
+      jointNotes.hidden = !oneFin && !atJoint;
+      // Once the automatic move finishes, the reader can hold either view indefinitely.
+      jointCount.hidden = mode !== 3 || (tour && !atJoint);
       if (!jointNotes.hidden) {
+        const labels = oneFin ? finLabels : closeLabels;
+        if (countNote.textContent !== labels[0]) {
+          [countNote.textContent, boltNote.textContent] = labels;
+        }
         leader(0, cheekPoint, countNote);
-        leader(1, boltPoint, boltNote);
+        leader(1, oneFin ? lowerPoint : boltPoint, boltNote);
       }
     }
     // Use real elapsed time so a camera move also finishes promptly on low-power GPUs.
@@ -538,30 +686,41 @@
       frame = 0;
     }
 
-    let startTime, origin;
+    let startTime, origin, tour;
     function tick(now) {
-      const t = reducedMotion.matches ? 1 : Math.min(1, (now - startTime) / 760);
-      const progress = ease(t);
-      [angle, tilt, spread, zoom] = goal.map((value, i) => T.MathUtils.lerp(origin[i], value, progress));
+      const elapsed = now - startTime;
+      const locate = tour && elapsed < 1580 && !reducedMotion.matches;
+      const from = tour && !locate ? finView : origin;
+      const to = locate ? finView : goal;
+      const progress = reducedMotion.matches ? 1 : ease(locate ? elapsed / 640
+        : tour ? (elapsed - 1580) / 900 : elapsed / 760);
+      // Hold the view of both connections without rendering it repeatedly.
+      if (locate && progress === 1 && zoom === finView[3]) {
+        frame = requestAnimationFrame(tick);
+        return;
+      }
+      [angle, tilt, spread, zoom] = to.map((value, i) => T.MathUtils.lerp(from[i], value, progress));
       draw();
-      frame = t < 1 ? requestAnimationFrame(tick) : 0;
+      frame = locate || progress < 1 ? requestAnimationFrame(tick) : 0;
     }
-    function move(...next) {
+    function move(next, explain = false) {
       stopFrame();
       origin = [angle, tilt, spread, zoom];
       goal = next;
+      tour = explain;
       startTime = performance.now();
       tick(startTime);
     }
     function highlight() {
       const accent = new T.Color(0xff9900);
       for (const [item, surface, base] of materials) {
-        const active = selected === item && ![gasket, bolt, washer].includes(surface);
+        const active = selected === item && surface !== gasket;
         surface.color.setHex(base);
         surface.emissive.setHex(0);
         if (active) {
-          surface.color.lerp(accent, surface === glass ? .78 : .87);
-          surface.emissive.setHex(surface === glass ? 0x7d3900 : 0x713000);
+          if (surface === glass) continue;
+          surface.color.lerp(accent, .96);
+          if (item !== 3 || mode !== 3) surface.emissive.setHex(0x612900);
         }
       }
     }
@@ -569,10 +728,12 @@
       mode = index;
       modeButtons.forEach((button) => button.setAttribute('aria-pressed', Number(button.dataset.mode) === index));
       detail.setAttribute('aria-pressed', index === 3);
+      drawing.classList.toggle('in-detail', index === 3);
+      highlight();
     }
     function setMode(index) {
       markMode(index);
-      move(...views[index]);
+      move(views[index], index === 3);
     }
     detail.addEventListener('click', () => {
       if (mode === 3) setMode(0);
@@ -580,6 +741,12 @@
         setMode(3);
         choose(3);
       }
+    }, controls);
+    jointCount.addEventListener('click', () => {
+      move(goal[3] === finView[3] ? views[3] : finView);
+    }, controls);
+    example.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mode === 3) setMode(0);
     }, controls);
 
     function clearTransfer() {
@@ -687,11 +854,17 @@
       choose(0);
       setMode(0);
     }, controls);
-    const bound = (value) => Math.min(1.15, Math.max(-1.15, value));
+    const bound = (value) => mode === 3 ? T.MathUtils.clamp(value, -1.22, -.55)
+      : T.MathUtils.clamp(value, -1.15, 1.15);
     let start;
     space.addEventListener('pointerdown', (event) => {
       if (event.button !== 0 || !event.isPrimary) return;
       canvas.setPointerCapture(event.pointerId);
+      if (mode === 3 && frame) {
+        stopFrame();
+        [angle, tilt, spread, zoom] = goal;
+        draw();
+      }
       start = [event.clientX, angle];
     }, controls);
     canvas.addEventListener('pointermove', (event) => {
@@ -705,7 +878,8 @@
     canvas.addEventListener('keydown', (event) => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
-      move(bound(goal[0] + (event.key === 'ArrowLeft' ? -.18 : .18)), goal[1], goal[2], goal[3]);
+      const yaw = bound(goal[0] + (event.key === 'ArrowLeft' ? -.18 : .18));
+      move([yaw, goal[1], goal[2], goal[3]]);
     }, controls);
     canvas.addEventListener('webglcontextlost', () => {
       if (introLayers) settleIntro(false);
