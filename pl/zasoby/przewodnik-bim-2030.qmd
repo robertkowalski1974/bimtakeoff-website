@@ -6,7 +6,7 @@ date: "2025-11-18"
 author: "BIM Takeoff"
 date-modified: "2025-11-18"
 categories: [BIM, ISO 19650, Wdrożenie, Zamówienia Publiczne]
-image: "/images/bim-2030-guide.jpg"
+image: "/images/bim-adoption-cover.jpg"
 page-layout: full
 format:
   html:
@@ -16,35 +16,30 @@ format:
     number-sections: false
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article .bim-reading-guide}
 
-::: {.container}
-::: {.hero-title}
-<br>
+:::::: {.bim-reading-masthead}
 
-### Przewodnik BIM 2030 dla Polski
+[Przewodnik](publikacje/index.qmd){.bim-reading-kicker}
+
+<p class="bim-reading-guide-name" id="przewodnik-bim-2030-dla-polski">Przewodnik BIM 2030 dla Polski</p>
 
 # Wymagania Prawne i Praktyczne Wdrożenie
+
+<p class="bim-reading-deck">Kompleksowy przewodnik po wymaganiach BIM 2030, standardach ISO 19650 i praktycznym wdrożeniu dla firm budowlanych w Polsce. Przygotuj swoją organizację na nieuchronną transformację cyfrową budownictwa.</p>
+
+<p class="bim-reading-byline">BIM Takeoff <span aria-hidden="true">/</span> <time datetime="2025-11-18">18 listopada 2025</time></p>
+
+::: {.bim-reading-actions}
+[Czytaj przewodnik](#wprowadzenie-między-polityką-a-rzeczywistością){.bim-reading-action}
+[Umów konsultację](../kontakt.qmd){.bim-reading-link}
 :::
 
-::: {.hero-subtitle}
-Kompleksowy przewodnik po wymaganiach BIM 2030, standardach ISO 19650 i praktycznym wdrożeniu dla firm budowlanych w Polsce. Przygotuj swoją organizację na nieuchronną transformację cyfrową budownictwa.
-:::
+::::::
 
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[POBIERZ PRZEWODNIK](#wprowadzenie-między-polityką-a-rzeczywistością){.cta-primary}
-[UMÓW KONSULTACJĘ](../kontakt.qmd){.cta-secondary}
-:::
-:::
-:::
+<div class="bim-reading-cover reading-study art-commercial" aria-hidden="true"></div>
 
-::: {.container}
+:::::: {.bim-reading-prose}
 
 ::: {.callout-warning}
 ## ⚠️ Kluczowe Fakty
@@ -811,41 +806,39 @@ Choć nie są jeszcze prawnie zdefiniowane, proponowane obowiązki według BIM S
 - **BIM Coordinator**: Koordynacja techniczna i wykrywanie kolizji
 - **Information Manager**: Administracja CDE
 
-:::
-
 ## Potrzebujesz Pomocy w Przygotowaniu do BIM 2030?
 
-::: {.cta-section}
+::: {.bim-reading-callout}
 BIM Takeoff łączy 20 lat doświadczenia międzynarodowego ze znajomością polskiego rynku, oferując kompleksowe wsparcie w przygotowaniu Państwa organizacji do nadchodzących wymagań BIM.
 
 ### Nasze Usługi
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Ocena Gotowości BIM**
 
 Audyt możliwości i mapa drogowa wdrożenia
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 **Strategia Implementacji**
 
 Planowanie technologii, procesów i szkoleń zespołu
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 **Wsparcie Projektu Pilotażowego**
 
 Doradztwo w pierwszym projekcie BIM z przygotowaniem EIR i BEP
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 **Zgodność ISO 19650**
 
 Wdrożenie międzynarodowych standardów w polskim kontekście
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 **Kosztorysowanie BIM 5D**
 
 Zaawansowane usługi kosztowe i harmonogramowanie 4D
@@ -856,60 +849,20 @@ Zaawansowane usługi kosztowe i harmonogramowanie 4D
 
 **Dwadzieścia lat pracy** na rynkach UK i Australii • **Zgodność z ISO 19650** • **Znajomość polskich standardów KNR/KNNR** • **Praktyczne wdrożenie**, nie tylko teoria
 
-
 :::
 
-```{=html}
-<!-- Contact Section -->
-<section style="padding: 80px 20px; background: linear-gradient(135deg, #2C2C2C 0%, #1a1a1a 100%); margin-top: 60px;">
-  <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-    <h2 class="fw-bold mb-4" style="color: #FFFFFF; font-size: 2.5rem;">Zapraszamy do Kontaktu</h2>
-    <p style="color: #E0E0E0; font-size: 1.2rem; margin-bottom: 40px;">
-      Umów bezpłatną 30-minutową konsultację, podczas której omówimy Państwa potrzeby i przedstawimy plan przygotowania do BIM 2030.
-    </p>
-    
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 40px;">
-      <div>
-        <div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-          <i class="bi bi-telephone-fill" aria-hidden="true"></i>
-        </div>
-        <a href="tel:+48508209313" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          +48 508 209 313
-        </a>
-      </div>
-      
-      <div>
-        <div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-          <i class="bi bi-envelope-fill" aria-hidden="true"></i>
-        </div>
-        <a href="mailto:info@bimtakeoff.com" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          info@bimtakeoff.com
-        </a>
-      </div>
-      
-      <div>
-        <div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-          <i class="bi bi-globe" aria-hidden="true"></i>
-        </div>
-        <a href="https://bimtakeoff.com" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          bimtakeoff.com
-        </a>
-      </div>
-    </div>
+::: {.bim-reading-contact}
+<h2>Zapraszamy do Kontaktu</h2>
 
-    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 40px;">
-      <a href="../kontakt.qmd" class="btn btn-primary" style="background: #FF9900; border: none; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
-        Umów Konsultację
-      </a>
-      <a href="tel:+48508209313" class="btn btn-outline-light" style="border: 2px solid #FFFFFF; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
-        Zadzwoń Teraz
-      </a>
-    </div>
-  </div>
-</section>
-```
+Umów bezpłatną 30-minutową konsultację, podczas której omówimy Państwa potrzeby i przedstawimy plan przygotowania do BIM 2030.
 
-::: {.container}
+[+48 508 209 313](tel:+48508209313) · [info@bimtakeoff.com](mailto:info@bimtakeoff.com) · [bimtakeoff.com](https://bimtakeoff.com)
+
+::: {.bim-reading-actions}
+[Umów Konsultację](../kontakt.qmd){.bim-reading-action}
+[Zadzwoń Teraz](tel:+48508209313){.bim-reading-link}
+:::
+:::
 
 ::: {.callout-note}
 ## O tym przewodniku
@@ -936,26 +889,14 @@ Ten przewodnik został przygotowany na podstawie najnowszych dostępnych informa
 - [Leksykon BIM](https://www.gov.pl/web/rozwoj-technologia/cyfryzacja-procesu-budowlanego---szablony-dokumentow-bim) (BIM Standard PL)
 - [Przewodnik ISO 19650](https://www.iso.org/standard/68078.html) (ISO.org) | [UK BIM Framework](https://ukbimframework.org/) | [BSI ISO 19650](https://www.bsigroup.com/en-GB/iso-19650-bim/)
 
+::: {.bim-reading-next}
+
+## Czytaj także
+
+[Wszystkie publikacje](publikacje/index.qmd){.bim-reading-link}
+
 :::
 
-<style>
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: all 0.3s ease;
-}
+::::::
 
-@media (max-width: 768px) {
-  .display-4 {
-    font-size: 2rem !important;
-  }
-  
-  h1 {
-    font-size: 2rem !important;
-  }
-  
-  .hero-subtitle {
-    font-size: 1.1rem !important;
-  }
-}
-</style>
+::::::::

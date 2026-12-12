@@ -5,406 +5,127 @@ page-layout: full
 lang: pl
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<div class="folio">
+<header class="folio-opening art-tender">
+<div class="folio-copy">
+<span id="wycena-przetargowa-i-wsparcie-ofertowe" aria-hidden="true"></span>
+<div class="micro slash">Przetargi budowlane</div>
+<h1>Wycena przetargowa i wsparcie ofertowe<span>.</span></h1>
+<p>Sprawdzony przedmiar, kosztorys ofertowy i rejestr pytań dla wykonawców i podwykonawców przygotowujących ofertę.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="kontakt.html">Omów wycenę przetargu <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Wycena przetargowa i wsparcie ofertowe
-### Od dokumentacji przetargowej do złożonej oferty
-:::
-
-::: {.hero-subtitle}
-Kosztorys ofertowy, koszty pośrednie, zastrzeżenia do zakresu i rejestr pytań.
-Sprawdzone ze specyfikacją, zanim oferta wyjdzie.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Wycena w Twoim formularzu</strong> — Twoje ceny albo nasze, w układzie, którego wymaga zamawiający</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Dwadzieścia lat wycen przetargowych</strong> — Polska, Wielka Brytania i Australia</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Założenia zapisane, a nie ukryte</strong> — każde zastrzeżenie na piśmie</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-## Gdzie oferty przegrywają, zanim ktokolwiek spojrzy na cenę
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Zanim ktokolwiek otworzy cenę
-
-Ofertę można odrzucić, zanim dojdzie do porównania cen. Powody są prozaiczne: brak dokumentu wskazanego w SWZ, wadium wniesione po terminie lub w niewłaściwej formie, zastrzeżenie, które czyta się jako niezgodność z opisem przedmiotu zamówienia, cena podana w innym formularzu niż wymagany albo ilości, które nie zgadzają się z przedmiarem zamawiającego.
-
-Żadna z tych rzeczy nie dotyczy tego, jak ostre masz ceny. Dotyczy tego, czy oferta jest kompletna i wewnętrznie spójna w dniu, w którym trafia do zamawiającego.
-
-Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-
-::: {style=""}
-### Cena to nie jedyne kryterium
-
-W postępowaniach prowadzonych zgodnie z ustawą Prawo zamówień publicznych zamawiający podaje kryteria oceny ofert i ich wagi w SWZ. Obok ceny punktowane bywają termin realizacji, okres gwarancji, doświadczenie osób skierowanych do realizacji i przyjęta metodologia. Podział punktów jest inny w każdym postępowaniu i warto go przeczytać, zanim zdecydujesz, gdzie włożyć pracę.
-
-::: {.callout-box}
-#### Co to znaczy dla oferty
-
-Części oferty, które najłatwiej pominąć — opis metodologii, harmonogram, wykaz zastrzeżeń — bywają tymi, za które są punkty. Kosztorys wyceniony bez zastrzeżeń zostawia te punkty na stole i zostawia Cię z zakresem, na który nigdy się nie umawiałeś.
-:::
-:::
-
-:::
-
-## Co obejmuje wycena przetargowa {#zakres}
-
-::: {style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;"}
-
-::: {style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 32px 0;"}
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-### <i class="bi bi-search" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Wybór postępowań
-
-**Decyzja przed pracą**
-
-Nie każde ogłoszenie warto wyceniać. Pomagamy odsiać postępowania, w których warunki udziału, termin lub wymagane zabezpieczenia z góry Cię wykluczają.
-
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Obejmuje:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>Analiza SWZ i warunków udziału</li>
-<li>Sprawdzenie terminów, w tym terminu wniesienia wadium</li>
-<li>Ocena zakresu wobec Twoich możliwości</li>
-<li>Decyzja: składamy czy odpuszczamy</li>
-</ul>
 </div>
-:::
+<div class="folio-art" aria-hidden="true"></div>
+</header>
 
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-### <i class="bi bi-file-earmark-check" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Dokumentacja oferty
-
-**Kompletna oferta**
-
-Kosztorys ofertowy i dokumenty, które składa się razem z nim, przygotowane w formacie wskazanym w SWZ.
-
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Obejmuje:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>Przedmiar i kosztorys ofertowy</li>
-<li>Opis metodologii i harmonogram</li>
-<li>Wizualizacje 4D i 5D, gdy są potrzebne</li>
-<li>Kontrola kompletności wobec SWZ</li>
-</ul>
+<section class="folio-section" id="zakres">
+<div>
+<span id="od-dokumentacji-przetargowej-do-złożonej-oferty" aria-hidden="true"></span>
+<span id="gdzie-oferty-przegrywają-zanim-ktokolwiek-spojrzy-na-cenę" aria-hidden="true"></span>
+<span id="zanim-ktokolwiek-otworzy-cenę" aria-hidden="true"></span>
+<span id="cena-to-nie-jedyne-kryterium" aria-hidden="true"></span>
+<span id="co-to-znaczy-dla-oferty" aria-hidden="true"></span>
+<span id="wybór-postępowań" aria-hidden="true"></span>
+<span id="dokumentacja-oferty" aria-hidden="true"></span>
+<span id="zabezpieczenie-zakresu" aria-hidden="true"></span>
+<span id="rozliczenie" aria-hidden="true"></span>
+<span id="model-bim-tam-gdzie-jest" aria-hidden="true"></span>
+<span id="co-możemy-dołożyć-do-oferty" aria-hidden="true"></span>
+<span id="dlaczego-to-ma-znaczenie" aria-hidden="true"></span>
+<span id="za-metodologię-bywają-punkty" aria-hidden="true"></span>
+<span id="dla-kogo-pracujemy" aria-hidden="true"></span>
+<span id="wykonawcy-średniej-wielkości" aria-hidden="true"></span>
+<span id="wykonawcy-branżowi" aria-hidden="true"></span>
+<span id="firmy-wychodzące-za-granicę" aria-hidden="true"></span>
+<span id="firmy-bez-własnego-działu-ofertowego" aria-hidden="true"></span>
+<span id="startujący-w-zamówieniach-publicznych" aria-hidden="true"></span>
+<span id="rynek-prywatny" aria-hidden="true"></span>
+<span id="zakres-współpracy" aria-hidden="true"></span>
+<span id="sprawdzenie-oferty" aria-hidden="true"></span>
+<span id="pełna-wycena-oferty" aria-hidden="true"></span>
+<span id="stała-współpraca" aria-hidden="true"></span>
+<h2>Sprawdzamy zakres między projektem a formularzem</h2>
 </div>
-
-[Pełne wsparcie ofertowe →](uslugi/pisanie-ofert-i-zarzadzanie-przetargami.qmd){style="display: inline-block; margin-top: 12px; font-size: 14px; color: var(--bim-orange);"}
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-### <i class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Zabezpieczenie zakresu
-
-**Zastrzeżenia na piśmie**
-
-Zakres, którego nie ma w cenie, musi być wypisany. Wskazujemy zapisy umowne, które przenoszą na wykonawcę ryzyko wycenione przez nikogo.
-
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Obejmuje:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>Przegląd projektu umowy</li>
-<li>Wskazanie zapisów obciążających wykonawcę</li>
-<li>Wykaz zastrzeżeń i wyłączeń</li>
-<li>Wsparcie w negocjacjach</li>
-</ul>
+<div>
+<p>Porównujemy wydany przedmiar z rysunkami i specyfikacją. Kosztorys opieramy na uzgodnionych cenach dostawców, stawkach robocizny i narzutach. Z modelu BIM korzystamy, gdy pozwala zweryfikować ilości. Roboty ujęte poza modelem mierzymy z dokumentacji 2D.</p>
+<p>Możemy wykonać kontrolę gotowej wyceny, przygotować pełny kosztorys branżowy albo uzgodnić regularne wsparcie ofertowe. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
 </div>
-:::
+</section>
 
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-### <i class="bi bi-graph-up-arrow" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Rozliczenie
-
-**Roboty dodatkowe i zamienne**
-
-Praca wykonana poza pierwotnym zakresem musi być udokumentowana wtedy, kiedy powstaje, a nie przy odbiorze końcowym.
-
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Obejmuje:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>Wycena robót dodatkowych i zamiennych</li>
-<li>Obmiar powykonawczy</li>
-<li>Kosztorys różnicowy wobec oferty</li>
-<li>Materiał do rozliczenia końcowego</li>
-</ul>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Zmiana dokumentacji przed złożeniem oferty</h2>
+<figure class="folio-sketch art-tender" aria-hidden="true"></figure>
 </div>
-:::
-
-:::
-
-::: {style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;"}
-**Wsparcie od decyzji o starcie w przetargu do rozliczenia końcowego.**
-:::
-
-:::
-
-## Model BIM tam, gdzie jest
-
-Jeśli do postępowania dołączono model, pobieramy z niego ilości i sprawdzamy je z rysunkami. Jeśli modelu nie ma — a przy pakietach branżowych to wciąż reguła — mierzymy z dokumentacji 2D. Tak czy inaczej kosztorys wraca w Twoim formacie, z wykazem założeń.
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0;"}
-
-::: {style=""}
-### Co możemy dołożyć do oferty
-
-Zależnie od tego, czego wymaga postępowanie i jaką dokumentację wydał zamawiający, oferta może zawierać:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;"><i class="bi bi-box" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i> <strong>Model kosztowy 5D</strong> — ilości powiązane z cenami, którymi wyceniasz</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;"><i class="bi bi-play-circle" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i> <strong>Kolejność robót 4D</strong> — metodologia pokazana na harmonogramie</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;"><i class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i> <strong>Raport kolizji</strong> — problemy koordynacyjne zgłoszone jako pytania do SWZ, nie przemilczane</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;"><i class="bi bi-file-earmark-code" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i> <strong>Plan realizacji BIM</strong> — opracowania uporządkowane według ISO 19650</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;"><i class="bi bi-leaf" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i> <strong>Pozycje BREEAM i ESG</strong> — tam, gdzie wymaga ich specyfikacja</p>
-:::
-:::
-
-::: {style=""}
-### Dlaczego to ma znaczenie
-
-Większość pakietów branżowych nadal wychodzi jako dokumentacja 2D ze specyfikacją techniczną. Jeśli potrafisz pokazać zamawiającemu albo generalnemu wykonawcy, jak zamierzasz poprowadzić i skoordynować roboty, i wycenić je na ilościach zgodnych z wydaną rewizją rysunków, odpowiadasz na pytanie, które inne oferty zostawiają otwarte.
-
-::: {.callout-box style="background: linear-gradient(135deg, #f0f7f0 0%, #e8f4e8 100%); border-left: 4px solid #28a745;"}
-#### Za metodologię bywają punkty
-
-Waga kryteriów pozacenowych jest podana w SWZ każdego postępowania i rzadko wynosi zero. Rysunek kolejności robót mówi o tym, jak poprowadzisz budowę, więcej niż akapit tekstu: jak podzielisz roboty na etapy, jak wprowadzisz materiał i gdzie potrzebujesz zakończonej roboty poprzedzającej branży.
-:::
-:::
-
-:::
-
-## Dla kogo pracujemy
-
-Wyceniamy oferty dla wykonawców i podwykonawców w Polsce, Wielkiej Brytanii i Australii.
-
-::: {.feature-grid}
-::: {.feature-card}
-### <i class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Wykonawcy średniej wielkości
-
-Firmy, które konkurują z dużymi wykonawcami rozwiązaniem technicznym, a nie wyłącznie ceną.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Wykonawcy branżowi
-
-Sucha zabudowa, elewacje, zabezpieczenia ogniowe, konstrukcje stalowe, instalacje — branże, w których liczy się metodologia i wiedza specjalistyczna.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-globe" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Firmy wychodzące za granicę
-
-Polskie firmy składające oferty w Wielkiej Brytanii, Unii Europejskiej lub Australii, którym potrzebna jest znajomość tamtejszych podstaw wyceny.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-bar-chart-line" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Firmy bez własnego działu ofertowego
-
-Wykonawcy, którzy prowadzą kilka postępowań naraz i nie mają kogo posadzić do przedmiaru.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Startujący w zamówieniach publicznych
-
-Firmy, które pierwszy raz składają ofertę w postępowaniu prowadzonym zgodnie z ustawą Prawo zamówień publicznych.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-briefcase" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Rynek prywatny
-
-Wykonawcy pracujący dla deweloperów magazynowych, operatorów centrów danych i inwestorów wymagających certyfikacji.
-:::
-:::
-
-## Zakres współpracy
-
-::: {style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 48px 0;"}
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); border-top: 4px solid #aaa;"}
-### Sprawdzenie oferty
-
-**Gdy oferta jest już złożona w środku**
-
-Kiedy masz przygotowaną ofertę i chcesz, żeby ktoś przeszedł ją przed terminem składania.
-
-<div style="margin: 24px 0; padding: 16px; background: #f8f9fa; border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Kontrola kompletności wobec SWZ</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Sprawdzenie ilości i cen jednostkowych</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Uzupełnienie zastrzeżeń</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Wykaz pytań do zamawiającego</p>
+<div>
+<p>Odpowiedź zamawiającego dodaje wymaganie dotyczące zabezpieczenia akustycznego, ale w formularzu pozostają dotychczasowe pozycje. Zaznaczamy zmianę na rysunku, obliczamy zakres i ustalamy, w której pozycji formularza ma być wykazany koszt.</p>
+<blockquote>
+<p><strong>Pytanie do zamawiającego.</strong> Czy zostanie wydany zmieniony formularz, czy koszt należy ująć w istniejącej pozycji? W rejestrze podajemy numer odpowiedzi i pozycje wyceny, których dotyczy rozstrzygnięcie.</p>
+</blockquote>
 </div>
+</section>
 
-**Termin:** ustalany przy zleceniu, zależnie od terminu składania ofert
-
-[Prześlij dokumentację](kontakt.qmd){.cta-secondary style="width: 100%; text-align: center;"}
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); border-top: 4px solid var(--bim-orange); transform: scale(1.02);"}
-### Pełna wycena oferty
-
-**Od dokumentacji do złożenia**
-
-Przedmiar, kosztorys ofertowy i dokumenty towarzyszące — najczęściej zamawiany zakres.
-
-<div style="margin: 24px 0; padding: 16px; background: rgba(255, 153, 0, 0.1); border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Analiza SWZ i zakresu</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Przedmiar robót z wykazem założeń</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Kosztorys ofertowy z narzutami i RMS</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Zastrzeżenia i rejestr pytań</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Wsparcie w negocjacjach</p>
+<section class="folio-section">
+<div>
+<span id="ile-to-kosztuje" aria-hidden="true"></span>
+<h2>Kosztorys i część techniczna w jednym układzie</h2>
 </div>
-
-**Cena:** wycena za pakiet, uzgodniona przed rozpoczęciem pracy
-
-[Prześlij dokumentację](kontakt.qmd){.cta-primary style="width: 100%; text-align: center;"}
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); border-top: 4px solid #aaa;"}
-### Stała współpraca
-
-**Kilka postępowań w roku**
-
-Dla wykonawców, którzy potrzebują wsparcia ofertowego regularnie, a nie przy jednym przetargu.
-
-<div style="margin: 24px 0; padding: 16px; background: #f8f9fa; border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Uzgodniona z góry dostępność</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Pierwszeństwo przy krótkich terminach</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Jednolity układ kosztorysów</p>
-<p style="margin: 8px 0; font-size: 14px;"><i class="bi bi-check" style="color: var(--bim-orange);" aria-hidden="true"></i> Baza cen prowadzona między przetargami</p>
+<div>
+<p>Przekazujemy wycenę w wymaganym formacie, wykaz podstaw i założeń oraz pytania do rozstrzygnięcia. Gdy zakres obejmuje część techniczną, opis organizacji robót i harmonogram opieramy na tych samych założeniach co wycenę. Możemy też pomóc przy odpowiedziach na pytania po złożeniu oferty.</p>
+<nav aria-label="Powiązane usługi"><p><a class="folio-link no-external" href="uslugi/pisanie-ofert-i-zarzadzanie-przetargami.html">Przygotowanie ofert przetargowych</a> · <a class="folio-link no-external" href="uslugi/kosztorysowanie-i-planowanie-budzetu.html#inwestorski">Kosztorys inwestorski</a></p></nav>
 </div>
+</section>
 
-**Cena:** uzgadniana za pakiet, przed rozpoczęciem pracy
+<section class="folio-section">
+<div>
+<span id="najczęściej-zadawane-pytania" aria-hidden="true"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy mogę zlecić wycenę jednej branży?</summary>
+<p>Tak. Możemy przygotować wycenę od początku albo sprawdzić gotowy kosztorys branżowy.</p>
+</details>
+<details>
+<summary>W jakich podstawach wyceniacie?</summary>
+<p>W Polsce możemy zastosować KNR i KNNR, ceny wykonawcy, oferty dostawców lub uzgodnione bazy cen. Podstawę przyjmujemy zgodnie z wymaganym układem.</p>
+</details>
+<details>
+<summary>Czy wystarczy krótki termin?</summary>
+<p>Prześlij dokumentację i termin. Po sprawdzeniu materiałów potwierdzimy możliwy zakres i datę wydania.</p>
+</details>
+<details>
+<summary>Czy przygotowujecie kosztorys inwestorski?</summary>
+<p>Tak, gdy zleca go zamawiający. W danym postępowaniu opracowujemy kosztorys dla jednej strony.</p>
+</details>
+<details>
+<summary>Czy podajecie przewidywany wynik przetargu?</summary>
+<p>Zamawiający ocenia oferty według przyjętych kryteriów. Przygotowujemy dokumenty, których ilości, ceny i założenia wykonawca może sprawdzić przed złożeniem.</p>
+</details>
+<details>
+<summary>Ile kosztuje usługa?</summary>
+<p>Cenę za pakiet uzgadniamy przed rozpoczęciem pracy.</p>
+</details>
+</div>
+</section>
 
-[Bezpłatny przedmiar próbny](kontakt.qmd#probny){.cta-secondary style="width: 100%; text-align: center;"}
-:::
-
-:::
-
-## Ile to kosztuje
-
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-
-Cena zależy od wielkości dokumentacji, liczby branż i od tego, jaką część wyceny mamy wziąć na siebie. Najpierw czytamy dokumentację, a stałą kwotę podajemy przed rozpoczęciem pracy, żebyś mógł ją zestawić z wartością przetargu, zanim się zdecydujesz.
-
-## Najczęściej zadawane pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Czym to się różni od zwykłego przygotowania oferty?**
-:::
-::: {.faq-answer}
-O: Zaczynamy od ilości. Kosztorys ofertowy powstaje z przedmiaru, który da się sprawdzić z rysunkami, a nie z przepisania przedmiaru zamawiającego. Do tego dochodzą zastrzeżenia i pytania do SWZ, złożone w terminie, żeby zakres był rozstrzygnięty przed złożeniem oferty, a nie po podpisaniu umowy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: O ile wzrośnie moja skuteczność w przetargach?**
-:::
-::: {.faq-answer}
-O: Nie podajemy takiej liczby. O rozstrzygnięciu przetargu decyduje Twoja cena, Twój harmonogram i kryteria przyjęte przez zamawiającego, a nie to, kto sporządził kosztorys. Możemy powiedzieć, co stąd wychodzi: kosztorys wyceniony zgodnie ze specyfikacją, z zastrzeżeniami i pytaniami zapisanymi, a nie przemilczanymi.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy pracujecie z małymi firmami?**
-:::
-::: {.faq-answer}
-O: Tak. Większość naszych zleceń to pojedyncze pakiety branżowe dla firm, które nie mają własnego działu ofertowego. Zakres dopasowujemy do wielkości postępowania.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Zdążycie przed terminem składania ofert?**
-:::
-::: {.faq-answer}
-O: Termin podajemy razem z ceną, w ciągu jednego dnia roboczego od otrzymania dokumentacji, i dopiero wtedy zaczynamy. Podaj też termin wniesienia wadium, jeśli w postępowaniu obowiązuje — bywa wcześniejszy niż termin składania ofert i przesuwa datę, na którą kosztorys musi być gotowy. Jeśli do terminu zostało mniej niż 72 godziny, zadzwoń zamiast pisać.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: W jakich podstawach wyceniacie?**
-:::
-::: {.faq-answer}
-O: W Polsce według KNR i KNNR, z cenami Twoimi lub z bazy Sekocenbud. W Wielkiej Brytanii według NRM2 lub SMM7, w Australii według AS 4000 i AS 3700. Powiedz, w jakiej podstawie napisany jest kosztorys, który masz wypełnić.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy przygotowujecie kosztorys inwestorski dla zamawiającego?**
-:::
-::: {.faq-answer}
-O: Tak, ale nie w tym samym postępowaniu, w którym wyceniamy ofertę wykonawcy. [Zobacz kosztorys inwestorski →](uslugi/kosztorysowanie-i-planowanie-budzetu.qmd#inwestorski)
-:::
-:::
-:::
-
-## Prześlij dokumentację do najbliższego przetargu
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Prześlij dokumentację do najbliższego przetargu</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Prześlij dokumentację i termin składania ofert. W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin.</p>
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Prześlij dokumentację</h3>
-<p style="color: var(--bim-white); margin: 0;">Rysunki, specyfikacja, przedmiar zamawiającego i termin składania ofert</p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Zakres, cena i termin</h3>
-<p style="color: var(--bim-white); margin: 0;">Odpowiedź w ciągu jednego dnia roboczego, cena ustalona przed pracą</p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Kosztorys w Twoim formacie</h3>
-<p style="color: var(--bim-white); margin: 0;">Z wykazem założeń, zastrzeżeń i pytań do zamawiającego</p>
-:::
-:::
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](kontakt.qmd#probny){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Kosztorys w formacie, którego wymaga zamawiający</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Zastrzeżenia i pytania zapisane</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Dwadzieścia lat pracy w Polsce, Wielkiej Brytanii i Australii</strong></p>
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz wsparcia przy ofercie teraz?
-
-Zobacz pełny zakres wsparcia ofertowego: [przygotowanie ofert przetargowych](uslugi/pisanie-ofert-i-zarzadzanie-przetargami.qmd).
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-:::
-
-:::
+<section class="folio-end">
+<div>
+<span id="prześlij-dokumentację-do-najbliższego-przetargu" aria-hidden="true"></span>
+<span id="potrzebujesz-wsparcia-przy-ofercie-teraz" aria-hidden="true"></span>
+<h2>Prześlij dokumentację przetargu</h2>
+<p>Prześlij dokumentację, przedmiar lub formularz cenowy, wyjaśnienia i zmiany. Podaj terminy składania pytań i złożenia oferty.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</section>
+</div>
+```

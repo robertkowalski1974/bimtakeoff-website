@@ -3,480 +3,120 @@ title: "Kompleksowe Raportowanie i Panele | Business Intelligence"
 page-layout: full
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<div class="folio">
+<header class="folio-opening art-reports">
+<div class="folio-copy">
+<span id="kompleksowe-raportowanie-i-interaktywne-panele" aria-hidden="true"></span>
+<div class="micro slash">Dane projektu</div>
+<h1>Raporty i pulpity dla projektów budowlanych<span>.</span></h1>
+<p>Łączymy dane o budżecie, harmonogramie i postępie. Każdy wskaźnik można odnieść do uzgodnionego źródła i daty raportowania.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów potrzeby raportowe <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Kompleksowe Raportowanie i Interaktywne Panele
-### Przekształć Dane Budowlane w Strategiczne Informacje
-:::
-
-::: {.hero-subtitle}
-Widoczność w czasie rzeczywistym dla każdej metryki projektu.  
-Interaktywne panele PowerBI i Tableau do natychmiastowej analizy.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Interaktywne panele</strong> – implementacje PowerBI i Tableau</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Dane w czasie rzeczywistym</strong> – metryki i KPI projektu na żywo</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Streszczenia dla zarządu</strong> – informacje bez przeciążenia danymi</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-## Dlaczego Tradycyjne Raporty Zawodzą Interesariuszy
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Statyczne Raporty PDF
-
-Tradycyjne metody raportowania tworzą martwe punkty:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> 80-stronicowe PDF-y, których nikt nie czyta</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Dane nieaktualne w momencie dystrybucji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Brak możliwości szczegółowej analizy</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Kluczowe informacje zagubione w tabelach</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Wymaga specjalistycznej wiedzy do interpretacji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Dni pracy na ręczne aktualizacje</p>
-:::
-
-::: {.callout-box style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;"}
-#### Koszt złej widoczności
-
-Decyzje zapadają na podstawie danych sprzed kilku tygodni. Zanim ryzyko staje się widoczne w miesięcznym raporcie, opcje reakcji są już wąskie.
-:::
-:::
-
-::: {style=""}
-### Nasze Rozwiązanie: Interaktywne Panele
-
-Inteligencja na żywo, dostępna dla wszystkich interesariuszy:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Aktualizacje w czasie rzeczywistym** – automatyczne odświeżanie</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Interaktywna analiza** – przechodzenie od podsumowania do szczegółów</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wizualne informacje** – natychmiastowe wykrywanie trendów</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Analityka predykcyjna** – przewidywanie problemów przed eskalacją</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Dostęp mobilny** – sprawdzanie statusu w dowolnym miejscu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Widoki rolowe** – odpowiednie dane dla każdego interesariusza</p>
-:::
-:::
-
-:::
-
-## Nasz Kompletny Zestaw Raportów
-
-::: {style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;"}
-
-### 5 Typów Raportów dla Każdego Interesariusza
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 32px 0;"}
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Panel Zarządczy
-
-**Dla:** Dyrektorów, Zarządu, Inwestorów
-
-**Kluczowe Metryki:**
-
-- Wskaźnik zdrowia projektu (status RAG)
-- Budżet vs. faktyczne koszty (analiza wariancji)
-- Wskaźnik wydajności harmonogramu
-- Prognoza przepływów pieniężnych
-- Podsumowanie ryzyka
-- Przegląd portfela (multi-projekt)
-
-**Częstotliwość:** Dziennie/Tygodniowo  
-**Platforma:** PowerBI, Tableau lub webowa
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-graph-up" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Panel Zarządzania Kosztami
-
-**Dla:** Kierowników Projektów, Kosztorysantów
-
-**Kluczowe Metryki:**
-
-- Podział kosztów według branży/elementu
-- Koszty zatwierdzone vs. prognozowane
-- Śledzenie zmian w zamówieniach
-- Możliwości optymalizacji wartości
-- Prognoza kosztów do zakończenia
-- Krzywe konsumpcji budżetu
-
-**Częstotliwość:** Dziennie/Na żywo  
-**Platforma:** PowerBI z integracją Excel
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-calendar3" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Raport Postępu Programu
-
-**Dla:** Planistów, Generalnych Wykonawców
-
-**Kluczowe Metryki:**
-
-- Status ścieżki krytycznej
-- % osiągnięcia kamieni milowych
-- Obciążenie zasobami
-- Planowanie wyprzedzające (4-6 tygodni)
-- Analiza zużycia rezerwy czasowej
-- Śledzenie wpływu pogody
-
-**Częstotliwość:** Tygodniowo  
-**Platforma:** Połączenie z P6/MS Project
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-clipboard-data" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Tracker Zamówień
-
-**Dla:** Działu Zakupów, Łańcucha Dostaw
-
-**Kluczowe Metryki:**
-
-- Status przyznanych pakietów
-- Analiza zwrotu przetargów
-- Czasy realizacji materiałów
-- Śledzenie zamówień vs. dostaw
-- Oceny wydajności dostawców
-- Monitorowanie eskalacji cen
-
-**Częstotliwość:** Tygodniowo/Na żądanie  
-**Platforma:** PowerBI z integracją ERP
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-exclamation-triangle-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Rejestr Ryzyk i Problemów
-
-**Dla:** Kontroli Projektów, Menedżerów Ryzyka
-
-**Kluczowe Metryki:**
-
-- Mapa cieplna ekspozycji na ryzyko
-- Top 10 aktywnych ryzyk
-- Śledzenie rozwiązywania problemów
-- Zużycie rezerwy awaryjnej
-- Skuteczność działań łagodzących
-- Analiza trendów (poprawa/pogorszenie)
-
-**Częstotliwość:** Co dwa tygodnie  
-**Platforma:** Integracja z systemami projektowymi
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-file-earmark-bar-graph" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Szczegółowe Raporty Techniczne
-
-**Dla:** Konsultantów Specjalistycznych, Audytorów
-
-**Produkty:**
-
-- Kompleksowy przedmiar z komentarzem
-- Raporty analizy wariancji
-- Studia porównawcze
-- Propozycje optymalizacji wartości
-- Dokumentacja zgodności
-- Dokumentacja ścieżki audytu
-
-**Format:** PDF, Excel, Word  
-**Częstotliwość:** Miesięcznie lub na żądanie
-:::
-
-:::
-
-::: {style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-**Wszystkie panele są dostosowywane do Twoich specyficznych KPI, brandingu i wymagań raportowania.**
-:::
-
-:::
-:::
-
-## Nasz Sprawdzony 4-Etapowy Proces Wdrożenia
-
-::: {.process-steps}
-::: {.process-step}
-#### Etap 1: Warsztat Wymagań i Mapowanie Danych
-
-**Czas trwania:** 3-5 dni
-
-**Nasze działania:**
-
-- Przeprowadzamy wywiady z interesariuszami, aby zrozumieć potrzeby
-- Identyfikujemy kluczowe metryki i KPI dla każdego typu raportu
-- Mapujemy istniejące źródła danych (ERP, CRM, oprogramowanie projektowe)
-- Definiujemy częstotliwości aktualizacji i poziomy dostępu użytkowników
-- Tworzymy makiety projektów paneli do zatwierdzenia
-
-**Rezultat:** szczegółowy plan wdrożenia i szkice paneli
-:::
-
-::: {.process-step}
-#### Etap 2: Integracja Danych i Konfiguracja Pipeline
-
-**Czas trwania:** 5-10 dni
-
-**Nasze działania:**
-
-- Łączymy się z Twoimi źródłami danych (API, bazy danych, Excel)
-- Budujemy zautomatyzowane potoki odświeżania danych
-- Oczyszczamy i transformujemy dane dla spójności
-- Tworzymy pola obliczeniowe i logikę biznesową
-- Ustanawiamy reguły walidacji jakości danych
-- Testujemy dokładność danych względem systemów źródłowych
-
-**Rezultat:** funkcjonalna infrastruktura danych z automatycznymi aktualizacjami
-:::
-
-::: {.process-step}
-#### Etap 3: Rozwój i Dostosowanie Paneli
-
-**Czas trwania:** 10-15 dni
-
-**Nasze działania:**
-
-- Budujemy interaktywne wizualizacje w PowerBI/Tableau
-- Implementujemy funkcjonalność przechodzenia do szczegółów
-- Stosujemy kolory i styling Twojej marki
-- Tworzymy uprawnienia dostępu oparte na rolach
-- Rozwijamy responsywne układy mobilne
-- Dodajemy kontrole filtrowania i parametrów
-- Konfigurujemy alerty i powiadomienia
-
-**Rezultat:** w pełni funkcjonalne panele na wszystkich urządzeniach
-:::
-
-::: {.process-step}
-#### Etap 4: Szkolenie Użytkowników i Dokumentacja
-
-**Czas trwania:** 2-3 dni
-
-**Nasze działania:**
-
-- Szkolimy zaawansowanych użytkowników (Kierowników Projektów, Analityków)
-- Prowadzimy sesje ogólne dla kadry zarządzającej
-- Dostarczamy tutoriale wideo i przewodniki użytkownika
-- Dokumentujemy źródła danych i obliczenia
-- Ustanawiamy procedury wsparcia
-- Planujemy dalsze sesje optymalizacyjne
-
-**Rezultat:** przeszkolony zespół z kompleksową dokumentacją
-:::
-:::
-
-::: {style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;"}
-**Całkowite Wdrożenie:** 20-35 dni roboczych | **Dostępne Wsparcie Ciągłe**
-:::
-
-## Platformy Technologiczne, Które Wspieramy
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Narzędzia Business Intelligence
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Microsoft PowerBI** – najpopularniejszy, integracja Office 365</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Tableau** – zaawansowana analityka i wizualizacje</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Google Data Studio** – darmowa opcja chmurowa</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Qlik Sense** – model danych asocjacyjnych</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Niestandardowe panele webowe** – rozwiązania React/Angular na zamówienie</p>
-:::
-:::
-
-::: {style=""}
-### Źródła Danych, Które Integrujemy
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zarządzanie Projektami:** MS Project, Primavera P6, Procore</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Systemy Kosztowe:** CostX, WinQS, Candy, Causeway</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Platformy BIM:** Revit, BIM 360, Navisworks</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Systemy ERP:** SAP, Oracle, Microsoft Dynamics</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Pliki Excel/CSV:** Dowolne źródło danych strukturalnych</p>
-:::
-:::
-
-:::
-
-## Co Jest Zawarte w Pakiecie Raportowania
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Standardowe Produkty
-
-Każda implementacja raportowania obejmuje:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **2-3 główne panele** (zarządczy, kosztowy, programowy)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Automatyczne odświeżanie danych** (dziennie/tygodniowo/na żywo)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Responsywny design mobilny** (dostęp z tabletu i telefonu)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Kontrola dostępu oparta na rolach** (uprawnienia bezpieczeństwa)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Sesje szkoleniowe użytkowników** (zaawansowani użytkownicy i kadra zarządzająca)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Kompleksowa dokumentacja** (przewodniki techniczne i użytkownika)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **3 miesiące wsparcia** (rozwiązywanie problemów i udoskonalenia)</p>
-:::
-:::
-
-::: {style=""}
-### Opcjonalne Dodatki
-
-Ulepsz swoje raportowanie o:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Dodatkowe panele** – zakupy, jakość, bezpieczeństwo</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Prognozy trendów** – projekcja kosztu końcowego z danych bieżących</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Automatyczne alerty** – email/SMS przy przekroczeniu progów</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zarządzanie portfelem** – agregacja wielu projektów</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Benchmarking historyczny** – porównanie z poprzednimi projektami</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Niestandardowe integracje** – połączenia systemów własnościowych</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Ciągłe wsparcie i rozwój** – abonament miesięczny</p>
-:::
-:::
-
-:::
-
-## Najczęściej Zadawane Pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy musimy kupić licencje PowerBI lub Tableau?**
-:::
-::: {.faq-answer}
-O: Tak, licencje kupujecie bezpośrednio u dostawcy, według jego aktualnego cennika – rozliczane za użytkownika na miesiąc. Możemy doradzić, który model licencjonowania pasuje do liczby odbiorców raportu. Alternatywnie budujemy pulpity webowe na narzędziach open source.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie połączyć się z naszym istniejącym oprogramowaniem do zarządzania projektami?**
-:::
-::: {.faq-answer}
-O: Tak! Integrowaliśmy się ze wszystkimi głównymi programami budowlanymi, w tym Procore, BIM 360, MS Project, Primavera P6 i różnymi systemami ERP. Jeśli Wasze oprogramowanie ma API lub może eksportować dane, możemy się połączyć. Nawet workflow oparte na Excel mogą być zautomatyzowane.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak długo trwa wdrożenie?**
-:::
-::: {.faq-answer}
-O: Podstawowe panele (2-3 raporty) zajmują 20-25 dni. Złożone wdrożenia z wieloma źródłami danych i zaawansowaną analityką mogą zająć 35-45 dni. Możemy dostarczyć MVP (minimum viable product) w 10 dni dla pilnych projektów, a następnie ulepszać iteracyjnie.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co jeśli nasze dane są bałaganiaste lub niespójne?**
-:::
-::: {.faq-answer}
-O: Jakość danych to zwykle największe wyzwanie. Wdrożenie obejmuje czyszczenie danych, standaryzację i reguły walidacji. Część porządkowania da się zautomatyzować, reszta wymaga zmian w sposobie zbierania danych po Waszej stronie – wskazujemy, które to pozycje.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możemy sami dostosowywać panele po wdrożeniu?**
-:::
-::: {.faq-answer}
-O: Tak, oczywiście! Zapewniamy pełne szkolenie i dokumentację, aby Wasi zaawansowani użytkownicy mogli modyfikować raporty, dodawać nowe wizualizacje i dostosowywać filtry. Budujemy panele z myślą o przyszłej personalizacji. Większość klientów staje się samodzielna w ciągu 2-3 miesięcy, chociaż jesteśmy dostępni dla złożonych zmian lub nowego rozwoju paneli.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co się dzieje, gdy źródła danych się zmienią lub dodamy nowe projekty?**
-:::
-::: {.faq-answer}
-O: Panele są zaprojektowane do automatycznego skalowania. Dodawanie nowych projektów zazwyczaj nie wymaga żadnych zmian – dane po prostu płyną przez istniejące potoki danych. Jeśli zmienicie systemy ERP lub dodacie nowe źródła danych, możemy zaktualizować połączenia za niewielką opłatą. Zalecamy kwartalne przeglądy, aby upewnić się, że panele pozostają zgodne z Waszymi potrzebami.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak zapewniacie bezpieczeństwo danych i kontrolę dostępu?**
-:::
-::: {.faq-answer}
-O: Uprawnienia budujemy według ról w Waszej organizacji. Dyrektorzy widzą dane na poziomie portfela, kierownicy projektów widzą swoje projekty, a pozostali odbiorcy tylko właściwe sekcje. Wszystkie połączenia idą szyfrowanym kanałem. Dane pozostają w Waszym środowisku – nie przechowujemy dokumentacji klientów u siebie po zakończeniu zlecenia.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie migrować nasze istniejące raporty Excel do paneli?**
-:::
-::: {.faq-answer}
-O: Tak, to częste zlecenie. Przeanalizujemy Wasze istniejące raporty Excel, wskażemy kluczowe metryki i odtworzymy je jako interaktywne pulpity z automatycznym odświeżaniem. Ręczne przepisywanie danych między arkuszami znika.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy zapewniacie ciągłe wsparcie po wdrożeniu?**
-:::
-::: {.faq-answer}
-O: Tak. Wszystkie wdrożenia obejmują 3 miesiące wsparcia. Po tym okresie wsparcie prowadzimy w pakietach miesięcznych: rozwiązywanie problemów, poprawki, nowe pulpity i szkolenie użytkowników. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-:::
-:::
-:::
-
-## Gotowi na Inteligencję Projektową w Czasie Rzeczywistym?
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Przestań zarządzać projektami na podstawie nieaktualnych danych</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Dołącz do organizacji podejmujących szybsze, lepiej uzasadnione decyzje dzięki panelom na żywo.</p>
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Prześlij dokumentację</h3>
-<p style="color: var(--bim-white); margin: 0;">Rysunki, budżet bazowy i obecne raporty. Odpowiadamy w ciągu jednego dnia roboczego.</p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Bezpłatny przedmiar próbny</h3>
-<p style="color: var(--bim-white); margin: 0;">Mierzymy jeden element z Waszej dokumentacji, żeby pokazać format i sposób pracy.</p>
-:::
-:::
-
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Pulpity w PowerBI i Tableau</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Automatyczne odświeżanie danych</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Układ responsywny na telefonie i tablecie</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 lat doświadczenia w budownictwie</strong></p>
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz Pomocy Teraz?
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-
-**Godziny pracy:** Poniedziałek-Piątek, 9:00-17:00 CET
-:::
-
-:::
+</div>
+<div class="folio-art" aria-hidden="true"></div>
+</header>
+
+<section class="folio-section">
+<div>
+<span id="przekształć-dane-budowlane-w-strategiczne-informacje" aria-hidden="true"></span>
+<span id="dlaczego-tradycyjne-raporty-zawodzą-interesariuszy" aria-hidden="true"></span>
+<span id="statyczne-raporty-pdf" aria-hidden="true"></span>
+<span id="koszt-złej-widoczności" aria-hidden="true"></span>
+<span id="nasze-rozwiązanie-interaktywne-panele" aria-hidden="true"></span>
+<span id="nasz-kompletny-zestaw-raportów" aria-hidden="true"></span>
+<span id="typów-raportów-dla-każdego-interesariusza" aria-hidden="true"></span>
+<span id="panel-zarządczy" aria-hidden="true"></span>
+<span id="panel-zarządzania-kosztami" aria-hidden="true"></span>
+<span id="raport-postępu-programu" aria-hidden="true"></span>
+<span id="tracker-zamówień" aria-hidden="true"></span>
+<span id="rejestr-ryzyk-i-problemów" aria-hidden="true"></span>
+<span id="szczegółowe-raporty-techniczne" aria-hidden="true"></span>
+<span id="nasz-sprawdzony-4-etapowy-proces-wdrożenia" aria-hidden="true"></span>
+<span id="etap-1-warsztat-wymagań-i-mapowanie-danych" aria-hidden="true"></span>
+<span id="etap-2-integracja-danych-i-konfiguracja-pipeline" aria-hidden="true"></span>
+<span id="etap-3-rozwój-i-dostosowanie-paneli" aria-hidden="true"></span>
+<span id="etap-4-szkolenie-użytkowników-i-dokumentacja" aria-hidden="true"></span>
+<span id="platformy-technologiczne-które-wspieramy" aria-hidden="true"></span>
+<span id="narzędzia-business-intelligence" aria-hidden="true"></span>
+<span id="źródła-danych-które-integrujemy" aria-hidden="true"></span>
+<span id="co-jest-zawarte-w-pakiecie-raportowania" aria-hidden="true"></span>
+<span id="standardowe-produkty" aria-hidden="true"></span>
+<span id="opcjonalne-dodatki" aria-hidden="true"></span>
+<h2>Zakres raportu wynika z decyzji</h2>
+</div>
+<div>
+<p>Dla zarządu, kierownika budowy i zespołu kosztowego ustalamy odpowiednio poziom szczegółowości, mierniki i częstotliwość aktualizacji. Sprawdzamy, jak dane z księgowości, kosztorysów, harmonogramów i pomiarów łączą się w obecnym raporcie.</p>
+</div>
+</section>
+
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Jedna robota, kilka kodów</h2>
+<figure class="folio-sketch art-reports" aria-hidden="true"></figure>
+</div>
+<div>
+<p>Harmonogram ujmuje montaż sufitów jedną pozycją. Koszty materiałów, rusztu i montażu mają osobne kody. Ustalamy mapowanie i pokazujemy, jak system liczy podsumowanie, aby tej samej faktury nie ująć w dwóch miejscach.</p>
+<blockquote>
+<p><strong>Zasada raportowania.</strong> Czy postęp ma oznaczać roboty wykonane, roboty odebrane czy wartości ujęte w rozliczeniu? Dla każdego wskaźnika ustalamy osobną definicję i właściwe źródło.</p>
+</blockquote>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<h2>Raport, który może przejąć Twój zespół</h2>
+</div>
+<div>
+<p>Przekazujemy raport w Excelu albo pulpit w uzgodnionej platformie, np. Power BI lub Tableau. Dołączamy opis wskaźników, danych wejściowych i aktualizacji. Uzgadniamy uprawnienia, filtry oraz sposób zgłaszania niezgodności lub braków w danych.</p>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="najczęściej-zadawane-pytania" aria-hidden="true"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy możemy wykorzystać obecny raport Excel?</summary>
+<p>Tak. Ustalimy, które obliczenia i kontrole zachować, oraz które dane da się pobierać z aktualnego źródła.</p>
+</details>
+<details>
+<summary>Czy można połączyć się z używaną platformą?</summary>
+<p>Sprawdzamy możliwości eksportu, uprawnienia i dostępne połączenia. Sposób aktualizacji uzgadniamy na próbce danych.</p>
+</details>
+<details>
+<summary>Co w przypadku niespójnych danych?</summary>
+<p>Ustalamy zasady porównania i sposób oznaczania wartości, które musi jeszcze potwierdzić właściciel danych.</p>
+</details>
+<details>
+<summary>Czy możemy później rozszerzyć raport?</summary>
+<p>Tak. Możemy przygotować instrukcję zmiany wskaźników i dodawania widoków.</p>
+</details>
+<details>
+<summary>Czy potrzebujemy dodatkowych licencji?</summary>
+<p>Zależy to od platformy, sposobu publikacji i liczby użytkowników z dostępem.</p>
+</details>
+</div>
+</section>
+
+<section class="folio-end">
+<div>
+<span id="gotowi-na-inteligencję-projektową-w-czasie-rzeczywistym" aria-hidden="true"></span>
+<span id="potrzebujesz-pomocy-teraz" aria-hidden="true"></span>
+<h2>Prześlij przykładowy raport</h2>
+<p>Prześlij aktualny raport i próbkę danych źródłowych. Podaj odbiorców, częstotliwość raportowania i decyzję, którą raport ma ułatwiać.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</section>
+</div>
+```

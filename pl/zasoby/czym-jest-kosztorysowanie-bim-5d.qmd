@@ -14,35 +14,31 @@ format:
     number-sections: false
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article .bim-reading-guide}
 
-::: {.container}
-::: {.hero-title}
+:::::: {.bim-reading-masthead}
+
+[Przewodnik](publikacje/index.qmd){.bim-reading-kicker}
 
 # Czym jest kosztorysowanie BIM 5D?
-### Kompletny przewodnik dla profesjonalistów branży budowlanej
 
-:::
+<p class="bim-reading-subtitle" id="kompletny-przewodnik-dla-profesjonalistów-branży-budowlanej">Kompletny przewodnik dla profesjonalistów branży budowlanej</p>
 
-::: {.hero-subtitle}
-Jak modelowanie informacji o budynku (BIM) transformuje kosztorysowanie z tygodni ręcznych pomiarów w dni opartej na modelu dokładności.
-:::
-:::
-:::
+<p class="bim-reading-deck">Jak modelowanie informacji o budynku (BIM) transformuje kosztorysowanie z tygodni ręcznych pomiarów w dni opartej na modelu dokładności.</p>
 
-::: {.container}
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2026-04-06">6 kwietnia 2026</time></p>
 
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
+[Wersja angielska](../../resources/what-is-bim-5d-cost-estimation.html){.bim-reading-link}
+
+::::::
+
+:::::: {.bim-reading-prose}
+
+::: {.definition-block .bim-reading-note}
 
 **Kosztorysowanie BIM 5D** to proces ekstrakcji dokładnych ilości materiałów z modelu BIM (Building Information Model) i łączenia ich z bazami kosztowymi oraz harmonogramami budowy w celu opracowania kompleksowych budżetów projektów. „5D" odnosi się do pięciu wymiarów BIM: trzech wymiarów przestrzennych (geometria 3D), czwartego wymiaru (czas i harmonogramowanie) i piątego wymiaru (koszt). Ilości pochodzą wprost z modelu, więc przedmiar dla typowego projektu powstaje w ciągu 3–5 dni roboczych zamiast tygodni ręcznego pomiaru z dokumentacji 2D.
 
-</div>
+:::
 
 Kosztorysowanie BIM 5D stanowi fundamentalną zmianę w podejściu branży budowlanej do budżetowania i planowania kosztów. Zamiast mierzyć ilości z rysunków 2D---skalować powierzchnie, liczyć elementy i ręcznie stosować stawki---podejście 5D wyodrębnia ilości bezpośrednio z trójwymiarowego modelu, który zawiera już dane geometryczne, materiałowe i specyfikacyjne niezbędne do dokładnego pomiaru.
 
@@ -249,57 +245,57 @@ Klienci sektora publicznego wykorzystują BIM 5D do obiektywnej oceny ofert prze
 
 ## Najczęściej zadawane pytania {#faq}
 
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-section}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Jaka jest dokładność kosztorysowania BIM 5D?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Jakość wyniku zależy przede wszystkim od jakości modelu: dobrze opracowany model LOD 300-350 z prawidłowymi przypisaniami materiałów daje pozycje gotowe do wyceny, natomiast model LOD 200 na wczesnym etapie projektowania nadaje się do szacunku kosztowego, a nie do przedmiaru przetargowego. Każdy kosztorys porównujemy z benchmarkami BCIS i Sekocenbud.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Jakie formaty plików są potrzebne do kosztorysowania BIM 5D?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: Preferowany format to IFC (Industry Foundation Classes, ISO 16739)---otwarty standard wymiany danych BIM. Pliki IFC mogą być eksportowane z dowolnej platformy autorskiej BIM, w tym Autodesk Revit, Graphisoft ArchiCAD, Trimble Tekla Structures, Vectorworks i Allplan. Przyjmujemy również natywne pliki Revit (.rvt). Jeśli model BIM nie jest dostępny, możemy pracować z rysunkami 2D CAD (DWG/DXF) i rysunkami PDF, choć terminy wydłużą się o 2-5 dni na ręczny pomiar elementów nieobjętych modelem.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Ile czasu zajmuje kosztorysowanie BIM 5D?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: Dla typowego projektu komercyjnego lub mieszkaniowego (3 000-15 000 m^2^) z dobrze opracowanym modelem BIM, proces trwa 3-5 dni roboczych od otrzymania modelu do dostarczenia gotowego planu kosztowego. Złożone projekty (szpitale, infrastruktura, zabudowa wielofunkcyjna) mogą wymagać 5-10 dni roboczych. Powtarzalne typy budynków (hale magazynowe, jednostki programów mieszkaniowych) mogą być realizowane w 1–2 dni po ustaleniu szablonu kosztowego. Ręczny przedmiar 2D dla tych samych projektów zajmuje tygodnie.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Czy kosztorysowanie BIM 5D nadaje się do małych projektów?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: Tak, choć największe korzyści efektywnościowe występują przy średnich i dużych projektach, gdzie ręczne pomiary zajęłyby tygodnie. Dla małych projektów (poniżej 1 000 m^2^) BIM 5D jest najbardziej opłacalne, gdy zespół projektowy już opracował model BIM do innych celów (planowanie, koordynacja, wizualizacja). Jeśli model BIM nie istnieje i jedyną dokumentacją są rysunki 2D, metody tradycyjne mogą być bardziej proporcjonalne dla bardzo małych przedsięwzięć. Jednak jeśli model BIM jest dostępny, ekstrakcja BIM 5D jest zawsze szybsza niezależnie od wielkości projektu.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Jak kosztorysowanie BIM 5D wypada w porównaniu z tradycyjnym kosztorysowaniem?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: BIM 5D i tradycyjne kosztorysowanie dają te same produkty końcowe---plany kosztowe, przedmiary robót, szacunki budżetowe---ale różnią się fundamentalnie metodą. Tradycyjne kosztorysowanie opiera się na ręcznym pomiarze z rysunków 2D: skalowaniu powierzchni, liczeniu elementów, obliczaniu objętości ręcznie lub za pomocą podstawowych narzędzi cyfrowych. BIM 5D wyodrębnia te ilości automatycznie z modelu 3D. Kluczowe różnice to szybkość (dni zamiast tygodni), audytowalność (każda ilość prowadzi do elementu modelu) oraz możliwość aktualizacji (automatyczne przeliczenie przy zmianie projektu zamiast ręcznego ponownego pomiaru). BIM 5D nie eliminuje potrzeby wykwalifikowanego kosztorysanta; zmienia rolę kosztorysanta z pomiarowej na walidacyjną, analityczną i doradczą.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **P: Jaki jest koszt kosztorysowania BIM 5D?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają wielkość projektu, jego złożoność oraz zakres wymaganych opracowań. Projekty obejmujące bieżące zarządzanie kosztami (śledzenie zmian projektowych, aktualizacje przepływów pieniężnych, wsparcie przetargowe) wyceniamy osobno. Prosimy o przesłanie dokumentacji - odpowiadamy w ciągu jednego dnia roboczego.
 :::
 :::
@@ -307,44 +303,44 @@ O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzin
 
 ## Zoptymalizuj kosztorysowanie z BIM 5D
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Gotowi na przejście z tygodni do dni?</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Gotowi na przejście z tygodni do dni?</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">BIM Takeoff mierzy przedmiary i wydaje kosztorysy dla wykonawców i podwykonawców w Wielkiej Brytanii, Australii i Polsce. Prześlij dokumentację, a odeślemy pozycje z ilościami, stawkami i wypisanymi założeniami.</p>
+<p>BIM Takeoff mierzy przedmiary i wydaje kosztorysy dla wykonawców i podwykonawców w Wielkiej Brytanii, Australii i Polsce. Prześlij dokumentację, a odeślemy pozycje z ilościami, stawkami i wypisanymi założeniami.</p>
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Przedmiar próbny</h3>
-<p style="color: var(--bim-white); margin: 0;">Prześlij fragment dokumentacji, zmierzymy go bez opłaty</p>
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+<h3>Przedmiar próbny</h3>
+<p>Prześlij fragment dokumentacji, zmierzymy go bez opłaty</p>
 :::
 
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Poznaj nasze usługi</h3>
-<p style="color: var(--bim-white); margin: 0;">Zapoznaj się z pełną ofertą kosztorysowania BIM 5D i przedmiarów robót</p>
+::: {.bim-reading-note}
+<h3>Poznaj nasze usługi</h3>
+<p>Zapoznaj się z pełną ofertą kosztorysowania BIM 5D i przedmiarów robót</p>
 :::
 
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Wycena projektu</h3>
-<p style="color: var(--bim-white); margin: 0;">Odpowiedź w ciągu jednego dnia roboczego</p>
-:::
-:::
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Pomiar zgodny z NRM2 i KNR/KNNR</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Zgodność z ISO 19650</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Rynki: Wielka Brytania, Australia, Polska</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Widoczne ilości, stawki i założenia</strong></p>
-:::
+::: {.bim-reading-note}
+<h3>Wycena projektu</h3>
+<p>Odpowiedź w ciągu jednego dnia roboczego</p>
 :::
 :::
 
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
+::: {.bim-reading-actions}
+[Prześlij dokumentację](../kontakt.qmd){.bim-reading-action}
+[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.bim-reading-link}
+:::
+
+::: {.bim-reading-contact-notes}
+<p><strong>Pomiar zgodny z NRM2 i KNR/KNNR</strong></p>
+<p><strong>Zgodność z ISO 19650</strong></p>
+<p><strong>Rynki: Wielka Brytania, Australia, Polska</strong></p>
+<p><strong>Widoczne ilości, stawki i założenia</strong></p>
+:::
+:::
+:::
+
+::: {.bim-reading-note}
 ### Potrzebujesz pomocy teraz?
 
 **Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+44 (0) 20 3239 9967](tel:+442032399967)
@@ -352,4 +348,14 @@ O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzin
 **Godziny pracy:** Poniedziałek-Piątek, 9:00-17:00 CET
 :::
 
+::: {.bim-reading-next}
+
+## Czytaj także
+
+[Wszystkie publikacje](publikacje/index.qmd){.bim-reading-link}
+
 :::
+
+::::::
+
+::::::::

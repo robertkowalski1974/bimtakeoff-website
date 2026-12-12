@@ -8,29 +8,27 @@ categories: [Project Management, Cost Overruns, Construction Industry, Megaproje
 image: "../../images/construction-failure-cover.jpg"
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article}
 
-::: {.container}
-::: {.hero-title}
+:::::: {.bim-reading-masthead}
+
+[Publications](index.qmd){.bim-reading-kicker}
+
 # The Endemic Failure of Construction Project Delivery
-### Why the Iron Law of Megaprojects Remains Unbroken
-:::
 
-::: {.hero-subtitle}
-A research-based analysis of structural and behavioural factors driving construction overruns
-:::
-:::
-:::
+<p class="bim-reading-subtitle" id="why-the-iron-law-of-megaprojects-remains-unbroken">Why the Iron Law of Megaprojects Remains Unbroken</p>
 
-::: {.container}
+<p class="bim-reading-deck">A research-based analysis of structural and behavioural factors driving construction overruns</p>
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-29">29 November 2025</time></p>
+
+::::::
+
+<div class="bim-reading-cover reading-study art-logistics" aria-hidden="true"></div>
+
+:::::: {.bim-reading-prose}
+
+::: {.bim-reading-note}
 Construction projects fail with remarkable consistency. Across 16,000 infrastructure and building projects spanning 136 countries and more than a century of data, Professor Bent Flyvbjerg's research at Oxford University reveals an uncomfortable truth: **91.5% of projects exceed their budgets, their schedules, or both**. The mean cost overrun stands at 62%. Less than 1% of projects deliver on time, within budget, and achieve their promised benefits.
 :::
 
@@ -44,23 +42,23 @@ This analysis examines why the "iron law of megaprojects"—over budget, over ti
 
 The quantitative evidence for endemic project failure is overwhelming and remarkably consistent across sources. McKinsey's research indicates that **98% of megaprojects suffer cost overruns exceeding 30%**, with 77% running at least 40% behind schedule. The UK Infrastructure and Projects Authority reported in 2023-24 that only 17% of major government projects were rated "probable of successful delivery"—down dramatically from 48% just a decade earlier. Australia's Grattan Institute found that nearly half of all public megaprojects exceeding $1 billion experienced significant overruns, collectively totalling $34 billion in excess spending since 2001.
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Rail Projects
 **44.7% average cost overrun** combined with demand forecasts that typically overestimate ridership by 51.4%.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Bridges & Tunnels
 **35% average cost growth** across documented projects in the reference database.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Nuclear Power
 **120% mean cost overrun** representing the extreme case of project escalation.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Solar Power
 **Only 1% average overrun** with declining trends—suggesting certain delivery models may differ fundamentally.
 :::
@@ -68,7 +66,7 @@ The quantitative evidence for endemic project failure is overwhelming and remark
 
 Schedule performance mirrors these patterns. McKinsey reports that only 25% of projects complete within 10% of their original deadline, with large projects typically taking 20% longer than planned. The average slippage across troubled megaprojects amounts to approximately 20 months. KPMG's Global Construction Survey found that only half of project owners reported completing projects on time, while the IDC/Procore survey documented an average delay of 70 days per project—substantial when translated into financing costs, lost revenue, and disrupted operations.
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Perhaps most troubling is the historical persistence of these failures. Flyvbjerg's research demonstrates that **cost overrun rates have remained essentially constant over seven decades**, despite continuous improvements in forecasting methodologies, computing power, and project management techniques. The average overrun documented in studies from the 1950s closely resembles figures from the 2020s.
 :::
 
@@ -80,15 +78,15 @@ This remarkable stability suggests that technical explanations—poor data, inad
 
 The theoretical framework for understanding project overruns owes much to Nobel laureate Daniel Kahneman and his colleague Amos Tversky, whose research on cognitive biases in the 1970s identified what they termed the "planning fallacy"—the tendency to underestimate time, costs, and risks while overestimating benefits when planning future actions. Flyvbjerg operationalised this concept for infrastructure projects, distinguishing between two related but distinct phenomena:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-emoji-smile" style="color: var(--bim-orange);" aria-hidden="true"></i> Optimism Bias
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+### Optimism Bias
 
 Unconscious psychological tendency toward overly favourable estimates. Project planners focus on project-specific details rather than examining how similar projects have performed historically.
 :::
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-bar-chart" style="color: var(--bim-orange);" aria-hidden="true"></i> Strategic Misrepresentation
+::: {.bim-reading-note}
+### Strategic Misrepresentation
 
 Deliberate distortion of forecasts to secure project approval. In competitive environments, contractors submitting the lowest bid win work; politicians face pressure to present favourable benefit-cost ratios.
 :::
@@ -112,7 +110,7 @@ The "outside view" takes a fundamentally different approach. Rather than imagini
 2. Establishing the distribution of outcomes for that group
 3. Positioning the current project within that distribution
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Case Study: Edinburgh Tram Project**
 
 When Edinburgh's tram project applied reference class forecasting in 2004, conventional estimating produced a £320 million forecast. Reference class analysis indicated that rail projects of similar scope typically required **57% higher contingency** than standard approaches suggested, yielding a recommendation of £400 million.
@@ -122,26 +120,26 @@ The challenge is that project teams almost never spontaneously adopt the outside
 
 Related cognitive biases compound the problem:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Anchoring Effects**
 
 Planners insufficiently adjust from initial figures, even when those figures were arbitrary starting points.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Confirmation Bias**
 
 Teams seek information supporting optimistic assumptions while discounting contradictory evidence.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Overconfidence**
 
 Individuals place excessive faith in their own judgments, underestimating uncertainty ranges.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Availability Heuristic**
 
 Easily recalled successes become more cognitively accessible than the broader statistical record of failure.
@@ -154,7 +152,7 @@ Easily recalled successes become more cognitively accessible than the broader st
 
 Beyond cognitive factors, construction projects suffer from structural misalignments between the interests of different participants—what economists term principal-agent problems. The client (principal) hires a contractor (agent) to deliver a project, but cannot fully observe or verify the contractor's effort, capabilities, or information. Information asymmetry pervades every contractual relationship.
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Forms of Information Asymmetry
 
 - **Hidden Action:** The principal cannot observe whether the agent exerted maximum effort or cut corners
@@ -170,26 +168,26 @@ The fragmented structure of the construction industry multiplies these problems.
 
 ## Case Studies From Four Continents Illustrate Common Failure Patterns
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### UK: High Speed 2
 
 The National Audit Office found that the Department for Transport and HS2 Ltd "underestimated the task, leading to optimistic estimates being used to set budgets and delivery dates." Initial 2010 estimate of £30.9 billion escalated to **over £80 billion** by 2025 for a reduced scope covering only London to Birmingham. Ground conditions proved worse than assumed, adding £5 billion to civil engineering costs.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### USA: California High-Speed Rail
 
 The 2008 ballot proposition promised an 800-mile system from San Diego to Sacramento for $33 billion. By 2024, Federal Railroad Administration analysis estimated **$106-128 billion**—a quadrupling—while the currently funded scope covers merely 171 miles between Bakersfield and Merced.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Germany: Berlin Brandenburg Airport
 
 Originally budgeted at €2.83 billion with opening planned for October 2011, the airport finally opened in October 2020 at a cost exceeding €6.5 billion—**nine years late and over 130% over budget**. Fire protection systems failed mandatory acceptance tests, and the fire safety designer was not a qualified engineer.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### UK: Scotland's Parliament
 
 Initial estimates of £10-40 million escalated to £414 million—**a 935% overrun**—driven by 2,000 design changes and a construction management contract that transferred all risk to taxpayers.
@@ -202,7 +200,7 @@ Australia's infrastructure programme has faced similar challenges. The Grattan I
 
 ## Scope Creep Affects Virtually Every Project and Cascades Through Delivery
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 Research indicates that **97% of construction projects experience scope creep** in some form. Changes after contract award represent one of the most reliable predictors of cost and schedule escalation.
 :::
 
@@ -210,7 +208,7 @@ Design-Bid-Build procurement separates design completion from construction start
 
 A global study of 1 million Requests for Information across 1,300 major projects found an average of **796 RFIs per project**, with 22% receiving no response. Each RFI requires approximately eight hours to receive, log, review, and respond, representing substantial unproductive labour.
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### The Nonlinear Cost of Changes
 
 The cost impact of changes is highly nonlinear:
@@ -226,33 +224,33 @@ Research indicates that scope changes account for approximately **80% of cost ov
 
 ## Construction Productivity Has Declined for Fifty Years
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Perhaps the most striking feature of construction's performance problem is the long-term productivity trajectory. Analysis by researchers at the University of Chicago and Federal Reserve Bank of Richmond demonstrates that **real output per construction worker in 2020 was approximately 30-40% lower than in 1970**. Over the same period, manufacturing productivity increased ninefold. Agriculture achieved a sixteen-fold improvement since 1947.
 :::
 
 Construction stands alone among major industries in exhibiting sustained negative productivity growth. Multiple factors explain this anomaly:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-search" style="color: var(--bim-orange);" aria-hidden="true"></i> Low R&D Investment
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+### Low R&D Investment
 
 The construction industry invests less than 1% of revenue in research and development, compared with 3-4% for manufacturing and over 10% for technology sectors.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-laptop" style="color: var(--bim-orange);" aria-hidden="true"></i> Digital Lag
+::: {.bim-reading-note}
+### Digital Lag
 
 McKinsey's digitisation index ranks construction second-to-last in the US and last in Europe.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-people" style="color: var(--bim-orange);" aria-hidden="true"></i> Workforce Shortage
+::: {.bim-reading-note}
+### Workforce Shortage
 
 The US construction industry needs approximately **439,000 new workers in 2025** simply to balance supply and demand.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-arrow-repeat" style="color: var(--bim-orange);" aria-hidden="true"></i> Rework Epidemic
+::: {.bim-reading-note}
+### Rework Epidemic
 
 Industry data indicates that **roughly 30% of work performed on construction sites constitutes rework**. Poor communication alone costs US construction an estimated **$31.3 billion annually**.
 :::
@@ -266,7 +264,7 @@ Industry fragmentation inhibits scale and specialisation. Unlike manufacturing, 
 
 Several structural characteristics distinguish construction from industries that have successfully addressed quality and productivity challenges:
 
-::: {style="padding: 24px; background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### The Margin Problem
 
 The industry's **low profit margins—averaging 2-6% net compared with historical norms of 15%**—create perverse incentives throughout the value chain:
@@ -285,7 +283,7 @@ Contractual structures frequently misallocate risk. Traditional contracts transf
 
 The pattern of project selection and approval systematically favours optimistic proposals over realistic ones. In competitive environments where multiple projects seek limited funding, those presenting the most favourable benefit-cost ratios tend to win approval.
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 **The Selection Paradox**
 
 If Project A honestly estimates costs at $10 billion and Project B strategically underestimates at $6 billion, Project B appears more attractive—even if both will ultimately cost $12 billion. Political cycles reinforce this dynamic: governments face pressure to announce projects before elections, often before design work has progressed sufficiently to support credible estimates.
@@ -305,20 +303,20 @@ Politicians who approved projects resist acknowledging that their decisions were
 
 The persistence of construction project overruns across decades, geographies, and political systems suggests causes more fundamental than individual project failures or country-specific dysfunctions:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #dc3545;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note .bim-reading-note--warning}
 ### Technical Explanations Insufficient
 
 Poor data and inadequate methodologies cannot account for the stability of overrun rates despite massive improvements in forecasting capabilities. If the problem were merely technical, learning and technological progress should have produced measurable improvement.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #ffc107;"}
+::: {.bim-reading-note}
 ### Behavioural Explanations Limited
 
 Optimism bias and planning fallacy account for individual errors but struggle to explain why organisations fail to correct for known biases over time. Reference class forecasting has been available since the 1970s yet remains underutilised.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #28a745;"}
+::: {.bim-reading-note .bim-reading-note--positive}
 ### Structural Explanations Most Coherent
 
 Fragmentation, misaligned incentives, adversarial contracting, and political economy provide the most complete account. The industry operates within a system where honest estimation is frequently punished and risk allocation discourages appropriate pricing.
@@ -331,14 +329,14 @@ The industry's productivity decline over fifty years further supports structural
 
 ## Conclusion
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">The Iron Law Persists</h3>
+::: {.bim-reading-strong}
+<h3>The Iron Law Persists</h3>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">Construction project overruns are not aberrations but predictable outcomes of industry structure, human psychology, and political economy. The statistical evidence is unambiguous: <strong style="color: var(--bim-orange);">nine out of ten projects exceed cost or schedule targets</strong>, and this rate has remained essentially constant for seven decades.</p>
+<p>Construction project overruns are not aberrations but predictable outcomes of industry structure, human psychology, and political economy. The statistical evidence is unambiguous: <strong>nine out of ten projects exceed cost or schedule targets</strong>, and this rate has remained essentially constant for seven decades.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">Academic research identifies optimism bias, strategic misrepresentation, and the planning fallacy as psychological mechanisms driving systematic underestimation. Principal-agent problems, industry fragmentation, and misaligned incentives create structural conditions that reward optimistic bidding and punish honest forecasting.</p>
+<p>Academic research identifies optimism bias, strategic misrepresentation, and the planning fallacy as psychological mechanisms driving systematic underestimation. Principal-agent problems, industry fragmentation, and misaligned incentives create structural conditions that reward optimistic bidding and punish honest forecasting.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6;">The iron law of megaprojects endures not because the industry lacks knowledge of better approaches, but because <strong style="color: var(--bim-orange);">the system within which projects are selected, procured, and delivered makes honest estimation and reliable execution the exception rather than the rule</strong>.</p>
+<p>The iron law of megaprojects endures not because the industry lacks knowledge of better approaches, but because <strong>the system within which projects are selected, procured, and delivered makes honest estimation and reliable execution the exception rather than the rule</strong>.</p>
 :::
 
 The international case studies—HS2, California High-Speed Rail, Berlin Brandenburg, Scotland's Parliament—illustrate common failure modes across different governance systems and procurement models. Cost escalations of 100-900% occur in democracies and autocracies, public and private sectors, developed and emerging economies. The consistency suggests that the problem lies deeper than implementation details or individual incompetence.
@@ -347,21 +345,21 @@ Understanding these dynamics does not automatically suggest solutions—the forc
 
 ---
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Accurate Cost Estimation Matters More Than Ever</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Accurate Cost Estimation Matters More Than Ever</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">In an industry where 91.5% of projects fail to meet targets, accurate BIM-based cost estimation provides a critical foundation for realistic project planning. BIM Takeoff delivers precision quantity takeoffs and cost analysis backed by 20 years of international experience.</p>
+<p>In an industry where 91.5% of projects fail to meet targets, accurate BIM-based cost estimation provides a critical foundation for realistic project planning. BIM Takeoff delivers precision quantity takeoffs and cost analysis backed by 20 years of international experience.</p>
 
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Contact Us](../../contact.qmd){.cta-primary}
-[View Our Services](../../services/cost-estimation-budget-planning.qmd){.cta-secondary}
+::: {.bim-reading-actions}
+[Contact Us](../../contact.qmd){.bim-reading-action}
+[View Our Services](../../services/cost-estimation-budget-planning.qmd){.bim-reading-link}
 :::
 
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>BIM 5D Cost Estimation</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>±3-5% Estimation Accuracy</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 Years International Experience</strong></p>
+::: {.bim-reading-contact-notes}
+<p><strong>BIM 5D Cost Estimation</strong></p>
+<p><strong>±3-5% Estimation Accuracy</strong></p>
+<p><strong>20 Years International Experience</strong></p>
 :::
 :::
 :::
@@ -370,7 +368,7 @@ Understanding these dynamics does not automatically suggest solutions—the forc
 
 ## Key Research Sources
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Primary Research Sources
 
 - **Flyvbjerg, B. (Oxford University):** "Over Budget, Over Time, Over and Over Again" - Analysis of 16,000 projects across 136 countries
@@ -385,38 +383,14 @@ Understanding these dynamics does not automatically suggest solutions—the forc
 - **National Bureau of Economic Research:** Construction industry structure and efficiency studies
 :::
 
+::: {.bim-reading-next}
+
+## Read next
+
+[The $40 Trillion Construction Crisis: Challenges Reshaping a Global Industry](construction-industry-40-trillion-crisis.qmd){.bim-reading-link}
+
 :::
 
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
+::::::
 
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+::::::::

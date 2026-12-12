@@ -13,35 +13,31 @@ format:
     number-sections: false
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article .bim-reading-guide}
 
-::: {.container}
-::: {.hero-title}
+:::::: {.bim-reading-masthead}
+
+[Guide](publications/index.qmd){.bim-reading-kicker}
 
 # What is BIM 5D Cost Estimation?
-### The Complete Guide for Construction Professionals
 
-:::
+<p class="bim-reading-subtitle" id="the-complete-guide-for-construction-professionals">The Complete Guide for Construction Professionals</p>
 
-::: {.hero-subtitle}
-How Building Information Modelling transforms quantity surveying from weeks of manual measurement into days of model-driven accuracy.
-:::
-:::
-:::
+<p class="bim-reading-deck">How Building Information Modelling transforms quantity surveying from weeks of manual measurement into days of model-driven accuracy.</p>
 
-::: {.container}
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2026-04-06">6 April 2026</time></p>
 
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
+[Polish version](../pl/zasoby/czym-jest-kosztorysowanie-bim-5d.qmd){.bim-reading-link}
+
+::::::
+
+:::::: {.bim-reading-prose}
+
+::: {.definition-block .bim-reading-note}
 
 **BIM 5D cost estimation** is the process of extracting accurate material quantities from a Building Information Model (BIM) and linking them to cost databases and construction schedules to produce comprehensive project budgets. The "5D" refers to the five dimensions of BIM: three spatial dimensions (3D geometry), the fourth dimension (time/scheduling), and the fifth dimension (cost). BIM 5D cost estimation extracts quantities directly from the model, producing a cost plan in days rather than the weeks needed for traditional 2D quantity surveying methods.
 
-</div>
+:::
 
 BIM 5D cost estimation represents a fundamental shift in how the construction industry approaches budgeting and cost planning. Rather than measuring quantities from 2D drawings---scaling areas, counting elements, and manually applying rates---the 5D approach extracts quantities directly from a three-dimensional model that already contains the geometric, material, and specification data needed for accurate measurement.
 
@@ -244,57 +240,57 @@ Public sector clients use BIM 5D to evaluate tender submissions objectively. The
 
 ## Frequently Asked Questions {#faq}
 
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-section}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: How accurate is BIM 5D cost estimation?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: Accuracy depends on the quality of the model and the completeness of the information supplied. A well-developed model with correct material assignments, checked against the drawings and specification, produces the most reliable results at any design stage. Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. Estimates are checked by a qualified quantity surveyor and benchmarked against BCIS or Sekocenbud data where relevant.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: What file formats are needed for BIM 5D cost estimation?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: The preferred format is IFC (Industry Foundation Classes, ISO 16739)---the open standard for BIM data exchange. IFC files can be exported from any BIM authoring platform including Autodesk Revit, Graphisoft ArchiCAD, Trimble Tekla Structures, Vectorworks, and Allplan. We also accept native Revit files (.rvt). If no BIM model is available, we can work from 2D CAD drawings (DWG/DXF) and PDF drawings, although timelines will extend by 2-5 days for manual measurement of elements not in the model.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: How long does BIM 5D cost estimation take?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: For a typical commercial or residential project (3,000-15,000 m^2^) with a well-developed BIM model, the process takes 3-5 working days from model receipt to final cost plan delivery. Complex projects (hospitals, infrastructure, mixed-use developments) may require 5-10 working days. Repeat building types (warehouses, housing programme units) can be delivered in 1-2 days once the cost template is established. By comparison, traditional 2D quantity takeoff for the same projects typically requires 6-8 weeks.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: Is BIM 5D cost estimation suitable for small projects?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: Yes, though the greatest efficiency gains are on medium to large projects where manual measurement would take weeks. For small projects (under 1,000 m^2^), BIM 5D is most cost-effective when the design team has already produced a BIM model for other purposes (planning, coordination, visualisation). If a BIM model does not exist and 2D drawings are the only documentation, traditional methods may be more proportionate for very small schemes. However, if a BIM model is available, BIM 5D extraction is always faster regardless of project size.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: How does BIM 5D compare to traditional quantity surveying?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: BIM 5D and traditional quantity surveying produce the same deliverables---cost plans, Bills of Quantities, budget estimates---but differ fundamentally in method. Traditional QS relies on manual measurement from 2D drawings: scaling areas, counting elements, calculating volumes by hand or with basic digital tools. BIM 5D extracts these quantities automatically from the 3D model. The key differences are speed (days rather than weeks), auditability (every quantity traces to a model element), and update capability (automatic re-costing when the design changes vs. manual re-measurement). BIM 5D does not eliminate the need for a qualified quantity surveyor; it changes the surveyor's role from measurement to review, analysis, and strategic cost advice.
 :::
 :::
 
-::: {.faq-item}
-::: {.faq-question}
+::: {.bim-reading-faq-item}
+::: {.bim-reading-faq-question}
 **Q: What is the cost of BIM 5D cost estimation?**
 :::
-::: {.faq-answer}
+::: {.bim-reading-faq-answer}
 A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. The fee depends on project size, complexity, and the scope of deliverables required, typically based on gross internal floor area (GIFA) and the number of building elements. Projects that include ongoing cost management, such as design change tracking or tender support, are quoted separately. Contact BIM Takeoff for a quote tailored to your project.
 :::
 :::
@@ -302,38 +298,38 @@ A: Priced per package, quoted before we start. No hourly billing and no fee for 
 
 ## Get Started with BIM 5D Cost Estimation
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Ready to Move from Weeks to Days?</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Ready to Move from Weeks to Days?</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">BIM Takeoff delivers BIM 5D cost plans across the UK, Australia, and Poland, combining international quantity surveying experience with BIM technology to produce cost plans that are accurate, auditable, and fast.</p>
+<p>BIM Takeoff delivers BIM 5D cost plans across the UK, Australia, and Poland, combining international quantity surveying experience with BIM technology to produce cost plans that are accurate, auditable, and fast.</p>
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">View Our Services</h3>
-<p style="color: var(--bim-white); margin: 0;">Explore our full range of BIM 5D cost estimation and quantity surveying services</p>
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+<h3>View Our Services</h3>
+<p>Explore our full range of BIM 5D cost estimation and quantity surveying services</p>
 :::
 
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Get a Project Quote</h3>
-<p style="color: var(--bim-white); margin: 0;">Scope, fee and delivery date within one working day</p>
-:::
-:::
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Send us your drawings](../contact.qmd){.cta-primary}
-[Free sample takeoff](../contact.qmd#sample){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Qualified Quantity Surveyors</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>ISO 19650 Compliant Workflows</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 Years International Experience</strong></p>
-:::
+::: {.bim-reading-note}
+<h3>Get a Project Quote</h3>
+<p>Scope, fee and delivery date within one working day</p>
 :::
 :::
 
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
+::: {.bim-reading-actions}
+[Send us your drawings](../contact.qmd){.bim-reading-action}
+[Free sample takeoff](../contact.qmd#sample){.bim-reading-link}
+:::
+
+::: {.bim-reading-contact-notes}
+<p><strong>Qualified Quantity Surveyors</strong></p>
+<p><strong>ISO 19650 Compliant Workflows</strong></p>
+<p><strong>20 Years International Experience</strong></p>
+:::
+:::
+:::
+
+::: {.bim-reading-note}
 ### Need Help Now?
 
 **Contact:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+44 (0) 20 3239 9967](tel:+442032399967)
@@ -341,4 +337,14 @@ A: Priced per package, quoted before we start. No hourly billing and no fee for 
 **Office hours:** Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.
 :::
 
+::: {.bim-reading-next}
+
+## More to read
+
+[Browse publications](publications/index.qmd){.bim-reading-link}
+
 :::
+
+::::::
+
+::::::::

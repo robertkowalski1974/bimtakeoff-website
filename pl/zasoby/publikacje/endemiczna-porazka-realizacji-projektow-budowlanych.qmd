@@ -9,29 +9,27 @@ image: "../../../images/construction-failure-cover.jpg"
 lang: pl
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../../images/header-background.jpg" preload="none">
-    <source data-src="../../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article}
 
-::: {.container}
-::: {.hero-title}
+:::::: {.bim-reading-masthead}
+
+[Publikacje](index.qmd){.bim-reading-kicker}
+
 # Endemiczna porażka realizacji projektów budowlanych
-### Dlaczego żelazne prawo megaprojektów pozostaje nieprzełamane
-:::
 
-::: {.hero-subtitle}
-Analiza oparta na badaniach strukturalnych i behawioralnych czynników wpływających na przekroczenia w budownictwie
-:::
-:::
-:::
+<p class="bim-reading-subtitle" id="dlaczego-żelazne-prawo-megaprojektów-pozostaje-nieprzełamane">Dlaczego żelazne prawo megaprojektów pozostaje nieprzełamane</p>
 
-::: {.container}
+<p class="bim-reading-deck">Analiza oparta na badaniach strukturalnych i behawioralnych czynników wpływających na przekroczenia w budownictwie</p>
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-29">29 listopada 2025</time></p>
+
+::::::
+
+<div class="bim-reading-cover reading-study art-logistics" aria-hidden="true"></div>
+
+:::::: {.bim-reading-prose}
+
+::: {.bim-reading-note}
 Projekty budowlane kończą się niepowodzeniem z zadziwiającą regularnością. Badania profesora Benta Flyvbjerga z Uniwersytetu Oksfordzkiego, obejmujące 16 000 projektów infrastrukturalnych i budowlanych ze 136 krajów oraz ponad sto lat danych, ujawniają niewygodną prawdę: **91,5% projektów przekracza budżet, harmonogram lub jedno i drugie**. Średnie przekroczenie kosztów wynosi 62%. Mniej niż 1% projektów kończy się terminowo, w ramach budżetu i osiąga obiecane korzyści.
 :::
 
@@ -45,23 +43,23 @@ Niniejsza analiza bada, dlaczego „żelazne prawo megaprojektów" — ponad bud
 
 Dowody ilościowe na endemiczne niepowodzenia projektów są przytłaczające i niezwykle spójne między źródłami. Badania McKinsey wskazują, że **98% megaprojektów ma przekroczenia kosztów powyżej 30%**, a 77% realizowanych jest z opóźnieniem wynoszącym co najmniej 40% względem harmonogramu. Brytyjski Infrastructure and Projects Authority wykazał w raporcie za lata 2023-24, że tylko 17% dużych projektów rządowych zostało ocenionych jako „prawdopodobne do pomyślnej realizacji" — dramatyczny spadek z 48% zaledwie dekadę wcześniej. Australijski Grattan Institute stwierdził, że niemal połowa wszystkich publicznych megaprojektów przekraczających 1 mld dolarów doświadczyła znaczących przekroczeń, co łącznie stanowi 34 mld dolarów nadmiernych wydatków od 2001 roku.
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Projekty kolejowe
 **Średnie przekroczenie kosztów o 44,7%** w połączeniu z prognozami popytu, które zazwyczaj przeszacowują liczbę pasażerów o 51,4%.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Mosty i tunele
 **Średni wzrost kosztów o 35%** w udokumentowanych projektach z bazy referencyjnej.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Energetyka jądrowa
 **Średnie przekroczenie kosztów o 120%** — skrajny przypadek eskalacji projektowej.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Energia słoneczna
 **Zaledwie 1% średniego przekroczenia** z tendencją malejącą — co sugeruje, że pewne modele realizacji mogą różnić się fundamentalnie.
 :::
@@ -69,7 +67,7 @@ Dowody ilościowe na endemiczne niepowodzenia projektów są przytłaczające i 
 
 Realizacja harmonogramów odzwierciedla te wzorce. McKinsey raportuje, że tylko 25% projektów kończy się w granicach 10% pierwotnego terminu, a duże projekty trwają zazwyczaj o 20% dłużej niż planowano. Średnie opóźnienie w problematycznych megaprojektach wynosi około 20 miesięcy. Badanie KPMG Global Construction Survey wykazało, że tylko połowa właścicieli projektów deklaruje terminowe zakończenie realizacji, podczas gdy badanie IDC/Procore udokumentowało średnie opóźnienie wynoszące 70 dni na projekt — znaczące, gdy przeliczy się je na koszty finansowania, utracone przychody i zakłócenia operacyjne.
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Być może najbardziej niepokojąca jest historyczna trwałość tych niepowodzeń. Badania Flyvbjerga wykazują, że **wskaźniki przekroczeń kosztów pozostają zasadniczo niezmienne od siedmiu dekad**, pomimo ciągłych usprawnień metodologii prognozowania, mocy obliczeniowej i technik zarządzania projektami. Średnie przekroczenie udokumentowane w badaniach z lat 50. XX wieku ściśle odpowiada danym z lat 2020.
 :::
 
@@ -81,15 +79,15 @@ Ta niezwykła stabilność sugeruje, że wyjaśnienia techniczne — słabe dane
 
 Teoretyczne ramy rozumienia przekroczeń projektowych zawdzięczają wiele laureatowi Nagrody Nobla Danielowi Kahnemanowi i jego koledze Amosowi Tversky'emu, których badania nad uprzedzeniami poznawczymi w latach 70. zidentyfikowały to, co nazwali „błędem planowania" — tendencję do zaniżania czasu, kosztów i ryzyka przy jednoczesnym przeszacowywaniu korzyści podczas planowania przyszłych działań. Flyvbjerg zoperacjonalizował tę koncepcję dla projektów infrastrukturalnych, rozróżniając dwa powiązane, lecz odrębne zjawiska:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-emoji-smile" style="color: var(--bim-orange);" aria-hidden="true"></i> Optymistyczne nastawienie
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+### Optymistyczne nastawienie
 
 Nieświadoma psychologiczna tendencja do nadmiernie korzystnych szacunków. Planiści projektów koncentrują się na szczegółach specyficznych dla projektu, zamiast badać, jak podobne projekty radziły sobie historycznie.
 :::
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-bar-chart" style="color: var(--bim-orange);" aria-hidden="true"></i> Strategiczne zniekształcanie
+::: {.bim-reading-note}
+### Strategiczne zniekształcanie
 
 Celowe wypaczanie prognoz w celu uzyskania zatwierdzenia projektu. W konkurencyjnych środowiskach wykonawcy składający najniższą ofertę wygrywają kontrakty; politycy są pod presją prezentowania korzystnych wskaźników korzyści do kosztów.
 :::
@@ -113,7 +111,7 @@ Dlaczego zespoły projektowe konsekwentnie nie uczą się z obfitych dowodów na
 2. Ustalenia rozkładu wyników dla tej grupy
 3. Umieszczenia bieżącego projektu w tym rozkładzie
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Studium przypadku: Tramwaj w Edynburgu**
 
 Gdy projekt tramwaju w Edynburgu zastosował prognozowanie referencyjne w 2004 roku, konwencjonalne szacowanie dało prognozę 320 mln funtów. Analiza klasy referencyjnej wskazała, że projekty kolejowe o podobnym zakresie zazwyczaj wymagały **57% wyższej rezerwy** niż sugerowały standardowe podejścia, dając rekomendację 400 mln funtów.
@@ -123,26 +121,26 @@ Wyzwanie polega na tym, że zespoły projektowe niemal nigdy spontanicznie nie p
 
 Powiązane uprzedzenia poznawcze potęgują problem:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Efekt zakotwiczenia**
 
 Planiści niewystarczająco korygują początkowe dane, nawet gdy były one arbitralnymi punktami wyjścia.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Skrzywienie potwierdzenia**
 
 Zespoły poszukują informacji wspierających optymistyczne założenia, dyskontując dowody przeczące.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Nadmierna pewność siebie**
 
 Osoby pokładają nadmierną wiarę we własnych osądach, zaniżając zakresy niepewności.
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Heurystyka dostępności**
 
 Łatwo przypominane sukcesy stają się bardziej dostępne poznawczo niż szerszy statystyczny zapis niepowodzeń.
@@ -155,7 +153,7 @@ Osoby pokładają nadmierną wiarę we własnych osądach, zaniżając zakresy n
 
 Poza czynnikami poznawczymi projekty budowlane cierpią z powodu strukturalnych rozbieżności między interesami różnych uczestników — tego, co ekonomiści określają mianem problemów pryncypał-agent. Klient (pryncypał) zatrudnia wykonawcę (agenta) do realizacji projektu, ale nie może w pełni obserwować ani weryfikować wysiłku, możliwości czy informacji wykonawcy. Asymetria informacji przenika każdą relację kontraktową.
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Formy asymetrii informacji
 
 - **Ukryte działanie:** Pryncypał nie może zaobserwować, czy agent dołożył maksymalnych starań, czy poszedł na skróty
@@ -171,26 +169,26 @@ Rozdrobniona struktura branży budowlanej mnoży te problemy. W przeciwieństwie
 
 ## Studia przypadków z czterech kontynentów ilustrują wspólne wzorce niepowodzeń
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Wielka Brytania: High Speed 2
 
 Krajowe Biuro Audytu stwierdziło, że Departament Transportu i HS2 Ltd „niedoszacowały zadania, co doprowadziło do stosowania optymistycznych szacunków przy ustalaniu budżetów i terminów". Początkowy szacunek z 2010 roku wynoszący 30,9 mld funtów eskalował do **ponad 80 mld funtów** do 2025 roku dla zmniejszonego zakresu obejmującego jedynie trasę Londyn–Birmingham. Warunki gruntowe okazały się gorsze niż zakładano, dodając 5 mld funtów do kosztów inżynierii lądowej.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### USA: Kolej dużych prędkości w Kalifornii
 
 Propozycja referendalna z 2008 roku obiecywała 800-milowy system z San Diego do Sacramento za 33 mld dolarów. Do 2024 roku analiza Federalnej Administracji Kolejowej oszacowała **106–128 mld dolarów** — czterokrotność — podczas gdy obecnie finansowany zakres obejmuje jedynie 171 mil między Bakersfield a Merced.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Niemcy: Lotnisko Berlin Brandenburg
 
 Początkowo zabudżetowane na 2,83 mld euro z planowanym otwarciem w październiku 2011 roku, lotnisko ostatecznie otwarto w październiku 2020 roku przy koszcie przekraczającym 6,5 mld euro — **dziewięć lat opóźnienia i ponad 130% przekroczenia budżetu**. Systemy ochrony przeciwpożarowej nie przeszły obowiązkowych testów odbiorowych, a projektant zabezpieczeń pożarowych nie był wykwalifikowanym inżynierem.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Wielka Brytania: Parlament Szkocji
 
 Początkowe szacunki 10–40 mln funtów eskalowały do 414 mln funtów — **przekroczenie o 935%** — napędzane 2000 zmian projektowych i kontraktem zarządzania budową, który przeniósł całe ryzyko na podatników.
@@ -203,7 +201,7 @@ Australijski program infrastrukturalny stanął przed podobnymi wyzwaniami. Grat
 
 ## Rozszerzanie zakresu dotyka praktycznie każdego projektu i kaskadowo wpływa na realizację
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 Badania wskazują, że **97% projektów budowlanych doświadcza rozszerzania zakresu** w jakiejś formie. Zmiany po zawarciu umowy stanowią jeden z najbardziej wiarygodnych predyktorów eskalacji kosztów i harmonogramu.
 :::
 
@@ -211,7 +209,7 @@ Zamówienia w modelu Projektuj-Przetarg-Buduj (Design-Bid-Build) oddzielają zak
 
 Globalne badanie obejmujące 1 milion Zapytań o Informacje (RFI) w 1300 dużych projektach wykazało średnio **796 RFI na projekt**, z czego 22% pozostało bez odpowiedzi. Każde RFI wymaga około ośmiu godzin na przyjęcie, zarejestrowanie, przegląd i odpowiedź, co stanowi znaczącą nieproduktywną pracę.
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Nieliniowy koszt zmian
 
 Wpływ kosztowy zmian jest wysoce nieliniowy:
@@ -227,33 +225,33 @@ Badania wskazują, że zmiany zakresu odpowiadają za około **80% przekroczeń 
 
 ## Produktywność budownictwa spada od pięćdziesięciu lat
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Być może najbardziej uderzającą cechą problemów wydajnościowych budownictwa jest długoterminowa trajektoria produktywności. Analiza przeprowadzona przez badaczy z Uniwersytetu w Chicago i Banku Rezerwy Federalnej w Richmond wykazuje, że **realna produkcja na pracownika budowlanego w 2020 roku była o około 30–40% niższa niż w 1970 roku**. W tym samym okresie produktywność produkcji przemysłowej wzrosła dziewięciokrotnie. Rolnictwo osiągnęło szesnastokrotną poprawę od 1947 roku.
 :::
 
 Budownictwo stoi samotnie wśród głównych branż, wykazując utrzymujący się negatywny wzrost produktywności. Wiele czynników wyjaśnia tę anomalię:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-search" style="color: var(--bim-orange);" aria-hidden="true"></i> Niskie inwestycje w B+R
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
+### Niskie inwestycje w B+R
 
 Branża budowlana inwestuje mniej niż 1% przychodów w badania i rozwój, w porównaniu z 3–4% w produkcji przemysłowej i ponad 10% w sektorach technologicznych.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-laptop" style="color: var(--bim-orange);" aria-hidden="true"></i> Cyfrowe opóźnienie
+::: {.bim-reading-note}
+### Cyfrowe opóźnienie
 
 Indeks cyfryzacji McKinsey plasuje budownictwo na przedostatnim miejscu w USA i ostatnim w Europie.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-people" style="color: var(--bim-orange);" aria-hidden="true"></i> Niedobór pracowników
+::: {.bim-reading-note}
+### Niedobór pracowników
 
 Amerykański przemysł budowlany potrzebuje około **439 000 nowych pracowników w 2025 roku** po prostu dla zrównoważenia podaży i popytu.
 :::
 
-::: {style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-### <i class="bi bi-arrow-repeat" style="color: var(--bim-orange);" aria-hidden="true"></i> Epidemia przeróbek
+::: {.bim-reading-note}
+### Epidemia przeróbek
 
 Dane branżowe wskazują, że **około 30% prac wykonywanych na placach budowy stanowią przeróbki**. Sama słaba komunikacja kosztuje amerykańskie budownictwo szacunkowo **31,3 mld dolarów rocznie**.
 :::
@@ -267,7 +265,7 @@ Fragmentacja branży hamuje skalę i specjalizację. W przeciwieństwie do produ
 
 Kilka cech strukturalnych odróżnia budownictwo od branż, które z powodzeniem rozwiązały wyzwania jakości i produktywności:
 
-::: {style="padding: 24px; background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Problem marży
 
 **Niskie marże zysku branży — średnio 2–6% netto w porównaniu z historycznymi normami 15%** — tworzą przewrotne zachęty w całym łańcuchu wartości:
@@ -286,7 +284,7 @@ Struktury kontraktowe często błędnie alokują ryzyko. Tradycyjne kontrakty pr
 
 Wzorzec selekcji i zatwierdzania projektów systematycznie faworyzuje optymistyczne propozycje kosztem realistycznych. W konkurencyjnych środowiskach, gdzie wiele projektów ubiega się o ograniczone finansowanie, te prezentujące najkorzystniejsze wskaźniki korzyści do kosztów mają tendencję do uzyskiwania zatwierdzenia.
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 **Paradoks selekcji**
 
 Jeśli Projekt A uczciwie szacuje koszty na 10 mld dolarów, a Projekt B strategicznie zaniża na 6 mld dolarów, Projekt B wygląda atrakcyjniej — nawet jeśli oba ostatecznie będą kosztować 12 mld dolarów. Cykle polityczne wzmacniają tę dynamikę: rządy są pod presją ogłaszania projektów przed wyborami, często zanim prace projektowe postąpią wystarczająco, by wspierać wiarygodne szacunki.
@@ -306,20 +304,20 @@ Politycy, którzy zatwierdzili projekty, opierają się uznaniu, że ich decyzje
 
 Utrzymywanie się przekroczeń projektów budowlanych przez dekady, geografie i systemy polityczne sugeruje przyczyny bardziej fundamentalne niż pojedyncze niepowodzenia projektów czy dysfunkcje specyficzne dla kraju:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #dc3545;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note .bim-reading-note--warning}
 ### Wyjaśnienia techniczne niewystarczające
 
 Słabe dane i nieadekwatne metodologie nie mogą wyjaśnić stabilności wskaźników przekroczeń pomimo ogromnych usprawnień w możliwościach prognozowania. Gdyby problem był czysto techniczny, uczenie się i postęp technologiczny powinny były przynieść mierzalną poprawę.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #ffc107;"}
+::: {.bim-reading-note}
 ### Wyjaśnienia behawioralne ograniczone
 
 Optymistyczne nastawienie i błąd planowania wyjaśniają pojedyncze błędy, ale mają trudności z wyjaśnieniem, dlaczego organizacje nie korygują znanych uprzedzeń z czasem. Prognozowanie referencyjne jest dostępne od lat 70., a jednak pozostaje niedostatecznie wykorzystywane.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #28a745;"}
+::: {.bim-reading-note .bim-reading-note--positive}
 ### Wyjaśnienia strukturalne najbardziej spójne
 
 Fragmentacja, niewłaściwie skonfigurowane zachęty, konfrontacyjne kontraktowanie i ekonomia polityczna dostarczają najpełniejszego wyjaśnienia. Branża działa w systemie, w którym uczciwe szacowanie jest często karane, a alokacja ryzyka zniechęca do odpowiedniego wyceniania.
@@ -332,14 +330,14 @@ Spadek produktywności branży przez pięćdziesiąt lat dodatkowo wspiera inter
 
 ## Podsumowanie
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Żelazne prawo utrzymuje się</h3>
+::: {.bim-reading-strong}
+<h3>Żelazne prawo utrzymuje się</h3>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">Przekroczenia projektów budowlanych nie są aberracjami, lecz przewidywalnymi wynikami struktury branży, psychologii ludzkiej i ekonomii politycznej. Dowody statystyczne są jednoznaczne: <strong style="color: var(--bim-orange);">dziewięć na dziesięć projektów przekracza cele kosztowe lub harmonogramowe</strong>, a ten wskaźnik pozostaje zasadniczo niezmienny od siedmiu dekad.</p>
+<p>Przekroczenia projektów budowlanych nie są aberracjami, lecz przewidywalnymi wynikami struktury branży, psychologii ludzkiej i ekonomii politycznej. Dowody statystyczne są jednoznaczne: <strong>dziewięć na dziesięć projektów przekracza cele kosztowe lub harmonogramowe</strong>, a ten wskaźnik pozostaje zasadniczo niezmienny od siedmiu dekad.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">Badania akademickie identyfikują optymistyczne nastawienie, strategiczne zniekształcanie i błąd planowania jako psychologiczne mechanizmy napędzające systematyczne zaniżanie. Problemy pryncypał-agent, fragmentacja branży i niewłaściwie skonfigurowane zachęty tworzą warunki strukturalne, które nagradzają optymistyczne oferowanie i karzą uczciwe prognozowanie.</p>
+<p>Badania akademickie identyfikują optymistyczne nastawienie, strategiczne zniekształcanie i błąd planowania jako psychologiczne mechanizmy napędzające systematyczne zaniżanie. Problemy pryncypał-agent, fragmentacja branży i niewłaściwie skonfigurowane zachęty tworzą warunki strukturalne, które nagradzają optymistyczne oferowanie i karzą uczciwe prognozowanie.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6;">Żelazne prawo megaprojektów trwa nie dlatego, że branży brakuje wiedzy o lepszych podejściach, ale dlatego że <strong style="color: var(--bim-orange);">system, w ramach którego projekty są wybierane, zamawiane i realizowane, czyni uczciwe szacowanie i niezawodną realizację wyjątkiem, a nie regułą</strong>.</p>
+<p>Żelazne prawo megaprojektów trwa nie dlatego, że branży brakuje wiedzy o lepszych podejściach, ale dlatego że <strong>system, w ramach którego projekty są wybierane, zamawiane i realizowane, czyni uczciwe szacowanie i niezawodną realizację wyjątkiem, a nie regułą</strong>.</p>
 :::
 
 Międzynarodowe studia przypadków — HS2, Kolej Dużych Prędkości w Kalifornii, Berlin Brandenburg, Parlament Szkocji — ilustrują wspólne wzorce niepowodzeń w różnych systemach zarządzania i modelach zamówień. Eskalacje kosztów o 100–900% występują w demokracjach i autokracjach, sektorach publicznym i prywatnym, gospodarkach rozwiniętych i wschodzących. Spójność sugeruje, że problem leży głębiej niż szczegóły implementacji czy indywidualna niekompetencja.
@@ -348,21 +346,21 @@ Zrozumienie tych dynamik nie sugeruje automatycznie rozwiązań — siły utrzym
 
 ---
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Dokładne szacowanie kosztów jest ważniejsze niż kiedykolwiek</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Dokładne szacowanie kosztów jest ważniejsze niż kiedykolwiek</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">W branży, w której 91,5% projektów nie osiąga celów, dokładne szacowanie kosztów oparte na BIM stanowi krytyczny fundament dla realistycznego planowania projektów. BIM Takeoff dostarcza precyzyjne obmiary ilościowe i analizy kosztowe wsparte 20-letnim międzynarodowym doświadczeniem.</p>
+<p>W branży, w której 91,5% projektów nie osiąga celów, dokładne szacowanie kosztów oparte na BIM stanowi krytyczny fundament dla realistycznego planowania projektów. BIM Takeoff dostarcza precyzyjne obmiary ilościowe i analizy kosztowe wsparte 20-letnim międzynarodowym doświadczeniem.</p>
 
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Skontaktuj się](../../kontakt.qmd){.cta-primary}
-[Nasze usługi](../../uslugi/kosztorysowanie-i-planowanie-budzetu.qmd){.cta-secondary}
+::: {.bim-reading-actions}
+[Skontaktuj się](../../kontakt.qmd){.bim-reading-action}
+[Nasze usługi](../../uslugi/kosztorysowanie-i-planowanie-budzetu.qmd){.bim-reading-link}
 :::
 
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Kosztorysowanie BIM 5D</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Dokładność szacowania ±3–5%</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 lat międzynarodowego doświadczenia</strong></p>
+::: {.bim-reading-contact-notes}
+<p><strong>Kosztorysowanie BIM 5D</strong></p>
+<p><strong>Dokładność szacowania ±3–5%</strong></p>
+<p><strong>20 lat międzynarodowego doświadczenia</strong></p>
 :::
 :::
 :::
@@ -371,7 +369,7 @@ Zrozumienie tych dynamik nie sugeruje automatycznie rozwiązań — siły utrzym
 
 ## Kluczowe źródła badawcze
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 ### Główne źródła badawcze
 
 - **Flyvbjerg, B. (Uniwersytet Oksfordzki):** „Over Budget, Over Time, Over and Over Again" — Analiza 16 000 projektów ze 136 krajów
@@ -386,38 +384,14 @@ Zrozumienie tych dynamik nie sugeruje automatycznie rozwiązań — siły utrzym
 - **Narodowe Biuro Badań Ekonomicznych:** Badania struktury i efektywności branży budowlanej
 :::
 
+::: {.bim-reading-next}
+
+## Czytaj także
+
+[Kryzys budownictwa za 40 bilionów dolarów: Wyzwania przekształcające globalną branżę](kryzys-budownictwa-40-bilionow-dolarow.qmd){.bim-reading-link}
+
 :::
 
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
+::::::
 
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+::::::::

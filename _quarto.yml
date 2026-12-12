@@ -87,7 +87,8 @@ website:
             href: resources/publications/index.qmd
           - text: "What is BIM 5D Cost Estimation?"
             href: resources/what-is-bim-5d-cost-estimation.qmd
-          - text: "---"
+      - text: "Sectors"
+        menu:
           - text: "Residential Development"
             href: industries/residential-development.qmd
           - text: "Remediation"
@@ -146,6 +147,8 @@ format:
       - cosmo
       - custom.scss
     toc: false
+    anchor-sections: false
+    title-block-categories: false
     page-layout: full
     smooth-scroll: true
     code-fold: false
@@ -163,18 +166,12 @@ format:
         <meta name="google-site-verification" content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA">
 
         <!-- Resource Hints for Performance -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 
-        <!-- Brand font. Loaded here, not via @import in styles.css:
-             an @import blocks rendering of the stylesheet that contains it. -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
         <link rel="dns-prefetch" href="https://www.googletagmanager.com">
         <link rel="dns-prefetch" href="https://leadbooster-chat.pipedrive.com">
 
         <!-- Preload Critical Assets -->
-        <link rel="preload" href="/images/header-background.jpg" as="image" media="(max-width: 480px)">
         <link rel="preload" href="/css/styles.css?v=20260906" as="style">
         <link rel="stylesheet" href="/css/styles.css?v=20260906">
 
@@ -184,6 +181,13 @@ format:
 
         <!-- Cookie Consent Banner styles -->
         <link rel="stylesheet" href="/css/consent-banner.css?v=20260906">
+
+        <!-- Local typography, navigation and page layouts -->
+        <link rel="stylesheet" href="/css/home.css?v=20261212b">
+        <link rel="stylesheet" href="/css/folio.css?v=20261212b">
+        <link rel="stylesheet" href="/css/reading.css?v=20261212b">
+        <link rel="stylesheet" href="/css/utility.css?v=20261212b">
+        <script defer src="/js/home-nav.js?v=20261212b"></script>
 
         <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
         <script>
@@ -250,7 +254,7 @@ format:
           "founder": {
             "@type": "Person",
             "name": "Robert Kowalski",
-            "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+            "jobTitle": "Construction Estimator",
             "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
           },
           "areaServed": [
@@ -323,9 +327,10 @@ format:
             document.head.appendChild(script);
         }
 
-        if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+        if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+            window.location.pathname === '/services/automated-quantity-takeoff.html') {
             window.addEventListener('bimtakeoff:consent-ready', function () {
-                var opening = document.querySelector('.takeoff-opening');
+                var opening = document.querySelector('.takeoff-opening, #wall-example');
                 var narrow = window.matchMedia('(max-width: 900px)');
 
                 function loadChatWhenPastOpening() {

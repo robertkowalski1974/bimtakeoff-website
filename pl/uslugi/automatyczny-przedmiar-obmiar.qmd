@@ -5,341 +5,119 @@ page-layout: full
 ---
 
 ```{=html}
-<link rel="stylesheet" href="../../css/home.css">
-<link rel="stylesheet" href="../../css/practice.css">
-<script defer src="../../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-  <div>
-    <div class="micro slash">Przedmiary robót</div>
-    <h1>Przedmiar z rysunków PDF, DWG i modeli IFC<span>.</span></h1>
-    <p>Sprawdzamy ilości na rysunkach i zapisujemy przyjęte założenia. Otrzymasz plik ATH do Normy PRO lub Zuzi, arkusz Excel albo PDF. Model BIM jest opcjonalny.</p>
-    <a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-    <a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<link rel="stylesheet" href="../../css/wall-example.css">
+<script defer src="../../js/wall-example.js"></script>
+<div class="folio">
+  <header class="folio-opening art-wall">
+    <div class="folio-copy">
+      <div class="micro slash">Przedmiary i obmiary</div>
+      <h1>Przedmiar robót z PDF, DWG i IFC<span>.</span></h1>
+      <p>Zobacz, jak otwór drzwiowy zmienia ilość w przedmiarze. Przy każdej pozycji podajemy źródło pomiaru. Zaznaczamy potrącenia i sprawy do wyjaśnienia przed wyceną.</p>
+      <div class="folio-actions">
+        <a class="cta-primary no-external" href="#wall-example">Oblicz powierzchnię</a>
+        <a class="folio-link no-external" href="../kontakt.html#probny">Przedmiar próbny</a>
+      </div>
+    </div>
+    <div class="folio-art" aria-hidden="true"></div>
+  </header>
+
+<section id="wall-example" class="wall-example" lang="pl" tabindex="-1" aria-labelledby="wall-example-title" data-wall-width="6000" data-wall-height="3000" data-door-width="900" data-door-height="2100">
+  <header class="wall-intro">
+    <p class="wall-kicker">Przykładowy przedmiar</p>
+    <h2 id="wall-example-title">Jedna ściana, jedna pozycja<span>.</span></h2>
+  </header>
+  <div class="wall-layout">
+    <figure class="wall-sheet">
+      <figcaption class="wall-sheet-caption">Widok ściany <span>Wymiary w metrach</span></figcaption>
+      <div class="wall-plate">
+        <svg class="wall-elevation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 425" role="img" aria-label="Widok ściany o wymiarach 6,00 × 3,00 m. Otwór drzwiowy ma 0,90 m szerokości i 2,10 m wysokości." focusable="false">
+          <path class="wall-face" d="M66 40H666V340H523V130H433V340H66Z"/>
+          <path class="wall-opening" d="M433 130H523V340H433Z"/>
+          <path class="wall-hatch" d="M433 160L463 130M433 190L493 130M433 220L523 130M433 250L523 160M433 280L523 190M433 310L523 220M433 340L523 250M463 340L523 280M493 340L523 310"/>
+          <path class="wall-fine" d="M50 340H682M50 350H682M439 340V136H517V340"/>
+          <path class="wall-witness" d="M66 33H21M66 340H21M66 355V413M666 355V413M433 345V376M523 345V376M523 130H601M552 340H601"/>
+          <path class="wall-dimension" d="M29 40V340M66 403H666M433 368H523M592 130V340M24 45L34 35M24 345L34 335M61 408L71 398M661 408L671 398M428 373L438 363M518 373L528 363M587 135L597 125M587 345L597 335"/>
+          <g class="wall-dimension-text" text-anchor="middle" dominant-baseline="central">
+            <text x="29" y="190" transform="rotate(-90 29 190)">3,00</text>
+            <text x="366" y="403">6,00</text>
+            <text x="478" y="368">0,90</text>
+            <text x="592" y="235" transform="rotate(-90 592 235)">2,10</text>
+          </g>
+        </svg>
+        <button type="button" class="wall-door" aria-pressed="true" aria-label="Odejmij otwór drzwiowy" aria-describedby="wall-door-help" hidden><span aria-hidden="true"></span></button>
+      </div>
+      <p class="wall-help" id="wall-door-help" hidden><strong>Odlicz otwór</strong> · Wybierz drzwi, aby dodać lub usunąć potrącenie.</p>
+    </figure>
+    <div class="wall-bill">
+      <div class="wall-bill-head">
+        <p class="wall-kicker">Przykładowa pozycja przedmiaru</p>
+        <h3>Okładzina jednej strony ściany</h3>
+      </div>
+      <div class="wall-result" role="status" aria-atomic="true">
+        <p class="wall-state" data-wall-net="Powierzchnia netto" data-wall-gross="Powierzchnia brutto">Powierzchnia netto</p>
+        <p class="wall-amount"><strong>16,11</strong> <span>m²</span></p>
+        <p class="wall-equation">18,00 <span>− 1,89</span> = 16,11 m²</p>
+      </div>
+      <div class="wall-method">
+        <p class="wall-kicker">Zasada przedmiaru</p>
+        <p>W tym przykładzie od powierzchni jednej strony ściany odejmujemy całą powierzchnię otworu drzwiowego (0,90 × 2,10 m).</p>
+      </div>
+    </div>
   </div>
-  <div class="study-image detail-dry" aria-hidden="true"></div>
+  <div role="note" class="wall-query" aria-label="Pytanie ofertowe">
+    <p class="wall-kicker">Pytanie ofertowe</p>
+    <p>Czy zakres okładziny obejmuje ościeża boczne i spód nadproża? Jeśli tak, mierzymy te powierzchnie oddzielnie.</p>
+  </div>
+</section>
+
+  <section class="folio-section" id="co-zawiera-przedmiar">
+    <div>
+      <div class="micro slash">Dokumentacja</div>
+      <h2 id="w-każdym-przedmiarze">Od pozycji przedmiaru do rysunku.</h2>
+    </div>
+    <div>
+      <p id="jak-to-robimy">Przy każdej pozycji znajdziesz opis robót, jednostkę, wyliczenie ilości i numer rysunku. Układamy pozycje według branż, kondygnacji lub formularza zamawiającego.</p>
+      <p id="na-życzenie">Uzgadniamy zasady przedmiaru i podstawy z KNR lub KNNR. Założenia, wyłączenia i pytania do projektanta otrzymasz w oddzielnym zestawieniu.</p>
+      <h3 id="obmiar-powykonawczy">Obmiar powykonawczy</h3>
+      <p>Do rozliczenia robót porównujemy ilości z przedmiaru z dokumentacją powykonawczą i pomiarami z budowy. Wskazujemy różnice w poszczególnych pozycjach.</p>
+    </div>
+  </section>
+  <section class="folio-section folio-muted" id="jak-pracujemy">
+    <div>
+      <div class="micro slash">Jak pracujemy</div>
+      <h2 id="formaty-plików-i-oprogramowanie">Zacznijmy od rysunków.</h2>
+    </div>
+    <div>
+      <h3 id="sprawdzenie-dokumentacji">Rysunki PDF i DWG</h3>
+      <p id="pomiar">Sprawdzamy rewizje rysunków, jednostki i skalę. Mierzymy długości, powierzchnie i objętości zgodnie z przyjętymi zasadami.</p>
+      <h3 id="sprawdzenie">Modele IFC</h3>
+      <p>Porównujemy elementy modelu z przekrojami i detalami. Brakujące pozycje mierzymy z rysunków. Zobacz, jak przygotowujemy <a href="przedmiar-robot-z-modelu-bim.html">przedmiar robót z modelu BIM</a>.</p>
+      <h3 id="wydanie">Norma PRO, Zuzia i Excel</h3>
+      <p id="pracujemy-w-tym-w-czym-pracuje-twój-dział-ofertowy">Przekazujemy plik ATH do Normy PRO lub Zuzi, arkusz Excel, plik CSV albo raport PDF. Możemy też wypełnić formularz zamawiającego.</p>
+    </div>
+  </section>
+  <section class="folio-section" id="najczęściej-zadawane-pytania">
+    <div>
+      <div class="micro slash">Przed zleceniem</div>
+      <h2>Najczęstsze pytania.</h2>
+    </div>
+    <div>
+      <details><summary>Czy potrzebuję modelu BIM?</summary><p>Nie. Wystarczą zwymiarowane rysunki PDF lub DWG i specyfikacja robót.</p></details>
+      <details id="co-jest-nie-tak-z-przedmiarem-robionym-w-pośpiechu"><summary id="problem">Co zrobić, jeśli brakuje części dokumentacji?</summary><p id="koszt-błędu">Prześlij dostępne materiały. Wskażemy, co można zmierzyć, gdzie potrzebne są założenia i które pozycje wymagają dodatkowych rysunków.</p></details>
+      <details id="branże-i-typy-obiektów"><summary>Jakie obiekty obejmuje usługa?</summary><p>Mierzymy <span id="budownictwo-mieszkaniowe">budynki mieszkalne</span>, <span id="budynki-komercyjne">biurowce</span>, <span id="obiekty-ochrony-zdrowia">szpitale</span>, <span id="obiekty-publiczne">obiekty publiczne</span>, <span id="magazyny-i-produkcja">hale i magazyny</span> oraz <span id="infrastruktura">infrastrukturę</span>.</p></details>
+      <details><summary>Czy mogę najpierw sprawdzić próbkę?</summary><p>Tak. Prześlij jedną kondygnację, jedną elewację lub jeden typ lokalu. W ciągu dwóch dni roboczych otrzymasz bezpłatny przedmiar próbny w ustalonym formacie.</p></details>
+    </div>
+  </section>
+  <section class="folio-end" id="prześlij-dokumentację-do-najbliższego-przetargu">
+    <div>
+      <h2>Prześlij rysunki i termin złożenia oferty.</h2>
+      <p>Dołącz specyfikację i formularz ofertowy, jeśli go masz. W ciągu jednego dnia roboczego potwierdzimy zakres, stałą cenę i termin wykonania.</p>
+      <a id="potrzebujesz-odpowiedzi-dzisiaj" class="folio-link" href="tel:+48508209313">+48 508 209 313</a>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+      <a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+    </div>
+  </section>
 </div>
 ```
-
-::: {.container}
-
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-
-**Przedmiar robót** to zestawienie ilości robót wyliczonych z dokumentacji projektowej, sporządzane **przed** rozpoczęciem budowy — do oferty, do kosztorysu inwestorskiego, do umowy. **Obmiar robót** to ilości robót faktycznie wykonanych, mierzone na budowie **po** ich wykonaniu — do rozliczenia i do faktury. To dwa różne dokumenty i nie zastępują się nawzajem. Sporządzamy oba, ale zawsze osobno i z innego źródła: przedmiar z rysunków i modelu, obmiar z pomiaru w terenie i z dokumentacji powykonawczej.
-
-</div>
-
-## Co jest nie tak z przedmiarem robionym w pośpiechu
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Problem
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Pominięte elementy, których nikt nie zauważy do czasu realizacji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Niespójne zasady pomiaru między kondygnacjami i budynkami</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Ilości, których po tygodniu nie da się odtworzyć ani obronić</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Każda zmiana rysunku wymaga liczenia wszystkiego od nowa</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Założenia przyjęte w głowie kosztorysanta, nie na papierze</p>
-:::
-
-::: {.callout-box style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;"}
-#### Koszt błędu
-
-> Ilość, której nie da się wyjaśnić, jest w sporze bezużyteczna. Przedmiar ma pokazywać, skąd wzięła się każda liczba, a nie tylko podawać wynik.
-:::
-:::
-
-::: {style=""}
-### Jak to robimy
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Ilości z modelu IFC albo pomiar z rysunków 2D i plików DWG</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Sprawdzenie ręczne z rysunkami przed wydaniem</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Podział według elementów, kondygnacji i budynków</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Pozycje ułożone pod KNR/KNNR albo pod formularz zamawiającego</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Wykaz założeń dołączony do przedmiaru, nie ukryty w arkuszu</p>
-:::
-
-::: {.callout-box}
-Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-:::
-
-:::
-
-## Jak pracujemy
-
-::: {.process-steps}
-::: {.process-step}
-#### Sprawdzenie dokumentacji
-
-**Co robimy:**
-
-- Przyjmujemy model (IFC, Revit, ArchiCAD, Tekla) albo rysunki w PDF i DWG
-- Sprawdzamy kompletność: czy jest komplet rzutów, przekrojów i detali
-- Ustalamy, czy klasyfikacja elementów w modelu nadaje się do przedmiaru
-- Wskazujemy braki, które trzeba wyjaśnić z projektantem
-
-**Rezultat:** Lista braków i pytań do dokumentacji
-:::
-
-::: {.process-step}
-#### Pomiar
-
-**Co robimy:**
-
-- Pobieramy ilości z modelu albo mierzymy je z rysunków
-- Grupujemy elementy według typów przegród, stref i kondygnacji
-- Odejmujemy otwory, uwzględniamy zakłady i zasady pomiaru przyjętej podstawy
-
-**Rezultat:** Ilości z podziałem na elementy, kondygnacje i budynki
-:::
-
-::: {.process-step}
-#### Sprawdzenie
-
-**Co robimy:**
-
-- Porównujemy każdą pozycję z rysunkami, ręcznie
-- Sprawdzamy ilości ze specyfikacją techniczną i z zestawieniami projektanta
-- Zapisujemy założenia tam, gdzie dokumentacja nie rozstrzyga
-
-**Rezultat:** Przedmiar sprawdzony z wykazem założeń
-:::
-
-::: {.process-step}
-#### Wydanie
-
-**Co robimy:**
-
-- Układamy pozycje pod podstawę nakładów albo pod formularz zamawiającego
-- Eksportujemy do formatu, w którym pracuje Twój kosztorysant
-- Dołączamy wykaz założeń i listę pytań do zamawiającego
-
-**Rezultat:** Przedmiar gotowy do wyceny
-:::
-:::
-
-## Co zawiera przedmiar
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### W każdym przedmiarze
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Przedmiar robót** z podziałem na elementy, kondygnacje i budynki</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wyliczenia pomocnicze** — widać, z czego wyszła każda ilość</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wykaz założeń** dla miejsc, których dokumentacja nie rozstrzyga</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Lista pytań** do zamawiającego lub projektanta</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zestawienie elementów** z właściwościami przyjętymi do pomiaru</p>
-:::
-:::
-
-::: {style=""}
-### Na życzenie
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Kosztorys ofertowy** — ceny, narzuty i zestawienie RMS do gotowych ilości</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Znaczniki w modelu** pokazujące, co zostało zmierzone</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zestawienie materiałów** ze współczynnikami strat</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Aktualizacja po zmianie projektu** z wykazem różnic wobec poprzedniej wersji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Obmiar powykonawczy** do rozliczenia robót wykonanych</p>
-:::
-:::
-
-:::
-
-Jeżeli dysponujesz modelem, zobacz [przedmiar robót z modelu BIM i rysunków 2D](przedmiar-robot-z-modelu-bim.qmd) — opisujemy tam, co model daje, a czego nie da.
-
-## Obmiar powykonawczy
-
-Obmiar sporządzamy do rozliczenia robót już wykonanych: z dokumentacji powykonawczej, wpisów w dzienniku budowy i pomiaru na miejscu. Ilości z obmiaru zestawiamy z przedmiarem ofertowym, tak aby różnice były widoczne pozycja po pozycji i dały się przypisać do konkretnej zmiany zakresu. Przedmiaru nie podstawiamy pod obmiar i nie robimy tego w drugą stronę.
-
-## Branże i typy obiektów
-
-::: {.feature-grid}
-::: {.feature-card}
-### <i class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Budynki komercyjne
-
-Biurowce, obiekty handlowe, inwestycje wielofunkcyjne, hotele
-:::
-
-::: {.feature-card}
-### <i class="bi bi-hospital" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Obiekty ochrony zdrowia
-
-Szpitale, przychodnie, domy opieki
-:::
-
-::: {.feature-card}
-### <i class="bi bi-houses-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Budownictwo mieszkaniowe
-
-Budynki wielorodzinne, osiedla, zabudowa szeregowa
-:::
-
-::: {.feature-card}
-### <i class="bi bi-boxes" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Magazyny i produkcja
-
-Hale magazynowe, centra dystrybucyjne, zakłady produkcyjne, chłodnie
-:::
-
-::: {.feature-card}
-### <i class="bi bi-mortarboard-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Obiekty publiczne
-
-Szkoły, uczelnie, biblioteki, budynki administracji
-:::
-
-::: {.feature-card}
-### <i class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Infrastruktura
-
-Węzły komunikacyjne, sieci, roboty inżynieryjne
-:::
-:::
-
-## Formaty plików i oprogramowanie
-
-::: {style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;"}
-
-### Pracujemy w tym, w czym pracuje Twój dział ofertowy
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 32px 0;"}
-
-::: {style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);"}
-**Oprogramowanie BIM**
-
-- Autodesk Revit
-- ArchiCAD
-- Tekla Structures
-- Bentley MicroStation
-- Vectorworks
-:::
-
-::: {style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);"}
-**Formaty wejściowe**
-
-- IFC 2x3 / IFC 4
-- Revit (RVT)
-- DWG / DXF
-- PDF z wymiarami
-- Chmury punktów
-:::
-
-::: {style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);"}
-**Programy kosztorysowe**
-
-- Norma PRO
-- Zuzia
-- Plik wymiany ATH
-- Excel (XLSX) i CSV
-- Raporty PDF
-:::
-
-::: {style="text-align: center; padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);"}
-**Rynki zagraniczne**
-
-- NRM2 i SMM7
-- AS 4000
-- CITE / eBQ
-- MS Project, Primavera P6
-:::
-
-:::
-
-::: {style="text-align: center; margin-top: 24px; padding: 20px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;"}
-**Nie widzisz swojego programu?** Napisz, w czym pracujesz. Jeśli program przyjmuje plik ATH albo Excel w ustalonym układzie, wydamy przedmiar w tym formacie.
-:::
-
-:::
-
-## Najczęściej zadawane pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Co, jeśli nie mam modelu BIM?**
-:::
-::: {.faq-answer}
-O: To normalna sytuacja i nie stanowi przeszkody. Większość tego, co mierzymy, pochodzi z rysunków 2D w PDF i z plików DWG. Model skraca pomiar powtarzalnych elementów, ale nie jest wymagany.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy przedmiar i obmiar to to samo?**
-:::
-::: {.faq-answer}
-O: Nie. Przedmiar to ilości wyliczone z dokumentacji projektowej przed rozpoczęciem robót — do oferty i do umowy. Obmiar to ilości robót już wykonanych, mierzone na budowie — do rozliczenia. Sporządzamy oba, ale zawsze jako osobne dokumenty.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak dokładne są ilości?**
-:::
-::: {.faq-answer}
-O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Każdą ilość pobraną z modelu sprawdzamy ręcznie z rysunkami, bo model bywa niezgodny z rysunkiem, który obowiązuje w postępowaniu.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co się dzieje, gdy projekt zmienia się w trakcie postępowania?**
-:::
-::: {.faq-answer}
-O: Aktualizujemy przedmiar i podajemy wykaz różnic wobec poprzedniej wersji, żeby było widać, co i o ile się zmieniło. Zakres i cenę takiej aktualizacji uzgadniamy przed rozpoczęciem pracy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Według jakich zasad mierzycie?**
-:::
-::: {.faq-answer}
-O: W Polsce według KNR i KNNR albo według formularza cenowego zamawiającego. Na rynku brytyjskim według NRM2 lub SMM7, w Australii według AS 4000. Podstawę ustalamy przed pomiarem, bo od niej zależą zasady potrąceń i jednostki.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jaki poziom szczegółowości modelu jest potrzebny?**
-:::
-::: {.faq-answer}
-O: Przy LOD 300 i wyżej z modelu da się pobrać większość ilości. Przy LOD 200 model służy do orientacji, a ilości mierzymy z rysunków. Tak czy inaczej sprawdzamy je z rysunkami przed wydaniem.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Ile to kosztuje?**
-:::
-::: {.faq-answer}
-O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Zakres, cenę i termin potwierdzamy w ciągu jednego dnia roboczego od otrzymania dokumentacji.
-:::
-:::
-:::
-
-## Prześlij dokumentację do najbliższego przetargu
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Zobacz przedmiar, zanim zamówisz cały pakiet</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Prześlij jedną kondygnację, jedną elewację lub jeden typ lokalu. Zmierzymy i odeślemy w ciągu dwóch dni roboczych, w Twoim formacie, bez opłat.</p>
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz odpowiedzi dzisiaj?
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-
-**Godziny pracy:** poniedziałek–piątek, 9:00–19:00 czasu polskiego
-:::
-
-:::

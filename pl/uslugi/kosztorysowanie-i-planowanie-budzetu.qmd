@@ -5,231 +5,118 @@ page-layout: full
 ---
 
 ```{=html}
-<link rel="stylesheet" href="../../css/home.css">
-<link rel="stylesheet" href="../../css/practice.css">
-<script defer src="../../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-  <div>
-    <div class="micro slash">Kosztorysowanie</div>
-    <h1>Kosztorys ofertowy i planowanie budżetu<span>.</span></h1>
-    <p>Wycenimy roboty na podstawie przedmiaru, rysunków lub modelu BIM. Przed złożeniem oferty sprawdzimy kosztorys ze specyfikacją.</p>
-    <a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-    <a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
-  </div>
-  <div class="study-image detail-cost" aria-hidden="true"></div>
+<div class="folio">
+<header class="folio-opening art-cost">
+<div class="folio-copy">
+<div class="micro slash">Kosztorysowanie</div>
+<h1>Kosztorys ofertowy i planowanie budżetu<span>.</span></h1>
+<p>Kosztorys z ilościami, cenami i założeniami przypisanymi do zakresu robót. Od pierwszego budżetu do zestawienia na potrzeby oferty.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Zapytaj o wycenę robót <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</div>
+<div class="folio-art" aria-hidden="true"></div>
+</header>
+
+<section class="folio-section">
+<div>
+<span id="gdzie-kosztorysy-przestają-się-zgadzać" aria-hidden="true"></span>
+<span id="problem" aria-hidden="true"></span>
+<span id="co-to-kosztuje" aria-hidden="true"></span>
+<span id="co-robimy" aria-hidden="true"></span>
+<span id="dokumentacja-i-zakres" aria-hidden="true"></span>
+<span id="przedmiar" aria-hidden="true"></span>
+<span id="wycena" aria-hidden="true"></span>
+<span id="sprawdzenie-i-wydanie" aria-hidden="true"></span>
+<span id="kosztorys-z-podstawą-nakładów" aria-hidden="true"></span>
+<span id="format-którego-wymaga-zamawiający" aria-hidden="true"></span>
+<span id="wykaz-założeń" aria-hidden="true"></span>
+<span id="rejestr-pytań" aria-hidden="true"></span>
+<h2>Budżet, który można aktualizować</h2>
+</div>
+<div>
+<p>Dla inwestora porządkujemy budżet według elementów lub pakietów. Na wczesnym etapie pokazujemy pozycje wynikające z założeń. Przy kolejnych wydaniach projektu zastępujemy je pozycjami z pomiaru i zestawiamy różnice względem poprzedniej wersji.</p>
+<p>W kosztorysie ofertowym sprawdzamy przedmiar zamawiającego z projektem i STWiORB. W wycenie wykorzystujemy uzgodnione stawki, oferty dostawców i narzuty wykonawcy. Możemy zachować układ formularza cenowego, którego wymaga zamawiający.</p>
+</div>
+</section>
+
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Przykład z kosztorysu rozbudowy</h2>
+<figure class="folio-sketch art-junction" aria-hidden="true"></figure>
+</div>
+<div>
+<p>Nowa część budynku wymaga rozebrania fragmentu elewacji i wykonania połączenia z istniejącą konstrukcją. Rozbiórkę, zabezpieczenie i odtworzenie warstw ujmujemy w oddzielnych pozycjach. Każdą przypisujemy do odpowiedniego pakietu.</p>
+<blockquote>
+<p><strong>Pytanie do zakresu.</strong> Kto ma wykonać zabezpieczenie budynku do czasu zamknięcia elewacji? W kosztorysie wskazujemy założony pakiet i warunki wyceny, które trzeba potwierdzić.</p>
+</blockquote>
+</div>
+</section>
+
+<section class="folio-section" id="inwestorski">
+<div>
+<h2>Kosztorys inwestorski</h2>
+</div>
+<div>
+<p>Jeśli zamawiający potrzebuje ustalić wartość zamówienia na roboty, uzgadniamy zakres kosztorysu inwestorskiego, podstawy cenowe i dokumenty do akt postępowania. Więcej szczegółów podajemy na stronie <a href="kosztorys-inwestorski-i-ofertowy.html">kosztorys inwestorski i ofertowy</a>.</p>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="jak-pracujemy" aria-hidden="true"></span>
+<span id="co-dostajesz" aria-hidden="true"></span>
+<h2>Co zawiera wydanie</h2>
+</div>
+<div>
+<p>Edytowalny kosztorys ze źródłami ilości i cen, wykazem założeń oraz zestawieniem różnic wobec wcześniejszej wersji, jeśli jest dostępna. Możemy przygotować tabelę elementów scalonych, zestawienie RMS oraz pliki do Normy PRO, Zuzi, ATH, Excela lub PDF.</p>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="najczęściej-zadawane-pytania" aria-hidden="true"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy wystarczą rysunki 2D?</summary>
+<p>Tak. Możemy też skorzystać z modelu IFC. Zakres i szczegółowość zależą od przekazanych danych.</p>
+</details>
+<details>
+<summary>Jak pokazujecie brakujące informacje?</summary>
+<p>Wskazujemy pozycje z pomiaru, pozycje oparte na założeniach i pytania wymagające odpowiedzi.</p>
+</details>
+<details>
+<summary>Czy można zamówić kosztorys w układzie zamawiającego?</summary>
+<p>Tak. Zachowujemy wymagane pozycje i oznaczamy rozbieżności z dokumentacją.</p>
+</details>
+<details>
+<summary>Czy aktualizujecie budżet w trakcie robót?</summary>
+<p>Możemy przejąć uzgodnioną wersję bazową i zestawić ją z zamówieniami, rozliczeniami oraz zmianami.</p>
+</details>
+<details>
+<summary>Jak ustalacie cenę usługi?</summary>
+<p>Podajemy cenę za uzgodniony zakres przed rozpoczęciem pracy.</p>
+</details>
+</div>
+</section>
+
+<section class="folio-end">
+<div>
+<span id="prześlij-dokumentację-do-najbliższego-przetargu" aria-hidden="true"></span>
+<span id="potrzebujesz-odpowiedzi-dzisiaj" aria-hidden="true"></span>
+<h2>Prześlij dokumentację do wyceny</h2>
+<p>Prześlij aktualną dokumentację, STWiORB, przedmiar lub formularz cenowy oraz datę złożenia oferty lub zatwierdzenia budżetu.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</section>
 </div>
 ```
-
-::: {.container}
-
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-
-**Kosztorys** to przedmiar robót pomnożony przez ceny: pozycje z podstawą nakładów (najczęściej KNR lub KNNR), ilości, ceny jednostkowe, narzuty i zestawienie robocizny, materiałów i sprzętu. **Przedmiar** to same ilości, wyliczone z dokumentacji projektowej przed rozpoczęciem robót; **obmiar** to ilości robót już wykonanych, mierzone na budowie. Kosztorysowanie BIM 5D oznacza tylko tyle, że ilości do przedmiaru pobieramy z modelu, zamiast mierzyć je wyłącznie z rysunków — pozycje, ceny i narzuty powstają tak samo.
-
-</div>
-
-## Gdzie kosztorysy przestają się zgadzać
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Problem
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Przedmiar zamawiającego nie zgadza się z rysunkami, a pytania trzeba złożyć w terminie</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Pozycje bez podstawy nakładów, których nie da się porównać z ofertą konkurencji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Roboty z pogranicza dwóch branż, których nie policzył nikt</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Zmiana projektu na dwa dni przed terminem składania ofert</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Założenia przyjęte w cenach, których nikt nie zapisał</p>
-:::
-
-::: {.callout-box style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;"}
-#### Co to kosztuje
-
-> Pozycja pominięta w kosztorysie ofertowym nie znika. Wraca jako robota do wykonania za cenę, której nikt nie przewidział w ofercie.
-:::
-:::
-
-::: {style=""}
-### Co robimy
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Przedmiar sprawdzony z rysunkami i specyfikacją, z wykazem założeń</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Kosztorys z podstawą nakładów, narzutami i zestawieniem RMS</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Rejestr pytań do zamawiającego, złożony przed upływem terminu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Wycena wpływu zmiany projektowej na ofertę</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> Plik w formacie, w którym pracuje Twój dział ofertowy</p>
-:::
-:::
-
-:::
-
-## Jak pracujemy
-
-::: {.process-steps}
-::: {.process-step}
-#### Dokumentacja i zakres
-
-**Czas trwania:** 1 dzień roboczy
-
-**Co robimy:**
-
-- Czytamy projekt, specyfikację i przedmiar zamawiającego
-- Ustalamy, co wchodzi w zakres, a co zostaje po stronie innych branż
-- Wskazujemy braki w dokumentacji, które wpłyną na cenę
-
-**Cena:** Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-:::
-
-::: {.process-step}
-#### Przedmiar
-
-**Czas trwania:** zależnie od wielkości pakietu
-
-**Co robimy:**
-
-- Mierzymy ilości z rysunków 2D, plików DWG lub modelu IFC
-- Sprawdzamy ilości z modelu ręcznie z rysunkami
-- Zapisujemy założenia tam, gdzie dokumentacja jest niekompletna
-
-**Rezultat:** Przedmiar robót z wykazem założeń
-:::
-
-::: {.process-step}
-#### Wycena
-
-**Czas trwania:** zależnie od wielkości pakietu
-
-**Co robimy:**
-
-- Dobieramy podstawy nakładów (KNR, KNNR lub kalkulacja własna)
-- Wprowadzamy ceny — Twoje lub z bazy Sekocenbud
-- Uzgadniamy narzuty: koszty pośrednie, zysk, koszty zakupu
-
-**Rezultat:** Kosztorys ofertowy z zestawieniem RMS
-:::
-
-::: {.process-step}
-#### Sprawdzenie i wydanie
-
-**Czas trwania:** 1 dzień roboczy
-
-**Co robimy:**
-
-- Porównujemy kosztorys ze specyfikacją pozycja po pozycji
-- Zestawiamy tabelę elementów scalonych
-- Wydajemy plik w formacie, którego wymaga zamawiający, oraz w PDF
-
-**Rezultat:** Kosztorys gotowy do złożenia wraz z wykazem założeń
-:::
-:::
-
-## Co dostajesz
-
-::: {.feature-grid}
-::: {.feature-card}
-### <i class="bi bi-list-ol" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Kosztorys z podstawą nakładów
-
-Pozycje z KNR lub KNNR, kalkulacje własne tam, gdzie katalog nie ma pozycji. Każda kalkulacja własna opisana.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-file-earmark-spreadsheet" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Format, którego wymaga zamawiający
-
-Norma PRO, Zuzia, plik ATH, formularz cenowy w Excelu albo układ Twojego działu ofertowego.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-clipboard-check" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Wykaz założeń
-
-Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-
-::: {.feature-card}
-### <i class="bi bi-question-circle" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Rejestr pytań
-
-Rozbieżności między rysunkami, specyfikacją i przedmiarem zbieramy w jedno pismo do zamawiającego.
-:::
-:::
-
-## Kosztorys inwestorski {#inwestorski}
-
-Kosztorys inwestorski to dokument zamawiającego, nie wykonawcy. Służy do ustalenia szacunkowej wartości zamówienia przed wszczęciem postępowania i sporządza się go zgodnie z rozporządzeniem w sprawie określenia metod i podstaw sporządzania kosztorysu inwestorskiego. Sporządzamy go razem z przedmiarem, założeniami wyjściowymi, tabelą elementów scalonych i zestawieniem RMS.
-
-Jeśli pracujemy dla zamawiającego przy danym postępowaniu, mówimy o tym wykonawcy, który zgłosi się później, i odwrotnie.
-
-Pełny opis obu dokumentów, podstaw cenowych i formatów: [kosztorys inwestorski i kosztorys ofertowy](kosztorys-inwestorski-i-ofertowy.qmd).
-
-## Najczęściej zadawane pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Czego potrzebujecie, żeby sporządzić kosztorys?**
-:::
-::: {.faq-answer}
-O: Rysunków w PDF lub DWG i specyfikacji technicznej. Jeśli zamawiający wydał przedmiar, prześlij go razem z dokumentacją — sprawdzimy go z rysunkami. Model IFC z Revita, ArchiCAD-a lub Tekli przyspiesza pomiar, ale nie jest potrzebny.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak dokładne są ilości?**
-:::
-::: {.faq-answer}
-O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: W jakich programach kosztorysowych pracujecie?**
-:::
-::: {.faq-answer}
-O: Wydajemy pliki do Normy PRO i Zuzi, plik wymiany ATH, formularz cenowy w Excelu oraz PDF. Powiedz, w czym pracuje Twój kosztorysant, a w tym wydamy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy wyceniacie roboty już rozpoczęte?**
-:::
-::: {.faq-answer}
-O: Tak. Do rozliczenia robót wykonanych sporządzamy obmiar, czyli ilości zmierzone na budowie, a nie przedmiar z dokumentacji. Te dwa dokumenty prowadzimy osobno.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Ile to kosztuje?**
-:::
-::: {.faq-answer}
-O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-:::
-:::
-:::
-
-## Prześlij dokumentację do najbliższego przetargu
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Kosztorys w formacie, którego wymaga zamawiający</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Prześlij jeden pakiet i zobacz, co wraca. W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin.</p>
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz odpowiedzi dzisiaj?
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-
-**Godziny pracy:** poniedziałek–piątek, 9:00–19:00 czasu polskiego
-:::
-
-:::

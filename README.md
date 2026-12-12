@@ -27,7 +27,7 @@ Open `http://127.0.0.1:8765/` and `http://127.0.0.1:8765/pl/`. Stop the server w
 
 Set `PYTHON` to a suitable interpreter if the default Python lacks Beautiful Soup. Restricted macOS sessions can require permission for Quarto's architecture check.
 
-Polish shared CSS and scripts use the live domain. Local Polish previews therefore use published shared assets. Check unpublished shared-asset changes separately, then repeat Polish checks after deployment.
+Both languages load local copies of the shared styles, scripts and typefaces. Serve the combined `docs/` directory after a full build to preview both languages.
 
 ## Source layout
 
@@ -78,7 +78,7 @@ Commit the map and regenerated `js/language-switcher.js`. The current-language l
 
 Shared `styles.css`, `consent-banner.css`, and `language-switcher.js` references use `?v=20260906` in both Quarto configurations. Change the version in both configurations when these assets change. Keep preload and stylesheet URLs identical. Returning visitors otherwise can retain old code.
 
-Do not replace Polish absolute asset URLs with root-relative paths without a full build and link check. Quarto can resolve them within the Polish project rather than the combined site root.
+Use `/../css/` and `/../js/` for the shared assets in `pl/_quarto.yml`. Quarto resolves the first slash from the Polish project directory. Check both Polish root and nested pages after a full build.
 
 ### Branding and content
 

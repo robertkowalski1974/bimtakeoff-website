@@ -297,6 +297,7 @@ function attachEventListeners() {
 
       // Now show the Pipedrive form modal
       leadModal.style.display = 'flex';
+      document.getElementById('close-modal').focus();
 
       // Pre-fill Pipedrive form with calculator data
       prefillPipedriveForm();
@@ -314,11 +315,34 @@ function attachEventListeners() {
     });
   }
   
+  // Keep focus inside the open report form, including its embedded form.
+  if (leadModal) {
+    document.addEventListener('keydown', function (event) {
+      if (leadModal.style.display !== 'flex') return;
+      if (event.key === 'Escape') {
+        document.getElementById('close-modal').click();
+      } else if (event.key === 'Tab') {
+        const controls = Array.from(leadModal.querySelectorAll('button, a[href], iframe, input'))
+          .filter(el => el.offsetWidth && !el.disabled);
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+  }
+
   // Modal close buttons
   const closeModal = document.getElementById('close-modal');
   if (closeModal) {
     closeModal.addEventListener('click', function() {
       leadModal.style.display = 'none';
+      document.getElementById('get-report-btn').focus();
     });
   }
   
@@ -326,6 +350,7 @@ function attachEventListeners() {
   if (maybeLater) {
     maybeLater.addEventListener('click', function() {
       leadModal.style.display = 'none';
+      document.getElementById('get-report-btn').focus();
     });
   }
   
@@ -346,6 +371,7 @@ function attachEventListeners() {
     leadModal.addEventListener('click', function(e) {
       if (e.target === leadModal) {
         leadModal.style.display = 'none';
+        document.getElementById('get-report-btn').focus();
       }
     });
   }
@@ -516,8 +542,11 @@ function displayResults() {
     return formatCurrency(val) + ' ' + CURRENCIES[currentCurrency].code;
   });
   
+  const isPolish = document.documentElement.lang.startsWith('pl');
   animateValue(timeSavingsEl, 0, calculatedResults.timeSavings, 1200, (val) => {
-    return Math.round(val) + ' days';
+    const days = Math.round(val);
+    if (!isPolish) return days + ' days';
+    return days + (days === 1 ? ' dzień' : ' dni');
   });
   
   accuracyEl.textContent = `±${calculatedResults.accuracyFrom}%`;
@@ -529,12 +558,16 @@ function displayResults() {
   // Scroll to results on mobile
   if (window.innerWidth < 768) {
     setTimeout(() => {
-      resultsPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      resultsPanel.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
     }, 300);
   }
 }
 
 function animateValue(element, start, end, duration, formatter) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    element.textContent = formatter(end);
+    return;
+  }
   const startTime = performance.now();
   
   function update(currentTime) {

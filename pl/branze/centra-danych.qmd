@@ -1,322 +1,80 @@
 ---
 title: "Kosztorysowanie Centrów Danych | BIM 5D"
 page-layout: full
-description: "Kosztorysowanie centrów danych Tier I-IV. Przedmiary i kosztorysy instalacji MEP oraz infrastruktury krytycznej. Realizacja 5–10 dni."
+description: "Przedmiary i kosztorysy ofertowe dla centrów danych, w tym zestawienia przejść instalacyjnych i zabezpieczeń przeciwpożarowych."
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<div class="folio">
+  <header class="folio-opening art-datacentre">
+    <div class="folio-copy">
+      <div class="micro slash">Centra danych</div>
+      <h1 id="kosztorysowanie-centrów-danych">Przedmiary i kosztorysy dla centrów danych<span>.</span></h1>
+      <p>Mierzymy roboty budowlane i instalacyjne, w tym zasilanie, chłodzenie i bierne zabezpieczenia przeciwpożarowe. Sprawdzamy podział robót przy przejściach przez ściany i stropy.</p>
+      <div class="folio-actions">
+        <a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+        <a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+      </div>
+    </div>
+    <div class="folio-art" aria-hidden="true"></div>
+  </header>
+
+  <section class="folio-section folio-muted" id="centra-danych-infrastruktura-o-zerowej-tolerancji-błędu">
+    <div>
+      <span id="klasyfikacja-tier-centrów-danych"></span>
+      <span id="dlaczego-wybrać-bim-takeoff-dla-centrów-danych"></span>
+      <div class="micro slash">Przykład poglądowy</div>
+      <h2>Kto uszczelnia przejście koryta kablowego?</h2>
+      <p>Koryto kablowe przechodzi przez ścianę oddzielenia przeciwpożarowego między serwerownią a korytarzem technicznym. W przetargu trzeba przypisać wykonanie otworu, przewidzianej w projekcie tulei i uszczelnienia.</p>
+    </div>
+    <figure class="folio-sketch art-datacentre" aria-hidden="true"></figure>
+  </section>
+
+  <section class="folio-section">
+    <div>
+      <div class="micro slash">Przedmiar</div>
+      <h2>Zestaw przejścia według ścian i instalacji</h2>
+    </div>
+    <div>
+      <ul>
+        <li>Porównujemy trasy instalacji i rysunki otworów z rzutami stref pożarowych. Każde zidentyfikowane przejście ma lokalizację i oznaczenie.</li>
+        <li>Grupujemy otwory według rodzaju przegrody, instalacji, wymiaru i detalu. Oznaczamy przejścia szacunkowe i wymagające wyjaśnienia.</li>
+        <li>Sprawdzamy, kto wycenia wykonanie otworu, montaż tulei, uszczelnienie i odtworzenie powierzchni. Przy niejasnym podziale przygotowujemy pytanie do dokumentacji.</li>
+      </ul>
+      <h3>Co otrzymasz</h3>
+      <p>Zestawienie przejść z odniesieniami do rysunków oraz pozycje przedmiaru dla uzgodnionego zakresu. Lista pytań wskazuje brakujące detale i nieustalony podział robót.</p>
+    </div>
+  </section>
+
+  <section class="folio-section folio-muted">
+    <div>
+      <h2>Pytania przed wyceną</h2>
+    </div>
+    <div>
+      <details>
+        <summary>Czy można połączyć model koordynacyjny z rysunkami 2D?</summary>
+        <p>Tak. Wskazujemy źródło poszczególnych ilości i wypisujemy rozbieżności, które wpływają na przedmiar.</p>
+      </details>
+      <h3 id="usługi-dedykowane-dla-centrów-danych">Powiązane usługi</h3>
+      <ul>
+        <li><a class="folio-link no-external" href="../uslugi/automatyczny-przedmiar-obmiar.html">Przedmiar z modelu BIM</a></li>
+        <li><a class="folio-link no-external" href="../uslugi/szybka-kontrola-kosztow.html">Kontrola kosztów</a></li>
+        <li><a class="folio-link no-external" href="../uslugi/analiza-wieloscenariuszowa.html">Porównanie wariantów</a></li>
+        <li><a class="folio-link no-external" href="../uslugi/logistyka-budowlana.html">Logistyka budowy</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="folio-end" id="gotowi-skosztorysować-swój-projekt-krytycznej-infrastruktury">
+    <div>
+      <h2>Prześlij rzuty stref pożarowych i instalacji</h2>
+      <p>Jeśli są dostępne, dołącz rysunki otworów, detale uszczelnień i podział zakresów. Wskaż branżę do wyceny.</p>
+      <a class="folio-link" href="mailto:info@bimtakeoff.com">Napisz do nas</a>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+      <a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+    </div>
+  </section>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Kosztorysowanie Centrów Danych
-### Precyzja Infrastruktury Krytycznej
-:::
-
-::: {.hero-subtitle}
-Od Edge Computing po Obiekty Hyperscale.  
-Gotowe w ciągu 5–10 dni.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Specjalizacja w instalacjach MEP</strong> - Złożone systemy chłodzenia, zasilania i redundancji</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Specyfikacje Tier I-IV</strong> - Wszystkie poziomy wymagań dostępności</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Doświadczenie Międzynarodowe:</strong> Standardy UK, UE i Australii</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-## Centra Danych: Infrastruktura o Zerowej Tolerancji Błędu
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Wyzwania Branżowe
-
-Centra danych to najbardziej wymagające projekty budowlane bez marginesu na błąd:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> **Krytyczna dostępność** - Wymagania 99.99%+ uptime</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> **Dominacja MEP** - 60-70% całkowitego kosztu projektu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> **Gęstość mocy** - Wymagania 5-30+ kW na szafę</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> **Złożoność redundancji** - Konfiguracje N+1, 2N, 2N+1</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> **Intensywność kosztowa** - Wysokie koszty zależnie od poziomu Tier</p>
-:::
-:::
-
-::: {style=""}
-### Nasze Rozwiązanie dla Centrów Danych
-
-Specjalistyczne usługi BIM 5D dla infrastruktury krytycznej:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **5–10 dni** na kompletne kosztorysowanie</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Specjalizacja w instalacjach MEP** - Szczegółowa analiza elektryczna, mechaniczna, hydrauliczna</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Weryfikacja redundancji** - Sprawdzanie systemów N+1, 2N</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zgodność ze standardami Tier** - Specyfikacje I, II, III, IV</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Modelowanie zasilania/chłodzenia** - Obliczenia mocy i obciążenia</p>
-:::
-:::
-
-:::
-
-## Usługi Dedykowane dla Centrów Danych
-
-::: {.feature-grid}
-::: {.feature-card}
-### <i class="bi bi-lightning-charge-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Kosztorysowanie Systemów MEP
-
-**Specjalizacja w instalacjach elektrycznych i mechanicznych**
-
-Szczegółowa analiza:
-- Systemy UPS i agregaty
-- Dystrybucja PDU i szyny zasilające
-- Jednostki chłodzące CRAC/CRAH
-- Systemy wody lodowej
-- Systemy gaśnicze (FM-200, Novec)
-
-[Dowiedz się więcej →](../uslugi/automatyczny-przedmiar-obmiar.qmd)
-:::
-
-::: {.feature-card}
-### <i class="bi bi-diagram-3-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Weryfikacja Redundancji
-
-**Zgodność N+1, 2N, 2N+1**
-
-Zapewnienie prawidłowej:
-- Redundancji ścieżek zasilania
-- Systemów zapasowego chłodzenia
-- Różnorodności ścieżek sieciowych
-- Możliwości bypasu konserwacyjnego
-- Konserwacji równoczesnej
-
-[Dowiedz się więcej →](../uslugi/szybka-kontrola-kosztow.qmd)
-:::
-
-::: {.feature-card}
-### <i class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Analiza Poziomu Tier
-
-**Standardy I, II, III, IV**
-
-Sprawdzanie zgodności:
-- Wymagań dostępności
-- Redundancji komponentów
-- Tolerancji usterek
-- Protokołów konserwacji
-- Specyfikacji bezpieczeństwa
-
-[Dowiedz się więcej →](../uslugi/analiza-wieloscenariuszowa.qmd)
-:::
-
-::: {.feature-card}
-### <i class="bi bi-thermometer-half" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Projektowanie Systemów Chłodzenia
-
-**Zarządzanie Termiczne**
-
-Analiza kosztowa:
-- Chłodzenia w układzie rzędowym
-- Separacji korytarzy ciepło/zimno
-- Opcji free cooling
-- Systemów ekonomizera
-- Infrastruktury chłodzenia cieczowego
-
-[Dowiedz się więcej →](../uslugi/automatyczny-przedmiar-obmiar.qmd)
-:::
-
-::: {.feature-card}
-### <i class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Bezpieczeństwo i Dostęp
-
-**Systemy Bezpieczeństwa Fizycznego**
-
-Kompleksowe kosztorysowanie:
-- Kontroli dostępu biometrycznej
-- Systemów CCTV/monitoringu
-- Śluz bezpieczeństwa
-- Zabezpieczeń obwodowych
-- Systemów kart dostępu
-
-[Dowiedz się więcej →](../uslugi/logistyka-budowlana.qmd)
-:::
-
-::: {.feature-card}
-### <i class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Planowanie Gęstości Mocy
-
-**Analiza kW na Szafę**
-
-Planowanie pojemności:
-- 5-10 kW (standardowa gęstość)
-- 10-20 kW (wysoka gęstość)
-- 20-30+ kW (hyperscale)
-- Rezerwa na przyszłą rozbudowę
-- Efektywność wykorzystania mocy (PUE)
-
-[Dowiedz się więcej →](../uslugi/analiza-wieloscenariuszowa.qmd)
-:::
-:::
-
-## Klasyfikacja Tier Centrów Danych
-
-::: {style="margin: 48px 0;"}
-### Zrozumienie Klasyfikacji Tier
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;"}
-#### Tier I - Podstawowa Pojemność
-**Dostępność:** 99.671% (28.8 godz./rok przestoju)  
-**Redundancja:** N  
-**Termin:** 5-6 dni  
-
-**Charakterystyka:**
-- Pojedyncza ścieżka zasilania i chłodzenia
-- Komponenty nieredundantne
-- Planowana konserwacja wymaga wyłączenia
-- Podstawowa infrastruktura
-- Dla małych biur/lokalizacji brzegowych
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;"}
-#### Tier II - Komponenty Redundantne
-**Dostępność:** 99.741% (22.0 godz./rok przestoju)  
-**Redundancja:** N+1 komponenty  
-**Termin:** 6-7 dni  
-
-**Charakterystyka:**
-- Pojedyncza ścieżka zasilania i chłodzenia
-- Komponenty redundantne (N+1)
-- Część konserwacji bez wyłączenia
-- Ulepszona infrastruktura
-- Dla operacji MSP
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;"}
-#### Tier III - Konserwacja Równoczesna
-**Dostępność:** 99.982% (1.6 godz./rok przestoju)  
-**Redundancja:** N+1 systemy  
-**Termin:** 7-9 dni  
-
-**Charakterystyka:**
-- Wielokrotne ścieżki zasilania i chłodzenia
-- Jedna ścieżka aktywna, jedna pasywna
-- Konserwacja bez wpływu
-- Redundancja 2N na systemach krytycznych
-- Standard dla przedsiębiorstw/kolokacji
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;"}
-#### Tier IV - Odporność na Usterki
-**Dostępność:** 99.995% (0.4 godz./rok przestoju)  
-**Redundancja:** 2N+1  
-**Termin:** 9-10 dni  
-
-**Charakterystyka:**
-- Wielokrotne aktywne ścieżki zasilania i chłodzenia
-- Infrastruktura odporna na usterki
-- Brak pojedynczego punktu awarii
-- Systemy podzielone na kompartmenty
-- Hyperscale/krytyczna misja
-:::
-
-:::
-:::
-
-## Dlaczego Wybrać BIM Takeoff dla Centrów Danych?
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;"}
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Doświadczenie w projektach krytycznych
-- **Szerokie doświadczenie** w realizacji centrów danych
-- **Wszystkie poziomy Tier** (I do IV)
-- **Od Edge do hyperscale** - wszystkie skale projektów
-- **Standardy międzynarodowe** (UK, UE, Australia)
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Specjalizacja w instalacjach MEP
-- **Instalacje MEP to dominująca część kosztu** - mierzymy je szczegółowo
-- **Weryfikacja redundancji** N+1, 2N, 2N+1
-- **Specjalizacja w zasilaniu i chłodzeniu** - szczegółowe obliczenia
-- **Integracja systemów** - kompleksowa koordynacja
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Podstawa ilości
-Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Zaawansowana Technologia
-- **Natywne workflow BIM 5D** MEP
-- **Automatyczna ekstrakcja** złożonych systemów
-- **Aktualizacje w czasie rzeczywistym** dla zmian projektowych
-- **Integracja wykrywania kolizji**
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Szybka realizacja
-- **7–10 dni** - standardowy czas realizacji
-- **5–6 dni** - tryb przyspieszony
-- **Tego samego dnia** - analiza wpływu zmian
-:::
-
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);"}
-### Zapewnienie Jakości
-- **Weryfikacja techniczna** wszystkich kosztorysów
-- **Sprawdzanie zgodności ze standardem Tier**
-- **Walidacja przez porównanie benchmarkowe**
-- **60 dni wsparcia po wdrożeniu** dla projektów Tier III/IV
-:::
-
-:::
-
-## Gotowi Skosztorysować Swój Projekt Krytycznej Infrastruktury?
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 900px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Uzyskaj Precyzję w Wycenie Instalacji MEP</h2>
-
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">Profesjonalne kosztorysowanie centrów danych na wszystkich poziomach Tier w UK, UE i Australii.</p>
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;"><i class="bi bi-telephone-fill" aria-hidden="true"></i> Umów Rozmowę</h3>
-<p style="color: var(--bim-white); margin: 0;">Omów wymagania Tier bezpośrednio z Robertem Kowalskim</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;"><strong>+48 508 209 313</strong></p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;"><i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i> Otrzymaj wycenę</h3>
-<p style="color: var(--bim-white); margin: 0;">Odpowiedź w ciągu jednego dnia roboczego</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;"><a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a></p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;"><i class="bi bi-calendar-check-fill" aria-hidden="true"></i> Przedmiar próbny</h3>
-<p style="color: var(--bim-white); margin: 0;">Prześlij fragment dokumentacji, zmierzymy go bez opłaty</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;"><a href="../kontakt.qmd#probny" style="color: var(--bim-orange); text-decoration: underline;">Prześlij fragment →</a></p>
-:::
-:::
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-:::
+```

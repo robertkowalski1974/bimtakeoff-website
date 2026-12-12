@@ -5,67 +5,32 @@ description: "Oblicz potencjalne oszczędności z wyceny BIM 5D. Zobacz ile czas
 lang: pl
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::: {.roi-page .utility-page}
 
-::: {.container}
-::: {.hero-title}
-# Kalkulator ROI: Oblicz Swoje Oszczędności BIM 5D
-### Zobacz Swoje Potencjalne Oszczędności w 60 Sekund
-:::
+::: {.utility-opening .roi-opening}
+::: {.utility-shell}
+# Kalkulator ROI BIM 5D {#kalkulator-roi-oblicz-swoje-oszczędności-bim-5d}
 
-::: {.hero-subtitle}
+## Ile możesz zaoszczędzić na przedmiarze? {#zobacz-swoje-potencjalne-oszczędności-w-60-sekund}
+
 Oszacuj, ile Twój dział ofertowy oszczędza na przedmiarze wykonanym na zewnątrz. Poniższe liczby są ilustracją opartą na założeniach, które wpisujesz, a nie obietnicą. Zmień dowolne założenie, a wynik się zmieni.
 :::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Wsparcie wielu walut:</strong> PLN, EUR, GBP, USD, AUD</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Obliczenia specyficzne dla projektu</strong> dla wszystkich typów budynków</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Oparte na naszej własnej pracy przetargowej</strong> w Wielkiej Brytanii, Australii i Polsce</p>
-:::
 :::
 
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-::: {.roi-problem-statement style="background: #FFF8F0; padding: 32px; border-left: 4px solid var(--bim-orange); margin: 40px 0; border-radius: 8px;"}
-### Wyzwanie
-
-Tradycyjne kosztorysowanie potrafi trwać 6-8 tygodni, a wycena często odbiega od kosztów rzeczywistych. Złe wyceny prowadzą do przekroczeń budżetu, opóźnień i kosztownych przeróbek. Spółdzielnie mieszkaniowe i deweloperzy tracą pieniądze na możliwych do uniknięcia kosztach.
-
-### Nasze podejście
-
-Mierzony przedmiar BIM 5D dostarczamy w 3-10 dni, na podstawie rysunków i specyfikacji, które nam przesyłasz. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać — dzięki temu widzisz dokładnie, na czym oparte są poniższe liczby.
-:::
-
+::: {.utility-shell}
 ::: {#calculator-container}
+::: {.calculator-layout}
+::: {.calculator-inputs}
+## Dane projektu {#szczegóły-twojego-projektu}
 
-::: {.calculator-layout style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 40px;"}
-
-<!-- LEWA KOLUMNA: Formularz Danych -->
-::: {.calculator-inputs style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"}
-
-## Szczegóły Twojego Projektu
-
+```{=html}
 <form id="roi-form">
 
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="currency-selector" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);">
-<i class="bi bi-currency-exchange" aria-hidden="true"></i> Waluta
+<div class="form-group">
+<label for="currency-selector">
+Waluta
 </label>
-<select id="currency-selector" class="form-control" style="width: 100%; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; font-size: 16px; background: white;">
+<select id="currency-selector" class="form-control">
 <option value="EUR" selected>🇪🇺 Euro (EUR)</option>
 <option value="PLN">🇵🇱 Polski Złoty (PLN)</option>
 <option value="GBP">🇬🇧 Funt Brytyjski (GBP)</option>
@@ -74,11 +39,11 @@ Mierzony przedmiar BIM 5D dostarczamy w 3-10 dni, na podstawie rysunków i specy
 </select>
 </div>
 
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="project-type" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);">
+<div class="form-group">
+<label for="project-type">
 Typ Projektu
 </label>
-<select id="project-type" class="form-control" style="width: 100%; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; font-size: 16px; background: white;">
+<select id="project-type" class="form-control">
 <option value="residential">Mieszkaniowy (Budownictwo wielorodzinne)</option>
 <option value="commercial">Komercyjny (Biura, Handel)</option>
 <option value="industrial">Przemysłowy (Magazyny, Logistyka)</option>
@@ -88,255 +53,237 @@ Typ Projektu
 </select>
 </div>
 
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="project-value" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);">
+<div class="form-group">
+<label for="project-value">
 Wartość Projektu
-<span id="project-value-display" style="color: var(--bim-orange); float: right; font-weight: 700;">5 000 000</span>
+<span id="project-value-display">5 000 000</span>
 </label>
-<input type="range" id="project-value" min="500000" max="50000000" step="100000" value="5000000" style="width: 100%; height: 8px; border-radius: 4px; background: var(--bim-light-gray); outline: none; -webkit-appearance: none;">
-<div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 4px;">
+<input type="range" id="project-value" min="500000" max="50000000" step="100000" value="5000000">
+<div class="roi-range-limits" aria-hidden="true">
 <span>500 tys.</span>
 <span>50 mln</span>
 </div>
-<input type="number" id="project-value-input" min="500000" max="50000000" step="100000" value="5000000" style="width: 100%; padding: 8px; border: 2px solid var(--bim-light-gray); border-radius: 4px; margin-top: 8px; font-size: 16px;">
+<label for="project-value-input" class="roi-sr-only">Wpisz wartość projektu</label>
+<input type="number" id="project-value-input" min="500000" max="50000000" step="100000" value="5000000">
 </div>
 
-<div class="form-group" style="margin-bottom: 24px;">
-<label style="display: block; font-weight: 600; margin-bottom: 12px; color: var(--bim-charcoal);">
-Obecny Czas Kosztorysowania
-</label>
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;">
-<input type="radio" name="timeline" value="quick" style="margin-right: 12px; width: 20px; height: 20px;">
+<fieldset class="form-group roi-timeline">
+<legend>Obecny Czas Kosztorysowania</legend>
+<label class="radio-option">
+<input type="radio" name="timeline" value="quick">
 <span>Szybka wycena (1-2 tygodnie)</span>
 </label>
-<label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;">
-<input type="radio" name="timeline" value="standard" checked style="margin-right: 12px; width: 20px; height: 20px;">
+<label class="radio-option">
+<input type="radio" name="timeline" value="standard" checked>
 <span>Standardowy proces (4-6 tygodni)</span>
 </label>
-<label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;">
-<input type="radio" name="timeline" value="detailed" style="margin-right: 12px; width: 20px; height: 20px;">
+<label class="radio-option">
+<input type="radio" name="timeline" value="detailed">
 <span>Szczegółowe zamówienie (8-12 tygodni)</span>
 </label>
-</div>
-</div>
+</fieldset>
 
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="cost-variance" style="display: block; font-weight: 600; margin-bottom: 8px; color:--bim-charcoal);">
+<div class="form-group">
+<label for="cost-variance">
 Rozrzut, który widzisz dziś między wyceną a kosztem końcowym
-<span id="variance-display" style="color: var(--bim-orange); float: right; font-weight: 700;">15%</span>
-<i class="bi bi-info-circle" style="color: var(--bim-medium-gray); font-size: 0.9rem; cursor: help;" title="O ile zazwyczaj różnią się ostateczne koszty od wstępnych szacunków?" aria-hidden="true"></i>
+<span id="variance-display">15%</span>
+<i class="bi bi-info-circle" title="O ile zazwyczaj różnią się ostateczne koszty od wstępnych szacunków?" aria-hidden="true"></i>
 </label>
-<input type="range" id="cost-variance" min="5" max="30" step="1" value="15" style="width: 100%; height: 8px; border-radius: 4px; background: var(--bim-light-gray); outline: none; -webkit-appearance: none;">
-<div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 4px;">
+<input type="range" id="cost-variance" aria-describedby="roi-variance-help" min="5" max="30" step="1" value="15">
+<div class="roi-range-limits" aria-hidden="true">
 <span>±5%</span>
 <span>±30%</span>
 </div>
-<p style="font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 8px; margin-bottom: 0;">Wybierz wartość zgodną z Twoimi własnymi danymi przetargowymi.</p>
+<p id="roi-variance-help" class="roi-field-help">Wybierz wartość zgodną z Twoimi własnymi danymi przetargowymi.</p>
 </div>
 
-<button type="button" id="calculate-btn" style="width: 100%; padding: 16px; background: var(--bim-orange); color: var(--bim-charcoal); border: none; border-radius: 4px; font-size: 18px; font-weight: 700; cursor: pointer; transition: all 0.3s; margin-top: 8px;">
-Oblicz Moje Oszczędności
+<button type="button" id="calculate-btn">
+Oblicz oszczędności
 </button>
 
 </form>
+```
 
 :::
 
-<!-- PRAWA KOLUMNA: Panel Wyników -->
-::: {#results-panel style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); opacity: 0; transform: translateY(20px); transition: all 0.5s; pointer-events: none;"}
+::: {.roi-results}
+## Szacowane oszczędności {#twoje-potencjalne-oszczędności}
 
-## Twoje Potencjalne Oszczędności
+```{=html}
+<p class="roi-empty">Uzupełnij dane projektu i wybierz „Oblicz”, aby zobaczyć wynik.</p>
+```
 
+
+::: {#results-panel}
 ::: {#results-content}
-
-<div class="result-card" style="background: linear-gradient(135deg, #FFF8F0 0%, #FFE8CC 100%); padding: 24px; border-radius: 8px; border-left: 4px solid var(--bim-orange); margin-bottom: 20px;">
-<div style="font-size: 0.9rem; color: var(--bim-medium-gray); margin-bottom: 4px;">💰 Całkowite Oszczędności Kosztów</div>
-<div id="total-savings" style="font-size: 2.5rem; font-weight: 700; color: var(--bim-orange); line-height: 1;">0</div>
-</div>
-
-<div style="display: grid; gap: 16px; margin-bottom: 24px;">
-
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">⏱️</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">Oszczędność Czasu</div>
-<div id="time-savings" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">0 dni</div>
-</div>
-</div>
-</div>
-
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">📊</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">Twoje założenie rozrzutu</div>
-<div id="accuracy-improvement" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">±15%</div>
-</div>
-</div>
-</div>
-
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">🎯</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">Zwrot z Inwestycji</div>
-<div id="roi-percentage" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">0%</div>
-</div>
-</div>
-</div>
-
-</div>
-
-<div id="breakdown-teaser" style="background: #F8F8F8; padding: 20px; border-radius: 6px; text-align: center; margin-bottom: 20px;">
-<p style="margin: 0 0 12px 0; color: var(--bim-medium-gray); font-size: 0.95rem;">Zobacz szczegółowe zestawienie zawierające:</p>
-<ul style="list-style: none; padding: 0; margin: 0 0 16px 0; color: var(--bim-charcoal);">
-<li>✓ Redukcja zamówień zmian</li>
-<li>✓ Unikanie przeróbek</li>
-<li>✓ Optymalizacja harmonogramu projektu</li>
-<li>✓ Wartość ograniczania ryzyka</li>
+```{=html}
+<dl class="roi-amount">
+  <dt>Szacowane oszczędności brutto</dt>
+  <dd id="total-savings">0</dd>
+</dl>
+<dl class="roi-result-lines">
+  <div><dt>Oszczędność czasu</dt><dd id="time-savings">0 dni</dd></div>
+  <div><dt>Twoje założenie rozrzutu</dt><dd id="accuracy-improvement">±15%</dd></div>
+  <div><dt>Zwrot z Inwestycji</dt><dd id="roi-percentage">0%</dd></div>
+</dl>
+<div id="breakdown-teaser">
+<p>Zobacz szczegółowe zestawienie zawierające:</p>
+<ul>
+<li>Redukcja zamówień zmian</li>
+<li>Unikanie przeróbek</li>
+<li>Optymalizacja harmonogramu projektu</li>
+<li>Wartość ograniczania ryzyka</li>
 </ul>
-<button id="get-report-btn" style="width: 100%; padding: 14px; background: var(--bim-orange); color: var(--bim-charcoal); border: none; border-radius: 4px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.3s;">
-Pobierz Pełny Raport ROI
+<button id="get-report-btn" type="button" class="roi-button">
+Pobierz raport ROI
 </button>
 </div>
+```
 
 :::
-
+:::
+:::
+:::
 :::
 
+::: {.roi-context}
+::: {.roi-problem-statement}
+## Wyzwanie
+
+Tradycyjne kosztorysowanie potrafi trwać 6-8 tygodni, a wycena często odbiega od kosztów rzeczywistych. Złe wyceny prowadzą do przekroczeń budżetu, opóźnień i kosztownych przeróbek. Spółdzielnie mieszkaniowe i deweloperzy tracą pieniądze na możliwych do uniknięcia kosztach.
+
+## Nasze podejście
+
+Mierzony przedmiar BIM 5D dostarczamy w 3-10 dni, na podstawie rysunków i specyfikacji, które nam przesyłasz. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać — dzięki temu widzisz dokładnie, na czym opierają się obliczenia.
 :::
 
-<!-- Wskaźniki Zaufania -->
-::: {.trust-section style="text-align: center; padding: 40px 0; border-top: 2px solid var(--bim-light-gray); margin-top: 40px;"}
-
-::: {style="display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; max-width: 900px; margin: 0 auto;"}
-
-::: {.trust-item}
-<div style="font-size: 2rem; font-weight: 700; color: var(--bim-orange);">3-10</div>
-<div style="color: var(--bim-medium-gray); margin-top: 4px;">Dni Realizacji</div>
-:::
-
-:::
-
-::: {style="max-width: 700px; margin: 24px auto 0; text-align: center; color: var(--bim-medium-gray);"}
-<p style="margin: 4px 0;">Wycena za pakiet, uzgodniona przed rozpoczęciem pracy.</p>
-<p style="margin: 4px 0;">Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-:::
-
-:::
-
-:::
-
-<!-- Sekcja CTA -->
 ```{=html}
-<section style="padding: 80px 20px; background: linear-gradient(135deg, #2C2C2C 0%, #1a1a1a 100%); margin-top: 60px;">
-  <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-    <h2 class="fw-bold mb-4" style="color: #FFFFFF; font-size: 2.5rem;">Gotowy Zrealizować Te Oszczędności?</h2>
-    <p style="color: #E0E0E0; font-size: 1.2rem; margin-bottom: 40px;">
+<dl class="roi-facts">
+  <div><dt>Dni Realizacji</dt><dd>3-10</dd></div>
+</dl>
+```
+
+Wycena za pakiet, uzgodniona przed rozpoczęciem pracy.
+
+Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
+
+:::
+:::
+
+```{=html}
+<section class="utility-end roi-contact">
+  <div class="utility-shell">
+    <h2>Porozmawiajmy o Twoim projekcie.</h2>
+    <p>
       Skontaktuj się z nami już dziś, aby uzyskać bezpłatną konsultację i odkryj, jak kosztorysowanie BIM 5D 
       może zmienić realizację Twojego projektu
     </p>
-    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-      <a href="../kontakt.qmd" class="btn btn-primary" style="background: #FF9900; border: none; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
+    <div class="utility-actions">
+      <a href="../kontakt.html" class="roi-button">
         Prześlij dokumentację
       </a>
-      <a href="../kontakt.qmd#probny" class="btn btn-outline-light" style="border: 2px solid #FFFFFF; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
+      <a href="../kontakt.html#probny" class="roi-button roi-button-secondary">
         Bezpłatny przedmiar próbny
       </a>
     </div>
     
     <!-- Informacje Kontaktowe -->
-    <div style="margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: left;">
-        <div style="color: #E0E0E0;">
-          <div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
+    <div>
+      <div>
+        <div>
+          <div>
             <i class="bi bi-telephone-fill" aria-hidden="true"></i>
           </div>
-          <div style="font-weight: 600; margin-bottom: 5px;">Telefon</div>
-          <a href="tel:+48508209313" style="color: #FFFFFF; text-decoration: none;">+48 508 209 313</a>
+          <div>Telefon</div>
+          <a href="tel:+48508209313">+48 508 209 313</a>
         </div>
         
-        <div style="color: #E0E0E0;">
-          <div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
+        <div>
+          <div>
             <i class="bi bi-envelope-fill" aria-hidden="true"></i>
           </div>
-          <div style="font-weight: 600; margin-bottom: 5px;">Email</div>
-          <a href="mailto:info@bimtakeoff.com" style="color: #FFFFFF; text-decoration: none;">info@bimtakeoff.com</a>
+          <div>Email</div>
+          <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a>
         </div>
         
-        <div style="color: #E0E0E0;">
-          <div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
+        <div>
+          <div>
             <i class="bi bi-globe" aria-hidden="true"></i>
           </div>
-          <div style="font-weight: 600; margin-bottom: 5px;">Zasięg Globalny</div>
+          <div>Zasięg Globalny</div>
           <div>🇬🇧 Wielka Brytania | 🇵🇱 Polska | 🇦🇺 Australia</div>
         </div>
       </div>
     </div>
   </div>
 </section>
+    <dl class="roi-contact-details">
+      <div><dt>Telefon</dt><dd><a href="tel:+48508209313">+48 508 209 313</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></dd></div>
+      <div><dt>Zasięg Globalny</dt><dd>🇬🇧 Wielka Brytania | 🇵🇱 Polska | 🇦🇺 Australia</dd></div>
+    </dl>
+  </div>
+</section>
 ```
 
-<!-- Modal Pozyskiwania Leadów z Formularzem Pipedrive -->
-::: {#lead-modal style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 10000; align-items: center; justify-content: center;"}
+```{=html}
+<div id="lead-modal" class="roi-dialog" role="dialog" aria-modal="true" aria-labelledby="roi-lead-heading">
 
-::: {.modal-content style="background: white; padding: 40px; border-radius: 12px; max-width: 600px; width: 90%; margin: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); position: relative; max-height: 90vh; overflow-y: auto;"}
+<div class="modal-content">
 
-<button id="close-modal" style="position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 28px; cursor: pointer; color: var(--bim-medium-gray); line-height: 1; z-index: 10;">&times;</button>
+<button type="button" id="close-modal" aria-label="Zamknij formularz">&times;</button>
 
-<div class="modal-header" style="margin-bottom: 24px;">
-<h2 style="margin: 0 0 12px 0; color: var(--bim-charcoal); font-size: 1.8rem;">Pobierz Szczegółowy Raport ROI</h2>
-<p style="color: var(--bim-medium-gray); margin: 0; font-size: 1rem;">Przygotujemy Twoją spersonalizowaną analizę i wyślemy ją e-mailem w ciągu 5 minut</p>
+<div class="modal-header">
+<h2 id="roi-lead-heading">Pobierz szczegółowy raport ROI</h2>
+<p>Wypełnij formularz, aby otworzyć pięciostronicowy raport i zapisać go w formacie PDF.</p>
 </div>
 
 <!-- POLISH PIPEDRIVE FORM - REPLACE WITH ACTUAL FORM ID -->
-<div id="pipedrive-form-container" style="margin: 20px 0;">
+<div id="pipedrive-form-container">
 <div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/ccIb8aRYqkYYCHVyEEodUzgch8mHlXpideKx9mwgNlekCR90hwQ8DR8iMI021vbxkv">
 <script src="https://webforms.pipedrive.com/f/loader"></script>
 </div>
 </div>
 
-<div class="modal-footer" style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--bim-light-gray);">
-<p style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--bim-medium-gray); margin: 0;">
-<svg style="flex-shrink: 0; color: #28a745;" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+<div class="modal-footer">
+<p>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
 <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6z"/>
 </svg>
 <span>Twoje dane są bezpieczne i zgodne z RODO. Nigdy nie udostępnimy Twoich informacji.</span>
 </p>
 </div>
 
-:::
+</div>
 
-:::
+</div>
 
 <!-- Modal Podziękowania -->
-::: {#thankyou-modal style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 10000; align-items: center; justify-content: center;"}
+<div id="thankyou-modal" class="roi-dialog" role="dialog" aria-labelledby="roi-thanks-heading">
 
-::: {.modal-content style="background: white; padding: 40px; border-radius: 12px; max-width: 500px; width: 90%; margin: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); text-align: center;"}
+<div class="modal-content">
 
-<div style="font-size: 4rem; margin-bottom: 20px;">✅</div>
+<h2 id="roi-thanks-heading">Dziękujemy!</h2>
 
-<h2 style="color: var(--bim-charcoal); margin-bottom: 16px;">Dziękujemy!</h2>
+<p>Raport możesz teraz otworzyć w tej przeglądarce.</p>
 
-<p style="color: var(--bim-medium-gray); margin-bottom: 24px; font-size: 1.1rem;">Twój raport ROI został wysłany na Twój adres email. Sprawdź swoją skrzynkę w ciągu kilku minut.</p>
-
-<div style="background: var(--bim-light-gray); padding: 20px; border-radius: 6px; margin-bottom: 24px;">
-<p style="margin: 0 0 16px 0; font-weight: 600;">Gotowy, aby zacząć oszczędzać?</p>
-<a href="../kontakt.qmd" style="display: inline-block; padding: 14px 32px; background: var(--bim-orange); color: var(--bim-charcoal); text-decoration: none; border-radius: 4px; font-weight: 700; transition: all 0.3s;">
+<div class="roi-modal-next" style="background: var(--bim-light-gray)">
+<p>Gotowy, aby zacząć oszczędzać?</p>
+<a href="../kontakt.html" class="roi-button">
 Prześlij dokumentację
 </a>
 </div>
 
-<button id="close-thankyou" style="padding: 12px; background: transparent; color: var(--bim-medium-gray); border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; width: 100%;">
+<button type="button" id="close-thankyou" class="roi-button roi-button-secondary">
 Zamknij
 </button>
 
-:::
+</div>
 
-:::
+</div>
+```
 
+```{=html}
 <!-- jsPDF Library - Loaded on demand when PDF is requested -->
 <script>
 // Defer jsPDF loading until user clicks "Download Full ROI Report"
@@ -356,134 +303,7 @@ window.loadJsPDF = function() {
 </script>
 
 <!-- Main Calculator Script -->
-<script src="../../js/roi-calculator.js" defer></script>
+<script src="../../js/roi-calculator.js?v=20261212b" defer></script>
+```
 
-<style>
-/* Responsywność Mobilna */
-@media (max-width: 768px) {
-  .calculator-layout {
-    grid-template-columns: 1fr !important;
-  }
-  
-  #results-panel {
-    margin-top: 24px;
-  }
-  
-  .trust-section > div {
-    gap: 24px !important;
-  }
-}
-
-/* Efekt hover dla przycisków radio */
-.radio-option:hover {
-  border-color: var(--bim-orange) !important;
-  background: #FFF8F0;
-}
-
-.radio-option input:checked {
-  accent-color: var(--bim-orange);
-}
-
-/* Efekty hover przycisków */
-#calculate-btn:hover {
-  background: var(--bim-orange-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(255, 153, 0, 0.3);
-}
-
-#get-report-btn:hover {
-  background: var(--bim-orange-hover);
-  transform: translateY(-2px);
-}
-
-/* Stylizacja suwaka */
-input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bim-orange);
-  cursor: pointer;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-}
-
-input[type="range"]::-moz-range-thumb {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bim-orange);
-  cursor: pointer;
-  border: none;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-}
-
-/* Animacje modali */
-#lead-modal[style*="display: flex"],
-#thankyou-modal[style*="display: flex"] {
-  animation: fadeIn 0.3s ease-out;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-.modal-content {
-  animation: slideUp 0.3s ease-out;
-}
-
-@keyframes slideUp {
-  from {
-    transform: translateY(30px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-/* Pipedrive Form Modal Styling */
-#pipedrive-form-container {
-  min-height: 400px;
-}
-
-#pipedrive-form-container iframe {
-  border: none !important;
-  width: 100% !important;
-  min-height: 500px;
-}
-
-/* Make modal scrollable on mobile */
-@media (max-width: 768px) {
-  #lead-modal .modal-content {
-    max-height: 95vh;
-    overflow-y: auto;
-    padding: 20px;
-  }
-
-  #pipedrive-form-container iframe {
-    min-height: 600px;
-  }
-}
-
-/* Ensure Pipedrive form matches our brand */
-.pipedriveWebForms {
-  font-family: Inter, sans-serif !important;
-}
-
-/* Loading state for form */
-#pipedrive-form-container:empty::before {
-  content: "Ładowanie formularza...";
-  display: block;
-  text-align: center;
-  padding: 40px;
-  color: var(--bim-medium-gray);
-  font-size: 1.1rem;
-}
-</style>
+::::

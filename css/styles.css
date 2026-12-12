@@ -1,8 +1,6 @@
 /* BIM Takeoff Web Styles
  *
- * Typography: Inter for all web text. The font is loaded with a <link> tag from
- * include-in-header in _quarto.yml, never with a CSS import rule here - such a
- * rule blocks rendering of the stylesheet that contains it.
+ * Typography: Inter for all web text. The local font faces are defined in home.css.
  * - Headings: Inter Bold (700) / Semi-bold (600)
  * - Body Text: Inter Regular (400)
  * - Note: Lora serif font reserved for print/PDF documents only

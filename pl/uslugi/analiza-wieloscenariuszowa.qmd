@@ -3,450 +3,132 @@ title: "Analiza Wieloscenariuszowa | Inżynieria Wartości"
 page-layout: full
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<div class="folio">
+<header class="folio-opening art-options">
+<div class="folio-copy">
+<span id="analiza-wieloscenariuszowa-i-optymalizacja" aria-hidden="true"></span>
+<div class="micro slash">Warianty projektu</div>
+<h1>Analiza kosztów wariantów projektowych<span>.</span></h1>
+<p>Porównujemy warianty na wspólnej podstawie. Zestawienie pokazuje różnice w kosztach, harmonogramie i zakresie robót.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Porównaj warianty <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Analiza Wieloscenariuszowa i Optymalizacja
-### Podejmuj świadome decyzje w oparciu o dane
-:::
-
-::: {.hero-subtitle}
-Porównaj 5-10 alternatyw projektowych równolegle.  
-Zidentyfikuj optymalną wartość bez kompromisu w jakości.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Porównania równoległe</strong> – oceń wiele opcji jednocześnie</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Matryca koszt-wydajność</strong> – równowaga między budżetem a funkcjonalnością</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Jedna metodyka dla wszystkich wariantów</strong> – porównanie pozostaje ważne</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-## Dlaczego Projekty Jednowariontowe Kosztują Więcej
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Tradycyjne Podejście Projektowe
-
-Większość projektów bada tylko jedno rozwiązanie:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Pierwsze rozwiązanie projektanta staje się ostateczne</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Brak porównania kosztów i korzyści dla alternatywnych rozwiązań</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Optymalizacja wartości dopiero po przekroczeniu budżetu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Późne zmiany są kosztowne</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Utracone możliwości optymalizacji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Interesariusze pozbawieni danych do podejmowania decyzji</p>
-:::
-
-::: {.callout-box style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;"}
-#### Koszt ograniczonych opcji
-
-Jeżeli policzony zostaje tylko jeden wariant, nie wiadomo, ile kosztują pozostałe. Najlepsze rozwiązanie rzadko jest tym pierwszym, które przychodzi do głowy.
-:::
-:::
-
-::: {style=""}
-### Nasze Rozwiązanie Wieloscenariuszowe
-
-Systematyczna ocena wariantów projektowych z wymiernym wpływem:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **5-10 scenariuszy** ocenianych równolegle</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wymierne porównania** kosztów, czasu i wydajności</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Optymalizacja we wczesnej fazie** przed projektem szczegółowym</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Decyzje oparte na danych** z przejrzystymi kompromisami</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Założenia opisane** przy każdym wariancie, nie ukryte w sumie</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Konsensus interesariuszy** poprzez przejrzystą analizę</p>
-:::
-:::
-
-:::
-
-## Nasz Wielowymiarowy System Analizy
-
-::: {style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;"}
-
-### Oceniamy każdy scenariusz według 7 kluczowych wskaźników
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 32px 0;"}
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-currency-exchange" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Koszt Inwestycyjny
-
-- Początkowy koszt budowy
-- Zakup materiałów
-- Robocizna i sprzęt
-- Koszty ogólne i rezerwy
-:::
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-clock-history" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Wpływ na Harmonogram
-
-- Czas trwania budowy
-- Wpływ na ścieżkę krytyczną
-- Efektywność sekwencji prac
-- Wrażliwość na warunki pogodowe
-:::
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-graph-up-arrow" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Koszty Cyklu Życia
-
-- 30-letnie koszty eksploatacji
-- Wymagania konserwacyjne
-- Zużycie energii
-- Cykle wymian
-:::
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Wydajność Techniczna
-
-- Efektywność konstrukcyjna
-- Efektywność energetyczna
-- Właściwości akustyczne/cieplne
-- Trwałość i odporność
-:::
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Ocena Ryzyka
-
-- Złożoność wykonawcza
-- Dostępność materiałów
-- Wymagania kwalifikacyjne
-- Ekspozycja na zmienność rynku
-:::
-
-::: {style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"}
-#### <i class="bi bi-tree-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i>Zrównoważony Rozwój
-
-- Emisja wbudowana
-- Emisja operacyjna
-- Wpływ na certyfikację BREEAM
-- Potencjał gospodarki obiegu zamkniętego
-:::
-
-:::
-
-::: {style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-**Rezultat:** kompleksowa matryca decyzyjna pozwalająca interesariuszom wybrać optymalne rozwiązanie w oparciu o priorytetowe kryteria.
-:::
-
-:::
-:::
-
-## Nasz Sprawdzony 5-Etapowy Proces Analizy
-
-::: {.process-steps}
-::: {.process-step}
-#### Etap 1: Warsztat Definiowania Scenariuszy
-
-**Czas trwania:** 4-8 godzin
-
-**Nasze działania:**
-
-- Prowadzimy warsztat z zespołem projektowym i interesariuszami
-- Identyfikujemy kluczowe punkty decyzyjne i zmienne
-- Definiujemy 5-10 realistycznych scenariuszy alternatywnych
-- Ustalamy kryteria oceny i wagi
-- Określamy scenariusz bazowy do porównania
-
-**Rezultat:** raport definicji scenariuszy z ramami oceny
-:::
-
-::: {.process-step}
-#### Etap 2: Szybkie Modelowanie Kosztów
-
-**Czas trwania:** 3-5 dni
-
-**Nasze działania:**
-
-- Odczytujemy ilości z modeli BIM lub rysunków
-- Opracowujemy kosztorysy dla każdego scenariusza
-- Uwzględniamy alternatywne materiały i specyfikacje
-- Obliczamy koszty ogólne i rezerwy ryzyka
-- Uwzględniamy warunki rynkowe i strategie zamówień
-
-**Rezultat:** szczegółowa matryca porównawcza kosztów dla wszystkich scenariuszy
-:::
-
-::: {.process-step}
-#### Etap 3: Analiza Cyklu Życia i Wydajności
-
-**Czas trwania:** 2-4 dni
-
-**Nasze działania:**
-
-- Modelowanie kosztów cyklu życia na 30 lat
-- Symulacja efektywności energetycznej
-- Obliczanie śladu węglowego
-- Prognozowanie kosztów konserwacji
-- Ocena wartości przez cały cykl życia
-
-**Rezultat:** kompleksowy raport analizy cyklu życia
-:::
-
-::: {.process-step}
-#### Etap 4: Ocena Ryzyka i Wpływu na Harmonogram
-
-**Czas trwania:** 2-3 dni
-
-**Nasze działania:**
-
-- Analiza sekwencji budowy
-- Ocena ryzyka łańcucha dostaw
-- Ocena dostępności siły roboczej
-- Wpływ pogody i sezonowości
-- Wrażliwość na zmienność rynku
-
-**Rezultat:** skorygowane o ryzyko zakresy harmonogramu i kosztów
-:::
-
-::: {.process-step}
-#### Etap 5: Matryca Decyzyjna i Rekomendacje
-
-**Czas trwania:** 2-3 dni
-
-**Nasze działania:**
-
-- Kompilujemy wszystkie dane w wizualną matrycę decyzyjną
-- Stosujemy wagi interesariuszy do kryteriów
-- Identyfikujemy rozwiązania optymalne Pareto
-- Przedstawiamy jasne rekomendacje z uzasadnieniem
-- Przygotowujemy prezentację dla decydentów
-
-**Rezultat:** streszczenie wykonawcze, szczegółowy raport i materiały prezentacyjne
-:::
-:::
-
-::: {style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;"}
-**Całkowity czas:** 10-20 dni roboczych od rozpoczęcia do ostatecznych rekomendacji
-:::
-
-## Typowe Scenariusze, Które Analizujemy
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Systemy Konstrukcyjne
-
-- Rama żelbetowa vs stalowa vs sprężona
-- Prefabrykaty vs beton monolityczny
-- Kompozytowe vs tradycyjne rozwiązania stalowe
-- Alternatywy fundamentowe (pale, płyty, fundamenty)
-- Systemy stropów (płyta płaska, żeberowe, sprężone)
-
-### Elewacje
-
-- Opcje systemu elewacji (ściana osłonowa, okładzina, tynk)
-- Specyfikacje przeszkleń (U-value, kontrola solarna)
-- Strategie izolacji (wewnętrzna, zewnętrzna, warstwowa)
-- Alternatywy konstrukcji dachu
-- Strategie szczelności powietrznej
-:::
-
-::: {style=""}
-### Instalacje MEP
-
-- Opcje HVAC (VRF, centrala, agregaty fancoil)
-- Źródła energii (gaz, elektryczność, pompy ciepła, OZE)
-- Strategie oświetlenia (specyfikacje LED, sterowanie)
-- Poziomy złożoności BMS
-- Integracja odnawialnych źródeł energii
-
-### Wykończenia i Materiały
-
-- Wykończenia podłóg (polerowany beton, płytki, wykładzina)
-- Wykończenia ścian (płyty g-k, tynk, systemy malarskie)
-- Systemy sufitowe (podwieszane, odsłonięte, akustyczne)
-- Specyfikacje drzwi i okien
-- Opcje zagospodarowania terenu zewnętrznego
-:::
-
-:::
-
-## Co Zawiera Nasza Analiza
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Podstawowe Elementy
-
-Każda analiza wieloscenariuszowa zawiera:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Matryca Porównawcza Kosztów** (wszystkie scenariusze)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Analiza Cyklu Życia** (horyzont 30 lat)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Ocena Wpływu na Harmonogram**</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Raporty Oceny Ryzyka**</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Panel Matrycy Decyzyjnej**</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Streszczenie Wykonawcze i Rekomendacje**</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Materiały Prezentacyjne** dla interesariuszy</p>
-:::
-:::
-
-::: {style=""}
-### Opcjonalne Rozszerzenia
-
-Wzmocnij swoją analizę dzięki:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Modelowanie Wpływu Węglowego** - Szczegółowy CO2 wbudowany/operacyjny</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Analiza Punktów BREEAM** - Wpływ na certyfikację</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Symulacja Energetyczna** - Szczegółowe modelowanie termiczne</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Analiza Wrażliwości** - Testowanie założeń i zmiennych</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Weryfikacja Rynkowa** - Walidacja kosztów z dostawcami</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Warsztat Interesariuszy** - Facylitowana sesja decyzyjna</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Iteracje Dodatkowe** - Dodatkowe testowanie scenariuszy</p>
-:::
-:::
-
-:::
-
-## Często Zadawane Pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Kiedy w procesie projektowania powinniśmy przeprowadzić analizę wieloscenariuszową?**
-:::
-::: {.faq-answer}
-O: Im wcześniej, tym lepiej! Idealnie podczas fazy koncepcyjnej (RIBA Stage 2), gdy projekt jest jeszcze elastyczny, a zmiany są tanie. Możemy również dostarczyć wartość na etapie koordynacji przestrzennej (RIBA Stage 3), choć opcje stają się bardziej ograniczone. Po etapie 4 analiza jest zazwyczaj ograniczona do optymalizacji wartości wybranych elementów.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Ile scenariuszy powinniśmy ocenić?**
-:::
-::: {.faq-answer}
-O: Zazwyczaj rekomendujemy 5-7 scenariuszy dla większości projektów. Zapewnia to wystarczającą szerokość bez przytłaczania decydentów. Dla złożonych projektów z wieloma zmiennymi możemy ocenić 10-12 scenariuszy. Dla prostych decyzji (np. wybór pojedynczego materiału) 3-4 scenariusze mogą wystarczyć.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co jeśli nie mamy modeli BIM dla każdego scenariusza?**
-:::
-::: {.faq-answer}
-O: Możemy pracować ze szkicami koncepcyjnymi, schematami jednoliniowymi lub opisami pisemnymi dla analizy wczesnego etapu. Dla analizy o wyższej dokładności zalecamy proste modele BIM dla każdego głównego scenariusza (LOD 200-300 wystarczy). Możemy również pomóc w szybkim modelowaniu koncepcyjnym, jeśli to konieczne.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak dokładne są porównania kosztów?**
-:::
-::: {.faq-answer}
-O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Wszystkie scenariusze liczymy tą samą metodą, więc porównanie między nimi pozostaje ważne nawet wtedy, gdy dokumentacja jest jeszcze wczesna.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie pomóc nam osiągnąć konkretne cele oszczędnościowe?**
-:::
-::: {.faq-answer}
-O: Tak! Jeśli macie konkretny cel (np. "zmniejszenie kosztów inwestycyjnych o 15%"), zaprojektujemy scenariusze specjalnie w celu osiągnięcia tego celu, minimalizując jednocześnie wpływ na wydajność. Zidentyfikujemy wiele ścieżek do celu, pozwalając wybrać najlepszy kompromis między kosztem, czasem i jakością.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy uwzględniacie zrównoważony rozwój w swojej analizie?**
-:::
-::: {.faq-answer}
-O: Tak, oczywiście. Każdy scenariusz standardowo zawiera obliczenie emisji wbudowanej i ocenę energii operacyjnej. Możemy również uwzględnić szczegółową analizę punktów BREEAM, potencjał gospodarki obiegu zamkniętego, pochodzenie materiałów i modelowanie emisji w całym cyklu życia, jeśli zrównoważony rozwój jest kluczowym priorytetem.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co się dzieje po wybraniu optymalnego scenariusza?**
-:::
-::: {.faq-answer}
-O: Dostarczamy szczegółowy plan wdrożenia, w tym notatki specyfikacyjne, strategie zakupowe i środki mitygacji ryzyka dla wybranego scenariusza. Wielu klientów następnie zleca nam szczegółowe szacowanie kosztów, dalszą optymalizację wartości lub bieżącą kontrolę kosztów w miarę rozwoju projektu.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie analizować warianty strategii zamówień?**
-:::
-::: {.faq-answer}
-O: Tak, oczywiście. Często analizujemy warianty strategii zamówień (tradycyjne, projekt-budowa, zarządzanie kontraktowe, umowy NEC vs JCT), strategie etapowania, rozwiązania robót tymczasowych i alternatywy logistyczne. Te same ramy wielokryterialne stosują się do każdej znaczącej decyzji projektowej.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak radzicie sobie z czynnikami subiektywnymi, takimi jak estetyka lub preferencje interesariuszy?**
-:::
-::: {.faq-answer}
-O: Nasza matryca decyzyjna obejmuje ważone kryteria ustalone przez Wasz zespół. Możecie przypisać wyższą wagę czynnikom takim jak jakość projektu, zgodność z marką lub doświadczenie użytkownika. Zapewnia to, że analiza respektuje zarówno metryki obiektywne (koszt, czas), jak i priorytety subiektywne (estetyka, preferencje interesariuszy).
-:::
-:::
-:::
-
-## Gotowi do Optymalizacji Projektu?
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Nie zgaduj – porównaj i wybierz z pewnością</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Najlepsze rozwiązanie rzadko jest oczywiste na pierwszy rzut oka. Pozwól, aby dane kierowały Twoimi decyzjami.</p>
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Prześlij dokumentację</h3>
-<p style="color: var(--bim-white); margin: 0;">Rysunki, specyfikacja i lista wariantów. Odpowiadamy w ciągu jednego dnia roboczego.</p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Bezpłatny przedmiar próbny</h3>
-<p style="color: var(--bim-white); margin: 0;">Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.</p>
-:::
-:::
-
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Warianty liczone równolegle, jedną metodą</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Siedem kryteriów oceny w jednej matrycy</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Założenia wypisane, nie ukryte</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 lat doświadczenia międzynarodowego</strong></p>
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz Pomocy Teraz?
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-
-**Godziny pracy:** Poniedziałek-Piątek, 9:00-17:00 CET
-:::
-
-:::
+</div>
+<div class="folio-art" aria-hidden="true"></div>
+</header>
+
+<section class="folio-section">
+<div>
+<span id="podejmuj-świadome-decyzje-w-oparciu-o-dane" aria-hidden="true"></span>
+<span id="dlaczego-projekty-jednowariontowe-kosztują-więcej" aria-hidden="true"></span>
+<span id="tradycyjne-podejście-projektowe" aria-hidden="true"></span>
+<span id="koszt-ograniczonych-opcji" aria-hidden="true"></span>
+<span id="nasze-rozwiązanie-wieloscenariuszowe" aria-hidden="true"></span>
+<span id="nasz-wielowymiarowy-system-analizy" aria-hidden="true"></span>
+<span id="oceniamy-każdy-scenariusz-według-7-kluczowych-wskaźników" aria-hidden="true"></span>
+<span id="koszt-inwestycyjny" aria-hidden="true"></span>
+<span id="wpływ-na-harmonogram" aria-hidden="true"></span>
+<span id="koszty-cyklu-życia" aria-hidden="true"></span>
+<span id="wydajność-techniczna" aria-hidden="true"></span>
+<span id="ocena-ryzyka" aria-hidden="true"></span>
+<span id="zrównoważony-rozwój" aria-hidden="true"></span>
+<span id="nasz-sprawdzony-5-etapowy-proces-analizy" aria-hidden="true"></span>
+<span id="etap-1-warsztat-definiowania-scenariuszy" aria-hidden="true"></span>
+<span id="etap-2-szybkie-modelowanie-kosztów" aria-hidden="true"></span>
+<span id="etap-3-analiza-cyklu-życia-i-wydajności" aria-hidden="true"></span>
+<span id="etap-4-ocena-ryzyka-i-wpływu-na-harmonogram" aria-hidden="true"></span>
+<span id="etap-5-matryca-decyzyjna-i-rekomendacje" aria-hidden="true"></span>
+<span id="typowe-scenariusze-które-analizujemy" aria-hidden="true"></span>
+<span id="systemy-konstrukcyjne" aria-hidden="true"></span>
+<span id="elewacje" aria-hidden="true"></span>
+<span id="instalacje-mep" aria-hidden="true"></span>
+<span id="wykończenia-i-materiały" aria-hidden="true"></span>
+<span id="podstawowe-elementy" aria-hidden="true"></span>
+<span id="opcjonalne-rozszerzenia" aria-hidden="true"></span>
+<h2>Warunki porównania przed wyceną</h2>
+</div>
+<div>
+<p>Uzgadniamy rozwiązanie odniesienia, wymagania techniczne i zakres kosztów. Dla wariantów stosujemy tę samą datę cen i zasady pomiaru. Jeśli wariant zmienia dostęp, kolejność prac lub zakres sąsiedniej branży, uwzględniamy zmianę w zestawieniu.</p>
+<p>Możemy porównać rozwiązania konstrukcyjne, instalacyjne i elewacyjne, sposoby realizacji, podział zamówień i etapy robót. W zależności od danych uwzględniamy nakłady inwestycyjne, utrzymanie, czas robót lub ślad węglowy.</p>
+</div>
+</section>
+
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Żelbet prefabrykowany i monolityczny</h2>
+<figure class="folio-sketch art-options" aria-hidden="true"></figure>
+</div>
+<div>
+<p>Dla budynku o tych samych wymaganiach konstrukcyjnych porównujemy ilości betonu i stali. Do tego dochodzą różnice w pracy żurawia, transportach, deskowaniu, podporach montażowych i terminie wejścia kolejnych ekip.</p>
+<blockquote>
+<p><strong>Granica porównania.</strong> Czy cena prefabrykatów obejmuje rozładunek, montaż i tymczasowe podparcie? Weryfikujemy zakres oferty i ujmujemy brakujące prace w odpowiednim wariancie.</p>
+</blockquote>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="co-zawiera-nasza-analiza" aria-hidden="true"></span>
+<h2>Wynik do podjęcia decyzji</h2>
+</div>
+<div>
+<p>Tabela wariantów zawiera różnice względem rozwiązania odniesienia i podstawę głównych zmian kosztu. Dołączamy wykaz założeń, skutków dla sąsiednich robót i pozycji wymagających potwierdzenia. Możemy sprawdzić wrażliwość wyniku na uzgodnione zmienne.</p>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="często-zadawane-pytania" aria-hidden="true"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Kiedy najlepiej porównać warianty?</summary>
+<p>Kiedy wynik może jeszcze wpłynąć na projekt, zamówienie lub organizację robót.</p>
+</details>
+<details>
+<summary>Ile wariantów uwzględnić?</summary>
+<p>Uzgadniamy te, które spełniają warunki projektu i realnie mogą zmienić decyzję.</p>
+</details>
+<details>
+<summary>Czy porównujecie koszty utrzymania?</summary>
+<p>Tak. Ustalamy okres analizy i zakres kosztów energii, serwisu oraz wymian.</p>
+</details>
+<details>
+<summary>Czy można dodać czas realizacji albo ślad węglowy?</summary>
+<p>Tak, jeżeli dane dla wariantów pozwalają na porównanie. Założenia wykazujemy obok wyników.</p>
+</details>
+<details>
+<summary>Czy każdy wariant wymaga modelu BIM?</summary>
+<p>Możemy porównać rysunki lub szkice na wspólnym poziomie szczegółowości. Wykazujemy dane, których brak może wpłynąć na wynik.</p>
+</details>
+<details>
+<summary>Czy porównujecie różne podziały zamówień?</summary>
+<p>Tak. Możemy zestawić zakresy, założenia i podział odpowiedzialności przy wspólnej podstawie wyceny.</p>
+</details>
+<details>
+<summary>Czy można zaktualizować porównanie?</summary>
+<p>Tak. Zachowujemy wersję odniesienia i opisujemy zmienione dane oraz ich wpływ.</p>
+</details>
+</div>
+</section>
+
+<section class="folio-end">
+<div>
+<span id="gotowi-do-optymalizacji-projektu" aria-hidden="true"></span>
+<span id="potrzebujesz-pomocy-teraz" aria-hidden="true"></span>
+<h2>Prześlij warianty do porównania</h2>
+<p>Prześlij wariant bazowy, rozważane rozwiązania, wymagania techniczne oraz termin decyzji.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</section>
+</div>
+```

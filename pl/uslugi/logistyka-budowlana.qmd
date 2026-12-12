@@ -3,523 +3,129 @@ title: "Logistyka Budowlana i Planowanie Placu | Symulacja 4D"
 page-layout: full
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<div class="folio">
+<header class="folio-opening art-logistics">
+<div class="folio-copy">
+<span id="logistyka-budowlana-i-koordynacja-placu" aria-hidden="true"></span>
+<div class="micro slash">Organizacja budowy</div>
+<h1>Logistyka budowy i planowanie etapów<span>.</span></h1>
+<p>Plany placu budowy, dostaw i pracy sprzętu powiązane z harmonogramem. Pokazujemy ograniczenia dostępu w kolejnych etapach robót.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów logistykę budowy <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Logistyka Budowlana i Koordynacja Placu
-### Optymalizuj Operacje Budowy Przed Rozpoczęciem Prac
-:::
-
-::: {.hero-subtitle}
-Planowanie 4D i wizualna symulacja logistyki.  
-Eliminuj konflikty zanim będą kosztować czas i pieniądze.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Plany Logistyki Placu</strong> - Wizualizacja 2D/3D/4D</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Planowanie Żurawi</strong> - Analiza zasięgu i wykrywanie kolizji</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Optymalizacja Sekwencji</strong> - Maksymalna wydajność, minimalne opóźnienia</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
-
-::: {.container}
-
-## Dlaczego Logistyka Placu Budowy Oddziela Zwycięzców od Przegranych
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;"}
-
-::: {style=""}
-### Reaktywne Zarządzanie Placem
-
-Większość placów budów planuje logistykę "w biegu":
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Konflikty żurawi wykryte w trakcie podnoszenia</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Dostawy materiałów blokują dostęp do placu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Niewystarczające miejsce składowania powoduje opóźnienia</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Konflikty w kolejności prac różnych brygad</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Wielokrotne projektowanie tymczasowych zabezpieczeń</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;" aria-hidden="true"></i> Niespodzianki dla klienta dotyczące wpływu budowy</p>
-:::
-
-::: {.callout-box style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;"}
-#### Mnożnik kosztów logistyki
-
-Na placu miejskim każdy tydzień przestoju to koszty pośrednie, które biegną dalej: żuraw, zaplecze, nadzór, ochrona. Konflikt wykryty na rysunku kosztuje godziny pracy. Ten sam konflikt wykryty podczas podnoszenia kosztuje dni postoju.
-:::
-:::
-
-::: {style=""}
-### Nasze Proaktywne Rozwiązanie Logistyczne
-
-Wirtualne planowanie budowy przed mobilizacją:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Konflikty żurawi** rozwiązane w 3D przed wynajmem</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Harmonogramy dostaw** skoordynowane z dostępnością miejsca</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Zoptymalizowane układy** maksymalizują wydajność</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Symulacja 4D** wizualizuje konflikty sekwencji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Jednolity projekt zabezpieczeń** używany przez cały czas</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wizualizacja dla klienta** buduje zaufanie i redukuje niespodzianki</p>
-:::
-:::
-
-:::
-
-## Nasze Kompleksowe Usługi Logistyczne
-
-::: {style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;"}
-
-### Wirtualne Planowanie Budowy
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;"}
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-map" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Plany Logistyki Placu
-
-**Układy 2D/3D**
-
-- Lokalizacja zabezpieczeń tymczasowych
-- Zaplecze socjalne i biura budowy
-- Magazyny i miejsca składowania materiałów
-- Lokalizacja sprzętu i maszyn
-- Trasy pieszych i pojazdów
-- Ogrodzenia i punkty dostępu
-
-**Rezultaty:** Rysunki CAD i modele 3D
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Planowanie Żurawi i Dźwigów
-
-**Analiza Zasięgu**
-
-- Wybór typu żurawia i jego pozycjonowanie
-- Mapowanie stref podnoszenia
-- Kontrola zasięgu i przestrzeni powietrznej
-- Koordynacja wielu żurawi
-- Pozycjonowanie żurawi mobilnych
-- Wydajność i lokalizacja dźwigów
-
-**Rezultaty:** Diagramy zasięgu i symulacje 3D
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-film" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Planowanie 4D
-
-**Symulacja Czasowa**
-
-- Powiązanie modelu 3D z harmonogramem budowy
-- Wizualizacja sekwencji budowy w czasie
-- Identyfikacja konfliktów przestrzennych
-- Optymalizacja ruchu zasobów
-- Generowanie animacji dla interesariuszy
-- Wsparcie warsztatów planistycznych
-
-**Rezultaty:** Animacje 4D i filmy przeglądowe
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-truck" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Zarządzanie Dostawami
-
-**Harmonogramowanie Just-In-Time**
-
-- Harmonogramy dostaw materiałów
-- Planowanie centrów konsolidacji
-- Koordynacja produkcji poza placem
-- Wymagania dostępowe dostawców
-- Logistyka rozładunku i obsługi
-- Zarządzanie zezwoleniami na załadunek
-
-**Rezultaty:** Szczegółowe harmonogramy dostaw
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-bricks" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Zabezpieczenia Tymczasowe
-
-**Koordynacja Projektowania**
-
-- Strategie rusztowań i dostępu
-- Tymczasowe podpory i podpórki
-- Zabezpieczenia i ogrodzenia
-- Drogi budowlane i utwardzenia
-- Energia i media
-- Zaplecze socjalne i zagospodarowanie placu
-
-**Rezultaty:** Harmonogramy i rysunki zabezpieczeń tymczasowych
-:::
-
-::: {style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);"}
-#### <i class="bi bi-bar-chart-steps" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Optymalizacja Sekwencji
-
-**Analiza Wydajności**
-
-- Sekwencje instalacji branżowych
-- Optymalizacja ścieżki krytycznej
-- Planowanie frontów roboczych
-- Analiza i ochrona rezerw czasowych
-- Możliwości prac równoległych
-- Planowanie realizacji kamieni milowych
-
-**Rezultaty:** Zoptymalizowany harmonogram budowy
-:::
-
-:::
-
-::: {style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
-**Zintegrowane podejście: Wszystkie usługi logistyczne działają razem dla kompleksowego planowania placu.**
-:::
-
-:::
-:::
-
-## Nasz Sprawdzony 5-Etapowy Proces Planowania Logistyki
-
-::: {.process-steps}
-::: {.process-step}
-#### Etap 1: Analiza Placu i Ograniczeń
-
-**Czas trwania:** 3-5 dni
-
-**Co robimy:**
-
-- Wizyta na placu i pomiary (topografia, dostęp, granice)
-- Przegląd ograniczeń placu (sąsiedzi, drogi, media)
-- Identyfikacja wymogów pozwoleń i zatwierdzeń
-- Ocena istniejących konstrukcji i przeszkód
-- Zrozumienie ograniczeń operacyjnych klienta
-- Przegląd harmonogramu i kluczowych kamieni milowych
-
-**Co otrzymujesz:** Raport ograniczeń placu z możliwościami/ryzykami
-:::
-
-::: {.process-step}
-#### Etap 2: Koncepcyjne Planowanie Logistyki
-
-**Czas trwania:** 5-10 dni
-
-**Co robimy:**
-
-- Opracowanie opcji układu placu (2-3 alternatywy)
-- Wstępne pozycjonowanie żurawi/dźwigów
-- Identyfikacja wymogów zabezpieczeń tymczasowych
-- Planowanie głównych dostaw i tras dostępu
-- Ocena potrzeb socjalnych i zaplecza
-- Prezentacja opcji z zaletami/wadami
-
-**Co otrzymujesz:** Koncepcyjne plany logistyki do przeglądu
-:::
-
-::: {.process-step}
-#### Etap 3: Szczegółowe Projektowanie i Modelowanie 3D
-
-**Czas trwania:** 10-15 dni
-
-**Co robimy:**
-
-- Rozwinięcie wybranej opcji w szczegółowy projekt
-- Utworzenie modelu 3D placu z zabezpieczeniami tymczasowymi
-- Wykonanie analizy zasięgu żurawia i przestrzeni powietrznej
-- Projektowanie tras dostaw i łuków skrętu
-- Koordynacja z podwykonawcami i dostawcami
-- Sprawdzenie zgodności z przepisami
-
-**Co otrzymujesz:** Szczegółowe plany logistyki 2D/3D
-:::
-
-::: {.process-step}
-#### Etap 4: Symulacja 4D i Optymalizacja
-
-**Czas trwania:** 5-10 dni
-
-**Co robimy:**
-
-- Powiązanie modelu placu z harmonogramem budowy
-- Utworzenie symulacji sekwencji budowy 4D
-- Identyfikacja konfliktów przestrzennych i czasowych
-- Optymalizacja fazowania i frontów roboczych
-- Generowanie animacji do komunikacji z interesariuszami
-- Udoskonalenie harmonogramu na podstawie analiz 4D
-
-**Co otrzymujesz:** Animacje 4D i zoptymalizowany harmonogram
-:::
-
-::: {.process-step}
-#### Etap 5: Wsparcie Wdrożenia
-
-**Czas trwania:** Ciągłe (w razie potrzeby)
-
-**Co robimy:**
-
-- Przygotowanie rysunków konfiguracji placu dla wykonawcy
-- Wsparcie spotkań planistycznych przed budową
-- Pomoc w zgłoszeniach zabezpieczeń tymczasowych
-- Aktualizacja planów dla zmian projektowych lub harmonogramowych
-- Wsparcie na placu podczas mobilizacji
-- Miesięczne przeglądy i optymalizacja logistyki
-
-**Co otrzymujesz:** Ciągłe wsparcie planistyczne
-:::
-:::
-
-::: {style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;"}
-**Całkowity Czas Planowania:** 20-40 dni roboczych | **Wsparcie Wdrożenia:** Przez cały okres budowy
-:::
-
-## Typy Projektów, Które Planujemy
-
-::: {.feature-grid}
-::: {.feature-card}
-### <i class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Budownictwo Wysokościowe
-
-Żurawie wieżowe, wielokrotne dźwigi, logistyka pionowa, małe powierzchnie, ograniczenia miejskie
-:::
-
-::: {.feature-card}
-### <i class="bi bi-bricks" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Złożone Remonty
-
-Budynki użytkowane, dostęp etapowy, zabezpieczenia, koordynacja z użytkownikami, ograniczona przestrzeń
-:::
-
-::: {.feature-card}
-### <i class="bi bi-boxes" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Prace Ziemne Na Dużą Skalę
-
-Sekwencjonowanie robót ziemnych, drogi transportowe, wywóz ziemi, wiertnice palowe, odwodnienie
-:::
-
-::: {.feature-card}
-### <i class="bi bi-hospital" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Obiekty Operacyjne
-
-Szpitale, centra danych, lotniska - praca wokół czynnych operacji
-:::
-
-::: {.feature-card}
-### <i class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Projekty Infrastrukturalne
-
-Drogi, mosty, media - interfejs publiczny, zarządzanie ruchem, fazowanie
-:::
-
-::: {.feature-card}
-### <i class="bi bi-building-add" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Budownictwo Modułowe
-
-Logistyka fabryczna, planowanie transportu, dostawa just-in-time, sekwencjonowanie montażu
-:::
-:::
-
-## Oprogramowanie i Technologie, Których Używamy
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Narzędzia Planistyczne i Symulacyjne
-
-Profesjonalne oprogramowanie do planowania logistyki:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Navisworks** - Symulacja 4D i wykrywanie kolizji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Synchro PRO** - Zaawansowane planowanie 4D/5D budowy</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Primavera P6** - Harmonogramowanie budowy</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **AutoCAD/Revit** - Modelowanie placu 2D/3D</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **SketchUp** - Szybka wizualizacja 3D</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **GEOPAK** - Inżynieria lądowa i roboty ziemne</p>
-:::
-:::
-
-::: {style=""}
-### Wyspecjalizowane Analizy
-
-Narzędzia specyficzne dla żurawi i logistyki:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Cranimax** - Oprogramowanie do planowania żurawi wieżowych</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **3D Lift Plan** - Planowanie żurawi mobilnych</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **AutoTURN** - Analiza łuków skrętu pojazdów</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Narzędzia producentów** - Konfiguracja żurawi Liebherr, Potain</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **GPS/Geodezja** - Topografia placu i stan faktyczny</p>
-:::
-:::
-
-:::
-
-## Co Jest Zawarte w Naszym Planowaniu Logistyki
-
-::: {style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;"}
-
-::: {style=""}
-### Standardowe Rezultaty
-
-Każde zlecenie planowania logistyki obejmuje:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Plany Placu 2D** (format AutoCAD)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Modele Placu 3D** (Revit lub SketchUp)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Analiza Zasięgu Żurawia** (strefy podnoszenia i promienie)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Plany Fazowania** (pokazują ewolucję w czasie)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Harmonogramy Logistyki** (dostawy, zabezpieczenia tymczasowe)</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Dokumentacja Wspierająca** (raporty i analizy)</p>
-:::
-:::
-
-::: {style=""}
-### Opcjonalne Rozszerzenia
-
-Wzmocnij swoje planowanie logistyki:
-
-::: {style="margin: 24px 0;"}
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Animacje 4D** - Symulacja budowy w czasie</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Spacery VR** - Immersyjna wizualizacja placu</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Plany Zarządzania Ruchem** - Zatwierdzenia drogowe</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Ocena Oddziaływania Środowiskowego** - Modelowanie hałasu, pyłu, wibracji</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Wsparcie Na Placu** - Tygodniowa koordynacja logistyki</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Planowanie Lean Construction** - Integracja z systemem Last Planner</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;"><i class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> **Miesięczne Aktualizacje** - Replanning dla rzeczywistego postępu</p>
-:::
-:::
-
-:::
-
-## Najczęściej Zadawane Pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Kiedy powinniśmy zlecić planowanie logistyki w projekcie?**
-:::
-::: {.faq-answer}
-O: Idealnie na etapie RIBA 3 (Koordynacja Przestrzenna) lub wcześniej dla złożonych placów. Pozwala to, aby ograniczenia logistyczne wpływały na decyzje projektowe. Najpóźniej: 8-12 tygodni przed mobilizacją na placu. Projekty miejskie z pozwoleniami na żurawie wymagają wcześniejszego zaangażowania (16-20 tygodni przed startem) dla zatwierdzeń administracyjnych.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie pomóc nam wygrać przetargi poprzez lepsze rozwiązania logistyczne niż konkurencja?**
-:::
-::: {.faq-answer}
-O: Dobrze opracowana logistyka w ofercie pokazuje zamawiającemu, że wykonawca rozumie plac i ograniczenia. Przygotowujemy plany zagospodarowania, strategie fazowania i animacje 4D jako załącznik do oferty. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy zajmujecie się projektowaniem zabezpieczeń tymczasowych czy tylko koordynacją?**
-:::
-::: {.faq-answer}
-O: Koordynujemy wymagania zabezpieczeń tymczasowych i przygotowujemy harmonogramy, ale szczegółowe projektowanie konstrukcyjne (rusztowania, deskowanie, podpórki) musi być wykonane przez certyfikowane firmy projektowe. Pracujemy blisko z TWC (Koordynator Zabezpieczeń Tymczasowych) i TWS (Nadzorca Zabezpieczeń Tymczasowych) dla zapewnienia zintegrowanego planowania. W razie potrzeby możemy polecić specjalistyczne firmy projektowe.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie zoptymalizować nasz istniejący układ placu dla poprawy wydajności?**
-:::
-::: {.faq-answer}
-O: Tak. Optymalizacja w trakcie budowy jest częstym zleceniem. Analizujemy obecny układ, wskazujemy wąskie gardła i proponujemy zmiany: rozmieszczenie materiałów, trasy dojazdu, ograniczenie podwójnych przeładunków. Najłatwiej wdrożyć je w naturalnych punktach przerwy, na przykład po zakończeniu konstrukcji lub na przejściu między fazami.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co jeśli nie mamy jeszcze modelu BIM?**
-:::
-::: {.faq-answer}
-O: Możemy pracować z rysunków 2D tworząc modele 3D placu do planowania logistyki. Dla projektów we wczesnej fazie, nawet szkice projektowe wystarczają do koncepcyjnej logistyki. Im wcześniej jesteśmy zaangażowani, tym większą wartość dodajemy - ale możemy dostarczyć użyteczne planowanie na każdym etapie, nawet z ograniczonymi informacjami projektowymi.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak dokładne są wasze analizy zasięgu żurawia?**
-:::
-::: {.faq-answer}
-O: Analizę opieramy na danych producenta – Liebherr, Potain, Wolff i innych. Obejmuje ona obniżenie charakterystyk dla prędkości wiatru, wykresy obciążeń i konfiguracje wysięgników. Luki zasięgu i konflikty przestrzeni powietrznej pokazujemy w 3D przed wyborem żurawia, a nie po podpisaniu umowy najmu.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy możecie tworzyć animacje 4D do prezentacji dla klientów?**
-:::
-::: {.faq-answer}
-O: Tak! Animacje 4D są doskonałymi narzędziami komunikacji z interesariuszami. Tworzymy profesjonalne animacje pokazujące sekwencje budowy, fazowanie i operacje logistyczne w czasie. Przydają się przy uzgodnieniach administracyjnych, rozmowach z sąsiadami i koordynacji wewnętrznej. Wycena zależy od długości animacji i złożoności modelu; podajemy ją przed rozpoczęciem pracy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy zapewniacie wsparcie na placu podczas budowy?**
-:::
-::: {.faq-answer}
-O: Tak, oferujemy tygodniowe lub miesięczne wizyty na placu dla wsparcia koordynacji logistyki. Usługi obejmują: przegląd rzeczywistych vs planowanych układów, aktualizację planów dla zmian projektowych, optymalizację fazowania według postępu, koordynację głównych podniesień i dostaw oraz udział w spotkaniach planistycznych. Rozliczamy je jako pakiet wizyt uzgodniony z góry.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Co konkretnie daje planowanie logistyki?**
-:::
-::: {.faq-answer}
-O: Trzy rzeczy, które można sprawdzić: właściwy żuraw dobrany przed podpisaniem umowy najmu, sekwencja robót bez kolizji przestrzennych między brygadami oraz harmonogram dostaw dopasowany do miejsca składowania. Każda z nich usuwa przestój, którego nie widać w kosztorysie, dopóki nie wystąpi na placu.
-:::
-:::
-:::
-
-## Gotowi Zoptymalizować Operacje Na Placu?
-
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Nie Zostawiaj Sukcesu Placu Przypadkowi</h2>
-
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">Profesjonalne planowanie logistyki identyfikuje konflikty zanim staną się opóźnieniami i kosztami.</p>
-
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;"}
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Prześlij dokumentację</h3>
-<p style="color: var(--bim-white); margin: 0;">Rysunki placu, harmonogram i ograniczenia dojazdu. Odpowiadamy w ciągu jednego dnia roboczego.</p>
-:::
-
-::: {style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;"}
-<h3 style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">Bezpłatny przedmiar próbny</h3>
-<p style="color: var(--bim-white); margin: 0;">Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.</p>
-:::
-:::
-
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Planowanie 3D i symulacja 4D</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Analiza zasięgu żurawia na danych producenta</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Place miejskie o ograniczonej powierzchni</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 lat międzynarodowego doświadczenia</strong></p>
-:::
-:::
-:::
-
-::: {style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;"}
-### Potrzebujesz Pomocy Teraz?
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-
-**Godziny pracy:** Poniedziałek-Piątek, 9:00-17:00 CET
-:::
-
-:::
+</div>
+<div class="folio-art" aria-hidden="true"></div>
+</header>
+
+<section class="folio-section">
+<div>
+<span id="optymalizuj-operacje-budowy-przed-rozpoczęciem-prac" aria-hidden="true"></span>
+<span id="dlaczego-logistyka-placu-budowy-oddziela-zwycięzców-od-przegranych" aria-hidden="true"></span>
+<span id="reaktywne-zarządzanie-placem" aria-hidden="true"></span>
+<span id="mnożnik-kosztów-logistyki" aria-hidden="true"></span>
+<span id="nasze-proaktywne-rozwiązanie-logistyczne" aria-hidden="true"></span>
+<span id="nasze-kompleksowe-usługi-logistyczne" aria-hidden="true"></span>
+<span id="wirtualne-planowanie-budowy" aria-hidden="true"></span>
+<span id="plany-logistyki-placu" aria-hidden="true"></span>
+<span id="planowanie-żurawi-i-dźwigów" aria-hidden="true"></span>
+<span id="planowanie-4d" aria-hidden="true"></span>
+<span id="zarządzanie-dostawami" aria-hidden="true"></span>
+<span id="zabezpieczenia-tymczasowe" aria-hidden="true"></span>
+<span id="optymalizacja-sekwencji" aria-hidden="true"></span>
+<span id="nasz-sprawdzony-5-etapowy-proces-planowania-logistyki" aria-hidden="true"></span>
+<span id="etap-1-analiza-placu-i-ograniczeń" aria-hidden="true"></span>
+<span id="etap-2-koncepcyjne-planowanie-logistyki" aria-hidden="true"></span>
+<span id="etap-3-szczegółowe-projektowanie-i-modelowanie-3d" aria-hidden="true"></span>
+<span id="etap-4-symulacja-4d-i-optymalizacja" aria-hidden="true"></span>
+<span id="etap-5-wsparcie-wdrożenia" aria-hidden="true"></span>
+<span id="typy-projektów-które-planujemy" aria-hidden="true"></span>
+<span id="budownictwo-wysokościowe" aria-hidden="true"></span>
+<span id="złożone-remonty" aria-hidden="true"></span>
+<span id="prace-ziemne-na-dużą-skalę" aria-hidden="true"></span>
+<span id="obiekty-operacyjne" aria-hidden="true"></span>
+<span id="projekty-infrastrukturalne" aria-hidden="true"></span>
+<span id="budownictwo-modułowe" aria-hidden="true"></span>
+<span id="oprogramowanie-i-technologie-których-używamy" aria-hidden="true"></span>
+<span id="narzędzia-planistyczne-i-symulacyjne" aria-hidden="true"></span>
+<span id="wyspecjalizowane-analizy" aria-hidden="true"></span>
+<span id="co-jest-zawarte-w-naszym-planowaniu-logistyki" aria-hidden="true"></span>
+<span id="standardowe-rezultaty" aria-hidden="true"></span>
+<span id="opcjonalne-rozszerzenia" aria-hidden="true"></span>
+<h2>Plac budowy zmienia się w czasie</h2>
+</div>
+<div>
+<p>Opracowujemy układ bram, dróg, stref rozładunku i składowania, ciągów pieszych, miejsc pracy żurawi i urządzeń transportu pionowego. Gdy układ zależy od kolejności robót, zestawiamy plansze etapowe lub przygotowujemy widoki 4D.</p>
+<p>Na czynnych obiektach uwzględniamy drogi użytkowników i warunki dostępu przekazane przez inwestora. Wskazujemy też miejsca, dla których trzeba uzgodnić zajęcie terenu albo projekt zabezpieczeń i robót tymczasowych.</p>
+</div>
+</section>
+
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Rozładunek przy jednej bramie</h2>
+<figure class="folio-sketch art-logistics" aria-hidden="true"></figure>
+</div>
+<div>
+<p>Dostawa elementów elewacji i betonowanie korzystają z tej samej bramy. Zaznaczamy strefy manewrowe i rozładunkowe na planie etapu. Z harmonogramu widać, dla której dostawy trzeba zmienić okno czasowe albo miejsce odkładcze.</p>
+<blockquote>
+<p><strong>Pytanie organizacyjne.</strong> Czy pojazd może wyjechać bez wjazdu na czynny ciąg pieszy? Nanosimy ograniczenie i wskazujemy dane pojazdu potrzebne kierownictwu budowy do potwierdzenia układu.</p>
+</blockquote>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<h2>Materiały dla zespołu budowy</h2>
+</div>
+<div>
+<p>Plany etapowe, wykaz ograniczeń i uzgodnień, schematy pracy sprzętu oraz, w uzgodnionym zakresie, model 4D lub animacja do oferty i koordynacji. Projekt robót tymczasowych i plan podnoszenia pozostają po stronie wyznaczonych specjalistów.</p>
+</div>
+</section>
+
+<section class="folio-section">
+<div>
+<span id="najczęściej-zadawane-pytania" aria-hidden="true"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy wystarczy plan zagospodarowania terenu?</summary>
+<p>Tak, jeśli można ustalić wymiary i punkty dostępu. Przy potrzebie analizy 4D możemy przygotować uproszczony model.</p>
+</details>
+<details>
+<summary>Kiedy warto przygotować plan logistyki?</summary>
+<p>Gdy decyzje o dostępie, sprzęcie lub podziale robót na etapy mogą wpłynąć na ofertę lub harmonogram.</p>
+</details>
+<details>
+<summary>Czy analizujecie pracę żurawia?</summary>
+<p>Możemy pokazać zasięg i ograniczenia na podstawie podanych danych. Dobór sprzętu i plan podnoszenia potwierdza wyznaczony zespół.</p>
+</details>
+<details>
+<summary>Czy przygotowujecie animacje do ofert?</summary>
+<p>Tak. Możemy pokazać kolejność prac, zmiany układu placu i utrzymanie dostępu.</p>
+</details>
+<details>
+<summary>Czy możecie sprawdzić obecny układ placu?</summary>
+<p>Tak. Zestawiamy go z bieżącym harmonogramem i identyfikujemy ograniczenia na kolejne etapy.</p>
+</details>
+</div>
+</section>
+
+<section class="folio-end">
+<div>
+<span id="gotowi-zoptymalizować-operacje-na-placu" aria-hidden="true"></span>
+<span id="potrzebujesz-pomocy-teraz" aria-hidden="true"></span>
+<h2>Prześlij plan i harmonogram budowy</h2>
+<p>Prześlij granice placu, układ dojazdów, aktualny harmonogram i znane ograniczenia ruchu, dźwigów lub użytkowania obiektu.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</section>
+</div>
+```

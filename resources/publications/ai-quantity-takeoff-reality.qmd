@@ -9,33 +9,29 @@ categories: [AI, Quantity Takeoff, Construction Technology, Software Evaluation,
 image: "../../images/AI-Estimating.jpg"
 ---
 
-<div class="hero-section">
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article}
 
-<div class="container">
-<div class="hero-title">
+:::::: {.bim-reading-masthead}
+
+[Publications](index.qmd){.bim-reading-kicker}
 
 # AI Quantity Takeoff in Construction
-### The Gap Between Marketing Claims and Reality
 
-</div>
+<p class="bim-reading-subtitle" id="the-gap-between-marketing-claims-and-reality">The Gap Between Marketing Claims and Reality</p>
 
-<div class="hero-subtitle">
-Why 97-98% accuracy claims require substantial professional oversight
-</div>
-</div>
-</div>
+<p class="bim-reading-deck">Why 97-98% accuracy claims require substantial professional oversight</p>
 
-<div class="container">
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-23">23 November 2025</time></p>
+
+::::::
+
+<div class="bim-reading-cover reading-study art-data" aria-hidden="true"></div>
+
+:::::: {.bim-reading-prose}
 
 ## The Promise vs. The Reality
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 AI-powered quantity takeoff software promises 80-90% time savings and 95-99% accuracy, but lacks independent validation and requires substantial manual correction. Industry professionals like Robert Kowalski are right to be skeptical—comprehensive research reveals that marketing claims significantly overstate capabilities, with actual time savings closer to 40-60% and accuracy heavily dependent on drawing quality.
 :::
 
@@ -49,20 +45,20 @@ The construction takeoff software landscape divides into two distinct generation
 
 ### The Leading Players
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Togal.AI
 
 Pioneered the market in 2022 with proprietary algorithms claiming 98% accuracy on floor plans. Their system automatically detects rooms, walls, doors, and windows using AIA measurement standards. However, they explicitly acknowledge limitations: irregular shapes may be removed inconsistently depending on plan quality, MEP and structural plans remain in development, and human review is still required. With approximately 1,000 users and three issued patents, Togal represents the most mature AI-first solution.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Beam AI
 
 Takes a different approach as a "done-for-you" service rather than self-service software. Contractors upload plans and receive QA-checked takeoffs in 24-72 hours, with Beam claiming ±1% accuracy. Critically, this accuracy depends on human estimators reviewing every AI-generated takeoff—the automation isn't truly autonomous. With $48 million in funding and over 1,100 companies using the platform, Beam serves high-volume contractors processing 500+ sheets annually.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Kreo Software
 
 Claims "up to 98.5% accuracy" through their "Agentic Workflow" that autonomously reads blueprints and generates reports. The system learns from user data to create custom templates and handles complex calculations like multi-pitched roofs and multi-layered walls. Yet user reviews on Capterra reveal a different story: *"Auto measure can be a little messy and I spend as much time organizing the data as I would have doing a normal takeoff."*
@@ -73,7 +69,7 @@ Traditional platforms like PlanSwift and Bluebeam have added limited AI features
 
 ## The Academic Validation Gap: Where's the Evidence?
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 The most critical finding is a significant gap in peer-reviewed academic research specifically validating AI/ML accuracy for construction quantity takeoff. Most academic work focuses on BIM-based approaches (extracting quantities from pre-built 3D models) rather than AI analyzing 2D drawings. This represents a fundamental disconnect between commercial vendor claims and rigorous scientific validation.
 :::
 
@@ -95,9 +91,9 @@ Research on deep learning for component detection shows more promise but address
 
 AI accuracy depends heavily on source document quality and project type—a fact vendors often bury in fine print. The technology works best on clean, vector-based PDF drawings with clear symbols and standard conventions but struggles with scanned or poor-quality drawings, hand-marked or annotated plans, historic or mixed-format documents, blurry or low-resolution files, and non-standard symbols.
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: #e8f5e9; border-radius: 8px; border-left: 4px solid #4caf50;"}
-### <i class="bi bi-check-circle-fill" style="color: #4caf50;" aria-hidden="true"></i> AI Performs Well
+::: {.bim-reading-columns}
+::: {.bim-reading-note .bim-reading-note--positive}
+### AI Performs Well
 
 - New construction with clean BIM models
 - Repetitive residential projects
@@ -106,8 +102,8 @@ AI accuracy depends heavily on source document quality and project type—a fact
 - Clear specifications
 :::
 
-::: {style="padding: 20px; background: #ffebee; border-radius: 8px; border-left: 4px solid #f44336;"}
-### <i class="bi bi-x-circle-fill" style="color: #f44336;" aria-hidden="true"></i> AI Commonly Fails
+::: {.bim-reading-note .bim-reading-note--warning}
+### AI Commonly Fails
 
 - Renovations with unclear existing conditions
 - Complex custom designs
@@ -121,7 +117,7 @@ User feedback consistently confirms this limitation. A Kreo reviewer stated: *"K
 
 ## The Hidden Time Cost: What Vendors Don't Tell You
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 Vendors focus heavily on automated measurement time but conveniently omit the substantial effort required before and after AI processing. The complete workflow reveals why actual time savings fall between 40-60% rather than the marketed 80-90%.
 :::
 
@@ -150,7 +146,7 @@ This configuration work consumes significant time on first use and must be repea
 
 Multiple users report spending "as much time organizing the data as doing a normal takeoff." Tasks include:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 24px 0;"}
+::: {.bim-reading-columns}
 - Reviewing all AI outputs for accuracy
 - Organizing "messy" data into usable formats
 - Consolidating multiple line items
@@ -173,7 +169,7 @@ The RICS standard explicitly states: *"Surveyors must assess the reliability of 
 
 ### Hidden Time Costs Not Included in Vendor Claims
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 When these factors are accounted for, the Construction Industry Council's finding of **"40% faster than traditional methods"** appears more realistic than vendor claims of 80-90%:
 
 - Learning curve and training time (Workpack requires three training sessions)
@@ -186,32 +182,32 @@ When these factors are accounted for, the Construction Industry Council's findin
 
 ## Professional Standards: Why RICS Mandates Oversight
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 The Royal Institution of Chartered Surveyors felt compelled to create mandatory standards specifically because of concerns about AI reliability. The RICS Global Standard on AI Use, effective March 2026, requires mandatory professional oversight of all AI outputs.
 :::
 
 ### Key Requirements
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Professional Oversight
 
 AI outputs must be reviewed by qualified surveyors. Carys Rowlands, RICS Standards co-author, explained: *"Our members are beginning to use AI day to day, and they're using it sometimes in fairly significant ways."*
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Risk Assessments
 
 Written risk assessments for all AI use are mandatory. This includes documentation of limitations, validation procedures, and fallback processes when AI fails.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Dip-Sampling
 
 Regular random review of AI-generated outputs is required to maintain quality standards and identify systematic errors.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Professional Skepticism
 
 Applied throughout the process. Surveyors remain accountable for all work—AI doesn't transfer liability.
@@ -228,11 +224,11 @@ The article identified widespread data skills gaps and "prompting problems" with
 
 When comparing generations of takeoff technology, genuine improvements exist but fall short of marketing hype.
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Technology Evolution: Three Generations</h3>
+::: {.bim-reading-strong}
+<h3>Technology Evolution: Three Generations</h3>
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px;"}
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Traditional Manual
 
 **Time:** 20-40 hours per project  
@@ -241,7 +237,7 @@ When comparing generations of takeoff technology, genuine improvements exist but
 **Issue:** Highly error-prone (88% of spreadsheets contain formula errors)
 :::
 
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-note}
 #### First-Gen Digital
 
 **Time:** 5-10 hours per project  
@@ -250,7 +246,7 @@ When comparing generations of takeoff technology, genuine improvements exist but
 **Benefit:** 15x productivity boost over paper, digital measurement tools
 :::
 
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-note}
 #### Current AI-Powered
 
 **Time:** 1-2 hours (review only)  
@@ -263,7 +259,7 @@ When comparing generations of takeoff technology, genuine improvements exist but
 
 ### Actual Productivity Gains Documented
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 Real benefits exist for realistic expectations:
 
 - Contractors bidding 2-5x more projects without additional staff (genuine benefit)
@@ -280,37 +276,37 @@ Massive venture capital investment signals market confidence but also reveals re
 
 ### Notable Funding Rounds
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Beam AI**
 
 $30.5M Series B (November 2025)
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - Total funding: $48 million
 - Serving 1,100+ companies
 - Done-for-you service model
 :::
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Trunk Tools**
 
 $20M Series A
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - AI agents for construction productivity
 - Focus on workflow automation
 - Series A validation
 :::
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Buildots**
 
 $15M Round
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - Total funding: $121 million
 - AI-driven construction management
 - Computer vision technology
@@ -340,23 +336,23 @@ Heather Sonderquist, VP Construction Innovation at Jacobsen Construction, predic
 
 ## The Optimal Approach: Augmentation, Not Replacement
 
-::: {style="padding: 32px; background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); border-radius: 8px; margin: 48px 0;"}
-<h3 style="border-bottom: 3px solid #4caf50; padding-bottom: 16px; margin-bottom: 24px;">Key Principles for Success</h3>
+::: {.bim-reading-note}
+<h3>Key Principles for Success</h3>
 
 The optimal approach combines AI automation with professional oversight. The construction industry's future involves:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 24px;"}
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Estimators as Data Analysts**  
 Functioning as quality verifiers rather than manual measurers
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-note}
 **AI for Structured Tasks**  
 Handling repetitive measurements while humans focus on contextual judgment
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-note}
 **Continuous Improvement**  
 Systems learning from larger datasets as newer technologies like GPT-4 Vision mature
 :::
@@ -367,7 +363,7 @@ Systems learning from larger datasets as newer technologies like GPT-4 Vision ma
 
 When assessing AI takeoff tools, ask vendors about:
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 **Critical Questions:**
 1. Accuracy rates on scanned or poor-quality drawings (not just clean PDFs)
 2. Percentage of outputs requiring manual correction
@@ -385,14 +381,14 @@ Claims of 95-99% accuracy without caveats lack independent validation and apply 
 
 ## The Bottom Line
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Comprehensive Research Validates:</h3>
+::: {.bim-reading-strong}
+<h3>Comprehensive Research Validates:</h3>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">AI quantity takeoff software represents genuine technological progress but falls significantly short of marketing promises. Vendors claiming 80-90% time savings and 95-99% accuracy without caveats are overstating capabilities—actual time savings fall between 40-60%, substantial manual correction remains necessary, and accuracy depends heavily on drawing quality and project type.</p>
+<p>AI quantity takeoff software represents genuine technological progress but falls significantly short of marketing promises. Vendors claiming 80-90% time savings and 95-99% accuracy without caveats are overstating capabilities—actual time savings fall between 40-60%, substantial manual correction remains necessary, and accuracy depends heavily on drawing quality and project type.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;"><strong style="color: var(--bim-orange);">The most damning findings:</strong> comprehensive third-party benchmark tests do not exist, peer-reviewed academic validation is sparse with no standardized testing methodologies, all accuracy claims are vendor self-reported without independent verification, and professional bodies like RICS now mandate human oversight specifically because of reliability concerns.</p>
+<p><strong>The most damning findings:</strong> comprehensive third-party benchmark tests do not exist, peer-reviewed academic validation is sparse with no standardized testing methodologies, all accuracy claims are vendor self-reported without independent verification, and professional bodies like RICS now mandate human oversight specifically because of reliability concerns.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6;">Yet <strong style="color: var(--bim-orange);">genuine benefits exist for those with realistic expectations:</strong> productivity gains enabling 2-5x more bids without additional staff are documented, time savings of 40-60% on routine measurement tasks represent real value, and accuracy of 97-98% on ideal projects exceeds manual methods.</p>
+<p>Yet <strong>genuine benefits exist for those with realistic expectations:</strong> productivity gains enabling 2-5x more bids without additional staff are documented, time savings of 40-60% on routine measurement tasks represent real value, and accuracy of 97-98% on ideal projects exceeds manual methods.</p>
 :::
 
 For Robert Kowalski and other quantity surveyors experiencing disappointment with AI takeoff tools, the issue isn't fundamental tool failure but rather inflated marketing creating unrealistic expectations. **The technology works—but requires professional expertise to validate, correct, and interpret outputs.** Those treating AI as a productivity tool within a professional workflow achieve genuine benefits. Those expecting "set it and forget it" automation will continue to be disappointed.
@@ -401,57 +397,33 @@ The sweet spot, as industry experts consistently note, lies in synergizing AI's 
 
 ---
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Need Professional Quantity Surveying?</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Need Professional Quantity Surveying?</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">BIM Takeoff delivers the accuracy of professional expertise enhanced by AI-powered BIM 5D technology. We understand both the capabilities and limitations of automation.</p>
+<p>BIM Takeoff delivers the accuracy of professional expertise enhanced by AI-powered BIM 5D technology. We understand both the capabilities and limitations of automation.</p>
 
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Contact Us](../../contact.qmd){.cta-primary}
-[View Our Services](../../services/cost-estimation-budget-planning.qmd){.cta-secondary}
+::: {.bim-reading-actions}
+[Contact Us](../../contact.qmd){.bim-reading-action}
+[View Our Services](../../services/cost-estimation-budget-planning.qmd){.bim-reading-link}
 :::
 
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Professional Validation of All Outputs</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>±3-5% Accuracy with Human Oversight</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 Years International Experience</strong></p>
+::: {.bim-reading-contact-notes}
+<p><strong>Professional Validation of All Outputs</strong></p>
+<p><strong>±3-5% Accuracy with Human Oversight</strong></p>
+<p><strong>20 Years International Experience</strong></p>
 :::
 :::
 :::
 
-</div>
+::: {.bim-reading-next}
 
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
+## Read next
 
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+[Will AI Replace Quantity Surveyors? The Reality Behind Construction's Digital Revolution](ai-replace-quantity-surveyors.qmd){.bim-reading-link}
 
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
+:::
 
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
+::::::
 
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+::::::::

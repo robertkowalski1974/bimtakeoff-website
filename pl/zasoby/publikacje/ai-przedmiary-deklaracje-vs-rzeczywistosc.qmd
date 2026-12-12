@@ -9,33 +9,29 @@ image: "../../../images/AI-Estimating.jpg"
 lang: pl
 ---
 
-<div class="hero-section">
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../../images/header-background.jpg" preload="none">
-    <source data-src="../../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article}
 
-<div class="container">
-<div class="hero-title">
+:::::: {.bim-reading-masthead}
+
+[Publikacje](index.qmd){.bim-reading-kicker}
 
 # AI w przedmiarach budowlanych
-### Między deklaracjami marketingowymi a rzeczywistością
 
-</div>
+<p class="bim-reading-subtitle" id="między-deklaracjami-marketingowymi-a-rzeczywistością">Między deklaracjami marketingowymi a rzeczywistością</p>
 
-<div class="hero-subtitle">
-Dlaczego deklaracje 97-98% dokładności wymagają znaczącego nadzoru specjalistów
-</div>
-</div>
-</div>
+<p class="bim-reading-deck">Dlaczego deklaracje 97-98% dokładności wymagają znaczącego nadzoru specjalistów</p>
 
-<div class="container">
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-23">23 listopada 2025</time></p>
+
+::::::
+
+<div class="bim-reading-cover reading-study art-data" aria-hidden="true"></div>
+
+:::::: {.bim-reading-prose}
 
 ## Obietnica kontra rzeczywistość
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 Oprogramowanie do przedmiarów budowlanych oparte na sztucznej inteligencji obiecuje oszczędność czasu rzędu 80–90% oraz dokładność na poziomie 95–99%, jednak brakuje niezależnej weryfikacji, a wyniki wymagają znaczących ręcznych korekt. Specjaliści branżowi, tacy jak Robert Kowalski, mają prawo być sceptyczni — kompleksowe badania pokazują, że **deklaracje marketingowe znacząco zawyżają możliwości**, a rzeczywiste oszczędności czasu są bliższe 40–60%, przy czym dokładność silnie zależy od jakości dokumentacji.
 :::
 
@@ -49,20 +45,20 @@ Rynek oprogramowania do przedmiarów budowlanych dzieli się na dwa odrębne pok
 
 ### Liderzy rynku
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Togal.AI
 
 Pionier rynku z 2022 roku, dysponujący zastrzeżonymi algorytmami deklarującymi **98% dokładność na rzutach kondygnacji**. System automatycznie wykrywa pomieszczenia, ściany, drzwi i okna, wykorzystując standardy pomiarowe AIA. Jednak firma otwarcie przyznaje ograniczenia: nieregularne kształty mogą być usuwane niespójnie w zależności od jakości planu, dokumentacja instalacji MEP i konstrukcji jest nadal w fazie rozwoju, a przegląd przez człowieka pozostaje konieczny. Z około 1000 użytkownikami i trzema przyznanymi patentami Togal reprezentuje najbardziej dojrzałe rozwiązanie stawiające AI na pierwszym miejscu.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Beam AI
 
 Przyjmuje odmienne podejście jako usługa „zrobione za Ciebie" zamiast oprogramowania samoobsługowego. Wykonawcy przesyłają plany i otrzymują sprawdzone przedmiary w ciągu 24–72 godzin, przy czym Beam deklaruje dokładność ±1%. Co kluczowe, ta dokładność zależy od **kosztorysantów sprawdzających każdy przedmiar wygenerowany przez AI** — automatyzacja nie jest w pełni autonomiczna. Z 48 milionami dolarów finansowania i ponad 1100 firmami korzystającymi z platformy Beam obsługuje wykonawców przetwarzających ponad 500 arkuszy rocznie.
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 #### Kreo Software
 
 Deklaruje „dokładność do 98,5%" poprzez swój „Agencyjny Przepływ Pracy", który autonomicznie odczytuje rysunki i generuje raporty. System uczy się na danych użytkowników, tworząc spersonalizowane szablony i obsługując złożone obliczenia, jak dachy wielospadowe i ściany wielowarstwowe. Jednak recenzje użytkowników na Capterra pokazują inny obraz: *„Automatyczny pomiar potrafi być trochę chaotyczny i spędzam tyle samo czasu, porządkując dane, co przy zwykłym przedmiarze"*.
@@ -73,7 +69,7 @@ Tradycyjne platformy, jak PlanSwift i Bluebeam, dodały ograniczone funkcje AI �
 
 ## Luka w weryfikacji akademickiej: gdzie są dowody?
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Najbardziej krytycznym odkryciem jest znacząca luka w badaniach akademickich weryfikujących dokładność AI/ML w przedmiarach budowlanych. Większość prac akademickich koncentruje się na podejściach opartych na BIM (ekstrakcja ilości z gotowych modeli 3D) zamiast na analizie rysunków 2D przez AI. To reprezentuje fundamentalną rozbieżność między komercyjnymi deklaracjami producentów a rygorystyczną weryfikacją naukową.
 :::
 
@@ -95,9 +91,9 @@ Badania nad głębokim uczeniem dla wykrywania komponentów pokazują większe n
 
 Dokładność AI silnie zależy od jakości dokumentów źródłowych i typu projektu — fakt, który producenci często ukrywają w drobnym druku. Technologia **działa najlepiej na czystych, wektorowych plikach PDF z czytelnymi symbolami i standardowymi konwencjami**, ale **ma problemy z**: zeskanowanymi lub niskojasności rysunkami, planami z ręcznymi adnotacjami, historycznymi lub mieszanymi formatami dokumentów, rozmytymi lub niskorzednymi plikami oraz niestandardowymi symbolami.
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 20px; background: #e8f5e9; border-radius: 8px; border-left: 4px solid #4caf50;"}
-### <i class="bi bi-check-circle-fill" style="color: #4caf50;" aria-hidden="true"></i> AI działa dobrze
+::: {.bim-reading-columns}
+::: {.bim-reading-note .bim-reading-note--positive}
+### AI działa dobrze
 
 - Nowe budowy z czystymi modelami BIM
 - Powtarzalne projekty mieszkaniowe
@@ -106,8 +102,8 @@ Dokładność AI silnie zależy od jakości dokumentów źródłowych i typu pro
 - Czyste specyfikacje
 :::
 
-::: {style="padding: 20px; background: #ffebee; border-radius: 8px; border-left: 4px solid #f44336;"}
-### <i class="bi bi-x-circle-fill" style="color: #f44336;" aria-hidden="true"></i> AI zwykle zawodzi
+::: {.bim-reading-note .bim-reading-note--warning}
+### AI zwykle zawodzi
 
 - Remonty z niejasnym stanem istniejącym
 - Złożone projekty niestandardowe
@@ -121,7 +117,7 @@ Opinie użytkowników konsekwentnie potwierdzają to ograniczenie. Recenzent Kre
 
 ## Ukryte koszty czasowe: czego producenci nie mówią
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 Producenci skupiają się mocno na czasie automatycznego pomiaru, ale wygodnie pomijają znaczący wysiłek wymagany przed i po przetwarzaniu przez AI. Kompletny przepływ pracy ujawnia, dlaczego rzeczywiste oszczędności czasu mieszczą się między 40-60%, a nie reklamowanymi 80-90%.
 :::
 
@@ -150,7 +146,7 @@ Ta praca konfiguracyjna pochłania znaczący czas przy pierwszym użyciu i musi 
 
 Wielu użytkowników zgłasza, że spędza „tyle samo czasu, porządkując dane, co przy zwykłym przedmiarze". Zadania obejmują:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 24px 0;"}
+::: {.bim-reading-columns}
 - Sprawdzanie wszystkich wyników AI pod kątem dokładności
 - Organizację „chaotycznych" danych w użyteczne formaty
 - Konsolidację wielu pozycji
@@ -173,7 +169,7 @@ Standard RICS wyraźnie stwierdza: *„Rzeczoznawcy muszą ocenić niezawodnoś�
 
 ### Ukryte koszty czasowe nieuwzględnione w deklaracjach producentów
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 Kiedy te czynniki są uwzględnione, odkrycie Rady Przemysłu Budowlanego o **„40% szybciej niż tradycyjne metody"** wydaje się bardziej realistyczne niż deklaracje producentów o 80–90%:
 
 - Krzywa uczenia i czas szkolenia (Workpack wymaga trzech sesji szkoleniowych)
@@ -186,32 +182,32 @@ Kiedy te czynniki są uwzględnione, odkrycie Rady Przemysłu Budowlanego o **�
 
 ## Standardy profesjonalne: dlaczego RICS nakazuje nadzór
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 Brytyjski Instytut Rzeczoznawców Majątkowych uznał za konieczne stworzenie obowiązkowych standardów właśnie ze względu na obawy dotyczące niezawodności AI. Globalny Standard RICS dotyczący Użycia AI, obowiązujący od marca 2026 roku, wymaga obowiązkowego nadzoru specjalistów nad wszystkimi wynikami AI.
 :::
 
 ### Kluczowe wymagania
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Nadzór specjalistów
 
 Wyniki AI muszą być sprawdzane przez wykwalifikowanych rzeczoznawców. Carys Rowlands, współautorka Standardów RICS, wyjaśniła: *„Nasi członkowie zaczynają używać AI na co dzień i używają go czasami w dość znaczący sposób"*.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Oceny ryzyka
 
 Obowiązkowe pisemne oceny ryzyka dla wszystkich zastosowań AI. Obejmuje to dokumentację ograniczeń, procedur walidacji i procesów awaryjnych w przypadku awarii AI.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Wyrywkowe kontrole
 
 Regularne losowe przeglądy wyników generowanych przez AI są wymagane do utrzymania standardów jakości i identyfikacji systematycznych błędów.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 #### Profesjonalny sceptycyzm
 
 Stosowany przez cały proces. Rzeczoznawcy pozostają odpowiedzialni za całą pracę — AI nie przenosi odpowiedzialności.
@@ -226,11 +222,11 @@ Niezależne firmy rzeczoznawców kosztorysowych potwierdzają te obawy. Artykuł
 
 Porównując pokolenia technologii przedmiarowej, **istnieją rzeczywiste ulepszenia, ale nie spełniają one szumu marketingowego.**
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Ewolucja technologii: trzy pokolenia</h3>
+::: {.bim-reading-strong}
+<h3>Ewolucja technologii: trzy pokolenia</h3>
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px;"}
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 #### Tradycyjny ręczny
 
 **Czas:** 20-40 godzin na projekt  
@@ -239,7 +235,7 @@ Porównując pokolenia technologii przedmiarowej, **istnieją rzeczywiste ulepsz
 **Problem:** Bardzo podatny na błędy (88% arkuszy kalkulacyjnych zawiera błędy formuł)
 :::
 
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-note}
 #### Cyfrowy pierwszej generacji
 
 **Czas:** 5-10 godzin na projekt  
@@ -248,7 +244,7 @@ Porównując pokolenia technologii przedmiarowej, **istnieją rzeczywiste ulepsz
 **Korzyść:** 15-krotny wzrost produktywności nad papierem, cyfrowe narzędzia pomiarowe
 :::
 
-::: {style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;"}
+::: {.bim-reading-note}
 #### Obecny oparty na AI
 
 **Czas:** 1-2 godziny (tylko przegląd)  
@@ -261,7 +257,7 @@ Porównując pokolenia technologii przedmiarowej, **istnieją rzeczywiste ulepsz
 
 ### Udokumentowane rzeczywiste zyski produktywności
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 Rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:
 
 - Wykonawcy składają 2-5 razy więcej ofert bez dodatkowego personelu (rzeczywista korzyść)
@@ -278,37 +274,37 @@ Masywne inwestycje venture capital sygnalizują zaufanie rynku, ale również uj
 
 ### Znaczące rundy finansowania
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Beam AI**
 
 30,5 miliona dolarów Serii B (listopad 2025)
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - Całkowite finansowanie: 48 milionów dolarów
 - Obsługuje ponad 1100 firm
 - Model usługi „zrobione za Ciebie"
 :::
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Trunk Tools**
 
 20 milionów dolarów Serii A
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - Agenty AI dla produktywności budowlanej
 - Skupienie na automatyzacji przepływu pracy
 - Walidacja Serii A
 :::
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **Buildots**
 
 15 milionów dolarów
 
-::: {style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;"}
+::: {.bim-reading-note-divider}
 - Całkowite finansowanie: 121 milionów dolarów
 - Zarządzanie budową oparte na AI
 - Technologia wizji komputerowej
@@ -328,23 +324,23 @@ Opisała cel jako osiągnięcie „wysokiego stopnia zaufania do rozwiązań prz
 
 ## Optymalne podejście: wspomaganie, nie zastępowanie
 
-::: {style="padding: 32px; background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); border-radius: 8px; margin: 48px 0;"}
-<h3 style="border-bottom: 3px solid #4caf50; padding-bottom: 16px; margin-bottom: 24px;">Kluczowe zasady sukcesu</h3>
+::: {.bim-reading-note}
+<h3>Kluczowe zasady sukcesu</h3>
 
 Optymalne podejście łączy automatyzację AI z profesjonalnym nadzorem. Przyszłość branży budowlanej obejmuje:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 24px;"}
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Kosztorysanci jako analitycy danych**  
 Funkcjonujący jako weryfikatorzy jakości zamiast ręcznych pomiarowców
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-note}
 **AI dla strukturalnych zadań**  
 Obsługa powtarzalnych pomiarów, podczas gdy ludzie skupiają się na kontekstowym osądzie
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px;"}
+::: {.bim-reading-note}
 **Ciągłe doskonalenie**  
 Systemy uczące się na większych zbiorach danych, a nowsze technologie, jak GPT-4 Vision, dojrzewają
 :::
@@ -355,7 +351,7 @@ Systemy uczące się na większych zbiorach danych, a nowsze technologie, jak GP
 
 Oceniając narzędzia AI do przedmiarów, pytaj producentów o:
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;"}
+::: {.bim-reading-note}
 **Kluczowe pytania:**
 1. Wskaźniki dokładności na zeskanowanych lub niskojasności rysunkach (nie tylko czystych PDF)
 2. Procent wyników wymagających ręcznej korekty
@@ -373,14 +369,14 @@ Deklaracje 95-99% dokładności bez zastrzeżeń brakują niezależnej walidacji
 
 ## Podsumowanie
 
-::: {style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;"}
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Kompleksowe badania potwierdzają:</h3>
+::: {.bim-reading-strong}
+<h3>Kompleksowe badania potwierdzają:</h3>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">Oprogramowanie do przedmiarów AI reprezentuje rzeczywisty postęp technologiczny, ale znacząco odbiega od obietnic marketingowych. Producenci deklarujący oszczędność czasu 80-90% i dokładność 95-99% bez zastrzeżeń zawyżają możliwości — rzeczywiste oszczędności czasu wynoszą między 40-60%, znaczące ręczne korekty pozostają konieczne, a dokładność silnie zależy od jakości rysunku i typu projektu.</p>
+<p>Oprogramowanie do przedmiarów AI reprezentuje rzeczywisty postęp technologiczny, ale znacząco odbiega od obietnic marketingowych. Producenci deklarujący oszczędność czasu 80-90% i dokładność 95-99% bez zastrzeżeń zawyżają możliwości — rzeczywiste oszczędności czasu wynoszą między 40-60%, znaczące ręczne korekty pozostają konieczne, a dokładność silnie zależy od jakości rysunku i typu projektu.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;"><strong style="color: var(--bim-orange);">Najbardziej przygnębiające odkrycia:</strong> kompleksowe testy porównawcze stron trzecich nie istnieją, weryfikacja akademicka jest szczątkowa bez standaryzowanych metodologii testowania, wszystkie deklaracje dotyczące dokładności pochodzą od samych producentów bez niezależnej weryfikacji, a organy profesjonalne jak RICS wprowadzają obecnie obowiązek ludzkiego nadzoru specjalnie ze względu na obawy dotyczące niezawodności.</p>
+<p><strong>Najbardziej przygnębiające odkrycia:</strong> kompleksowe testy porównawcze stron trzecich nie istnieją, weryfikacja akademicka jest szczątkowa bez standaryzowanych metodologii testowania, wszystkie deklaracje dotyczące dokładności pochodzą od samych producentów bez niezależnej weryfikacji, a organy profesjonalne jak RICS wprowadzają obecnie obowiązek ludzkiego nadzoru specjalnie ze względu na obawy dotyczące niezawodności.</p>
 
-<p style="color: white; font-size: 18px; line-height: 1.6;">Jednak <strong style="color: var(--bim-orange);">rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:</strong> udokumentowane zyski produktywności umożliwiające składanie 2-5 razy więcej ofert bez dodatkowego personelu, oszczędności czasu 40-60% na rutynowych zadaniach pomiarowych reprezentują rzeczywistą wartość, a dokładność 97-98% w idealnych projektach przewyższa metody ręczne.</p>
+<p>Jednak <strong>rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:</strong> udokumentowane zyski produktywności umożliwiające składanie 2-5 razy więcej ofert bez dodatkowego personelu, oszczędności czasu 40-60% na rutynowych zadaniach pomiarowych reprezentują rzeczywistą wartość, a dokładność 97-98% w idealnych projektach przewyższa metody ręczne.</p>
 :::
 
 Dla Roberta Kowalskiego i innych rzeczoznawców kosztorysowych doświadczających rozczarowania narzędziami AI do przedmiarów problemem nie jest fundamentalna awaria narzędzi, ale raczej napompowany marketing tworzący nierealistyczne oczekiwania. **Technologia działa — ale wymaga profesjonalnej wiedzy do walidacji, korygowania i interpretowania wyników.** Ci, którzy traktują AI jako narzędzie produktywności w ramach profesjonalnego przepływu pracy, osiągają rzeczywiste korzyści. Ci, którzy oczekują automatyzacji „ustaw i zapomnij", będą nadal rozczarowani.
@@ -389,57 +385,33 @@ Najlepszy punkt, jak eksperci branżowi konsekwentnie zauważają, leży w syner
 
 ---
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Potrzebujesz profesjonalnego kosztorysowania?</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Potrzebujesz profesjonalnego kosztorysowania?</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">BIM Takeoff zapewnia dokładność profesjonalnej wiedzy wzmocnionej technologią BIM 5D opartą na AI. Rozumiemy zarówno możliwości, jak i ograniczenia automatyzacji.</p>
+<p>BIM Takeoff zapewnia dokładność profesjonalnej wiedzy wzmocnionej technologią BIM 5D opartą na AI. Rozumiemy zarówno możliwości, jak i ograniczenia automatyzacji.</p>
 
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Kontakt](../../kontakt.qmd){.cta-primary}
-[Zobacz nasze usługi](../../uslugi/kosztorysowanie-i-planowanie-budzetu.qmd){.cta-secondary}
+::: {.bim-reading-actions}
+[Kontakt](../../kontakt.qmd){.bim-reading-action}
+[Zobacz nasze usługi](../../uslugi/kosztorysowanie-i-planowanie-budzetu.qmd){.bim-reading-link}
 :::
 
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Profesjonalna walidacja wszystkich wyników</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Dokładność ±3-5% z nadzorem specjalistów</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 lat międzynarodowego doświadczenia</strong></p>
+::: {.bim-reading-contact-notes}
+<p><strong>Profesjonalna walidacja wszystkich wyników</strong></p>
+<p><strong>Dokładność ±3-5% z nadzorem specjalistów</strong></p>
+<p><strong>20 lat międzynarodowego doświadczenia</strong></p>
 :::
 :::
 :::
 
-</div>
+::: {.bim-reading-next}
 
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
+## Czytaj także
 
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+[Czy AI zastąpi kosztorysantów? Rzeczywistość cyfrowej rewolucji w budownictwie](ai-czy-zastapi-kosztorysantow.qmd){.bim-reading-link}
 
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
+:::
 
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
+::::::
 
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+::::::::

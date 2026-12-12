@@ -22,6 +22,7 @@ Author: BIM Takeoff SEO Implementation
 import os
 import re
 import json
+from bs4 import BeautifulSoup
 from pathlib import Path
 from html.parser import HTMLParser
 
@@ -30,7 +31,7 @@ SITE_DIR = Path("docs")
 BASE_URL = "https://www.bimtakeoff.com"
 
 # ---------------------------------------------------------------------------
-# Lightweight HTML helpers (stdlib only, no BeautifulSoup)
+# HTML metadata helpers
 # ---------------------------------------------------------------------------
 
 
@@ -245,7 +246,16 @@ class FAQParser(HTMLParser):
 
 def extract_faqs(html):
     """Extract FAQ question/answer pairs from HTML content."""
-    # Quick check: is there any faq-item at all?
+    # Trade and sector pages use native disclosure elements for their FAQs.
+    if 'class="folio"' in html:
+        pairs = []
+        for detail in BeautifulSoup(html, "html.parser").select(".folio-section details"):
+            summary = detail.find("summary")
+            answer = " ".join(p.get_text(" ", strip=True) for p in detail.find_all("p"))
+            if summary and answer:
+                pairs.append((summary.get_text(" ", strip=True), answer))
+        return pairs
+
     if "faq-item" not in html:
         return []
 
@@ -351,7 +361,7 @@ def build_article_schema(html, page_url):
         "author": {
             "@type": "Person",
             "name": "Robert Kowalski",
-            "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+            "jobTitle": "Construction Estimator",
             "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management"],
         },
         "publisher": {

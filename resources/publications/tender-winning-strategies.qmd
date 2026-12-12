@@ -8,33 +8,29 @@ categories: [Tender Strategy, Cost Estimation, BIM, Win Rate Optimization, Const
 image: "../../images/tender-strategy-cover.jpg"
 ---
 
-<div class="hero-section">
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
-</div>
+:::::::: {.bim-reading .bim-reading-article}
 
-<div class="container">
-<div class="hero-title">
+:::::: {.bim-reading-masthead}
+
+[Publications](index.qmd){.bim-reading-kicker}
 
 # The 70% Price Myth
-### What Really Wins Construction Tenders
 
-</div>
+<p class="bim-reading-subtitle" id="what-really-wins-construction-tenders">What Really Wins Construction Tenders</p>
 
-<div class="hero-subtitle">
-Data-driven analysis revealing how accurate cost estimation and BIM visualization improve win rates by 5-25%
-</div>
-</div>
-</div>
+<p class="bim-reading-deck">Data-driven analysis revealing how accurate cost estimation and BIM visualization improve win rates by 5-25%</p>
 
-<div class="container">
+<p class="bim-reading-byline">Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-22">22 November 2025</time></p>
+
+::::::
+
+<div class="bim-reading-cover reading-study art-bid" aria-hidden="true"></div>
+
+:::::: {.bim-reading-prose}
 
 ## The Myth That Costs Contractors Work
 
-::: {.callout-box style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 The claim that "70% of construction tender scoring is based on price" is **fundamentally misleading**. It represents only one point on a diverse spectrum of evaluation approaches—and not even a common one. Poland legally prohibits price exceeding 60%. UK best practice uses 60% quality, 40% price. The 70:30 price/quality split is specifically criticized in New Zealand research as making quality evaluation "largely pointless."
 :::
 
@@ -44,8 +40,8 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 
 ## The Real Evaluation Landscape: Market-by-Market
 
-::: {.feature-grid}
-::: {.feature-card}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 ### Poland (EU Member State)
 **Price: Maximum 60%** (capped by law since 2021)
 
@@ -55,7 +51,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 - Quality criteria minimum 40%
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 ### United Kingdom
 **Typical: 40-50% price, 30-40% quality, 10-20% social value**
 
@@ -65,7 +61,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 - Crown Commercial Service: 70% quality, 30% price
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 ### Australia
 **Range: 50-90% price** (complexity-dependent)
 
@@ -75,7 +71,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 - BIM mandatory for projects over $50M (QLD)
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 ### European Union
 **Common: 40-60% price, 40-60% quality**
 
@@ -85,7 +81,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 - Quality criteria must link to subject-matter
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 ### Private Developers
 **Quality and relationships dominate**
 
@@ -95,7 +91,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 - Innovation and value engineering highly rewarded
 :::
 
-::: {.feature-card}
+::: {.bim-reading-note}
 ### The Opportunity
 **40-50% Non-Price Evaluation = Differentiation Space**
 
@@ -106,7 +102,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 :::
 :::
 
-::: {.callout-box style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;"}
+::: {.bim-reading-note .bim-reading-note--information}
 **Critical Finding:** The evidence reveals price weighting typically ranges 30-70% across jurisdictions, varying by project complexity, procurement framework, and contract type. Simple greenfield construction may see 70-90% price weighting, while complex design-build projects commonly use 40-60% price with quality and social value comprising the remainder.
 :::
 
@@ -114,25 +110,25 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 
 ### Industry Benchmarks
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 32px 0;"}
-::: {style="padding: 24px; background: var(--bim-charcoal); border-radius: 8px; text-align: center;"}
-<h2 style="color: var(--bim-orange); font-size: 48px; margin: 0;">25%</h2>
-<p style="color: white; margin: 8px 0 0 0;">Average commercial contractor win rate (1 in 4 bids)</p>
+::: {.bim-reading-columns}
+::: {.bim-reading-strong}
+<h2 class="bim-reading-value">25%</h2>
+<p>Average commercial contractor win rate (1 in 4 bids)</p>
 :::
 
-::: {style="padding: 24px; background: var(--bim-charcoal); border-radius: 8px; text-align: center;"}
-<h2 style="color: var(--bim-orange); font-size: 48px; margin: 0;">35-50%</h2>
-<p style="color: white; margin: 8px 0 0 0;">Win rate with enhanced cost accuracy</p>
+::: {.bim-reading-strong}
+<h2 class="bim-reading-value">35-50%</h2>
+<p>Win rate with enhanced cost accuracy</p>
 :::
 
-::: {style="padding: 24px; background: var(--bim-charcoal); border-radius: 8px; text-align: center;"}
-<h2 style="color: var(--bim-orange); font-size: 48px; margin: 0;">+25%</h2>
-<p style="color: white; margin: 8px 0 0 0;">More invested by winners in bid preparation</p>
+::: {.bim-reading-strong}
+<h2 class="bim-reading-value">+25%</h2>
+<p>More invested by winners in bid preparation</p>
 :::
 
-::: {style="padding: 24px; background: var(--bim-charcoal); border-radius: 8px; text-align: center;"}
-<h2 style="color: var(--bim-orange); font-size: 48px; margin: 0;">5-9%</h2>
-<p style="color: white; margin: 8px 0 0 0;">Win rate improvement from BIM strategy</p>
+::: {.bim-reading-strong}
+<h2 class="bim-reading-value">5-9%</h2>
+<p>Win rate improvement from BIM strategy</p>
 :::
 :::
 
@@ -140,7 +136,7 @@ This analysis examines actual tender evaluation frameworks across Poland, UK, Au
 
 Research consistently identifies **cost estimation accuracy as the #1 reason for tender failures**. The data is compelling:
 
-::: {style="margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;"}
+::: {.bim-reading-note}
 | Factor | Impact |
 |--------|--------|
 | Contractors using local market data | "Consistently outperform those relying on national averages" |
@@ -161,32 +157,44 @@ Benefits cited include better design interrogation, improved clash detection, mo
 
 Research consistently ranks evaluation criteria importance as:
 
-<div style="margin: 32px 0;">
-<div style="display: flex; align-items: center; gap: 20px; padding: 20px; background: white; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<div style="width: 50px; height: 50px; min-width: 50px; background: var(--bim-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">1</div>
-<div style="flex: 1;"><strong>Past Project Performance</strong> — The #1 predictor of future success. Research states: "One of the best predictors of future success is a record of past success."</div>
-</div>
+::: {.bim-reading-note}
 
-<div style="display: flex; align-items: center; gap: 20px; padding: 20px; background: white; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<div style="width: 50px; height: 50px; min-width: 50px; background: var(--bim-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">2</div>
-<div style="flex: 1;"><strong>Technical Expertise</strong> — Demonstrated capability in the specific project type and complexity level.</div>
-</div>
+::: {.bim-reading-step}
 
-<div style="display: flex; align-items: center; gap: 20px; padding: 20px; background: white; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<div style="width: 50px; height: 50px; min-width: 50px; background: var(--bim-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">3</div>
-<div style="flex: 1;"><strong>Cost/Price</strong> — Important but rarely dominant. Context-dependent weighting from 30-70%.</div>
-</div>
+<div class="bim-reading-step-number">1</div>
+<div class="bim-reading-step-copy"><strong>Past Project Performance</strong> — The #1 predictor of future success. Research states: "One of the best predictors of future success is a record of past success."</div>
 
-<div style="display: flex; align-items: center; gap: 20px; padding: 20px; background: white; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<div style="width: 50px; height: 50px; min-width: 50px; background: var(--bim-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">4</div>
-<div style="flex: 1;"><strong>Proposed Methodology</strong> — Worth 20-30% of evaluation. Visual presentations dramatically improve comprehension.</div>
-</div>
+:::
 
-<div style="display: flex; align-items: center; gap: 20px; padding: 20px; background: white; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<div style="width: 50px; height: 50px; min-width: 50px; background: var(--bim-orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 24px;">5</div>
-<div style="flex: 1;"><strong>Management Capability</strong> — Includes risk management, communication approach, and team structure.</div>
-</div>
-</div>
+::: {.bim-reading-step}
+
+<div class="bim-reading-step-number">2</div>
+<div class="bim-reading-step-copy"><strong>Technical Expertise</strong> — Demonstrated capability in the specific project type and complexity level.</div>
+
+:::
+
+::: {.bim-reading-step}
+
+<div class="bim-reading-step-number">3</div>
+<div class="bim-reading-step-copy"><strong>Cost/Price</strong> — Important but rarely dominant. Context-dependent weighting from 30-70%.</div>
+
+:::
+
+::: {.bim-reading-step}
+
+<div class="bim-reading-step-number">4</div>
+<div class="bim-reading-step-copy"><strong>Proposed Methodology</strong> — Worth 20-30% of evaluation. Visual presentations dramatically improve comprehension.</div>
+
+:::
+
+::: {.bim-reading-step}
+
+<div class="bim-reading-step-number">5</div>
+<div class="bim-reading-step-copy"><strong>Management Capability</strong> — Includes risk management, communication approach, and team structure.</div>
+
+:::
+
+:::
 
 Norwegian Best Value Procurement models allocate **25% for execution methodology + 15% for risk assessment** (40% combined) vs. only 25% for price. Structured interviews for key personnel provide the highest level of differentiation—statistically more important than price.
 
@@ -194,26 +202,26 @@ Norwegian Best Value Procurement models allocate **25% for execution methodology
 
 5D BIM integrates 3D model, 4D scheduling, and 5D cost data to create compelling visual narratives that build client confidence. The technology enables differentiation that traditional 2D submissions cannot match.
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 ### Construction Sequence Visualization
 
 4D BIM animations show evaluators exactly how you'll build the project. Case study: Solid Support won Australia's first diagonal arch bridge tender with SYNCHRO 4D animation demonstrating their methodology.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 ### Clash Detection & Risk Identification
 
 Navisworks-based clash detection demonstrates technical due diligence. Showing you've identified potential conflicts before construction starts builds confidence in your approach.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 ### Model-Based Quantity Takeoffs
 
 5D cost integration using tools like CostX provides transparent, defensible pricing. Every line item traces back to the model, demonstrating accuracy and reducing disputes.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 ### Method Statement Animations
 
 Fuzor and SYNCHRO enable high-quality construction methodology visualizations that communicate complex sequences clearly to non-technical evaluators.
@@ -246,7 +254,7 @@ Demonstrate Modern Methods of Construction (MMC) where appropriate. Show technol
 
 ## Risk Management: Building Client Confidence
 
-::: {.callout-box style="background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); border-left: 4px solid #4caf50;"}
+::: {.bim-reading-note .bim-reading-note--positive}
 **Counter-Intuitive Truth:** Transparent risk identification builds trust rather than raising concerns. Comprehensive risk management demonstrates proactive planning vs. reactive problem-solving, technical sophistication and experience, realistic understanding of project challenges, and credible mitigation strategies.
 :::
 
@@ -262,14 +270,14 @@ Value engineering proposals show cost consciousness and innovation without compr
 
 ### Proven VE Success Examples
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 ### Port Canaveral Cruise Terminal (2019)
 
 Ivey's Construction saved **$4.70 million through foundation engineering review**. They optimized pile sizing, quantity, and coatings, with over $3.5 million saved on support piles alone. Key success factor: Technical expertise in constructability analysis.
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 ### Commercial Wall Project (2023)
 
 Innovative lobby wall design threatened entire budget. Value engineering collaboration achieved **70% cost reduction** while maintaining design intent. Key success factor: Creative problem-solving vs. feature elimination.
@@ -286,7 +294,7 @@ Focus on lifecycle value, not just first cost. Show sustainability benefits. Ref
 
 ### Polish Housing Cooperatives (Spółdzielnie Mieszkaniowe)
 
-::: {style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 24px 0;"}
+::: {.bim-reading-note}
 **Regulatory Framework:**
 - Governed by Polish Public Procurement Law (Prawo zamówień publicznych)
 - Price legally capped at maximum 60% since 2021
@@ -305,8 +313,8 @@ Focus on lifecycle value, not just first cost. Show sustainability benefits. Ref
 
 These logistics developers set **exceptionally high sustainability standards** exceeding many public sector requirements:
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 24px 0;"}
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **Panattoni Development**
 - BREEAM Excellent minimum mandatory
 - Some projects target BREEAM Outstanding
@@ -314,7 +322,7 @@ These logistics developers set **exceptionally high sustainability standards** e
 - Fast-track delivery capability essential
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **Goodman Group**
 - $81 billion AUM globally
 - 100% renewable energy target
@@ -322,7 +330,7 @@ These logistics developers set **exceptionally high sustainability standards** e
 - Supplier relationships over transactional bidding
 :::
 
-::: {style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"}
+::: {.bim-reading-note}
 **7R (Polish/CEE)**
 - "7R Green Saver" standard
 - Minimum 50% operational CO2 reduction
@@ -343,101 +351,129 @@ Most Advantageous Tender (MAT) replaces EU's MEAT from February 2025. Mandatory 
 
 ## Top 10 Reasons Tenders Fail
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 32px 0;"}
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 **1. Cost Estimation Issues** — Most common. Inaccurate pricing, outdated market data, missing elements.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **2. Inadequate Past Performance** — Insufficient case studies, no similar project experience.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **3. Non-Compliance** — Missing documentation, wrong format, late submission.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **4. Poor Proposal Quality** — Generic submissions, errors, unclear messaging.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **5. Insufficient Risk Assessment** — Missed risks, no contingency planning.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **6. Incomplete Documentation** — Missing drawings, incorrect pricing schedules.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **7. Lack of Demonstrated Value** — Focus only on price, no differentiation.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **8. Weak Coordination** — Poor internal communication, inconsistent data.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **9. Inadequate Methodology** — Poor sequencing, no innovation, lack of buildability.
 :::
 
-::: {style="padding: 16px; background: #fff3e0; border-radius: 8px; border-left: 4px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 **10. Relationship Gaps** — No client relationship, insufficient prequalification research.
 :::
 :::
 
 ## The Evidence-Based Formula for Winning
 
-<div style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;">
-<h3 style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Eight Critical Success Factors</h3>
+::: {.bim-reading-strong}
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">1. Accurate Cost Estimation</h4>
-<p style="color: white; margin: 0;">Use local market data. #1 factor, improves win rates from 20% to 35-50%.</p>
-</div>
+<h3>Eight Critical Success Factors</h3>
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">2. 4D/5D BIM Visual Presentations</h4>
-<p style="color: white; margin: 0;">5-9% win probability increase. Dramatically improves client understanding.</p>
-</div>
+::: {.bim-reading-columns}
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">3. Project-Specific Methodology</h4>
-<p style="color: white; margin: 0;">Worth 20-30% of evaluation. Must show understanding of unique challenges.</p>
-</div>
+::: {.bim-reading-note}
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">4. Comprehensive Risk Management</h4>
-<p style="color: white; margin: 0;">Transparent identification builds trust, shows proactive planning.</p>
-</div>
+#### 1. Accurate Cost Estimation
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">5. Quantified Past Performance</h4>
-<p style="color: white; margin: 0;">#1 ranked criterion. Use case studies with measurable outcomes.</p>
-</div>
+<p>Use local market data. #1 factor, improves win rates from 20% to 35-50%.</p>
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">6. Value Engineering Proposals</h4>
-<p style="color: white; margin: 0;">Demonstrates innovation and cost consciousness. Proven 50-70% savings.</p>
-</div>
+:::
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">7. Strategic Bid Selection</h4>
-<p style="color: white; margin: 0;">Quality over quantity. Focus on expertise match.</p>
-</div>
+::: {.bim-reading-note}
 
-<div style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 style="color: var(--bim-orange); margin-top: 0;">8. Professional Preparation</h4>
-<p style="color: white; margin: 0;">Winners invest 25% more than losers (0.65% vs 0.48% of project value).</p>
-</div>
-</div>
-</div>
+#### 2. 4D/5D BIM Visual Presentations
+
+<p>5-9% win probability increase. Dramatically improves client understanding.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 3. Project-Specific Methodology
+
+<p>Worth 20-30% of evaluation. Must show understanding of unique challenges.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 4. Comprehensive Risk Management
+
+<p>Transparent identification builds trust, shows proactive planning.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 5. Quantified Past Performance
+
+<p>#1 ranked criterion. Use case studies with measurable outcomes.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 6. Value Engineering Proposals
+
+<p>Demonstrates innovation and cost consciousness. Proven 50-70% savings.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 7. Strategic Bid Selection
+
+<p>Quality over quantity. Focus on expertise match.</p>
+
+:::
+
+::: {.bim-reading-note}
+
+#### 8. Professional Preparation
+
+<p>Winners invest 25% more than losers (0.65% vs 0.48% of project value).</p>
+
+:::
+
+:::
+
+:::
 
 ## The 40-50% Non-Price Opportunity
 
 With nearly half of evaluation based on technical merit, BIM capabilities, methodology, and social value, technically superior contractors can win despite higher pricing. The myth of "70% price" has been comprehensively debunked—modern construction procurement rewards value, competence, and innovation.
 
-::: {style="margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;"}
+::: {.bim-reading-note}
 **Market-Specific Summary:**
 
 - **Poland:** Maximum 60% price by law. Emphasize quality and lifecycle value.
@@ -448,15 +484,15 @@ With nearly half of evaluation based on technical merit, BIM capabilities, metho
 
 ## Investment That Pays for Itself
 
-::: {style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;"}
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center;"}
+::: {.bim-reading-columns}
+::: {.bim-reading-note}
 ### Baseline Scenario
 **20 bids/year at 20% win rate**
 
 = 4 project wins
 :::
 
-::: {style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; border: 2px solid var(--bim-orange);"}
+::: {.bim-reading-note}
 ### With Enhanced Preparation
 **20 bids/year at 35% win rate**
 
@@ -470,64 +506,33 @@ Each additional £10M project won delivers significantly more value than bid pre
 
 ---
 
-::: {style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;"}
-::: {style="max-width: 800px; margin: 0 auto;"}
-<h2 style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">Win on Technical Merit, Not Just Price</h2>
+::: {.bim-reading-contact}
+::: {.bim-reading-contact-inner}
+<h2>Win on Technical Merit, Not Just Price</h2>
 
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">BIM Takeoff provides the accurate cost estimation, 4D/5D BIM visualization, and technical methodology development that measurably improve your tender win rates.</p>
+<p>BIM Takeoff provides the accurate cost estimation, 4D/5D BIM visualization, and technical methodology development that measurably improve your tender win rates.</p>
 
-::: {style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Contact Us](../../contact.qmd){.cta-primary}
-[View Tender Services](../../tender-winning.qmd){.cta-secondary}
+::: {.bim-reading-actions}
+[Contact Us](../../contact.qmd){.bim-reading-action}
+[View Tender Services](../../tender-winning.qmd){.bim-reading-link}
 :::
 
-::: {style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);"}
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>Cost Estimation Accuracy: ±3-5%</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>BIM Strategy: 5-9% Win Rate Improvement</strong></p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;"><i class="bi bi-patch-check-fill" style="color: var(--bim-orange);" aria-hidden="true"></i> <strong>20 Years International Experience</strong></p>
+::: {.bim-reading-contact-notes}
+<p><strong>Cost Estimation Accuracy: ±3-5%</strong></p>
+<p><strong>BIM Strategy: 5-9% Win Rate Improvement</strong></p>
+<p><strong>20 Years International Experience</strong></p>
 :::
 :::
 :::
 
-</div>
+::: {.bim-reading-next}
 
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
+## Read next
 
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  border-left: 4px solid var(--bim-orange);
-}
+[BIM Adoption at Tender Stages: Why Contractors Resist and What Poland Can Learn from the UK](bim-adoption-tender-stages.qmd){.bim-reading-link}
 
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
+:::
 
-.feature-card h3 {
-  color: var(--bim-orange);
-  margin-top: 0;
-  margin-bottom: 16px;
-}
+::::::
 
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+::::::::
