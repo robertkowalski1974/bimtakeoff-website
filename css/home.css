@@ -117,26 +117,31 @@
 .home-bar #navbarCollapse .nav-link { padding-block: 12px; }
 .home-bar #navbarCollapse .nav-link:focus-visible { outline-color: white; }
 
-/* Architectural cutaway */
+/* A single architectural section. Position the plate and its measurement together. */
 .scene {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #f0f0f0;
+  color: #fff;
+  background: linear-gradient(90deg, #17191c 22%, #212326 50%, #2d2e31 80%, #252628);
   display: flex;
   align-items: center;
-  min-height: max(685px,calc(43vw + 130px),calc(100svh - var(--bar-height)));
-  padding: 70px var(--pad) 168px;
+  min-height: max(632px,45vw,calc(100svh - var(--bar-height)));
+  padding: 58px var(--pad) 150px;
 }
-.cutaway .micro, .measure, .pin span, .cutaway .viewbar button {
+.scene .copy { position: relative; z-index: 1; }
+.scene .copy .micro { font-weight: 600; }
+.scene .copy p { max-width: min(33vw,35ch); color: #f3f2ef; text-wrap: balance; }
+
+.cutaway .micro, .measure, .pin .bay-name, .cutaway .viewbar button {
   font: 500 12px/1.4 Monaco,Consolas,monospace;
   letter-spacing: .075em;
   text-transform: uppercase;
 }
 .slash { display: flex; align-items: center; gap: 16px; }
 .slash::before { content: ''; height: 2px; width: 42px; background: var(--orange); }
-.copy h1 { font-size: clamp(64px,7.55vw,144px); margin: 26px 0; font-weight: 580; letter-spacing: -.067em; }
-:lang(pl) .copy h1 { font-size: clamp(54px,6.1vw,126px); }
+.copy h1 { font-size: clamp(64px,7.1vw,144px); margin: 26px 0; font-weight: 580; letter-spacing: -.063em; }
+:lang(pl) .copy h1 { font-size: clamp(54px,6vw,126px); }
 .copy h1 span { color: var(--orange); }
 .copy p, .takeoff>p, .enquiry p {
   font-size: clamp(17px,1.42vw,24px);
@@ -152,16 +157,15 @@
   font-size: 15px;
   font-weight: 600;
 }
-.cutaway .action { margin-top: 32px; padding: 17px 22px; background: var(--ink); color: white; gap: 38px; }
-.copy .action i { color: var(--orange); }
-.copy .action:hover { background: #404040; }
+.cutaway .action { margin-top: 32px; padding: 17px 22px; background: var(--orange); color: var(--ink); gap: 38px; }
+.copy .action:hover { background: #ffaf36; }
 .base {
   position: absolute;
   bottom: 0;
   left: var(--pad);
   right: var(--pad);
   padding-block: 22px 26px;
-  border-top: 1px solid #2c2c2c55;
+  border-top: 1px solid #ffffff68;
   display: flex;
   gap: 5vw;
   align-items: center;
@@ -170,83 +174,105 @@
 .base strong {
   display: inline-block;
   margin-right: .18em;
-  font-size: clamp(34px,3.8vw,72px);
+  font-size: clamp(34px,3.45vw,66px);
   font-weight: 500;
   letter-spacing: -.064em;
   line-height: 1.05;
   font-variant-numeric: lining-nums;
 }
 .base .micro { margin-left: auto; }
+.plate { display: contents; }
 .model {
   position: absolute;
-  top: calc(50% - 55px);
-  left: 44%;
-  width: 65%;
-  mix-blend-mode: multiply;
-  transform: translateY(-50%);
+  left: 8.6%;
+  width: 100%;
+  top: max(0px, 100% - 50vw);
+  aspect-ratio: 2;
 }
 .model .visual {
   display: block;
   width: 100%;
-  filter: saturate(.12);
-  mask-image: linear-gradient(90deg,transparent,#000 2%,#000 98%,transparent);
+  height: auto;
+  max-width: none;
+  mask-image: linear-gradient(transparent, black 2.5%);
 }
-/* Retain the full orange on the selected bay alone. Both layers share one image. */
 .model::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: url(../images/facade-cutaway.webp) center / 100% 100% no-repeat;
-  clip-path: polygon(55.8% 34.6%,70% 29%,70% 41.6%,55.8% 47.8%);
+  background: linear-gradient(90deg, #17191c, #17191cba 13%, #17191caa 31%, #17191c00 51%),
+              linear-gradient(transparent 62%, #1011134f 76%, #0c0d0fec);
   pointer-events: none;
 }
 .scene .pin {
+  /* Glazed opening from (1285,367) to (1494,515) on the 1774 × 887 illustration. */
   position: absolute;
-  top: 38.5%;
-  left: 62.9%;
+  top: 41.38%;
+  left: 72.44%;
+  width: 11.78%;
+  height: 16.69%;
+  min-height: 0;
   z-index: 1;
-  transform: translate(-50%,-50%);
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
   white-space: nowrap;
 }
+.pin .bay-frame {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffb13a;
+  background: #ff910024;
+  transition: background .3s;
+}
+.pin .bay-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(100% / 24 - .5px),
+    #ffdfa3 calc(100% / 24 - .5px) calc(100% / 24 + .5px), transparent calc(100% / 24 + .5px) calc(100% / 12));
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path .55s cubic-bezier(.2,.7,.2,1);
+}
+.scene:has(.copy .action:hover) .bay-frame::after,
+.pin:is(:hover,:focus-visible) .bay-frame::after { clip-path: inset(0); }
+.pin:is(:hover,:focus-visible) .bay-frame { background: #ff910049; }
 .pin b {
+  position: relative;
   display: grid;
   place-items: center;
-  color: var(--ink);
-  background: white;
+  color: #191a1c;
+  background: var(--orange);
   border-radius: 50%;
-  width: clamp(26px,2.4vw,40px);
+  width: clamp(32px,2.7vw,46px);
   aspect-ratio: 1;
-  font: 500 22px/1 var(--home-type);
-  box-shadow: 0 0 0 5px #ffffff47;
+  font: 500 24px/1 var(--home-type);
+  box-shadow: 0 0 0 6px #ffffff42, 0 0 13px #0005;
   transition: transform .3s;
 }
-.pin:hover b, .pin:focus-visible b { transform: rotate(90deg); }
-.pin span {
+.pin:is(:hover,:focus-visible) b { transform: scale(1.09); }
+.pin .bay-name {
   position: absolute;
-  bottom: calc(50% + clamp(40px,6vw,104px));
+  bottom: calc(100% + clamp(24px,3vw,60px));
   display: flex;
   gap: 12px;
   align-items: center;
-  padding: 9px 13px;
-  background: var(--ink);
+  padding: 10px 13px;
+  background: #17191c;
   color: white;
   font-size: 12px;
 }
-.pin span::after {
+.pin .bay-name::after {
   content: '';
   position: absolute;
   top: 100%;
   left: 50%;
   width: 1px;
-  height: calc(clamp(40px,6vw,104px) - clamp(13px,1.2vw,20px));
-  background: white;
+  height: clamp(24px,3vw,60px);
+  background: #fff;
   box-shadow: 1px 0 0 #2c2c2c66;
 }
 .pin small { color: var(--orange); font-size: inherit; text-transform: none; }
+
 /* Quarto's target spacer would take the first grid cell on anchor navigation. */
 .cutaway section[id] { scroll-margin-top: var(--bar-height); }
 .cutaway section:target::before { content: none; }
@@ -334,7 +360,21 @@
 #example .view-actions { display: flex; align-items: center; gap: 10px; }
 #detail { border: 1px solid #ffffff82; padding: 8px 12px; }
 #detail:hover, #detail[aria-pressed=true] { background: white; color: var(--ink); }
-#detail i { font-size: 17px; }
+/* Both leaders follow points on the actual joint as the camera moves. */
+.joint-notes, .joint-notes svg { position: absolute; inset: 0; pointer-events: none; }
+.joint-notes span {
+  position: absolute;
+  font: 550 clamp(11px,1vw,15px)/1.4 var(--home-type);
+  padding: 7px 10px;
+  background: #191b1e;
+  color: white;
+}
+.joint-notes .count-note { left: 6%; top: 25%; color: #ffb33f; }
+.joint-notes .bolt-note { right: 6%; bottom: 25%; }
+.joint-notes path { stroke: #fff; fill: none; stroke-width: 1.2; }
+.joint-notes circle { fill: white; stroke: #2c2c2c; }
+.joint-notes path:first-child { stroke: #ffbb52; }
+.joint-notes circle:first-of-type { fill: #ffbb52; }
 .viewbar:has(#detail[aria-pressed=true]) {
   background: #2c2c2cee;
   padding: 4px 8px;
@@ -384,6 +424,8 @@
   margin-top: 8px;
 }
 .paper-link, #export { margin-top: 20px; padding-block: 6px; }
+.bill-links { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 12px; }
+.bill-links :is(#export, .paper-link) { min-height: 44px; margin: 0; gap: 9px; font-size: 14px; }
 #quarto-content .cutaway :is(.paper-link,#export) { text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .cutaway [hidden] { display: none; }
 
@@ -446,10 +488,13 @@
   .copy h1 { font-size: 7vw; }
   :lang(pl) .copy h1 { font-size: 6vw; }
   .copy p { width: 35vw; }
-  .scene .copy .micro { max-width: 35vw; }
+  .scene .copy .micro { max-width: 36vw; }
+  .scene .copy p { max-width: 33vw; }
+  .scene { padding-block: 48px 122px; }
+  .base .micro { letter-spacing: 0; }
   .cutaway .micro { font-size: 10px; }
   .base { font-size: 13px; gap: 3vw; }
-  .pin span { font-size: 10px; padding: 8px; gap: 7px; }
+  .pin .bay-name { font-size: 10px; padding: 8px; gap: 7px; }
 }
 @media (max-width: 1100px) and (min-height: 740px) {
   #example { display: block; }
@@ -465,11 +510,21 @@
 @media (max-width: 900px) {
   .home-shortcuts a:not(.ask) { display: none; }
   .home-bar .navbar-container { gap: 12px; }
-  .base .micro { max-width: 23ch; text-align: right; }
+  .base .micro { display: none; }
   .work article { grid-template-columns: 1fr 2fr; }
   .work article p { grid-column: 2; }
 }
-@media (max-width: 760px) {
+@media (min-width: 761px) and (max-aspect-ratio: 5/4) {
+  .scene { min-height: max(632px, 66vw); }
+}
+@media (min-width: 761px) and (max-height: 550px) {
+  .scene { min-height: 50vw; padding-block: 34px 96px; }
+  .scene .copy h1 { font-size: 5.8vw; margin-block: 14px; }
+  .scene .copy p { font-size: 15px; }
+  .copy .action { margin-top: 18px; padding: 12px 16px; }
+  .base { padding-block: 16px; }
+}
+@media (max-width: 760px), (max-width: 900px) and (orientation: portrait) {
   :root { --pad: 5.6vw; --bar-height: 68px; }
   .home-bar img.navbar-logo { width: 96px; }
   .home-shortcuts .ask { gap: 8px; font-size: 13px; white-space: nowrap; }
@@ -480,31 +535,46 @@
   .slash { gap: 10px; }
   .slash::before { width: 24px; }
   .scene {
-    min-height: max(630px,calc(100svh - var(--bar-height)));
-    flex-direction: column;
-    justify-content: center;
     align-items: stretch;
-    gap: 2vh;
-    padding-block: 36px 76px;
+    flex-direction: column;
+    background: #17191c;
+    padding-block: 38px 0;
+    min-height: calc(100svh - var(--bar-height));
   }
-  .copy h1, :lang(pl) .copy h1 { font-size: clamp(44px,13vw,74px); margin: 18px 0; }
-  .copy p { font-size: 17px; width: 100%; max-width: 31ch; }
+  .scene .copy p { width: 100%; max-width: 40ch; font-size: 16px; text-wrap: pretty; }
+  .copy h1, :lang(pl) .copy h1 { font-size: clamp(42px,13vw,74px); margin: 18px 0; }
   .cutaway .action { margin-top: 22px; padding: 14px 18px; font-size: 14px; gap: 26px; }
-  .base { padding: 18px 0; }
+  .base { position: static; padding: 18px 0; }
   .base .micro { display: none; }
   .base { gap: 4px; justify-content: space-between; font-size: 12px; }
   .base strong { font-size: clamp(24px,6.7vw,34px); }
   .cutaway .view-actions #detail { padding: 7px; }
-  .view-actions i { display: none; }
+  .joint-notes span { padding: 5px 7px; }
   #example .view-actions { gap: 3px; }
   .viewbar .micro { font-size: 0; }
   .viewbar .micro::before { content: "F01"; font-size: 12px; }
   .cutaway .viewbar button { font-size: 11px; }
   .takeoff h2 br { display: none; }
   .takeoff h2 { font-size: clamp(27px,7.8vw,45px); letter-spacing: -.055em; }
-  .model { position: relative; transform: none; left: auto; top: auto; width: 110%; margin: 4px -5% 0; }
-
-
+  /* Let the height of the space below the copy set the image scale.
+     The bay is positioned relative to the image, even on tall phones. */
+  .plate {
+    display: block;
+    position: relative;
+    flex: 1 0 max(78vw, 290px);
+    margin: 16px calc(-1 * var(--pad)) 0;
+    overflow: hidden;
+  }
+  .model {
+    top: 0;
+    left: 73%;
+    transform: translateX(-78.33%);
+    width: auto;
+    height: 100%;
+  }
+  .model .visual { height: 100%; width: auto; }
+  .model::after { background: linear-gradient(#17191c, transparent 10%, transparent 76%, #17191c); }
+  .scene .model .pin { transform: none; }
   .drawing { min-height: clamp(338px,93vw,480px); }
   .takeoff h2 { margin: 16px 0 12px; }
   #items { margin-top: 20px; }
@@ -533,10 +603,11 @@
   .home-shortcuts .ask i { width: 22px; height: 22px; }
   .cutaway .viewbar button { font-size: 10px; }
   .base div:not(.micro) { display: grid; gap: 3px; }
-  .scene { padding-bottom: 90px; }
+  .scene { padding-top: 26px; }
+  .plate { margin-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pin b { transition: none; }
+  .pin b, .pin .bay-frame, .pin .bay-frame::after { transition: none; }
   html { scroll-behavior: auto !important; }
 }
 

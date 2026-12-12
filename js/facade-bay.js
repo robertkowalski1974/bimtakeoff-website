@@ -34,6 +34,10 @@
   const area = decimal.format(width * height);
   const railLength = decimal.format(rails * width);
   const bracketCount = fins * bracketsPerFin;
+  const jointNotes = find('.joint-notes');
+  const countNote = find('.count-note');
+  const boltNote = find('.bolt-note');
+  countNote.textContent = `${fins} × ${bracketsPerFin} = ${bracketCount} ${polish ? 'wsporniki' : 'brackets'}`;
   const wallCalculation = `${metres(width)} × ${metres(height)}`;
   const finLength = `${metres(height)} = ${metres(fins * height)}`;
   const rows = polish ? [
@@ -147,7 +151,7 @@
       : 'Select a bill item to highlight it on the elevation.';
     modes.hidden = true;
     modes.style.display = 'none';
-    detail.hidden = reset.hidden = true;
+    detail.hidden = reset.hidden = jointNotes.hidden = true;
     widthLabel.hidden = false;
     heightLabel.hidden = false;
     resize = drawElevation;
@@ -439,6 +443,21 @@
       label.style.left = `${(1 + point.x) * 50}%`;
       label.style.top = `${(1 - point.y) * 50}%`;
     }
+    // Place leaders in screen coordinates, anchored on the visible cheek and bolt.
+    const leaders = jointNotes.querySelectorAll('path');
+    const dots = jointNotes.querySelectorAll('circle');
+    const cheekPoint = new T.Vector3(joint.x + .052, joint.y + .025, .358);
+    const boltPoint = new T.Vector3(joint.x + .09, joint.y, .323);
+    function leader(i, point, label) {
+      const tip = layers[3].localToWorld(point.clone()).project(camera);
+      const x = (1 + tip.x) * space.clientWidth / 2;
+      const y = (1 - tip.y) * space.clientHeight / 2;
+      const labelX = label.offsetLeft + label.offsetWidth * (i === 0 ? .8 : .2);
+      const labelY = label.offsetTop + label.offsetHeight * .5;
+      leaders[i].setAttribute('d', `M${labelX} ${labelY} L${x} ${y}`);
+      dots[i].setAttribute('cx', x);
+      dots[i].setAttribute('cy', y);
+    }
     function draw() {
       const viewWidth = space.clientWidth;
       const viewHeight = space.clientHeight;
@@ -465,6 +484,12 @@
       renderer.render(scene, camera);
       placeLabel(widthLabel, 0, -2.36);
       placeLabel(heightLabel, -3.4, 0);
+      // Hide the notes if rotation takes the indicated face out of view.
+      jointNotes.hidden = mode !== 3 || zoom < .995 || angle > -.52;
+      if (!jointNotes.hidden) {
+        leader(0, cheekPoint, countNote);
+        leader(1, boltPoint, boltNote);
+      }
     }
     // Use real elapsed time so a camera move also finishes promptly on low-power GPUs.
     let startTime, origin;
@@ -518,9 +543,9 @@
       if (point.bottom < 0 || point.top > innerHeight) return;
       const fromX = point.left + point.width / 2;
       const fromY = point.top + point.height / 2;
-      const initialScale = Math.min(.38, marker.closest('.model').offsetWidth * .19 / space.clientWidth);
+      const initialScale = Math.min(.38, marker.closest('.pin').offsetWidth * 1.35 / space.clientWidth);
       if (frame) cancelAnimationFrame(frame);
-      angle = .76; tilt = .13; zoom = spread = 0;
+      angle = .04; tilt = .015; zoom = spread = 0;
       setMode(0);
       choose(0);
       drawing.classList.add('extracting');
@@ -616,7 +641,13 @@
   }
 
   function checkAnchor() {
-    if (window.location.hash === '#example') loadModel();
+    if (window.location.hash !== '#example') return;
+    loadModel();
+    // With motion off, Quarto adds its own header offset on hash changes.
+    // Land the static bay at the same position as the animated one.
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      requestAnimationFrame(() => example.scrollIntoView({block: 'start', behavior: 'instant'}));
+    }
   }
   window.addEventListener('hashchange', checkAnchor);
   checkAnchor();

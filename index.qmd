@@ -20,14 +20,16 @@ author-meta: Robert Kowalski
 <div class="takeoff-opening">
   <section class="scene" aria-labelledby="home-title">
     <div class="copy">
-      <div class="micro slash">Quantity surveying &nbsp; / &nbsp; Subcontractors</div>
+      <div class="micro slash">Quantity surveying for subcontractors</div>
       <h1 id="home-title">See what’s <br>in your bill<span>.</span></h1>
-      <p>From your drawings to a priced bill. Follow one façade bay from the model to the quantities behind your tender.</p>
+      <p>We turn drawings into takeoffs and priced bills. See how one façade bay becomes four bill items.</p>
       <a class="action cta-primary no-external" href="#example">Explore the takeoff <i aria-hidden="true">↘</i></a>
     </div>
-    <div class="model">
-      <img class="visual" src="images/facade-cutaway.webp" alt="Illustrative building section with a sample façade bay highlighted in orange" width="1536" height="1024" loading="eager" fetchpriority="high">
-      <a class="pin cta-secondary no-external" href="#example"><b aria-hidden="true">+</b><span>Bay F01 <small>21.60 m²</small></span></a>
+    <div class="plate">
+      <div class="model">
+        <img class="visual" src="images/facade-dusk.webp" alt="Illustrative building section at dusk. The orange bay marks the sample takeoff." width="1774" height="887" loading="eager" fetchpriority="high">
+        <a class="pin cta-secondary no-external" href="#example" aria-label="Bay F01, 21.60 m². Explore the sample takeoff."><span class="bay-frame" aria-hidden="true"></span><b aria-hidden="true">+</b><span class="bay-name">Bay F01 <small>21.60 m²</small></span></a>
+      </div>
     </div>
     <div class="base">
       <div><strong>20</strong> years in practice</div>
@@ -40,13 +42,18 @@ author-meta: Robert Kowalski
     <div class="drawing">
       <div class="viewbar">
         <span class="micro">F01 &nbsp; / &nbsp; Façade</span>
-        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Joint detail <i aria-hidden="true">⌕</i></button>
+        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Joint detail</button>
         <button id="reset">Reset view ↺</button></span>
       </div>
       <div id="space">
         <canvas aria-label="Interactive façade bay. Use left and right arrow keys to rotate." tabindex="0"></canvas>
         <div class="measure" id="width">6.00 m</div>
         <div class="measure" id="height">3.60 m</div>
+        <div class="joint-notes" aria-hidden="true" hidden>
+          <svg width="100%" height="100%"><path/><circle r="3"/><path/><circle r="3"/></svg>
+          <span class="count-note"></span>
+          <span class="bolt-note">Bolts not counted</span>
+        </div>
       </div>
       <div class="modes">
         <button aria-pressed="true" data-mode="0">Assembly</button>
@@ -61,7 +68,10 @@ author-meta: Robert Kowalski
       <div id="items"></div>
       <div class="basis-label micro">Measurement basis</div>
       <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
-      <a id="export" download="F01-sample-bill.csv">Download sample bill <i aria-hidden="true">↓</i></a>
+      <div class="bill-links">
+        <a id="export" download="F01-sample-bill.csv">Download F01 quantities (CSV) <i aria-hidden="true">↓</i></a>
+        <a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
+      </div>
       <noscript>
         <p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets.</p>
         <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
@@ -187,7 +197,7 @@ author-meta: Robert Kowalski
 
 <section class="home-section enquiry">
   <h2>Send your drawings.</h2>
-  <p>Include your trade package, specification and tender return date.</p>
+  <p>PDF or DWG drawings are enough to start. Include the specification, trade package and tender return date.</p>
   <a class="cta-primary action no-external" href="contact.html">Send us your drawings <i aria-hidden="true">↗</i></a>
   <a class="cta-secondary trial no-external" href="contact.html#sample">Free sample takeoff</a>
   <p>If your deadline is within 72 hours, call <a class="trial cta-secondary" href="tel:+442032399967">+44 (0) 20 3239 9967</a>.</p>

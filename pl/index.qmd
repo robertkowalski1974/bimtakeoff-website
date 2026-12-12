@@ -25,9 +25,11 @@ author-meta: Robert Kowalski
       <p>Przygotowujemy przedmiary i kosztorysy ofertowe. Zobacz, jak z jednego modułu elewacji powstają cztery pozycje przedmiaru.</p>
       <a class="action cta-primary no-external" href="#example">Zobacz przedmiar <i aria-hidden="true">↘</i></a>
     </div>
-    <div class="model">
-      <img class="visual" src="../images/facade-cutaway.webp" alt="Przekrój poglądowy budynku. Pomarańczowy kolor oznacza przykładowy moduł elewacji." width="1536" height="1024" loading="eager" fetchpriority="high">
-      <a class="pin cta-secondary no-external" href="#example"><b aria-hidden="true">+</b><span>Moduł F01 <small>21,60 m²</small></span></a>
+    <div class="plate">
+      <div class="model">
+        <img class="visual" src="../images/facade-dusk.webp" alt="Przekrój poglądowy budynku. Pomarańczowy kolor oznacza przykładowy moduł elewacji." width="1774" height="887" loading="eager" fetchpriority="high">
+        <a class="pin cta-secondary no-external" href="#example" aria-label="Moduł F01, 21,60 m². Zobacz przykładowy przedmiar."><span class="bay-frame" aria-hidden="true"></span><b aria-hidden="true">+</b><span class="bay-name">Moduł F01 <small>21,60 m²</small></span></a>
+      </div>
     </div>
     <div class="base">
       <div><strong>20</strong> lat doświadczenia</div>
@@ -40,13 +42,18 @@ author-meta: Robert Kowalski
     <div class="drawing">
       <div class="viewbar">
         <span class="micro">F01 &nbsp; / &nbsp; Elewacja</span>
-        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Detal mocowania <i aria-hidden="true">⌕</i></button>
+        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Detal mocowania</button>
         <button id="reset">Widok początkowy ↺</button></span>
       </div>
       <div id="space">
         <canvas aria-label="Model elewacji. Obracaj strzałkami w lewo i w prawo." tabindex="0"></canvas>
         <div class="measure" id="width">6,00 m</div>
         <div class="measure" id="height">3,60 m</div>
+        <div class="joint-notes" aria-hidden="true" hidden>
+          <svg width="100%" height="100%"><path/><circle r="3"/><path/><circle r="3"/></svg>
+          <span class="count-note"></span>
+          <span class="bolt-note">Śruby poza obmiarem</span>
+        </div>
       </div>
       <div class="modes">
         <button aria-pressed="true" data-mode="0">Całość</button>
@@ -61,7 +68,10 @@ author-meta: Robert Kowalski
       <div id="items"></div>
       <div class="basis-label micro">Podstawa przedmiaru</div>
       <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
-      <a id="export" download="F01-przedmiar.csv">Pobierz przedmiar <i aria-hidden="true">↓</i></a>
+      <div class="bill-links">
+        <a id="export" download="F01-przedmiar.csv">Pobierz przedmiar F01 (CSV) <i aria-hidden="true">↓</i></a>
+        <a class="paper-link no-external" href="kontakt.html#probny">Zamów bezpłatny przedmiar próbny <i aria-hidden="true">↗</i></a>
+      </div>
       <noscript>
         <p>Ściana osłonowa 21,60 m² (6,00 × 3,60 m), 12 lameli, 12 m szyn i 24 wsporniki.</p>
         <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
@@ -187,7 +197,7 @@ author-meta: Robert Kowalski
 
 <section class="home-section enquiry">
   <h2>Prześlij dokumentację.</h2>
-  <p>Podaj zakres robót, specyfikację i termin składania ofert.</p>
+  <p>Wystarczą rysunki w formacie PDF lub DWG. Dołącz specyfikację, podaj zakres robót i termin składania ofert.</p>
   <a class="cta-primary action no-external" href="kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
   <a class="cta-secondary trial no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
   <p>Jeśli do terminu zostały mniej niż 72 godziny, zadzwoń pod numer <a class="trial cta-secondary" href="tel:+48508209313">+48 508 209 313</a>.</p>
