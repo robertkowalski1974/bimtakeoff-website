@@ -2,9 +2,13 @@
 title: "Tender Pricing and Bid Support"
 description: "Tender pricing and bid support for construction subcontractors and contractors. Priced bills, qualifications and a tender query register. UK, Australia, Poland."
 page-layout: full
+shortcodes:
+  - scripts/priced-example.lua
 ---
 
 ```{=html}
+<link rel="stylesheet" href="css/priced-example.css">
+<script defer src="js/priced-example.js"></script>
 <div class="folio">
 <header class="folio-opening art-tender">
 <div class="folio-copy">
@@ -14,11 +18,16 @@ page-layout: full
 <p>A priced bill, scope qualifications and a tender query register for construction contractors and trade subcontractors.</p>
 <div class="folio-actions">
 <a class="cta-primary no-external" href="contact.html">Discuss a tender return <i aria-hidden="true">↗</i></a>
-<a class="folio-link no-external" href="contact.html#sample">Free sample takeoff</a>
+<a class="folio-link no-external" href="#priced-scope">Explore the priced bill <i aria-hidden="true">↓</i></a>
 </div>
 </div>
 <div class="folio-art" aria-hidden="true"></div>
 </header>
+```
+
+{{< priced-example bill en >}}
+
+```{=html}
 
 <section class="folio-section" id="our-approach">
 <div>
@@ -51,7 +60,8 @@ page-layout: full
 <h2>Bring the drawings and the bill together</h2>
 </div>
 <div>
-<p>We check the issued bill against the drawings and specification, then measure the work to your package scope. When a model is available, we check extracted quantities against the drawings and measure unmodelled work from the details. We carry the main contractor’s references into your return so the estimate can be reconciled with the tender pack.</p>
+<p>A typical window detail tells us which components to price. We count the openings on each elevation and measure each component once. We apply the rate to the total quantity for that bill item.</p>
+<p>We check the issued bill against the drawings and specification. We verify model quantities and measure any work shown only on the drawings. We keep the main contractor’s references in the return so your team can check each price.</p>
 <p>We can review a nearly complete tender, prepare a priced package from the drawings, or provide ongoing support across opportunities. The submission scope and fee are agreed before starting.</p>
 </div>
 </section>

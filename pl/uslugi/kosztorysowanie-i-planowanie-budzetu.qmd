@@ -2,9 +2,12 @@
 title: "Kosztorys ofertowy i planowanie budżetu"
 description: "Kosztorysy ofertowe i inwestorskie z przedmiaru, rysunków lub modelu BIM. KNR/KNNR, Norma PRO, Zuzia. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy."
 page-layout: full
+shortcodes:
+  - ../../scripts/priced-example.lua
 ---
 
 ```{=html}
+<link rel="stylesheet" href="../../css/priced-example.css">
 <div class="folio">
 <header class="folio-opening art-cost">
 <div class="folio-copy">
@@ -40,6 +43,11 @@ page-layout: full
 <p>W kosztorysie ofertowym sprawdzamy przedmiar zamawiającego z projektem i STWiORB. W wycenie wykorzystujemy uzgodnione stawki, oferty dostawców i narzuty wykonawcy. Możemy zachować układ formularza cenowego, którego wymaga zamawiający.</p>
 </div>
 </section>
+```
+
+{{< priced-example rate pl >}}
+
+```{=html}
 
 <section class="folio-section folio-muted">
 <div>

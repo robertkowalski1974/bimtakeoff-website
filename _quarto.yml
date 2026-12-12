@@ -328,9 +328,11 @@ format:
         }
 
         if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
-            window.location.pathname === '/services/automated-quantity-takeoff.html') {
+            window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+            window.location.pathname === '/tender-winning.html' ||
+            window.location.pathname === '/services/cost-estimation-budget-planning.html') {
             window.addEventListener('bimtakeoff:consent-ready', function () {
-                var opening = document.querySelector('.takeoff-opening, #wall-example');
+                var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
                 var narrow = window.matchMedia('(max-width: 900px)');
 
                 function loadChatWhenPastOpening() {

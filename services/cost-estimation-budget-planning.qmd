@@ -2,9 +2,12 @@
 title: "Cost Estimation & Budget Planning | 5D BIM Services"
 description: "Cost estimation and budget planning for construction projects, measured from your BIM model or drawings and priced per package."
 page-layout: full
+shortcodes:
+  - ../scripts/priced-example.lua
 ---
 
 ```{=html}
+<link rel="stylesheet" href="../css/priced-example.css">
 <div class="folio">
 <header class="folio-opening art-cost">
 <div class="folio-copy">
@@ -45,6 +48,11 @@ page-layout: full
 <p>For tendering, we work to the contractor’s package structure or issued bill. We distinguish measured work, supplier quotations, preliminaries and project risk, and record the basis of each rate or allowance. We can work from 2D drawings, an IFC or Revit model, or a combination.</p>
 </div>
 </section>
+```
+
+{{< priced-example rate en >}}
+
+```{=html}
 
 <section class="folio-section folio-muted">
 <div>

@@ -2,10 +2,14 @@
 title: "Wycena przetargowa i wsparcie ofertowe"
 description: "Wycena przetargowa i wsparcie ofertowe dla wykonawców i podwykonawców. Kosztorys ofertowy, zastrzeżenia i rejestr pytań. Polska, Wielka Brytania, Australia."
 page-layout: full
+shortcodes:
+  - ../scripts/priced-example.lua
 lang: pl
 ---
 
 ```{=html}
+<link rel="stylesheet" href="../css/priced-example.css">
+<script defer src="../js/priced-example.js"></script>
 <div class="folio">
 <header class="folio-opening art-tender">
 <div class="folio-copy">
@@ -15,11 +19,16 @@ lang: pl
 <p>Sprawdzony przedmiar, kosztorys ofertowy i rejestr pytań dla wykonawców i podwykonawców przygotowujących ofertę.</p>
 <div class="folio-actions">
 <a class="cta-primary no-external" href="kontakt.html">Omów wycenę przetargu <i aria-hidden="true">↗</i></a>
-<a class="folio-link no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<a class="folio-link no-external" href="#priced-scope">Sprawdź wycenę <i aria-hidden="true">↓</i></a>
 </div>
 </div>
 <div class="folio-art" aria-hidden="true"></div>
 </header>
+```
+
+{{< priced-example bill pl >}}
+
+```{=html}
 
 <section class="folio-section" id="zakres">
 <div>
@@ -50,7 +59,8 @@ lang: pl
 <h2>Sprawdzamy zakres między projektem a formularzem</h2>
 </div>
 <div>
-<p>Porównujemy wydany przedmiar z rysunkami i specyfikacją. Kosztorys opieramy na uzgodnionych cenach dostawców, stawkach robocizny i narzutach. Z modelu BIM korzystamy, gdy pozwala zweryfikować ilości. Roboty ujęte poza modelem mierzymy z dokumentacji 2D.</p>
+<p>Na typowym detalu okna sprawdzamy, które elementy trzeba wycenić. Na każdej elewacji liczymy otwory. Każdy element mierzymy tylko raz. Łączną ilość w danej pozycji mnożymy przez cenę jednostkową.</p>
+<p>Porównujemy przedmiar z rysunkami i specyfikacją. Sprawdzamy ilości z modelu i mierzymy roboty pokazane tylko na rysunkach. Przy wycenie uwzględniamy uzgodnione ceny dostawców, stawki robocizny i narzuty wykonawcy.</p>
 <p>Możemy wykonać kontrolę gotowej wyceny, przygotować pełny kosztorys branżowy albo uzgodnić regularne wsparcie ofertowe. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
 </div>
 </section>
