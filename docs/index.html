@@ -220,9 +220,11 @@ function loadEnglishChat() {
 }
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
-    window.location.pathname === '/services/automated-quantity-takeoff.html') {
+    window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname === '/tender-winning.html' ||
+    window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example');
+        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -592,6 +594,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="basis-label micro">Measurement basis</div>
 <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
 <div class="bill-links">
+<a class="paper-link price-link no-external" href="tender-winning.html#priced-scope">See a priced example <i aria-hidden="true">↗</i></a>
 <a download="F01-sample-bill.csv" id="export">Download F01 quantities (CSV) <i aria-hidden="true">↓</i></a>
 <a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
 </div>

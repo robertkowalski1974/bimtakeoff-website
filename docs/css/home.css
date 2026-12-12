@@ -428,6 +428,13 @@
 .paper-link, #export { margin-top: 20px; padding-block: 6px; }
 .bill-links { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: 12px; }
 .bill-links :is(#export, .paper-link) { min-height: 44px; margin: 0; gap: 9px; font-size: 14px; }
+.bill-links .price-link i {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  background: var(--orange);
+}
 #quarto-content .cutaway :is(.paper-link,#export) { text-underline-offset: 6px; text-decoration-thickness: 2px; }
 .cutaway [hidden] { display: none; }
 

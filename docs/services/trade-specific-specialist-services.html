@@ -220,9 +220,11 @@ function loadEnglishChat() {
 }
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
-    window.location.pathname === '/services/automated-quantity-takeoff.html') {
+    window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname === '/tender-winning.html' ||
+    window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example');
+        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -276,6 +278,14 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How we check a SchüCal estimate",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For Schüco windows and façades, we compare the SchüCal material list with the elevations and window schedule. Illustrative change. The opening stays the same size, but the designer adds a second mullion. The fabricator now needs three smaller glazing units. We check the profiles, glass sizes and labour allowance before revising the price."
+      }
+    },
     {
       "@type": "Question",
       "name": "Can you work to a named system?",
@@ -636,6 +646,12 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <p><span aria-hidden="true" id="typical-package-scope-2"></span></p>
 <p><span aria-hidden="true" id="critical-knowledge-2"></span></p>
 <p>Panels, support systems, insulation, cavity barriers and trims measured by elevation. We pick out window, parapet and balcony interfaces so associated access, backing and fire stopping can be checked against adjacent trades.</p>
+<details id="schuecal">
+<summary>How we check a SchüCal estimate</summary>
+<p>For Schüco windows and façades, we compare the SchüCal material list with the elevations and window schedule.</p>
+<figure class="figure"><img alt="Two equal openings. The first has one mullion and two panes. The second has two mullions and three panes." class="figure-img" height="224" loading="lazy" src="../images/details/glazing-options.svg" style="width:100%;height:auto" width="640"/></figure>
+<p><strong>Illustrative change.</strong> The opening stays the same size, but the designer adds a second mullion. The fabricator now needs three smaller glazing units. We check the profiles, glass sizes and labour allowance before revising the price.</p>
+</details>
 <h3 id="structural-works">Structural works</h3>
 <p><span aria-hidden="true" id="what-we-cover-3"></span></p>
 <p><span aria-hidden="true" id="our-experience-3"></span></p>

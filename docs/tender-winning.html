@@ -219,9 +219,11 @@ function loadEnglishChat() {
 }
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
-    window.location.pathname === '/services/automated-quantity-takeoff.html') {
+    window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname === '/tender-winning.html' ||
+    window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example');
+        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -557,6 +559,8 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
+<link href="css/priced-example.css" rel="stylesheet"/>
+<script defer="" src="js/priced-example.js"></script>
 <div class="folio">
 <header class="folio-opening art-tender">
 <div class="folio-copy">
@@ -566,11 +570,246 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <p>A priced bill, scope qualifications and a tender query register for construction contractors and trade subcontractors.</p>
 <div class="folio-actions">
 <a class="cta-primary no-external" href="contact.html">Discuss a tender return <i aria-hidden="true">↗</i></a>
-<a class="folio-link no-external" href="contact.html#sample">Free sample takeoff</a>
+<a class="folio-link no-external" href="#priced-scope">Explore the priced bill <i aria-hidden="true">↓</i></a>
 </div>
 </div>
 <div aria-hidden="true" class="folio-art"></div>
 </header>
+<section aria-labelledby="ps-title" class="ps-demo ps-bill" id="priced-scope" tabindex="-1">
+<div class="ps-stage">
+<div class="ps-stamp">Fictional project</div>
+<div class="ps-switch" hidden="">
+<button aria-pressed="true" type="button">Elevations</button>
+<button aria-pressed="false" type="button">Window detail</button>
+</div>
+<div class="ps-views">
+<svg aria-label="South and east elevations" class="ps-building" role="group" viewbox="0 0 760 530">
+<defs>
+<lineargradient id="ps-south" x2="0.9" y2="1">
+<stop stop-color="#eadccb"></stop><stop offset=".54" stop-color="#c5b8a9"></stop><stop offset="1" stop-color="#988c80"></stop>
+</lineargradient>
+<lineargradient id="ps-east" x2=".4" y2="1">
+<stop stop-color="#877f75"></stop><stop offset="1" stop-color="#514e4a"></stop>
+</lineargradient>
+<lineargradient id="ps-roof" x2=".7" y2="1">
+<stop stop-color="#747570"></stop><stop offset="1" stop-color="#b4b1a9"></stop>
+</lineargradient>
+<lineargradient id="ps-glass" x2=".4" y2="1">
+<stop stop-color="#1b282e"></stop><stop offset=".58" stop-color="#506068"></stop><stop offset="1" stop-color="#26343a"></stop>
+</lineargradient>
+<lineargradient id="ps-lit" x2=".25" y2="1">
+<stop stop-color="#433933"></stop><stop offset=".5" stop-color="#917356"></stop><stop offset="1" stop-color="#e6c598"></stop>
+</lineargradient>
+<pattern height="8" id="ps-slats" patternunits="userSpaceOnUse" width="4">
+<path d="M1 0v8" opacity=".27" stroke="#111b20"></path><path d="M2 0v8" opacity=".23" stroke="#fff"></path>
+</pattern>
+<pattern height="9" id="ps-roof-lines" patterntransform="skewY(14)" patternunits="userSpaceOnUse" width="11">
+<path d="M0 0h11" opacity=".22" stroke="#30312f" stroke-width="1.1"></path>
+</pattern>
+<g id="ps-bay">
+<path d="M0 0v84M79 0v84" opacity=".45" stroke="#1b2225" stroke-width=".8"></path>
+<path d="M1 1h10v82H1zM68 1h10v82H68z" fill="url(#ps-slats)"></path>
+<path d="M11 1v82M68 1v82" opacity=".65" stroke="#e6dcca" stroke-width="1.3"></path>
+<path d="M13.5 17h52v49h-52z" fill="#232726"></path>
+<path d="M14 64l4-4h42l5 4z" fill="#c5beb4"></path>
+<path d="M65 19l-4 4v37l4 4z" fill="#84796c"></path>
+<path d="M12 67l5 5h49v-5z" fill="#1e2627" opacity=".4"></path>
+<path d="M0 80h79" stroke="#272723" stroke-width="2"></path><path d="M0 82h79" opacity=".32" stroke="#fff"></path>
+</g>
+<g id="ps-frame">
+<path d="M16 23h44v38H16zM31 23v38M33 23v38M16 52h15" fill="none" stroke="#192224" stroke-width="1.5"></path>
+<path d="M17 24h42M34 24v36" fill="none" opacity=".55" stroke="#fdf9e6"></path>
+<path d="M17 24h42L17 44z" fill="#e1ebee" opacity=".10"></path>
+<path d="M16 55h44" opacity=".17" stroke="#fff" stroke-width=".65"></path>
+</g>
+</defs>
+<path d="M15 389l444 118 278-123-452-97z" fill="#0c0f10" opacity=".36"></path>
+<path d="M64 128L301 21.35l395 98.75-237 106.65z" fill="url(#ps-roof)" stroke="#d9d5ca" stroke-width="2"></path>
+<path d="M83 126l218-97 377 93-219 98z" fill="url(#ps-roof-lines)" stroke="#515552" stroke-width="2"></path>
+<path d="M83 126l218-97 377 93-377-84z" fill="#393c3b" opacity=".66"></path>
+<path d="M105 128l197-88 347 84-191 88z" fill="none" stroke="#d4d0c6" stroke-width=".85"></path>
+<g fill="none" opacity=".66" stroke="#b2bab7" stroke-width=".8">
+<path d="M26 380l429 108 276-122M47 125l-9-2m4 0v269m-4-1 9 2M29 211h22m-22 84h22M29 379h22"></path>
+<path d="M64 391v32m395 67v29m237-136v30M54 410l405 101 249-111" stroke-dasharray="3 4"></path>
+</g><g aria-label="South" class="ps-face" role="group" transform="matrix(1 0.25 0 1 64 128)">
+<rect fill="url(#ps-south)" height="264" width="395"></rect>
+<path d="M0 5h395M0 259h395" stroke="#222827" stroke-width="8"></path>
+<path d="M0 1h395" stroke="#ebe4d9" stroke-width="2"></path><g transform="translate(0 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 1 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 1 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 1 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 2 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 2 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 2 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-lit)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 3 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 3 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 3 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(237 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 4 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 4 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 4 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(316 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 5 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 5 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 5 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(0 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 6 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 6 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 6 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 7 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 7 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 7 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 8 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 8 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 8 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(237 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-lit)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 9 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 9 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 9 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(316 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 10 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 10 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 10 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(0 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 11 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 11 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 11 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 12 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 12 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 12 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 13 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 13 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 13 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(237 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 14 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 14 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 14 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(316 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-lit)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="South · Opening 15 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="South · Opening 15 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="South · Opening 15 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g></g><g aria-label="East" class="ps-face" role="group" transform="matrix(1 -0.45 0 1 459 226.75)">
+<rect fill="url(#ps-east)" height="264" width="237"></rect>
+<path d="M0 5h237M0 259h237" stroke="#222827" stroke-width="8"></path>
+<path d="M0 1h237" stroke="#ebe4d9" stroke-width="2"></path><g transform="translate(0 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 1 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 1 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 1 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 2 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 2 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 2 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 6)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 3 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 3 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 3 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(0 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-lit)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 4 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 4 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 4 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 5 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 5 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 5 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 90)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 6 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 6 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 6 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(0 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 7 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 7 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 7 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(79 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-lit)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 8 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 8 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 8 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g><g transform="translate(158 174)">
+<use href="#ps-bay"></use>
+<path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
+<use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="East · Opening 9 · Head flashings · 2.00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="East · Opening 9 · Window units · 3.60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="East · Opening 9 · Aluminium sills · 1 nr"><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g></g><path d="M459 227v264" opacity=".76" stroke="#ece0cb" stroke-width="1.6"></path></svg>
+<svg aria-label="Window detail" class="ps-detail" role="group" viewbox="0 0 760 530">
+<defs>
+<lineargradient id="ps-section" x2=".95" y2="1">
+<stop stop-color="#1b272d"></stop><stop offset=".58" stop-color="#62747b"></stop><stop offset="1" stop-color="#364349"></stop>
+</lineargradient>
+</defs>
+<path d="M94 41v382M363 94v396M151 20v369M418 74v385" opacity=".7" stroke="#b3b6b5" stroke-dasharray="4 6" stroke-width="1"></path>
+<g fill="none" stroke="#adb0aa" stroke-width="1.2" transform="matrix(1 .2 0 1 98 119)">
+<path d="M-19 0h-26m13-10v260m-12-10h25M-37 5l10-10m-10 250 10-10"></path>
+<path d="M0-3v-25m266 25v-25M-8-17h282M-5-12l10-10m256 10 10-10"></path>
+<g class="ps-dims">
+<text x="133" y="-11">2000 mm</text>
+<text transform="translate(-32 120) rotate(-90)" y="6">1800 mm</text>
+</g>
+</g><g class="ps-part" data-item="1" data-label="Head flashings"> <g class="ps-metal" transform="matrix(1 .2 0 1 90 42)">
+<path d="M0 22l54-30v-18l270 0v18l-54 30z"></path>
+<path class="ps-fold" d="M54-26v18h270v-18zM0 22h270v12H0z"></path>
+<path class="ps-edge" d="M0 34h270l6-3H6zM270 22l54-30"></path>
+</g>
+<path class="ps-leader" d="M354 82 h105"></path>
+<circle cx="354" cy="82" fill="currentColor" r="4"></circle>
+<text fill="currentColor" x="475" y="73">01</text>
+<text class="ps-part-name" fill="currentColor" x="475" y="104">Head flashings</text>
+<rect class="ps-hit" height="90" width="300" x="453" y="37"></rect>
+</g><g class="ps-part" data-item="2" data-label="Window units"> <g transform="matrix(1 .2 0 1 98 119)">
+<path d="M0 0l38-22h266L266 0zM266 0l38-22v240l-38 22z" fill="#797974" stroke="#cbccc6"></path>
+<path d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"></path>
+<path d="M11 11h75v218H11zM99 11h156v218H99z" fill="url(#ps-section)" stroke="#d4d1c6" stroke-width="2"></path>
+<path d="M12 12h72L12 89zm88 0h146L100 163zm155 206-11 11H129L255 97z" fill="#ced4cf" opacity=".13"></path>
+<path d="M13 21l63 198M13 219L76 21" fill="none" opacity=".65" stroke="#c1d0d5" stroke-dasharray="3 5"></path>
+<path d="M9 176h80m-80 5h80M271-3v239m10-245v240m10-245v242" fill="none" stroke="#272b2c" stroke-width="2"></path>
+<path class="ps-ink ps-pane" d="M1 1h264v238H1z"></path>
+</g>
+<path class="ps-leader" d="M354 282 h105"></path>
+<circle cx="354" cy="282" fill="currentColor" r="4"></circle>
+<text fill="currentColor" x="475" y="273">02</text>
+<text class="ps-part-name" fill="currentColor" x="475" y="304">Window units</text>
+<rect class="ps-hit" height="90" width="300" x="453" y="237"></rect>
+</g><g class="ps-part" data-item="3" data-label="Aluminium sills"> <g class="ps-metal" transform="matrix(1 .2 0 1 79 430)">
+<path d="M0 0l66-42h272L272 0z"></path>
+<path class="ps-fold" d="M0 0h272v17H0zM66-42v-11h272v11z"></path>
+<path class="ps-edge" d="M0 0v-10l66-43v11zM272 0v-10l66-43v11zM0 17l-3 3h272l3-3z"></path>
+</g>
+<path class="ps-leader" d="M354 464 h105"></path>
+<circle cx="354" cy="464" fill="currentColor" r="4"></circle>
+<text fill="currentColor" x="475" y="455">03</text>
+<text class="ps-part-name" fill="currentColor" x="475" y="486">Aluminium sills</text>
+<rect class="ps-hit" height="90" width="300" x="453" y="419"></rect>
+</g></svg>
+</div>
+<div aria-hidden="true" class="ps-pick" hidden=""><span></span><b></b></div>
+<div class="ps-tally">
+<div class="ps-totals" data-item="1"><em>Head flashings</em><span>South <b>15 × 2.00 m</b> <strong>30.00 m</strong></span><span>East <b>9 × 2.00 m</b> <strong>18.00 m</strong></span></div><div class="ps-totals" data-item="2"><em>Window units</em><span>South <b>15 × 3.60 m²</b> <strong>54.00 m²</strong></span><span>East <b>9 × 3.60 m²</b> <strong>32.40 m²</strong></span></div><div class="ps-totals" data-item="3"><em>Aluminium sills</em><span>South <b>15 × 1 nr</b> <strong>15 nr</strong></span><span>East <b>9 × 1 nr</b> <strong>9 nr</strong></span></div>
+<p class="ps-reference" hidden="">Typical detail only. Quantities come from the elevations.</p>
+</div>
+</div>
+<div class="ps-paper">
+<div class="micro slash">Sample bill   /   GBP</div>
+<h2 id="ps-title">Where is this priced<span>?</span></h2>
+<p class="ps-help" hidden="">Select a mark to check its price. Select a bill item to find it on both elevations.</p>
+<div aria-label="Bill items" class="ps-rows" role="group"><button class="ps-row" data-item="1" disabled="" type="button">
+<span>01</span><span>Head flashings</span><b>48.00 m</b><strong>£1,920.00</strong></button><button class="ps-row" data-item="2" disabled="" type="button">
+<span>02</span><span>Window units</span><b>86.40 m²</b><strong>£19,440.00</strong></button><button class="ps-row" data-item="3" disabled="" type="button">
+<span>03</span><span>Aluminium sills</span><b>24 nr</b><strong>£1,680.00</strong></button></div>
+<div aria-atomic="true" class="ps-live" role="status"></div>
+<div class="ps-calculation" data-item="1">
+<h3>01   Head flashings</h3>
+<p class="ps-basis">24 × 2.00 m = 48.00 m</p>
+<p class="ps-scope">Folded aluminium across the head of each opening. No allowance for side returns.</p>
+<dl>
+<div><dt>Materials</dt><dd>£24.00/m</dd></div>
+<div><dt>Labour</dt><dd>£16.00/m</dd></div>
+<div><dt>Unit rate</dt><dd>£40.00/m</dd></div>
+</dl>
+<div class="ps-result"><span>48.00 m × £40.00/m</span><strong>£1,920.00</strong></div>
+</div> <div class="ps-calculation" data-item="2">
+<h3>02   Window units</h3>
+<p class="ps-basis">24 × 2.00 m × 1.80 m = 86.40 m²</p>
+<p class="ps-scope">Frame and glass by opening area. Flashings and sills have separate bill items.</p>
+<dl>
+<div><dt>Materials</dt><dd>£180.00/m²</dd></div>
+<div><dt>Labour</dt><dd>£45.00/m²</dd></div>
+<div><dt>Unit rate</dt><dd>£225.00/m²</dd></div>
+</dl>
+<div class="ps-result"><span>86.40 m² × £225.00/m²</span><strong>£19,440.00</strong></div>
+</div> <div class="ps-calculation" data-item="3">
+<h3>03   Aluminium sills</h3>
+<p class="ps-basis">24 × 1 sill = 24 nr</p>
+<p class="ps-scope">One complete aluminium sill per opening, including both end caps.</p>
+<dl>
+<div><dt>Materials</dt><dd>£50.00/nr</dd></div>
+<div><dt>Labour</dt><dd>£20.00/nr</dd></div>
+<div><dt>Unit rate</dt><dd>£70.00/nr</dd></div>
+</dl>
+<div class="ps-result"><span>24 nr × £70.00/nr</span><strong>£1,680.00</strong></div>
+</div>
+<p class="ps-note">The drawings, quantities and prices are fictional. Rates exclude waste, overheads, profit and VAT.</p>
+<a class="folio-link no-external" href="contact.html#sample">Request a free sample takeoff <span aria-hidden="true">↗</span></a>
+</div>
+</section>
 <section class="folio-section" id="our-approach">
 <div>
 <span aria-hidden="true" id="from-the-drawing-pack-to-the-submitted-bill"></span>
@@ -602,7 +841,8 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <h2>Bring the drawings and the bill together</h2>
 </div>
 <div>
-<p>We check the issued bill against the drawings and specification, then measure the work to your package scope. When a model is available, we check extracted quantities against the drawings and measure unmodelled work from the details. We carry the main contractor’s references into your return so the estimate can be reconciled with the tender pack.</p>
+<p>A typical window detail tells us which components to price. We count the openings on each elevation and measure each component once. We apply the rate to the total quantity for that bill item.</p>
+<p>We check the issued bill against the drawings and specification. We verify model quantities and measure any work shown only on the drawings. We keep the main contractor’s references in the return so your team can check each price.</p>
 <p>We can review a nearly complete tender, prepare a priced package from the drawings, or provide ongoing support across opportunities. The submission scope and fee are agreed before starting.</p>
 </div>
 </section>
