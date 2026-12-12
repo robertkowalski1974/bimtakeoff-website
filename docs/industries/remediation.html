@@ -192,9 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <script>
-// Load chat widget based on language
-if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
-    // English pages: Load Pipedrive chat
+function loadEnglishChat() {
     window.pipedriveLeadboosterConfig = {
         base: 'leadbooster-chat.pipedrive.com',
         companyId: 14252767,
@@ -219,6 +217,26 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
     script.src = 'https://leadbooster-chat.pipedrive.com/assets/loader.js';
     script.async = true;
     document.head.appendChild(script);
+}
+
+if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+    window.addEventListener('bimtakeoff:consent-ready', function () {
+        var opening = document.querySelector('.takeoff-opening');
+        var narrow = window.matchMedia('(max-width: 900px)');
+
+        function loadChatWhenPastOpening() {
+            if (opening && narrow.matches && opening.getBoundingClientRect().bottom > 0) return;
+            window.removeEventListener('scroll', loadChatWhenPastOpening);
+            window.removeEventListener('resize', loadChatWhenPastOpening);
+            loadEnglishChat();
+        }
+
+        window.addEventListener('scroll', loadChatWhenPastOpening, { passive: true });
+        window.addEventListener('resize', loadChatWhenPastOpening);
+        loadChatWhenPastOpening();
+    }, { once: true });
+} else if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
+    loadEnglishChat();
 } else if (window.location.pathname.includes('/pl/') && !/\/kontakt(?:-dziekujemy)?\.html$/.test(window.location.pathname)) {
     // Polish pages: Load Polish Pipedrive chat
     window.pipedriveLeadboosterConfig = {
@@ -555,37 +573,18 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<link href="../css/home.css" rel="stylesheet"/>
+<link href="../css/practice.css" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+<div>
+<div class="micro slash">Remediation</div>
+<h1>Building remediation cost estimates<span>.</span></h1>
+<p>From cladding replacement to fire safety and structural repairs, we measure each part of the work and allow for access and phasing.</p>
+<a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
+<a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="building-remediation-cost-estimation">
-<h1>Building Remediation Cost Estimation</h1>
-<section class="level3" id="expert-costing-for-cladding-replacement-fire-safety-structural-repairs">
-<h3 class="anchored" data-anchor-id="expert-costing-for-cladding-replacement-fire-safety-structural-repairs">Expert Costing for Cladding Replacement, Fire Safety &amp; Structural Repairs</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>From single-issue defects to comprehensive building upgrades. Delivered in 3-8 days.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Post-Grenfell Expertise</strong> - Cladding &amp; fire safety compliance
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Building Safety Act Knowledge</strong> - BSR/HRB requirements
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Experience:</strong> Proven track record across UK, EU &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
+<div aria-hidden="true" class="study-image detail-facade"></div>
 </div>
 <div class="container">
 <section class="level2" id="building-remediation-the-compliance-imperative">
@@ -1557,6 +1556,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="../js/consent-banner.js"></script>
+<script src="../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

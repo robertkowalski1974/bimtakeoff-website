@@ -1259,6 +1259,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="https://www.bimtakeoff.com/js/consent-banner.js"></script>
+<script>
+// Resolve the shared script from the site root in production and preview.
+var consentScript = document.createElement('script');
+consentScript.src = '/js/consent-banner.js?v=20261212';
+document.head.appendChild(consentScript);
+</script>
 <script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

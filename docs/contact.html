@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -192,9 +191,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <script>
-// Load chat widget based on language
-if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
-    // English pages: Load Pipedrive chat
+function loadEnglishChat() {
     window.pipedriveLeadboosterConfig = {
         base: 'leadbooster-chat.pipedrive.com',
         companyId: 14252767,
@@ -219,6 +216,26 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
     script.src = 'https://leadbooster-chat.pipedrive.com/assets/loader.js';
     script.async = true;
     document.head.appendChild(script);
+}
+
+if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+    window.addEventListener('bimtakeoff:consent-ready', function () {
+        var opening = document.querySelector('.takeoff-opening');
+        var narrow = window.matchMedia('(max-width: 900px)');
+
+        function loadChatWhenPastOpening() {
+            if (opening && narrow.matches && opening.getBoundingClientRect().bottom > 0) return;
+            window.removeEventListener('scroll', loadChatWhenPastOpening);
+            window.removeEventListener('resize', loadChatWhenPastOpening);
+            loadEnglishChat();
+        }
+
+        window.addEventListener('scroll', loadChatWhenPastOpening, { passive: true });
+        window.addEventListener('resize', loadChatWhenPastOpening);
+        loadChatWhenPastOpening();
+    }, { once: true });
+} else if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
+    loadEnglishChat();
 } else if (window.location.pathname.includes('/pl/') && !/\/kontakt(?:-dziekujemy)?\.html$/.test(window.location.pathname)) {
     // Polish pages: Load Polish Pipedrive chat
     window.pipedriveLeadboosterConfig = {
@@ -477,57 +494,33 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="page-banner">
-<section class="level1 container" id="send-us-your-drawings">
-<h1>Send us your drawings</h1>
-<div class="page-banner-lead">
-<p>Enquiries answered within one working day, Monday to Friday. If your return date is inside 72 hours, ring instead.</p>
+<link href="css/home.css" rel="stylesheet"/>
+<link href="css/practice.css" rel="stylesheet"/>
+<script defer="" src="js/home-nav.js"></script>
+<div class="cutaway">
+<div class="send-page">
+<div class="send-brief">
+<div class="micro slash">BIM Takeoff   /   Contact</div>
+<h1>Send your drawings<span>.</span></h1>
+<p class="send-lead">Within one working day, we’ll confirm the scope, a fixed fee and a delivery date.</p>
+<p>Send PDF or DWG drawings, the specification or NBS output and the tender bill if there is one. Include an IFC or Revit model if you have one.</p>
+<p class="deadline">Tender due within 72 hours? Call us.</p>
+<p class="direct-line">UK   <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+<p class="direct-line">PL   <a href="tel:+48508209313">+48 508 209 313</a></p>
+<p class="direct-line"><a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+<p class="small-print">Monday to Friday, 08:00–18:00 UK time. We answer Australian enquiries the next UK morning.</p>
 </div>
-</section>
-</div>
-<div class="container">
-<div class="contact-layout">
-<div class="contact-form-col" id="enquiry-form">
-<p>Choose <strong>Quote</strong> or <strong>Free sample takeoff</strong>, then describe the package and your return date.</p>
-<p><strong>Pack over 20 MB?</strong> Use the <strong>Document download link</strong> field. If you need an upload link from us, ask in your message.</p>
+<section aria-labelledby="send-heading" class="send-form" id="enquiry-form">
+<h2 id="send-heading">Quote or free sample</h2>
+<p>Tell us the trade and your return date. Attach up to 20 MB. For larger files, include a download link or ask us for an upload link.</p>
+<p class="sample-note" id="sample">Choose <strong>Free sample takeoff</strong> and send one floor, one elevation or one unit type. We’ll return the takeoff in your bill format within two working days, free of charge.</p>
+<p class="send-email">You can also email your drawings to <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a>.</p>
 <div id="pipedrive-form-container">
-<div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/6zn50nAGFqDMqCePDIwHF7k5vGVVyG206yALEygYrIPgUGFlmheoEO3qDFf8ZmXd7B">
-<script src="https://webforms.pipedrive.com/f/loader"></script>
+<div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/6zn50nAGFqDMqCePDIwHF7k5vGVVyG206yALEygYrIPgUGFlmheoEO3qDFf8ZmXd7B"><script src="https://webforms.pipedrive.com/f/loader"></script></div>
 </div>
-</div>
-<div class="contact-note">
-<p>We use your details only to answer this enquiry. See our <a href="./privacy-policy.html">privacy policy</a>.</p>
-</div>
-</div>
-<div class="contact-aside">
-<section class="level2" id="what-to-send-us">
-<h2 class="anchored" data-anchor-id="what-to-send-us">What to send us</h2>
-<p>Drawings (PDF or DWG), the specification or NBS output, the tender bill if there is one, and your return date. IFC or Revit if you have a model. We do not need one.</p>
-<p>Attach a file up to 20 MB, or use the document download link field.</p>
-</section>
-<section class="level2" id="what-happens-next">
-<h2 class="anchored" data-anchor-id="what-happens-next">What happens next</h2>
-<p>We read the pack and come back within one working day with the scope we would measure, a fixed fee and a delivery date. If it is not a package we can do well, we say so and tell you who does.</p>
-<p>Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</section>
-<section class="level2" id="prefer-to-talk">
-<h2 class="anchored" data-anchor-id="prefer-to-talk">Prefer to talk</h2>
-<p><strong>UK</strong> <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Poland</strong> <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Email</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
-<p>Monday to Friday, 08:00 to 18:00 UK time. Australian enquiries answered the next UK morning.</p>
+<p class="small-print">We use your details only to reply to this enquiry. <a href="privacy-policy.html">Privacy policy</a></p>
 </section>
 </div>
-</div>
-<section class="level2" id="sample">
-<h2 class="anchored" data-anchor-id="sample">Free sample takeoff</h2>
-<div class="callout-box">
-<p>Send one floor, one elevation or one unit type. We measure it and send it back within two working days, in your bill format, at no charge. If it is right, we quote for the rest.</p>
-<div class="card-actions">
-<p><a class="cta-primary" href="#enquiry-form">Send us your drawings</a></p>
-</div>
-</div>
-</section>
 </div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -550,13 +543,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -961,6 +947,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="./js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="./js/consent-banner.js"></script>
+<script src="./js/consent-banner.js?v=20261212"></script>
 <script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

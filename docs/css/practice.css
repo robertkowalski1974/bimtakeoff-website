@@ -1,0 +1,192 @@
+/* Let the final full-width panel meet the footer without Quarto's spacer. */
+#quarto-content.page-rows-contents:has(.takeoff-opening, .send-page) {
+  grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom];
+}
+
+/* One worked detail on a sheet beside the anonymised result. */
+.case-study, .trade-studies, #practice, .enquiry, .send-page, .trade-opening {
+  display: grid;
+  grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+  align-items: center;
+  gap: 6vw;
+}
+.case-study { background: #222423; color: white; }
+.case-copy h2 { font-size: clamp(44px, 5.85vw, 130px); line-height: 1.02; margin: .46em 0; }
+:lang(pl) .case-copy h2 { font-size: clamp(40px, 5.3vw, 112px); }
+.case-copy h2 span, .send-page h1 span, .trade-opening h1 span { color: var(--orange); }
+.case-copy p { margin: 1em 0 0; max-width: 44ch; font-size: clamp(16px,1.3vw,22px); line-height: 1.55; text-wrap: pretty; }
+.case-copy p + p { color: #cececb; }
+#quarto-content .case-copy .paper-link { margin-top: 20px; padding-block: 8px; color: white; text-decoration: underline var(--orange); }
+.case-sheet { color: var(--ink); background: #faf9f5; }
+.sheet-caption { display: flex; justify-content: space-between; gap: 12px; padding: 16px 5%; border-bottom: 1px solid #cccac2; }
+.sheet-caption span:last-child { text-align: right; }
+.sheet-plate { position: relative; }
+.sheet-plate img { display: block; width: 100%; height: auto; }
+.sheet-plate svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; }
+.area-fill { fill: #ff990040; stroke: #ce6000; stroke-width: 3; }
+.trim-line, .door-check { stroke: #dd6200; stroke-width: 8; }
+.door-check { stroke-width: 4; fill: #ff99001a; }
+.sheet-plate span {
+  position: absolute;
+  left: 50%;
+  top: 47%;
+  transform: translate(-50%,-50%);
+  color: white;
+  background: #252624;
+  font: 550 clamp(13px,1.25vw,24px)/1.2 var(--home-type);
+  padding: .5em .8em;
+  white-space: nowrap;
+}
+.sheet-plate .door-value { top: 55%; left: 62.36%; }
+.room-controls { display: grid; grid-template-columns: repeat(3,1fr); margin: 0; padding: 0; border: 0; background: #e6e5df; }
+.room-controls label { display: grid; margin: 0; cursor: pointer; position: relative; }
+.room-controls input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.room-controls span { text-align: center; display: grid; place-items: center; min-height: 48px; padding: 8px 4px; font-size: clamp(13px,1vw,18px); font-weight: 580; }
+.room-controls label:hover span { background: #dbd9d2; }
+.room-controls input:checked + span { background: var(--orange); }
+.room-controls input:focus-visible + span { outline: 2px solid #252624; outline-offset: -5px; }
+.room-readout { padding: 4% 5%; font-size: clamp(15px,1.13vw,20px); }
+.room-readout p { min-height: 5.6em; }
+.room-readout b { display: block; font-size: 1.25em; font-weight: 600; letter-spacing: -.035em; margin-bottom: .35em; }
+.case-sheet :is(.trim-line,.length-value,.length-reading,.door-check,.door-value,.door-reading),
+.case-sheet:has(input:not([value=area]):checked) :is(.area-fill,.area-value,.area-reading) { display: none; }
+.case-sheet:has([value=length]:checked) :is(.trim-line,.length-value,.length-reading),
+.case-sheet:has([value=query]:checked) :is(.door-check,.door-value,.door-reading) { display: block; }
+
+/* Each trade illustration occupies one square of the same sheet. */
+.study-image { overflow: hidden; position: relative; }
+.study-image::before {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  transform: translateY(-50%);
+  aspect-ratio: 1;
+  background: url(../images/trade-studies.webp) 0 0 / 201% 201% no-repeat;
+}
+.detail-frame::before { background-position: 100% 0; }
+.detail-fire::before { background-position: 0 100%; }
+.detail-cost::before { background-position: 100% 100%; }
+.detail-facade::before { background: url(../images/facade-fins.webp) center / cover no-repeat; }
+.trade-picture { aspect-ratio: 1; align-self: start; position: sticky; top: calc(var(--bar-height) + 2vw); }
+.trade-picture .study-image { position: absolute; inset: 0; opacity: 0; transition: opacity .38s; }
+.trade-picture .detail-dry,
+.trade-studies:has(.trade-frame[open]) .trade-picture .detail-frame,
+.trade-studies:has(.trade-fire[open]) .trade-picture .detail-fire,
+.trade-studies:has(.trade-facade[open]) .trade-picture .detail-facade,
+.trade-studies:has(.trade-cost[open]) .trade-picture .detail-cost { opacity: 1; }
+.trade-choices .study-image { display: none; }
+.trade-choices h2 { margin-bottom: .65em; line-height: 1.03; }
+.trade-choices details { padding: 0; border-color: #bfbfbb; }
+.trade-choices details:last-of-type { border-bottom: 1px solid #bfbfbb; }
+.trade-choices summary { padding: .7em 0; justify-content: flex-start; }
+.trade-choices summary::after { margin-left: auto; }
+.trade-choices summary .micro { color: #666; }
+.trade-choices details[open] summary::after { color: #a74b00; }
+.trade-choices details p { margin: 0; }
+.trade-choices details .trade-links { padding-bottom: 20px; }
+.trade-links { display: flex; flex-wrap: wrap; column-gap: 22px; }
+.trade-links .paper-link { margin-top: 12px; min-height: 44px; }
+.trade-choices > .trade-links .paper-link { font-weight: 450; }
+#practice { background: #eeede9; grid-template-columns: 2fr 3fr; gap: 7vw; }
+.portrait img {
+  display: block;
+  filter: grayscale(1) contrast(1.05);
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+#practice h2 { font-size: clamp(32px,3.8vw,82px); margin: .65em 0 .58em; letter-spacing: -.045em; }
+#practice p { max-width: 55ch; }
+#process { grid-template-columns: auto; gap: 28px; }
+#process > div + div { display: grid; grid-template-columns: repeat(3,1fr); gap: 4vw; }
+#process .step { display: block; padding: 22px 0 0; }
+#process .step span { display: block; margin-bottom: 26px; }
+.enquiry { grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); padding: 0 0 0 var(--pad); }
+.enquiry > div:first-child { padding-block: clamp(44px,6vw,120px); }
+.enquiry .study-image { aspect-ratio: 1; }
+.enquiry p { max-width: 44ch; }
+.enquiry a[href^="tel:"] { white-space: nowrap; }
+#quarto-content .enquiry .trial { color: white; display: inline-block; }
+@media (max-width: 960px) {
+  .case-study, .trade-studies, #practice, .enquiry, .send-page, .trade-opening { grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .case-study { gap: 0; }
+  .case-copy { display: contents; }
+  .case-copy p { max-width: 60ch; margin: 0 0 24px; }
+  .case-copy p + p { display: none; }
+  .case-copy .paper-link { order: 1; justify-self: start; }
+  .case-copy h2, :lang(pl) .case-copy h2 { font-size: clamp(37px,10.8vw,76px); }
+  .trade-picture { display: none; }
+  .trade-choices .study-image { display: block; aspect-ratio: 1.65; margin: 4px 0 16px; }
+  .portrait { max-width: 480px; }
+  .portrait img { aspect-ratio: 1.23; object-position: 50% 44%; }
+  #process > div + div { grid-template-columns: 1fr; gap: 20px; }
+  #process .step { display: flex; padding-top: 18px; }
+  #process .step span { margin: 0; }
+  .enquiry { padding: 0; gap: 0; }
+  .enquiry > div:first-child { padding-inline: var(--pad); }
+  .enquiry .study-image { aspect-ratio: 2.4; }
+  .enquiry p { max-width: 48ch; }
+}
+@media (max-width: 480px) {
+  .case-study { padding-block: 36px; }
+  .case-copy p { font-size: 15px; }
+  .case-study .sheet-caption { font-size: 9px; gap: 5px; padding: 12px; letter-spacing: .03em; }
+  .room-readout { padding: 18px; }
+  .room-controls span { font-size: 12px; }
+  .trade-choices details p, #practice p { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trade-picture .study-image { transition: none; }
+}
+
+/* Keep the trade, sample and reply pages on the same baseline as the home page. */
+.send-page, .trade-opening { background: #f0efeb; }
+.send-page { padding: clamp(40px,6vw,120px) var(--pad); align-items: start; }
+.send-brief, .trade-opening > div:first-child { max-width: 62ch; }
+.send-page h1, .trade-opening h1 {
+  margin: .38em 0;
+  font-size: clamp(44px,6vw,110px);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  text-wrap: pretty;
+}
+:lang(pl) .send-page h1 { font-size: clamp(38px,5.25vw,100px); }
+.send-page p { margin-top: 16px; max-width: 54ch; line-height: 1.55; }
+.send-page .send-lead, .trade-opening p { font-size: clamp(18px,1.52vw,25px); letter-spacing: -.023em; line-height: 1.45; }
+.send-brief .deadline { margin-top: 2em; padding-top: 1.3em; border-top: 1px solid #bfbfbb; font-weight: 580; }
+.send-brief .direct-line { margin: 0; }
+.direct-line a { display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(18px,1.55vw,26px); font-weight: 520; }
+.send-form { padding: clamp(22px,3vw,60px); background: white; }
+.send-form h2 { font-size: clamp(32px,3vw,60px); line-height: 1.05; letter-spacing: -.043em; }
+.send-form .sample-note { padding-left: 18px; border-left: 3px solid var(--orange); scroll-margin-top: calc(var(--bar-height) + 32px); }
+.send-form .sample-note:target { padding: 16px; background: #fff3da; }
+.send-page .small-print, .send-form .send-email { color: #585857; font-size: 14px; }
+.send-form #pipedrive-form-container { min-height: 0; margin-top: 20px; }
+.send-form iframe { max-width: 100%; }
+.send-form:has(iframe) .send-email { display: none; }
+.received { align-items: center; }
+.received .study-image { aspect-ratio: 1.25; }
+.trade-opening { padding-left: var(--pad); grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); margin-bottom: clamp(32px,4vw,85px); }
+.trade-opening > div:first-child { padding-block: 4.5vw; max-width: 78ch; }
+.trade-opening h1, :lang(pl) .trade-opening h1 { font-size: clamp(38px,4.7vw,100px); }
+.trade-opening .action { margin-right: 22px; }
+.trade-opening .action:hover, .received .action:hover { background: #ffb13c; }
+.trade-opening .study-image { aspect-ratio: 1; }
+.trade-opening ~ .container { font-family: var(--home-type); }
+.trade-opening ~ .container :is(h2,h3) { font-family: var(--home-type); font-weight: 560; letter-spacing: -.035em; text-wrap: pretty; }
+.trade-opening ~ .container h2 { font-size: clamp(30px,3vw,56px); }
+.specialist-card { scroll-margin-top: calc(var(--bar-height) + 16px); }
+.specialist-card .study-image { aspect-ratio: 3.8; margin: 22px 0 34px; }
+.specialist-card h3 i { display: none; }
+@media (max-width: 960px) {
+  .send-page, .trade-opening { grid-template-columns: minmax(0,1fr); padding: 0; gap: 0; }
+  .send-page h1, :lang(pl) .send-page h1, .trade-opening h1, :lang(pl) .trade-opening h1 { font-size: clamp(32px,9.3vw,68px); }
+  .send-brief, .send-form, .trade-opening > div:first-child { padding: 40px var(--pad); max-width: none; }
+  .send-page p { max-width: 64ch; }
+  .trade-opening .study-image, .received .study-image, .specialist-card .study-image { aspect-ratio: 2; }
+  .trade-opening ~ .container { padding-inline: var(--pad); }
+  .trade-opening ~ .container [style*="grid-template-columns"] { grid-template-columns: minmax(0,1fr) !important; }
+  .trade-opening ~ .container :is(p,h2,h3,h4,li,a) { overflow-wrap: anywhere; }
+}

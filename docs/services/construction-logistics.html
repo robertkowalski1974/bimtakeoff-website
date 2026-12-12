@@ -192,9 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <script>
-// Load chat widget based on language
-if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
-    // English pages: Load Pipedrive chat
+function loadEnglishChat() {
     window.pipedriveLeadboosterConfig = {
         base: 'leadbooster-chat.pipedrive.com',
         companyId: 14252767,
@@ -219,6 +217,26 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
     script.src = 'https://leadbooster-chat.pipedrive.com/assets/loader.js';
     script.async = true;
     document.head.appendChild(script);
+}
+
+if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+    window.addEventListener('bimtakeoff:consent-ready', function () {
+        var opening = document.querySelector('.takeoff-opening');
+        var narrow = window.matchMedia('(max-width: 900px)');
+
+        function loadChatWhenPastOpening() {
+            if (opening && narrow.matches && opening.getBoundingClientRect().bottom > 0) return;
+            window.removeEventListener('scroll', loadChatWhenPastOpening);
+            window.removeEventListener('resize', loadChatWhenPastOpening);
+            loadEnglishChat();
+        }
+
+        window.addEventListener('scroll', loadChatWhenPastOpening, { passive: true });
+        window.addEventListener('resize', loadChatWhenPastOpening);
+        loadChatWhenPastOpening();
+    }, { once: true });
+} else if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
+    loadEnglishChat();
 } else if (window.location.pathname.includes('/pl/') && !/\/kontakt(?:-dziekujemy)?\.html$/.test(window.location.pathname)) {
     // Polish pages: Load Polish Pipedrive chat
     window.pipedriveLeadboosterConfig = {
@@ -1539,6 +1557,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="../js/consent-banner.js"></script>
+<script src="../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

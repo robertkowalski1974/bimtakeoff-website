@@ -4,6 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
+<meta content="Robert Kowalski" name="author"/>
 <meta content="Quantity takeoffs, priced bills and tender pricing for facade, drylining, firestopping, structural and masonry subcontractors. UK, Australia and Poland." name="description"/>
 <title>BIM Takeoff - Quantity Takeoffs and Priced Bills for Subcontractors</title>
 <style>
@@ -30,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -192,9 +192,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <script>
-// Load chat widget based on language
-if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
-    // English pages: Load Pipedrive chat
+function loadEnglishChat() {
     window.pipedriveLeadboosterConfig = {
         base: 'leadbooster-chat.pipedrive.com',
         companyId: 14252767,
@@ -219,6 +217,26 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
     script.src = 'https://leadbooster-chat.pipedrive.com/assets/loader.js';
     script.async = true;
     document.head.appendChild(script);
+}
+
+if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+    window.addEventListener('bimtakeoff:consent-ready', function () {
+        var opening = document.querySelector('.takeoff-opening');
+        var narrow = window.matchMedia('(max-width: 900px)');
+
+        function loadChatWhenPastOpening() {
+            if (opening && narrow.matches && opening.getBoundingClientRect().bottom > 0) return;
+            window.removeEventListener('scroll', loadChatWhenPastOpening);
+            window.removeEventListener('resize', loadChatWhenPastOpening);
+            loadEnglishChat();
+        }
+
+        window.addEventListener('scroll', loadChatWhenPastOpening, { passive: true });
+        window.addEventListener('resize', loadChatWhenPastOpening);
+        loadChatWhenPastOpening();
+    }, { once: true });
+} else if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.html$/.test(window.location.pathname)) {
+    loadEnglishChat();
 } else if (window.location.pathname.includes('/pl/') && !/\/kontakt(?:-dziekujemy)?\.html$/.test(window.location.pathname)) {
     // Polish pages: Load Polish Pipedrive chat
     window.pipedriveLeadboosterConfig = {
@@ -270,7 +288,7 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
       "name": "Is my package too small?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Most of what we do is single trade packages."
+        "text": "No. Most of what we do is single trade packages."
       }
     },
     {
@@ -506,288 +524,240 @@ if (!window.location.pathname.includes('/pl/') && !/\/contact(?:-thank-you)?\.ht
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section hero-readable">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="images/header-background.jpg" preload="none"> <source data-src="images/hero-video.webm" type="video/webm"/> <source data-src="images/hero-video.mp4" type="video/mp4"/> </video></p>
+<link href="css/home.css" rel="stylesheet"/>
+<link href="css/home-consent.css" rel="stylesheet"/>
+<link href="css/practice.css" rel="stylesheet"/>
+<div class="home-shortcuts">
+<a class="no-external" href="#example">Sample takeoff</a>
+<a class="no-external" href="#case">Projects</a>
+<a class="no-external" href="#services">Services</a>
+<a class="no-external" href="#practice">Practice</a>
+<a class="ask cta-primary no-external" href="contact.html">Send drawings <i aria-hidden="true">↗</i></a>
 </div>
-<div class="container">
-<div class="hero-title">
-<p><br/></p>
-<div class="hero-eyebrow">
-<p>Quantity surveying for subcontractors · UK · Australia · Poland</p>
+<script src="js/home-nav.js"></script>
+<div class="cutaway">
+<div class="takeoff-opening">
+<section aria-labelledby="home-title" class="scene">
+<div class="copy">
+<div class="micro slash">Quantity surveying for subcontractors</div>
+<h1 id="home-title">See what’s <br/>in your bill<span>.</span></h1>
+<p>We turn drawings into takeoffs and priced bills. See how one façade bay becomes four bill items.</p>
+<a class="action cta-primary no-external" href="#example">Explore the takeoff <i aria-hidden="true">↘</i></a>
 </div>
-<section class="level1" id="quantity-takeoffs-and-priced-bills-for-specialist-subcontractors">
-<h1>Quantity takeoffs and priced bills for specialist subcontractors</h1>
+<div class="plate">
+<div class="model">
+<img alt="Illustrative building section at dusk. The orange bay marks the sample takeoff." class="visual" fetchpriority="high" height="887" loading="eager" src="images/facade-dusk.webp" width="1774"/>
+<a aria-label="Bay F01, 21.60 m². Explore the sample takeoff." class="pin cta-secondary no-external" href="#example"><span aria-hidden="true" class="bay-frame"></span><b aria-hidden="true">+</b><span class="bay-name">Bay F01 <small>21.60 m²</small></span></a>
+</div>
+</div>
+<div class="base">
+<div><strong>20</strong> years in practice</div>
+<div><strong>≈ 2,500</strong> projects</div>
+<div class="micro">UK   /   Australia   /   Poland</div>
+</div>
+</section>
+<section aria-labelledby="sample-heading" id="example" tabindex="-1">
+<div class="drawing">
+<div class="viewbar">
+<span class="micro">F01   /   Façade</span>
+<span class="view-actions"><button aria-pressed="false" hidden="" id="detail">Joint detail</button>
+<button id="reset">Reset view ↺</button></span>
+</div>
+<div id="space">
+<canvas aria-label="Interactive façade bay. Use left and right arrow keys to rotate." tabindex="0"></canvas>
+<div class="measure" id="width">6.00 m</div>
+<div class="measure" id="height">3.60 m</div>
+<div aria-hidden="true" class="joint-notes" hidden="">
+<svg height="100%" width="100%"><path></path><circle r="3"></circle><path></path><circle r="3"></circle></svg>
+<span class="count-note"></span>
+<span class="bolt-note">Bolts not counted</span>
+</div>
+</div>
+<div class="modes">
+<button aria-pressed="true" data-mode="0">Assembly</button>
+<button aria-pressed="false" data-mode="1">Exploded</button>
+<button aria-pressed="false" data-mode="2">Elevation</button>
+</div>
+</div>
+<div class="takeoff">
+<div class="micro slash">Illustrative takeoff   /   F01</div>
+<h2 id="sample-heading">One bay. <br/>Four items.</h2>
+<p>Drag to rotate. Select a bill item to check the measurement.</p>
+<div id="items"></div>
+<div class="basis-label micro">Measurement basis</div>
+<div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
+<div class="bill-links">
+<a download="F01-sample-bill.csv" id="export">Download F01 quantities (CSV) <i aria-hidden="true">↓</i></a>
+<a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
+</div>
+<noscript>
+<p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets.</p>
+<style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
+</noscript>
+</div>
 </section>
 </div>
-<div class="hero-subtitle">
-<p>Send the PDF drawings, DWG files or IFC model for your next tender. You get a measured takeoff or priced bill in your own format, with the assumptions listed.</p>
+<script defer="" src="js/facade-bay.js"></script>
+<section aria-labelledby="case-title" class="home-section case-study" id="case">
+<div class="case-copy">
+<div class="micro slash">Selected work   /   Main contractor</div>
+<h2 id="case-title">32 trade bills.<br/>Two weeks<span>.</span></h2>
+<p>We measured one set of drawings for a main contractor. We delivered all 32 bills in their estimating format, with a register of queries.</p>
+<p>Take a doorway. The plan gives its width. Does the skirting stop there or turn into the opening? See how we record that question.</p>
+<a class="paper-link cta-secondary no-external" href="contact.html#sample">Request a sample takeoff ↗</a>
 </div>
-<div class="hero-actions">
-<p><a class="cta-primary" href="./contact.html">Send us your drawings</a> <a class="cta-secondary" href="./contact.html#sample">Free sample takeoff</a></p>
+<div class="case-sheet">
+<div class="sheet-caption micro"><span>Illustrative example</span><span>Finishes   /   mm</span></div>
+<div aria-hidden="true" class="sheet-plate">
+<img alt="" height="480" loading="lazy" src="images/finishes-plan.svg" width="720"/>
+<svg focusable="false" viewbox="0 0 720 480">
+<path class="area-fill" d="M180 100h360v252H180Z"></path>
+<path class="trim-line" d="M422 352H180V100H540V352H476"></path>
+<g class="door-check"><path d="M422 364v-12m54 0v12"></path><circle cx="449" cy="358" r="44"></circle></g>
+</svg>
+<span class="area-value">25.20 m²</span>
+<span class="length-value">19.50 m</span>
+<span class="door-value">Door opening</span>
+</div>
+<fieldset class="room-controls">
+<legend class="visually-hidden">Choose a bill item or a scope query</legend>
+<label><input checked="" name="room" type="radio" value="area"/><span>Floor finish</span></label>
+<label><input name="room" type="radio" value="length"/><span>Skirting</span></label>
+<label><input name="room" type="radio" value="query"/><span>Scope query</span></label>
+</fieldset>
+<div aria-live="polite" class="room-readout">
+<p class="area-reading"><b>6.00 m × 4.20 m = 25.20 m²</b>Measure between the finished faces of the walls. The threshold is outside this area.</p>
+<p class="length-reading"><b>20.40 m − 0.90 m = 19.50 m</b>Deduct the door opening from the perimeter. The measured length stops at the opening.</p>
+<p class="door-reading"><b>Do the skirtings return into the opening?</b>Ask for the door detail before adding any returns. Keep that question with the bill.</p>
 </div>
 </div>
+</section>
+<section aria-labelledby="service-heading" class="home-section trade-studies" id="services">
+<div class="trade-choices">
+<div class="micro slash">Services</div>
+<h2 id="service-heading">What’s in your tender?</h2>
+<details class="trade-dry" name="trade-study" open="">
+<summary><span class="micro">01</span>Drylining and screed</summary>
+<div aria-hidden="true" class="study-image detail-dry"></div>
+<p>Measure each partition type, lining and ceiling against the wall schedule. Separate screed by zone and thickness.</p>
+<div class="trade-links"><a class="paper-link no-external" href="services/drylining-takeoff-tender-pricing.html">Drylining takeoff ↗</a></div>
+</details>
+<details class="trade-frame" name="trade-study">
+<summary><span class="micro">02</span>Structural works</summary>
+<div aria-hidden="true" class="study-image detail-frame"></div>
+<p>Separate concrete, reinforcement and formwork by element. Each trade can check its own quantities against the same set of drawings.</p>
+<div class="trade-links"><a class="paper-link no-external" href="services/trade-specific-specialist-services.html#structural-works">Structural takeoff ↗</a></div>
+</details>
+<details class="trade-fire" name="trade-study">
+<summary><span class="micro">03</span>Firestopping</summary>
+<div aria-hidden="true" class="study-image detail-fire"></div>
+<p>Group penetrations by service and opening size. Flag missing details and record where one trade’s scope meets another’s.</p>
+<div class="trade-links"><a class="paper-link no-external" href="services/trade-specific-specialist-services.html#fire-protection-systems">Fire protection ↗</a></div>
+</details>
+<details class="trade-facade" name="trade-study">
+<summary><span class="micro">04</span>Façades and remediation</summary>
+<div aria-hidden="true" class="study-image detail-facade"></div>
+<p>Measure cladding and openings by elevation. Include access and phasing in the build-up for remediation work.</p>
+<div class="trade-links"><a class="paper-link no-external" href="industries/remediation.html">Remediation ↗</a><a class="paper-link no-external" href="services/facade-remediation-cost-consultant.html">Façade costs ↗</a></div>
+</details>
+<details class="trade-cost" name="trade-study">
+<summary><span class="micro">05</span>Takeoffs and priced bills</summary>
+<div aria-hidden="true" class="study-image detail-cost"></div>
+<p>From PDF, DWG or IFC files to a checked bill in your format. We list assumptions, qualifications and tender queries separately.</p>
+<div class="trade-links"><a class="paper-link no-external" href="services/automated-quantity-takeoff.html">Quantity takeoff ↗</a><a class="paper-link no-external" href="services/cost-estimation-budget-planning.html">Tender pricing ↗</a></div>
+</details>
+<div class="trade-links">
+<a class="paper-link no-external" href="services/trade-specific-specialist-services.html">Specialist trades ↗</a>
+<a class="paper-link no-external" href="pl/">Polish tenders ↗</a>
 </div>
-<div class="proof-band">
-<div class="container">
-<div class="proof-band-head">
-<div class="proof-band-headline">
-<p>20 years measuring and pricing construction work in the UK, Australia and Poland.</p>
 </div>
-<div class="proof-band-sub">
-<p>Measured to NRM2, SMM7, AS 4000 or KNR/KNNR, whichever your bill is written to.</p>
+<div aria-hidden="true" class="trade-picture">
+<div class="study-image detail-dry"></div>
+<div class="study-image detail-frame"></div>
+<div class="study-image detail-fire"></div>
+<div class="study-image detail-facade"></div>
+<div class="study-image detail-cost"></div>
 </div>
+</section>
+<section class="home-section" id="practice">
+<div class="portrait">
+<img alt="Robert Kowalski" height="1890" loading="lazy" src="images/robert-kowalski.webp" width="1260"/>
 </div>
-<div class="proof-cards">
-<div class="proof-card">
-<div class="proof-card-label">
-<p>Main contractor · full takeoff</p>
+<div class="practice-copy">
+<div class="micro slash">Robert Kowalski   /   Quantity surveyor</div>
+<h2>I measure the work. When you call about a rate, you speak to me.</h2>
+<p>I’ve spent 20 years measuring and pricing construction work in the UK, Australia and Poland. I check every quantity against the drawings and explain any assumptions in the bill.</p>
+<a class="paper-link no-external" href="contact.html">Discuss your tender ↗</a>
 </div>
-<div class="proof-card-title">
-<p>Residential block, London</p>
-</div>
-<div class="proof-card-text">
-<p>Complete measured takeoff for the main contractor’s tender: 32 trade bills from one drawing set, issued in the contractor’s estimating format with a query register.</p>
-</div>
-<div class="proof-card-foot">
-<p>Bills issued in two weeks.</p>
-</div>
-</div>
-<div class="proof-card">
-<div class="proof-card-label">
-<p>Facade remediation · Gateway 2</p>
-</div>
-<div class="proof-card-title">
-<p>£15m package, Birmingham</p>
-</div>
-<div class="proof-card-text">
+</section>
+<section class="home-section work">
+<div class="micro slash">Other projects</div>
+<h2>Tender packages</h2>
+<article>
+<div>Drylining and screed</div>
+<h3>£7m package, residential tower, central London</h3>
+<p>Partitions, linings and MF ceilings measured by wall type from the GA plans; screed by zone. Bill in the subcontractor's own format.</p>
+</article>
+<article>
+<div>Facade remediation · Gateway 2</div>
+<h3>£15m package, Birmingham</h3>
 <p>Scope and cost from the FRAEW report and survey drawings, priced with access and phasing for the Gateway 2 submission.</p>
-</div>
-</div>
-<div class="proof-card">
-<div class="proof-card-label">
-<p>Drylining and screed</p>
-</div>
-<div class="proof-card-title">
-<p>£7m package, residential tower, central London</p>
-</div>
-<div class="proof-card-text">
-<p>Partitions, linings and MF ceilings measured by wall type from the GA plans; screed by zone. Bill in the subcontractor’s own format.</p>
-</div>
-</div>
-<div class="proof-card">
-<div class="proof-card-label">
-<p>Structural · Australia</p>
-</div>
-<div class="proof-card-title">
-<p>AUD 26m defence project, nine buildings</p>
-</div>
-<div class="proof-card-text">
-<p>Formwork, reinforcement and concrete by element from the structural set, priced in the contractor’s schedule format.</p>
-</div>
-</div>
-</div>
-<div class="proof-note">
-<p>Client names on request. Most of our work is subcontract tender support and stays confidential until award.</p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="what-we-measure-and-price">
-<h2 class="anchored" data-anchor-id="what-we-measure-and-price">What we measure and price</h2>
-<p>We measure and price single trade packages. Mostly for subcontractors bidding to a main contractor, sometimes for the main contractor checking what came back.</p>
-<table class="comparison-table">
-<thead>
-<tr>
-<th style="width: 28%;">
-Service
-</th>
-<th style="width: 46%;">
-What you get
-</th>
-<th>
-Measured to
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>
-<strong><a href="services/automated-quantity-takeoff.html">Quantity takeoff and bills of quantities</a></strong>
-</td>
-<td>
-Measured quantities by element, floor and block from 2D drawings, DWG or IFC models. Delivered in your bill format, with the assumptions listed.
-</td>
-<td>
-NRM2 · SMM7 · CITE/eBQ
-</td>
-</tr>
-<tr>
-<td>
-<strong><a href="services/cost-estimation-budget-planning.html">Tender pricing and bid support</a></strong>
-</td>
-<td>
-Priced bill, preliminaries, qualifications and a tender query register. Checked against the specification before it goes out.
-</td>
-<td>
-Your rates or ours
-</td>
-</tr>
-<tr>
-<td>
-<strong><a href="industries/remediation.html">Facade and cladding remediation</a></strong>
-</td>
-<td>
-Scope and cost from the FRAEW or EWS report and survey drawings. Access, phasing and Gateway 2 submission costs included.
-</td>
-<td>
-BSR Gateway 2 · PAS 9980
-</td>
-</tr>
-<tr>
-<td>
-<strong><a href="services/trade-specific-specialist-services.html">Specialist trade packages</a></strong>
-</td>
-<td>
-Drylining and screed, firestopping, structural frame, masonry and tiling. Boundary items with the next trade flagged.
-</td>
-<td>
-NRM2 · AS 4000 · AS 3700
-</td>
-</tr>
-<tr>
-<td>
-<strong><a href="./pl/">Poland: kosztorysy and PZP tenders</a></strong>
-</td>
-<td>
-Przedmiar robót, kosztorys ofertowy and kosztorys inwestorski for public and private tenders. Steel halls and prefabricated structures.
-</td>
-<td>
-KNR/KNNR · Norma PRO · PZP
-</td>
-</tr>
-</tbody>
-</table>
+</article>
+<article>
+<div>Structural · Australia</div>
+<h3>AUD 26m defence project, nine buildings</h3>
+<p>Formwork, reinforcement and concrete by element from the structural set, priced in the contractor's schedule format.</p>
+</article>
+<p class="note">We keep tender information confidential.</p>
 </section>
-<section class="level2" id="how-it-works">
-<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="send-the-pack">
-<h4 class="anchored" data-anchor-id="send-the-pack">Send the pack</h4>
-<p>Drawings, the specification, the tender bill if there is one, and your return date.</p>
-</section>
-<section class="level4 process-step" id="we-come-back-within-one-working-day">
-<h4 class="anchored" data-anchor-id="we-come-back-within-one-working-day">We come back within one working day</h4>
-<p>You get the scope we would measure, a fixed fee and a delivery date.</p>
-</section>
-<section class="level4 process-step" id="you-get-the-takeoff-or-priced-bill">
-<h4 class="anchored" data-anchor-id="you-get-the-takeoff-or-priced-bill">You get the takeoff or priced bill</h4>
-<p>In your format, with the assumptions listed.</p>
-</section>
+<section class="home-section pair" id="process">
+<div>
+<div class="micro slash">How it works</div>
+<h2>From drawings to a bill</h2>
 </div>
-<p>Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</section>
-<section class="level2" id="what-the-deliverable-looks-like">
-<h2 class="anchored" data-anchor-id="what-the-deliverable-looks-like">What the deliverable looks like</h2>
-<div class="deliverable-figure">
-<p><img alt="Trade bill of quantities for a drylining package, showing item reference, description and quantity in the contractor's report format" height="1397" src="images/deliverable-bill.webp" width="967"/></p>
-<div class="deliverable-caption">
-<p>A trade bill as it leaves us: item, description, quantity, in the contractor’s report format.</p>
-</div>
-</div>
-<div class="deliverable-figure">
-<p><img alt="Scaffold face schedule for a facade remediation tender, listing length, height to parapet, scaffold height and face area for each elevation with ground and access notes" height="413" src="images/deliverable-summary.webp" width="1400"/></p>
-<div class="deliverable-caption">
-<p>Scaffold face schedule for a facade remediation tender: lengths, heights, areas and access notes per elevation.</p>
-</div>
+<div>
+<div class="step"><span>01</span><div><h3>Send the pack</h3><p>Drawings, the specification, the tender bill if there is one, and your return date. Attach up to 20 MB or provide a download link for larger files.</p></div></div>
+<div class="step"><span>02</span><div><h3>We come back within one working day</h3><p>You get the scope we would measure, a fixed fee and a delivery date.</p></div></div>
+<div class="step"><span>03</span><div><h3>You get the takeoff or priced bill</h3><p>In your format, with the assumptions listed.</p></div></div>
 </div>
 </section>
-<section class="level2" id="who-does-the-work">
-<h2 class="anchored" data-anchor-id="who-does-the-work">Who does the work</h2>
-<p>Robert Kowalski. Twenty years measuring and pricing construction work in the UK, Australia and Poland. Facade and cladding remediation, drylining and screed, firestopping, structural and masonry packages.</p>
-<p>You deal with me directly. The person who measures your drawings is the person who answers the phone when your contracts manager queries a rate. I do not subcontract the measurement out, and I do not run more tenders at once than I can take proper care of. Where I use software to speed up measurement, I say so, and every quantity that leaves here has been checked against the drawings by hand.</p>
-<div class="split-panel">
-<div class="two-col">
-<div class="split-panel-text">
-<h2 class="anchored">
-What to send us
-</h2>
-<p>
-Drawings (PDF or DWG), the specification or NBS output, the tender bill if there is one, and your return date. IFC or Revit if you have a model. We do not need one.
-</p>
-<p>
-Attach a file up to 20 MB with the form. For a larger pack, use the Document download link field or ask us for an upload link.
-</p>
+<section class="home-section pair" id="questions">
+<div>
+<div class="micro slash">FAQ</div>
+<h2>Before you send<br/>your drawings</h2>
 </div>
-<div class="split-panel-text">
-<h2 class="anchored">
-What happens next
-</h2>
-<p>
-We read the pack and come back within one working day with the scope we would measure, a fixed fee and a delivery date.
-</p>
-<p>
-If it is not a package we can do well, we say so and tell you who does.
-</p>
-<div class="card-actions">
-<p><a class="cta-primary" href="./contact.html">Send us your drawings</a></p>
-</div>
-</div>
-</div>
+<div>
+<details class="faq-item">
+<summary class="faq-question">What do you need from me to start?</summary>
+<p class="faq-answer">Drawings as PDF or DWG, the specification or NBS output, the tender bill if there is one, and your return date. We read IFC from Revit, ArchiCAD and Tekla if you have a model, but we do not need one — most of what we measure comes off 2D drawings.</p>
+</details>
+<details class="faq-item">
+<summary class="faq-question">Is my package too small?</summary>
+<p class="faq-answer">No. Most of what we do is single trade packages.</p>
+</details>
+<details class="faq-item">
+<summary class="faq-question">What format does the takeoff or priced bill come back in?</summary>
+<p class="faq-answer">Yours. Excel in your estimating layout, a CITE/eBQ file for import, or the bill format your main contractor has issued. Tell us what your estimator works in and we deliver to it.</p>
+</details>
+<details class="faq-item">
+<summary class="faq-question">What does it cost?</summary>
+<p class="faq-answer">Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
+</details>
+<details class="faq-item">
+<summary class="faq-question">How accurate are the quantities?</summary>
+<p class="faq-answer">Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently asked questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What do you need from me to start?</strong></p>
+<section class="home-section enquiry">
+<div>
+<h2>Send your drawings.</h2>
+<p>PDF or DWG drawings are enough to start. Include the specification, trade package and tender return date.</p>
+<a class="cta-primary action no-external" href="contact.html">Send us your drawings <i aria-hidden="true">↗</i></a>
+<a class="cta-secondary trial no-external" href="contact.html#sample">Free sample takeoff</a>
+<p>Tender due within 72 hours? Call <a class="trial cta-secondary" href="tel:+442032399967">+44 (0) 20 3239 9967</a>.</p>
 </div>
-<div class="faq-answer">
-<p>A: Drawings as PDF or DWG, the specification or NBS output, the tender bill if there is one, and your return date. We read IFC from Revit, ArchiCAD and Tekla if you have a model, but we do not need one — most of what we measure comes off 2D drawings.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Is my package too small?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: No. Most of what we do is single trade packages.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What format does the takeoff or priced bill come back in?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yours. Excel in your estimating layout, a CITE/eBQ file for import, or the bill format your main contractor has issued. Tell us what your estimator works in and we deliver to it.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What does it cost?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are the quantities?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="send-us-the-drawings-for-your-next-tender">
-<h2 class="anchored" data-anchor-id="send-us-the-drawings-for-your-next-tender">Send us the drawings for your next tender</h2>
-<div class="callout-box text-center">
-<p>Send one package and see what comes back. If your return date is inside 72 hours, ring instead.</p>
-<p><a class="cta-primary" href="./contact.html">Send us your drawings</a> <a class="cta-secondary" href="./contact.html#sample">Free sample takeoff</a></p>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-</div>
+<div aria-hidden="true" class="study-image detail-cost"></div>
 </section>
 </div>
 </main> <!-- /main -->
@@ -811,13 +781,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1222,6 +1185,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="./js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="./js/consent-banner.js"></script>
+<script src="./js/consent-banner.js?v=20261212"></script>
 <script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

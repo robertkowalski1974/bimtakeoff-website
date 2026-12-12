@@ -497,37 +497,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<link href="../../css/home.css" rel="stylesheet"/>
+<link href="../../css/practice.css" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+<div>
+<div class="micro slash">Kosztorysowanie</div>
+<h1>Kosztorys ofertowy i planowanie budżetu<span>.</span></h1>
+<p>Wycenimy roboty na podstawie przedmiaru, rysunków lub modelu BIM. Przed złożeniem oferty sprawdzimy kosztorys ze specyfikacją.</p>
+<a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="kosztorys-ofertowy-i-planowanie-budżetu">
-<h1>Kosztorys ofertowy i planowanie budżetu</h1>
-<section class="level3" id="dwadzieścia-lat-kosztorysów-w-polsce-wielkiej-brytanii-i-australii">
-<h3 class="anchored" data-anchor-id="dwadzieścia-lat-kosztorysów-w-polsce-wielkiej-brytanii-i-australii">Dwadzieścia lat kosztorysów w Polsce, Wielkiej Brytanii i Australii</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Kosztorys ofertowy z Twojego przedmiaru, rysunków lub modelu BIM, sprawdzony ręcznie ze specyfikacją przed złożeniem oferty.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kosztorys ofertowy</strong> z narzutami, zestawieniem RMS i tabelą elementów scalonych
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kosztorys inwestorski</strong> dla zamawiającego publicznego, zgodnie z rozporządzeniem
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Format, którego wymaga zamawiający</strong> — Norma PRO, Zuzia, ATH lub Excel
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-</div>
+<div aria-hidden="true" class="study-image detail-cost"></div>
 </div>
 <div class="container">
 <div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
@@ -1158,6 +1139,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="https://www.bimtakeoff.com/js/consent-banner.js"></script>
+<script>
+// Resolve the shared script from the site root in production and preview.
+var consentScript = document.createElement('script');
+consentScript.src = '/js/consent-banner.js?v=20261212';
+document.head.appendChild(consentScript);
+</script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

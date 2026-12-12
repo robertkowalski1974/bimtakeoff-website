@@ -497,13 +497,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="page-banner">
-<section class="level1 container" id="kosztorys-inwestorski-i-kosztorys-ofertowy">
-<h1>Kosztorys inwestorski i kosztorys ofertowy</h1>
-<div class="page-banner-lead">
-<p>Dwa dokumenty, dwa cele i dwie podstawy. Kosztorys inwestorski ustala wartość zamówienia dla zamawiającego, kosztorys ofertowy wycenia ofertę wykonawcy.</p>
+<link href="../../css/home.css" rel="stylesheet"/>
+<link href="../../css/practice.css" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+<div>
+<div class="micro slash">Kosztorysowanie</div>
+<h1>Kosztorys inwestorski i ofertowy<span>.</span></h1>
+<p>Kosztorys inwestorski służy zamawiającemu do ustalenia wartości zamówienia. Kosztorys ofertowy określa cenę, którą wykonawca podaje w ofercie.</p>
+<a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-</section>
+<div aria-hidden="true" class="study-image detail-cost"></div>
 </div>
 <div class="container">
 <section class="level2" id="na-czym-polega-różnica">
@@ -1067,6 +1072,11 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
 <script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script src="https://www.bimtakeoff.com/js/consent-banner.js"></script>
+<script>
+// Resolve the shared script from the site root in production and preview.
+var consentScript = document.createElement('script');
+consentScript.src = '/js/consent-banner.js?v=20261212';
+document.head.appendChild(consentScript);
+</script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
