@@ -182,13 +182,13 @@ author-meta: Robert Kowalski
 <section class="home-section portfolio" id="projects" aria-labelledby="projects-title">
   <div class="micro slash">Realizacje</div>
   <div class="portfolio-heading">
-    <h2 id="projects-title">Co sprawdzamy przed wysyłką<span>.</span></h2>
-    <p>Opisujemy rzeczywiste zlecenia bez nazw klientów. Rysunki, oznaczenia i liczby w przykładach są fikcyjne.</p>
+    <h2 id="projects-title">Trzy zlecenia od środka<span>.</span></h2>
+    <p>Opisujemy rzeczywiste zlecenia bez nazw klientów. Budynek, dokumenty i liczby w przykładach są fikcyjne.</p>
   </div>
   <div class="portfolio-grid">
     <a class="no-external project-link" href="realizacje/przetarg-dwuetapowy.html">
       <div class="project-image">
-        <img class="study-plate" src="../images/details/tender-stages.svg" alt="" width="800" height="1560" loading="lazy">
+        <img src="../images/courtyard-elevation.webp" alt="" width="1536" height="1024" loading="lazy">
       </div>
       <span class="micro"><b>01</b> &nbsp; / &nbsp; Przetarg dwuetapowy</span>
       <h3>Oferta przed ukończeniem projektu</h3>
@@ -197,7 +197,10 @@ author-meta: Robert Kowalski
     </a>
     <a class="no-external project-link" href="realizacje/kontrola-dokumentacji-bsr.html">
       <div class="project-image">
-        <img class="study-plate" src="../images/details/report-check.svg" alt="" width="800" height="1560" loading="lazy">
+        <div class="file-preview" aria-hidden="true">
+          <span><b>Plik A &nbsp; / &nbsp; R07</b><em>Badanie płyty</em><mark>TX-314</mark></span>
+          <span><b>Plik B &nbsp; / &nbsp; R07</b><em>Badanie płyty</em><mark>TX-341</mark></span>
+        </div>
       </div>
       <span class="micro"><b>02</b> &nbsp; / &nbsp; Odpowiedź dla BSR</span>
       <h3>Jedna rewizja, dwa różne raporty</h3>
@@ -206,7 +209,7 @@ author-meta: Robert Kowalski
     </a>
     <a class="no-external project-link" href="realizacje/przedmiar-lazienek.html">
       <div class="project-image">
-        <img class="study-plate" src="../images/details/room-types.svg" alt="" width="800" height="1560" loading="lazy">
+        <img src="../images/details/room-types.svg" alt="" width="536" height="454" loading="lazy">
       </div>
       <span class="micro"><b>03</b> &nbsp; / &nbsp; Przedmiar hydroizolacji</span>
       <h3>Prawidłowa liczba, błędny typ łazienki</h3>

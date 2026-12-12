@@ -103,32 +103,34 @@ local function building(marks, label)
 end
 
 -- Exploded reference detail. It explains the rows but has no measured marks.
-local function detail(control, label)
+local function detail(control, label, full)
   local function part(n, y, geometry)
+    local caption = full and fmt([[
+      <text x="475" y="%d" fill="currentColor">0%d</text>
+      <text x="475" y="%d" fill="currentColor" class="ps-part-name">%s</text>
+      <rect x="453" y="%d" width="300" height="90" class="ps-hit"/>]],
+      y-9,n,y+22,lines[n].name,y-45) or ""
     return fmt([[<g %s>%s
        <path class="ps-leader" d="M354 %d h105"/>
-       <circle cx="354" cy="%d" r="4" fill="currentColor"/>
-       <text x="475" y="%d" fill="currentColor">0%d</text>
-       <text x="475" y="%d" fill="currentColor" class="ps-part-name">%s</text>
-       <rect x="453" y="%d" width="300" height="90" class="ps-hit"/>
-    </g>]],control(n), geometry, y,y,y-9,n,y+22,lines[n].name,y-45)
+       <circle cx="354" cy="%d" r="4" fill="currentColor"/>%s
+    </g>]],control(n), geometry, y,y,caption)
   end
-  return [[<svg class="ps-detail" viewBox="0 0 760 530" role="group" aria-label="]] .. label .. [[">
+  return [[<svg class="ps-detail" viewBox="0 0 760 580" role="group" aria-label="]] .. label .. [[">
     <defs>
       <linearGradient id="ps-section" x2=".95" y2="1">
-        <stop stop-color="#1b272d"/><stop offset=".58" stop-color="#62747b"/><stop offset="1" stop-color="#364349"/>
+        <stop class="ps-sky" stop-color="#1b272d"/><stop class="ps-horizon" offset=".58" stop-color="#62747b"/><stop class="ps-ground" offset="1" stop-color="#364349"/>
       </linearGradient>
     </defs>
-    <path d="M94 41v382M363 94v396M151 20v369M418 74v385" stroke="#b3b6b5" opacity=".7" stroke-width="1" stroke-dasharray="4 6"/>
+    <path fill="none" d="M94 41v382M363 94v396M151 20v369M418 74v385" stroke="#b3b6b5" opacity=".7" stroke-width="1" stroke-dasharray="4 6"/>
     <g transform="matrix(1 .2 0 1 98 119)" fill="none" stroke="#adb0aa" stroke-width="1.2">
        <path d="M-19 0h-26m13-10v260m-12-10h25M-37 5l10-10m-10 250 10-10"/>
-       <path d="M0-3v-25m266 25v-25M-8-17h282M-5-12l10-10m256 10 10-10"/>
+       <path d="M0 360v46m266-46v46M-8 390h282M-5 395l10-10m256 10 10-10"/>
        <g class="ps-dims">
-         <text x="133" y="-11">]]..width..[[ mm</text>
+         <text x="133" y="396">]]..width..[[ mm</text>
          <text transform="translate(-32 120) rotate(-90)" y="6">]]..height..[[ mm</text>
        </g>
     </g>]] ..
-    part(1,82,[[
+    part(1,119,[[
       <g transform="matrix(1 .2 0 1 90 42)" class="ps-metal">
         <path d="M0 22l54-30v-18l270 0v18l-54 30z"/>
         <path d="M54-26v18h270v-18zM0 22h270v12H0z" class="ps-fold"/>
@@ -137,14 +139,19 @@ local function detail(control, label)
     part(2,282,[[
       <g transform="matrix(1 .2 0 1 98 119)">
         <path d="M0 0l38-22h266L266 0zM266 0l38-22v240l-38 22z" fill="#797974" stroke="#cbccc6"/>
-        <path d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"/>
+        <path class="ps-profile" d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"/>
         <path d="M11 11h75v218H11zM99 11h156v218H99z" fill="url(#ps-section)" stroke="#d4d1c6" stroke-width="2"/>
         <path d="M12 12h72L12 89zm88 0h146L100 163zm155 206-11 11H129L255 97z" fill="#ced4cf" opacity=".13"/>
         <path d="M13 21l63 198M13 219L76 21" stroke="#c1d0d5" stroke-dasharray="3 5" fill="none" opacity=".65"/>
         <path d="M9 176h80m-80 5h80M271-3v239m10-245v240m10-245v242" stroke="#272b2c" fill="none" stroke-width="2"/>
+        <g stroke="#d6e1de" stroke-width="1" fill="none" opacity=".8">
+          <path d="M5 5h256v230H5zM91 5v230m4-230v230M14 14h69v211H14zM102 14h150v211H102z"/>
+          <path d="M255 146l-79 80m76-59-58 59m28-13 30-30" opacity=".62"/>
+        </g>
+        <path d="M79 104h5v20h-5zM81 111H65v4h16" fill="#b9c3c0" stroke="#435152"/>
         <path class="ps-ink ps-pane" d="M1 1h264v238H1z"/>
       </g>]]) ..
-    part(3,464,[[
+    part(3,480,[[
       <g transform="matrix(1 .2 0 1 79 430)" class="ps-metal">
         <path d="M0 0l66-42h272L272 0z"/>
         <path class="ps-fold" d="M0 0h272v17H0zM66-42v-11h272v11z"/>
@@ -238,8 +245,42 @@ local function render(args)
     panels[i]=breakdown(i)
   end
   local detailName=tr("Window detail","Detal okna")
-  local drawing=detail(part,detailName)
-  local drawings=full and fmt([[
+  local drawing=detail(part,detailName,full)
+  local note=tr("The drawings, quantities and prices are fictional. Rates exclude waste, overheads, profit and VAT.",
+                "Rysunki, ilości i ceny są fikcyjne. Ceny nie uwzględniają odpadów, kosztów pośrednich, zysku ani VAT.")
+  if not full then
+    -- The labelled parts are native controls, including when scripting is off.
+    local labels={}
+    for i,line in ipairs(lines) do
+      labels[i]=fmt([[<label class="ps-choice"><input type="radio" name="component" value="%d"%s>
+        <span><b>0%d · %s</b>%s</span></label>]],i,i==1 and " checked" or "",i,quantity(i,line.qty),line.name)
+    end
+    return pandoc.RawBlock("html",fmt([[
+      <section class="ps-demo ps-rate" id="rate-example" tabindex="-1" aria-labelledby="ps-title">
+        <div class="ps-stage">
+          <h2 class="micro slash" id="ps-title">%s</h2>
+          <fieldset class="ps-views">
+            <legend class="visually-hidden">%s</legend>
+            %s%s
+          </fieldset>
+          <div class="ps-elevations"><span>%s</span><strong>%s</strong></div>
+        </div>
+        <div class="ps-paper">
+          <div class="micro slash">%s</div>
+          <div class="ps-lines" role="status" aria-atomic="true">%s</div>
+          <p class="ps-note">%s</p>
+          <a class="folio-link no-external" href="%s">%s <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>]],
+      tr("Select a part of the window","Wybierz element okna"),tr("Bill item","Pozycja kosztorysu"),
+      drawing,table.concat(labels),
+      fmt("%s %d &nbsp; + &nbsp; %s %d",faces[1].name,#faces[1].openings,faces[2].name,#faces[2].openings),
+      fmt("%d %s",openings,tr("openings","otwory")),
+      tr("Sample estimate &nbsp; / &nbsp; GBP","Przykładowa wycena &nbsp; / &nbsp; GBP"),table.concat(panels),note,
+      tr('../tender-winning.html#priced-scope','../wygrywanie-przetargow.html#priced-scope'),
+      tr("Check the quantities on both elevations","Sprawdź ilości na obu elewacjach")))
+  end
+  local drawings=fmt([[
     <div class="ps-switch" hidden>
       <button type="button" aria-pressed="true">%s</button>
       <button type="button" aria-pressed="false">%s</button>
@@ -254,23 +295,15 @@ local function render(args)
       <p class="ps-reference" hidden>%s</p>
     </div>]],tr("Elevations","Elewacje"),detailName,building(mark,tr("South and east elevations","Elewacja południowa i wschodnia")),
       drawing,table.concat(totals),tr("Typical detail only. Quantities come from the elevations.","Detal poglądowy. Ilości wynikają z pomiaru na elewacjach."))
-    or '<div class="ps-views">'..drawing..'</div>'
   local instructions=tr("Select a mark to check its price. Select a bill item to find it on both elevations.",
                           "Wybierz element, aby sprawdzić cenę. Wybierz pozycję kosztorysu, aby zobaczyć ją na obu elewacjach.")
-  local bill=full and fmt([[
+  local bill=fmt([[
       <p class="ps-help" hidden>%s</p>
       <div class="ps-rows" role="group" aria-label="%s">%s</div>
       <div class="ps-live" role="status" aria-atomic="true"></div>
       %s]],instructions,tr("Bill items","Pozycje kosztorysu"),table.concat(rows),table.concat(panels))
-    or breakdown(1)
-  local cta=full and tr('contact.html#sample','kontakt.html#probny') or
-                     tr('../tender-winning.html#priced-scope','../wygrywanie-przetargow.html#priced-scope')
-  local link=full and tr("Request a free sample takeoff","Zamów bezpłatny przedmiar próbny")
-                 or tr("Find the flashings on both elevations","Zobacz obróbki na obu elewacjach")
-  local heading=full and tr("Where is this priced","Gdzie to wyceniono")
-                     or tr("What’s in the rate","Co obejmuje cena jednostkowa")
   return pandoc.RawBlock("html",fmt([[
-    <section class="ps-demo %s" id="%s" tabindex="-1" aria-labelledby="ps-title">
+    <section class="ps-demo ps-bill" id="priced-scope" tabindex="-1" aria-labelledby="ps-title">
       <div class="ps-stage">
         <div class="ps-stamp">%s</div>
         %s
@@ -282,11 +315,11 @@ local function render(args)
         <p class="ps-note">%s</p>
         <a class="folio-link no-external" href="%s">%s <span aria-hidden="true">↗</span></a>
       </div>
-    </section>]],full and "ps-bill" or "ps-rate",full and "priced-scope" or "rate-example",
+    </section>]],
       tr("Fictional project","Projekt fikcyjny"),drawings,tr("Sample bill &nbsp; / &nbsp; GBP","Przykładowy kosztorys &nbsp; / &nbsp; GBP"),
-      heading,bill,tr("The drawings, quantities and prices are fictional. Rates exclude waste, overheads, profit and VAT.",
-        "Rysunki, ilości i ceny są fikcyjne. Ceny nie uwzględniają odpadów, kosztów pośrednich, zysku ani VAT."),
-      cta,link))
+      tr("Where is this priced","Gdzie to wyceniono"),bill,note,
+      tr('contact.html#sample','kontakt.html#probny'),
+      tr("Request a free sample takeoff","Zamów bezpłatny przedmiar próbny")))
 end
 
 return {["priced-example"]=render}

@@ -9,19 +9,38 @@ author-meta: Robert Kowalski
 ```{=html}
 <link rel="stylesheet" href="../css/case-studies.css">
 <div class="folio project-story">
-  <header class="story-opening folio-dark">
+  <header class="story-opening study-example story-plan">
     <div class="folio-copy">
-      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 03</div>
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 03 · Waterproofing</div>
       <h1>Right count, wrong bathroom<span>.</span></h1>
-      <p>The number of bathrooms matched the drawings. But the summary assigned a group of rooms to the wrong layout. Each repeat would have carried the same measurement error into the price.</p>
-      <div class="folio-actions">
-        <a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a>
-      </div>
+      <p>The schedule assigned rooms to the wrong layout. Each repeat would carry the same error into the waterproofing price.</p>
     </div>
 
-    <section class="study-example" aria-labelledby="illustration">
-      <h2 id="illustration" class="micro">Illustration · Invented plans and quantities</h2>
-      <img class="study-plate" src="../images/details/room-types.svg" alt="" width="800" height="1560" fetchpriority="high">
+    <figure class="study-visual">
+      <div class="room-board">
+        <div class="room-edge" aria-hidden="true"><span>Floor waterproofing</span><span>Dimensions / mm</span></div>
+        <svg viewBox="0 0 536 454" role="img" aria-label="Bathroom floor plan. The right wall moves out by 500 mm in type B.">
+          <use class="base" href="../images/details/room-types.svg#base"/>
+          <use class="extension" href="../images/details/room-types.svg#extension"/>
+          <path class="membrane" d="M125 77H365V365H125Z"/>
+          <use class="east" href="../images/details/room-types.svg#east"/>
+          <use class="change" href="../images/details/room-types.svg#change"/>
+          <g class="room-dims" text-anchor="middle">
+            <text data-view="1" x="245" y="24">2000</text>
+            <text data-view="2" x="275" y="24">2500</text>
+            <path class="extended-rule" d="M365 32H425"/>
+            <g data-view="3">
+              <text x="245" y="24">2000</text>
+              <text x="395" y="24" fill="#8f4100">500</text>
+            </g>
+          </g>
+        </svg>
+        <div class="room-edge plan-key"><span>Floor area</span><strong><span data-view="1">4.80 m²</span><span data-view="2">6.00 m²</span><span data-view="3">+1.20 m²</span></strong></div>
+      </div>
+      <figcaption class="study-note">Illustrative plan. All dimensions and quantities are fictional.</figcaption>
+    </figure>
+
+    <div class="study-controls">
       <fieldset>
         <legend class="visually-hidden">Compare the scheduled and drawn room types</legend>
         <label><input type="radio" name="view" value="1" checked><span>Type A</span></label>
@@ -33,19 +52,20 @@ author-meta: Robert Kowalski
         <p data-view="2"><strong>8 × (2.50 m × 2.40 m) = 48.00 m²</strong>The plan shows type B. Each bathroom is 500 mm wider. The number of rooms stays at eight.</p>
         <p data-view="3"><strong>+9.60 m² across 8 rooms</strong>The extra strip is 0.50 × 2.40 m per room. Multiply 1.20 m² by eight to see the change in floor waterproofing.</p>
       </div>
-    </section>
+      <div class="folio-actions"><a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a></div>
+    </div>
   </header>
 
   <section id="project" class="folio-section">
     <div>
-      <div class="micro slash">Waterproofing takeoff</div>
+      <div class="micro slash">The commission</div>
       <h2>Which drawing did the total come from?</h2>
+      <h3>Outcome</h3>
+      <p>The subcontractor confirmed the discrepancy and corrected the type in their own schedule before pricing. They could use the original measurements for each type.</p>
     </div>
     <div>
       <p>The subcontractor needed a waterproofing measurement for each bathroom type. They would multiply those measurements by the number of rooms in their schedule.</p>
       <p>We checked the summary against the block schedules and drawings. The summary used a room type from a different block. We sent the contractor the drawing references and the finish that distinguished the two layouts.</p>
-      <h3>Outcome</h3>
-      <p>The subcontractor confirmed the discrepancy and corrected the type in their own schedule before pricing. They could use the original measurements for each type.</p>
       <p><a class="no-external" href="../services/automated-quantity-takeoff.html">Quantity takeoff and bills of quantities <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>

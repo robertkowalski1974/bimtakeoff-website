@@ -182,13 +182,13 @@ author-meta: Robert Kowalski
 <section class="home-section portfolio" id="projects" aria-labelledby="projects-title">
   <div class="micro slash">Selected work</div>
   <div class="portfolio-heading">
-    <h2 id="projects-title">Before we send the file<span>.</span></h2>
-    <p>The projects are real. We use fictional drawings, references and figures in the examples to protect our clients.</p>
+    <h2 id="projects-title">Inside three projects<span>.</span></h2>
+    <p>These are real commissions. We use a fictional building, documents and figures to protect our clients.</p>
   </div>
   <div class="portfolio-grid">
     <a class="no-external project-link" href="case-studies/two-stage-tender.html">
       <div class="project-image">
-        <img class="study-plate" src="images/details/tender-stages.svg" alt="" width="800" height="1560" loading="lazy">
+        <img src="images/courtyard-elevation.webp" alt="" width="1536" height="1024" loading="lazy">
       </div>
       <span class="micro"><b>01</b> &nbsp; / &nbsp; Two-stage tender</span>
       <h3>A bid before the design was final</h3>
@@ -197,7 +197,10 @@ author-meta: Robert Kowalski
     </a>
     <a class="no-external project-link" href="case-studies/bsr-document-check.html">
       <div class="project-image">
-        <img class="study-plate" src="images/details/report-check.svg" alt="" width="800" height="1560" loading="lazy">
+        <div class="file-preview" aria-hidden="true">
+          <span><b>File A &nbsp; / &nbsp; R07</b><em>Panel test</em><mark>TX-314</mark></span>
+          <span><b>File B &nbsp; / &nbsp; R07</b><em>Panel test</em><mark>TX-341</mark></span>
+        </div>
       </div>
       <span class="micro"><b>02</b> &nbsp; / &nbsp; BSR response</span>
       <h3>One revision, two reports</h3>
@@ -206,7 +209,7 @@ author-meta: Robert Kowalski
     </a>
     <a class="no-external project-link" href="case-studies/bathroom-takeoff.html">
       <div class="project-image">
-        <img class="study-plate" src="images/details/room-types.svg" alt="" width="800" height="1560" loading="lazy">
+        <img src="images/details/room-types.svg" alt="" width="536" height="454" loading="lazy">
       </div>
       <span class="micro"><b>03</b> &nbsp; / &nbsp; Waterproofing takeoff</span>
       <h3>Right count, wrong bathroom</h3>

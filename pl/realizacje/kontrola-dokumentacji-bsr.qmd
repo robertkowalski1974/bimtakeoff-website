@@ -10,19 +10,62 @@ lang: pl
 ```{=html}
 <link rel="stylesheet" href="../../css/case-studies.css">
 <div class="folio project-story">
-  <header class="story-opening folio-dark">
+  <header class="story-opening study-example story-audit">
     <div class="folio-copy">
-      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 02</div>
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 02 · Odpowiedź dla BSR</div>
       <h1>Dwa raporty z tym samym numerem rewizji<span>.</span></h1>
-      <p>Tylko jeden z dwóch raportów o elewacji zawierał właściwy numer badania płyty. Który plik wysłać do brytyjskiego nadzoru budowlanego (BSR)?</p>
-      <div class="folio-actions">
-        <a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a>
-      </div>
+      <p>Oba pliki miały tę samą datę. Tylko jeden podawał właściwy numer badania płyty. Który wysłać do brytyjskiego nadzoru budowlanego (BSR)?</p>
     </div>
 
-    <section class="study-example" aria-labelledby="illustration">
-      <h2 id="illustration" class="micro">Przykład · Fikcyjne dokumenty i oznaczenia</h2>
-      <img class="study-plate" src="../../images/details/report-check.svg" alt="" width="800" height="1560" fetchpriority="high">
+    <figure class="study-visual">
+      <div class="file-desk">
+        <div class="file-leaf file-a" data-view="1">
+          <div class="file-id"><b>Plik A</b><span>R07</span></div>
+          <div class="file-name">Raport o elewacji</div>
+          <div class="file-date">Wydano 14.06.2025</div>
+          <div class="file-text">
+            <b>4.2 &nbsp; Płyty elewacyjne</b>
+            <p>Dla płyty P-04 przyjęto wynik badania</p>
+            <mark>TX-<strong>314</strong></mark>
+          </div>
+          <div class="file-foot"><span>F / 04</span><span>Strona 8 / 12</span></div>
+        </div>
+        <div class="file-leaf file-cert" data-view="2">
+          <div class="file-id"><b>Źródło</b><span>01</span></div>
+          <div class="file-name">Certyfikat badania</div>
+          <div class="file-date">Wydano 09.04.2025</div>
+          <div class="file-text">
+            <b>Próbka &nbsp; P-04</b>
+            <p>Płyta elewacyjna. Numer badania laboratoryjnego</p>
+            <mark>TX-<strong>341</strong></mark>
+          </div>
+          <div class="file-foot"><span>P-04</span><span>1 / 1</span></div>
+        </div>
+        <div class="file-leaf file-b">
+          <div class="file-id"><b>Plik B</b><span>R07</span></div>
+          <div class="file-name">Raport o elewacji</div>
+          <div class="file-date">Wydano 14.06.2025</div>
+          <div class="file-text">
+            <b>4.2 &nbsp; Płyty elewacyjne</b>
+            <p>Dla płyty P-04 przyjęto wynik badania</p>
+            <mark>TX-<strong>341</strong></mark>
+          </div>
+          <div class="file-foot"><span>F / 04</span><span>Strona 8 / 12</span></div>
+        </div>
+        <div class="file-leaf file-list" data-view="3">
+          <div class="file-id"><b>Plik B &nbsp; / &nbsp; R07</b><span>14.06.2025</span></div>
+          <div class="file-name">Spis załączników</div>
+          <div class="file-index"><strong>W raporcie</strong><strong>W folderze</strong></div>
+          <div class="file-index"><span><b>01</b>Certyfikat badania płyty</span><span>TX-341.pdf</span></div>
+          <div class="file-index"><span><b>02</b>Wykaz płyt</span><span>P-04.pdf</span></div>
+          <div class="file-index"><span><b>03</b>Rysunek elewacji</span><span>E-02.pdf</span></div>
+          <div class="file-foot"><span>F / 04</span><span>Strona 12 / 12</span></div>
+        </div>
+      </div>
+      <figcaption class="study-note">Przykład kontroli. Dokumenty, daty i numery są fikcyjne.</figcaption>
+    </figure>
+
+    <div class="study-controls">
       <fieldset>
         <legend class="visually-hidden">Wybierz etap kontroli dokumentacji</legend>
         <label><input type="radio" name="view" value="1" checked><span>Porównanie</span></label>
@@ -34,19 +77,20 @@ lang: pl
         <p data-view="2"><strong>TX-341 pasuje do pliku B</strong>Certyfikat wskazuje badanie TX-341. Plik A nadal odsyła do TX-314. Do odpowiedzi wybieramy plik B.</p>
         <p data-view="3"><strong>Plik B i 3 załączniki</strong>Każdej pozycji w spisie musi odpowiadać plik w folderze. Przed wysyłką otwieramy wszystkie trzy.</p>
       </div>
-    </section>
+      <div class="folio-actions"><a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a></div>
+    </div>
   </header>
 
   <section id="project" class="folio-section">
     <div>
-      <div class="micro slash">Odpowiedź dla BSR</div>
+      <div class="micro slash">Przebieg zlecenia</div>
       <h2>Czy każdy załącznik ze spisu jest w folderze?</h2>
+      <h3>Wynik</h3>
+      <p>Po uzyskaniu zgody klienta wysłaliśmy odpowiedź do BSR. Tego samego dnia urząd potwierdził odbiór i przekazał dokumentację do oceny. Na tym etapie czekaliśmy jeszcze na decyzję.</p>
     </div>
     <div>
       <p>Porównaliśmy numer badania z certyfikatem płyty i poprosiliśmy autora raportu o korektę. Sprawdziliśmy poprawiony plik i wstawiliśmy go we wszystkich częściach odpowiedzi, które zawierały raport.</p>
       <p>Inny dokument wymieniał załączniki, których brakowało w folderze. Uzupełniliśmy pliki i sprawdziliśmy komplet dokumentów z listą pytań BSR. Następnie przekazaliśmy całość klientowi do weryfikacji.</p>
-      <h3>Wynik</h3>
-      <p>Po uzyskaniu zgody klienta wysłaliśmy odpowiedź do BSR. Tego samego dnia urząd potwierdził odbiór i przekazał dokumentację do oceny. Na tym etapie czekaliśmy jeszcze na decyzję.</p>
       <p><a class="no-external" href="../branze/remediacja.html">Wycena prac przy modernizacji budynków <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>

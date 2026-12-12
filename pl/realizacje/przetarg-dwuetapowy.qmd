@@ -10,19 +10,27 @@ lang: pl
 ```{=html}
 <link rel="stylesheet" href="../../css/case-studies.css">
 <div class="folio project-story">
-  <header class="story-opening folio-dark">
+  <header class="story-opening study-example story-tender">
     <div class="folio-copy">
-      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 01</div>
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 01 · Przetarg dwuetapowy</div>
       <h1>Wycena elewacji przed ukończeniem projektu<span>.</span></h1>
-      <p>Wykonawca musiał złożyć ofertę, gdy projektanci jeszcze ustalali, które elementy elewacji można zachować. Potrzebował jasnego podziału kosztów.</p>
-      <div class="folio-actions">
-        <a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a>
-      </div>
+      <p>Wykonawca musiał złożyć ofertę, choć projektanci wciąż ustalali, które elementy elewacji można zachować.</p>
     </div>
 
-    <section class="study-example" aria-labelledby="illustration">
-      <h2 id="illustration" class="micro">Przykład · Fikcyjne wymiary i stawki</h2>
-      <img class="study-plate" src="../../images/details/tender-stages.svg" alt="" width="800" height="1560" fetchpriority="high">
+    <figure class="study-visual">
+      <div class="courtyard">
+        <img src="../../images/courtyard-elevation.webp" alt="Wizualizacja dziedzińca z dwunastoma płytami nad przeszklonym parterem." width="1536" height="1024" fetchpriority="high">
+        <svg viewBox="0 0 960 640" aria-hidden="true">
+          <use class="panel-measure" href="../../images/details/tender-stages.svg#measure"/>
+          <use class="exposed" href="../../images/details/tender-stages.svg#exposed"/>
+          <use class="reclad" href="../../images/details/tender-stages.svg#reclad"/>
+        </svg>
+        <span class="panel-tag" aria-hidden="true">7,5 m²</span>
+      </div>
+      <figcaption class="study-note">Wizualizacja fikcyjnego budynku. Przykładowe wymiary i stawki.</figcaption>
+    </figure>
+
+    <div class="study-controls">
       <fieldset>
         <legend class="visually-hidden">Wybierz etap prac elewacyjnych</legend>
         <label><input type="radio" name="view" value="1" checked><span>Stan istniejący</span></label>
@@ -30,23 +38,24 @@ lang: pl
         <label><input type="radio" name="view" value="3"><span>Nowe płyty</span></label>
       </fieldset>
       <div class="study-result" role="status" aria-atomic="true">
-        <p data-view="1"><strong>12 płyt · 90 m²</strong>Cztery płyty na każdej z trzech kondygnacji. Każda ma 2,50 × 3,00 m. Pomarańczowe kreskowanie oznacza zakres wymiany.</p>
-        <p data-view="2"><strong>90 m² × 35 GBP/m² = 3 150 GBP</strong>Zdejmujemy płyty i zachowujemy konstrukcję. Stawkę za demontaż odnosimy wyłącznie do zaznaczonej powierzchni.</p>
-        <p data-view="3"><strong>90 m² × 180 GBP/m² = 16 200 GBP</strong>Po doliczeniu 3 150 GBP za demontaż obie pozycje dają 19 350 GBP. Osobno wyceniamy dostęp i projekt.</p>
+        <p data-view="1"><strong>12 płyt × 7,50 m² = 90 m²</strong>Zaznaczona płyta ma 3,00 × 2,50 m. Wymiana obejmuje cztery płyty w każdym z trzech rzędów.</p>
+        <p data-view="2"><strong>90 m² × 35 GBP/m² = 3 150 GBP</strong>Zdejmujemy wszystkie płyty. Konstrukcja wsporcza zostaje, więc jej wymiany nie ma w tej pozycji.</p>
+        <p data-view="3"><strong>90 m² × 180 GBP/m² = 16 200 GBP</strong>Z demontażem to 19 350 GBP. Koszt dostępu do elewacji i wynagrodzenie projektantów wyceniamy osobno.</p>
       </div>
-    </section>
+      <div class="folio-actions"><a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a></div>
+    </div>
   </header>
 
   <section id="project" class="folio-section">
     <div>
-      <div class="micro slash">Przetarg dwuetapowy</div>
+      <div class="micro slash">Przebieg zlecenia</div>
       <h2>Które koszty wykonawca mógł już potwierdzić?</h2>
+      <h3>Wynik</h3>
+      <p>Wykonawca wygrał przetarg i rozpoczął etap prac przygotowawczych na podstawie umowy PCSA. Razem z projektantami mógł dopracować projekt i zweryfikować koszty robót.</p>
     </div>
     <div>
       <p>Odpowiadaliśmy za część handlową i kosztową oferty. Oddzieliliśmy koszty projektowania od kosztów robót. Przy każdej usłudze projektowej zaznaczyliśmy, czy mamy ofertę, czy przyjęliśmy kwotę szacunkową.</p>
       <p>Po otrzymaniu oferty od konstruktora zaktualizowaliśmy jego wynagrodzenie w kosztorysie. Pozostałe założenia zostawiliśmy wyraźnie oznaczone. Wykonawca widział, z czego wynika zmiana budżetu.</p>
-      <h3>Wynik</h3>
-      <p>Wykonawca wygrał przetarg i rozpoczął etap prac przygotowawczych na podstawie umowy PCSA. Razem z projektantami mógł dopracować projekt i zweryfikować koszty robót.</p>
       <p><a class="no-external" href="../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Kosztorysowanie i planowanie budżetu <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>

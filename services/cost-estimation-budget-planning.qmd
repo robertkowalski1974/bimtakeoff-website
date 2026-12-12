@@ -8,19 +8,26 @@ shortcodes:
 
 ```{=html}
 <link rel="stylesheet" href="../css/priced-example.css">
-<div class="folio">
-<header class="folio-opening art-cost">
-<div class="folio-copy">
-<div class="micro slash">Estimating</div>
+<div class="folio estimating">
+<header class="cost-intro folio-copy">
+<div>
+<div class="micro slash">Cost estimating</div>
 <h1>Construction cost estimating and budget planning<span>.</span></h1>
-<p>A cost plan built from measured quantities, package rates and explicit allowances, so you can explain the budget and track what moves it.</p>
+</div>
+<div>
+<p>One window detail gives three bill items. See how we measure and price materials and labour for 24 windows.</p>
 <div class="folio-actions">
-<a class="cta-primary no-external" href="../contact.html">Discuss a cost plan <i aria-hidden="true">↗</i></a>
+<a class="cta-primary no-external" href="../contact.html">Discuss a quote <i aria-hidden="true">↗</i></a>
 <a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
-<div class="folio-art" aria-hidden="true"></div>
 </header>
+```
+
+{{< priced-example rate en >}}
+
+```{=html}
+<script defer src="../js/priced-example.js"></script>
 
 <section class="folio-section">
 <div>
@@ -47,25 +54,6 @@ shortcodes:
 <p>At concept stage, we organise the estimate by element, show the information behind each allowance and identify the items that need design development. As the drawings or model develop, those allowances can become measured, priced packages.</p>
 <p>For tendering, we work to the contractor’s package structure or issued bill. We distinguish measured work, supplier quotations, preliminaries and project risk, and record the basis of each rate or allowance. We can work from 2D drawings, an IFC or Revit model, or a combination.</p>
 <p><a class="no-external" href="../case-studies/two-stage-tender.html">How we priced a façade before the design was complete <span aria-hidden="true">↗</span></a></p>
-</div>
-</section>
-```
-
-{{< priced-example rate en >}}
-
-```{=html}
-
-<section class="folio-section folio-muted">
-<div>
-<div class="micro slash">Worked example</div>
-<h2>Where a cost plan earns its detail</h2>
-<figure class="folio-sketch art-cost" aria-hidden="true"></figure>
-</div>
-<div>
-<p>A warehouse extension needs a dock leveller and a pit. We measure the pit concrete from the structural details and price the leveller from the equipment specification. The estimate shows each item under the relevant work package.</p>
-<blockquote>
-<p><strong>Scope question.</strong> Who supplies the pit edge angles and casts in the fixings? We identify the interfaces between the equipment quotation and the builders’ work package before the estimates are totalled.</p>
-</blockquote>
 </div>
 </section>
 
@@ -116,7 +104,7 @@ shortcodes:
 </div>
 </section>
 
-<section class="folio-end">
+<section class="folio-end cost-contact">
 <div>
 <span id="ready-to-get-started" aria-hidden="true"></span>
 <span id="need-help-now" aria-hidden="true"></span>

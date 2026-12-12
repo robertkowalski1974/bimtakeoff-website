@@ -9,19 +9,27 @@ author-meta: Robert Kowalski
 ```{=html}
 <link rel="stylesheet" href="../css/case-studies.css">
 <div class="folio project-story">
-  <header class="story-opening folio-dark">
+  <header class="story-opening study-example story-tender">
     <div class="folio-copy">
-      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 01</div>
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 01 · Two-stage tender</div>
       <h1>Pricing a façade before the design was complete<span>.</span></h1>
-      <p>The contractor had to submit a bid while the designers were still deciding which parts of the façade could stay. Which costs could the team confirm?</p>
-      <div class="folio-actions">
-        <a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a>
-      </div>
+      <p>The contractor needed a bid while the designers were still deciding how much of the existing façade could stay.</p>
     </div>
 
-    <section class="study-example" aria-labelledby="illustration">
-      <h2 id="illustration" class="micro">Illustration · Invented dimensions and rates</h2>
-      <img class="study-plate" src="../images/details/tender-stages.svg" alt="" width="800" height="1560" fetchpriority="high">
+    <figure class="study-visual">
+      <div class="courtyard">
+        <img src="../images/courtyard-elevation.webp" alt="Illustrative courtyard with twelve weathered panels above the glazing." width="1536" height="1024" fetchpriority="high">
+        <svg viewBox="0 0 960 640" aria-hidden="true">
+          <use class="panel-measure" href="../images/details/tender-stages.svg#measure"/>
+          <use class="exposed" href="../images/details/tender-stages.svg#exposed"/>
+          <use class="reclad" href="../images/details/tender-stages.svg#reclad"/>
+        </svg>
+        <span class="panel-tag" aria-hidden="true">7.5 m²</span>
+      </div>
+      <figcaption class="study-note">Illustrative building. All dimensions and rates are fictional.</figcaption>
+    </figure>
+
+    <div class="study-controls">
       <fieldset>
         <legend class="visually-hidden">Choose a stage of the façade works</legend>
         <label><input type="radio" name="view" value="1" checked><span>Existing</span></label>
@@ -29,23 +37,24 @@ author-meta: Robert Kowalski
         <label><input type="radio" name="view" value="3"><span>New panels</span></label>
       </fieldset>
       <div class="study-result" role="status" aria-atomic="true">
-        <p data-view="1"><strong>12 panels · 90 m²</strong>Four panels on each of three floors. Each measures 2.50 × 3.00 m. The orange hatch marks the area for replacement.</p>
-        <p data-view="2"><strong>90 m² × £35/m² = £3,150</strong>Strip the old panels and retain the frame. The removal rate covers the highlighted area only.</p>
-        <p data-view="3"><strong>90 m² × £180/m² = £16,200</strong>Add £3,150 for removal. The two items total £19,350 before access and design fees.</p>
+        <p data-view="1"><strong>12 panels × 7.50 m² = 90 m²</strong>The marked panel measures 3.00 × 2.50 m. The work covers four panels in each of three rows.</p>
+        <p data-view="2"><strong>90 m² × £35/m² = £3,150</strong>Strip all twelve panels. The support frame stays in place, so this item excludes its replacement.</p>
+        <p data-view="3"><strong>90 m² × £180/m² = £16,200</strong>With removal, the works total £19,350. We price access to the façade and design fees separately.</p>
       </div>
-    </section>
+      <div class="folio-actions"><a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a></div>
+    </div>
   </header>
 
   <section id="project" class="folio-section">
     <div>
-      <div class="micro slash">Two-stage tender</div>
+      <div class="micro slash">The commission</div>
       <h2>How we kept allowances visible.</h2>
+      <h3>Outcome</h3>
+      <p>The contractor won the tender and entered a pre-construction services agreement (PCSA). The team could then develop the design and review the cost of the main works together.</p>
     </div>
     <div>
       <p>We led the commercial work on the bid. We split the cost of developing the design from the cost of carrying out the works. Each fee showed whether we had a consultant’s quote or an allowance.</p>
       <p>When the structural engineer quoted, we replaced that allowance and kept the others visible. The contractor could see which part of the estimate had changed and why.</p>
-      <h3>Outcome</h3>
-      <p>The contractor won the tender and entered a pre-construction services agreement (PCSA). The team could then develop the design and review the cost of the main works together.</p>
       <p><a class="no-external" href="../services/cost-estimation-budget-planning.html">Cost estimating and budget planning <span aria-hidden="true">↗</span></a></p>
     </div>
   </section>

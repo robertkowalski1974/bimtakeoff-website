@@ -8,19 +8,26 @@ shortcodes:
 
 ```{=html}
 <link rel="stylesheet" href="../../css/priced-example.css">
-<div class="folio">
-<header class="folio-opening art-cost">
-<div class="folio-copy">
-<div class="micro slash">Kosztorysowanie</div>
+<div class="folio estimating">
+<header class="cost-intro folio-copy">
+<div>
+<div class="micro slash">Kalkulacja kosztów</div>
 <h1>Kosztorys ofertowy i planowanie budżetu<span>.</span></h1>
-<p>Kosztorys z ilościami, cenami i założeniami przypisanymi do zakresu robót. Od pierwszego budżetu do zestawienia na potrzeby oferty.</p>
+</div>
+<div>
+<p>Jeden detal okna daje trzy pozycje w kosztorysie. Sprawdź, jak liczymy ilości, materiały i robociznę dla 24 okien.</p>
 <div class="folio-actions">
-<a class="cta-primary no-external" href="../kontakt.html">Zapytaj o wycenę robót <i aria-hidden="true">↗</i></a>
-<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<a class="cta-primary no-external" href="../kontakt.html">Zapytaj o wycenę <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Próbny przedmiar</a>
 </div>
 </div>
-<div class="folio-art" aria-hidden="true"></div>
 </header>
+```
+
+{{< priced-example rate pl >}}
+
+```{=html}
+<script defer src="../../js/priced-example.js"></script>
 
 <section class="folio-section">
 <div>
@@ -42,25 +49,6 @@ shortcodes:
 <p>Dla inwestora porządkujemy budżet według elementów lub pakietów. Na wczesnym etapie pokazujemy pozycje wynikające z założeń. Przy kolejnych wydaniach projektu zastępujemy je pozycjami z pomiaru i zestawiamy różnice względem poprzedniej wersji.</p>
 <p>W kosztorysie ofertowym sprawdzamy przedmiar zamawiającego z projektem i STWiORB. W wycenie wykorzystujemy uzgodnione stawki, oferty dostawców i narzuty wykonawcy. Możemy zachować układ formularza cenowego, którego wymaga zamawiający.</p>
 <p><a class="no-external" href="../realizacje/przetarg-dwuetapowy.html">Jak wyceniliśmy elewację w trakcie projektowania <span aria-hidden="true">↗</span></a></p>
-</div>
-</section>
-```
-
-{{< priced-example rate pl >}}
-
-```{=html}
-
-<section class="folio-section folio-muted">
-<div>
-<div class="micro slash">Przykład</div>
-<h2>Przykład z kosztorysu rozbudowy</h2>
-<figure class="folio-sketch art-junction" aria-hidden="true"></figure>
-</div>
-<div>
-<p>Nowa część budynku wymaga rozebrania fragmentu elewacji i wykonania połączenia z istniejącą konstrukcją. Rozbiórkę, zabezpieczenie i odtworzenie warstw ujmujemy w oddzielnych pozycjach. Każdą przypisujemy do odpowiedniego pakietu.</p>
-<blockquote>
-<p><strong>Pytanie do zakresu.</strong> Kto ma wykonać zabezpieczenie budynku do czasu zamknięcia elewacji? W kosztorysie wskazujemy założony pakiet i warunki wyceny, które trzeba potwierdzić.</p>
-</blockquote>
 </div>
 </section>
 
@@ -113,7 +101,7 @@ shortcodes:
 </div>
 </section>
 
-<section class="folio-end">
+<section class="folio-end cost-contact">
 <div>
 <span id="prześlij-dokumentację-do-najbliższego-przetargu" aria-hidden="true"></span>
 <span id="potrzebujesz-odpowiedzi-dzisiaj" aria-hidden="true"></span>
