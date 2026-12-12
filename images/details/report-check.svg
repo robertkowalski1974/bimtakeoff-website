@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1560" viewBox="0 0 800 1560">
+  <title>A / B · R07</title>
+  <defs>
+    <linearGradient id="desk" x2="1" y2="1">
+      <stop stop-color="#b2b7b3"/><stop offset="1" stop-color="#687679"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".95" y2=".6">
+      <stop stop-color="#f6f5ee"/><stop offset=".65" stop-color="#fffef9"/><stop offset="1" stop-color="#ecebe4"/>
+    </linearGradient>
+    <pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#516063"/>
+    </pattern>
+    <g id="file">
+      <path fill="#14292e" opacity=".23" d="M-23 13h332v422H-23z"/>
+      <path fill="#15242a" opacity=".36" d="M-9 5h324v426H-9z"/>
+      <path fill="#d0d5d0" stroke="#666d69" d="M-4 3h320v422H-4z"/>
+      <path fill="url(#paper)" d="M0 0h320v420H0z"/>
+      <path fill="#243333" d="M25 25h57v53H25z"/>
+      <path d="M98 31h81M98 40h53M98 68h36M139 68h22M25 385h136m67 0h67" stroke="#647478" stroke-width="4"/>
+      <path d="M25 92h270M25 371h270" stroke="#697571"/>
+      <text x="295" y="65" font-family="monospace" font-size="35" text-anchor="end" fill="#263134">R07</text>
+      <g transform="translate(24 110)" fill="none" stroke="#344653" stroke-width="2">
+        <path d="M48 0v103m7-103v103M72 0v103m46-103v103M131 0v103m32-103v103M0 52h55M0 64h55"/>
+        <path d="M80 0l32 14-32 15 32 15-32 15 32 15-32 15 32 14"/>
+        <path d="M131 0h32v103h-32z" fill="url(#lines)"/>
+        <path d="M185 0v41h-17v13h35V0M185 103V65h-17v-6h35v44M55 43h121M55 51h121"/>
+        <path d="M213 31l22-22h34m-53 75h47M0 14h33l18 16" stroke-width="1"/>
+        <circle cx="181" cy="56" r="32" stroke="#dd7205" stroke-dasharray="6 4"/>
+      </g>
+      <path d="M25 239h117M25 255h211M25 341h269M25 353h185" stroke="#a2aaa8" stroke-width="4"/>
+    </g>
+    <g id="a">
+      <use href="#file"/>
+      <text x="53" y="64" fill="white" text-anchor="middle" font-size="34" font-weight="bold">A</text>
+      <path fill="#ffd28c" d="M24 274h203v50H24z"/>
+      <text x="34" y="313" font-family="monospace" font-size="44" font-weight="bold">TX-314</text>
+    </g>
+    <g id="b">
+      <use href="#file"/>
+      <text x="53" y="64" fill="white" text-anchor="middle" font-size="34" font-weight="bold">B</text>
+      <path fill="#ffb133" d="M24 274h203v50H24z"/>
+      <text x="34" y="313" font-family="monospace" font-size="44" font-weight="bold">TX-341</text>
+    </g>
+    <g id="desk-top"><path fill="url(#desk)" d="M0 0h800v520H0z"/></g>
+    <g id="tick">
+      <circle r="23" fill="#edecde" stroke="#16604e" stroke-width="3"/>
+      <path d="M-12 0l8 9L13-9" fill="none" stroke="#16604e" stroke-width="5"/>
+    </g>
+    <g id="enclosure">
+      <path d="M0 6h311v83H0z" fill="#273639" opacity=".35"/>
+      <path d="M0 0h311v81H0z" fill="url(#paper)"/>
+      <path d="M0 0h9v81H0z" fill="#ffa211"/>
+      <path d="M82 34h113M82 48h86" stroke="#829291" stroke-width="5"/>
+      <use href="#tick" x="262" y="40"/>
+    </g>
+  </defs>
+  <g font-family="Arial,sans-serif" fill="#232e30">
+    <use href="#desk-top"/>
+    <use href="#a" transform="translate(66 54) rotate(-5 160 210)"/>
+    <use href="#b" transform="translate(405 45) rotate(4 160 210)"/>
+    <g transform="translate(0 520)">
+      <use href="#desk-top"/>
+      <use href="#a" transform="translate(74 42) rotate(-5 160 210)"/>
+      <path fill="#344245" opacity=".48" d="M0 0h800v520H0z"/>
+      <use href="#b" x="408" y="44"/>
+      <path d="M55 270h328v163H55z" opacity=".3"/>
+      <path fill="#263235" d="M65 260h328v163H65z"/>
+      <path d="M85 292h175M85 308h127" stroke="#97adab" stroke-width="5"/>
+      <text x="88" y="379" font-family="monospace" font-weight="bold" font-size="48" fill="#ffb733">TX-341</text>
+      <path d="M288 352h155" stroke="#ffa30a" stroke-dasharray="9 5" stroke-width="4"/>
+      <use href="#tick" x="670" y="345"/>
+    </g>
+    <g transform="translate(0 1040)">
+      <use href="#desk-top"/>
+      <use href="#b" x="60" y="49"/>
+      <use href="#tick" x="320" y="347"/>
+      <g transform="translate(430 86)" font-family="monospace" font-size="32">
+        <use href="#enclosure"/><text x="27" y="51">01</text>
+        <use href="#enclosure" y="130"/><text x="27" y="181">02</text>
+        <use href="#enclosure" y="260"/><text x="27" y="311">03</text>
+      </g>
+    </g>
+  </g>
+</svg>

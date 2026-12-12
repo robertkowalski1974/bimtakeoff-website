@@ -1,0 +1,64 @@
+---
+title: "Two reports with the same revision"
+description: "We caught a conflicting test reference and missing attachments before the response reached the regulator. Compare the files in a worked example."
+page-layout: full
+anchor-sections: false
+author-meta: Robert Kowalski
+---
+
+```{=html}
+<link rel="stylesheet" href="../css/case-studies.css">
+<div class="folio project-story">
+  <header class="story-opening folio-dark">
+    <div class="folio-copy">
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 02</div>
+      <h1>Two reports with the same revision<span>.</span></h1>
+      <p>Two copies of a façade report carried the same date and revision. Only one cited the right panel test. Which file belonged in the response to the Building Safety Regulator (BSR)?</p>
+      <div class="folio-actions">
+        <a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+
+    <section class="study-example" aria-labelledby="illustration">
+      <h2 id="illustration" class="micro">Illustration · Fictional documents and references</h2>
+      <img class="study-plate" src="../images/details/report-check.svg" alt="" width="800" height="1560" fetchpriority="high">
+      <fieldset>
+        <legend class="visually-hidden">Choose a document check</legend>
+        <label><input type="radio" name="view" value="1" checked><span>Compare</span></label>
+        <label><input type="radio" name="view" value="2"><span>Certificate</span></label>
+        <label><input type="radio" name="view" value="3"><span>Attachments</span></label>
+      </fieldset>
+      <div class="study-result" role="status" aria-atomic="true">
+        <p data-view="1"><strong>R07 · TX-314 or TX-341?</strong>Both files say R07. Compare the highlighted references, then check them against the test certificate.</p>
+        <p data-view="2"><strong>TX-341 matches file B</strong>The certificate identifies the test as TX-341. File A still cites TX-314. Set A aside and keep B for the response.</p>
+        <p data-view="3"><strong>File B + 3 attachments</strong>Match each entry in the appendix list to a separate file. Open all three before sending the pack.</p>
+      </div>
+    </section>
+  </header>
+
+  <section id="project" class="folio-section">
+    <div>
+      <div class="micro slash">BSR response</div>
+      <h2>A list of attachments is only a starting point.</h2>
+    </div>
+    <div>
+      <p>We traced the reference back to the panel test certificate and asked the report author to correct it. We checked the replacement file and put it in each part of the response that used the report.</p>
+      <p>A separate document listed appendices that were missing from the folder. We added the files and checked the pack against the regulator’s questions before the client reviewed it.</p>
+      <h3>Outcome</h3>
+      <p>The client cleared the response for issue. We sent it to the BSR, which confirmed receipt and assigned it for review the same day. The regulator had yet to make a decision.</p>
+      <p><a class="no-external" href="../services/bsr-gateway-2-cost-consultant.html">Gateway 2 cost support <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section class="folio-end">
+    <div>
+      <div class="micro slash">Next case study</div>
+      <h2><a class="no-external" href="bathroom-takeoff.html">Right count, wrong bathroom <span aria-hidden="true">→</span></a></h2>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../contact.html">Discuss your project <i aria-hidden="true">↗</i></a>
+      <a class="folio-link no-external" href="../index.html#projects">All case studies</a>
+    </div>
+  </section>
+</div>
+```

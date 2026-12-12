@@ -1,0 +1,65 @@
+---
+title: "Wycena elewacji przed ukończeniem projektu"
+description: "Wykonawca wygrał przetarg i rozpoczął z zespołem projektowym prace przygotowawcze. Zobacz wycenę na fikcyjnym przykładzie."
+page-layout: full
+anchor-sections: false
+author-meta: Robert Kowalski
+lang: pl
+---
+
+```{=html}
+<link rel="stylesheet" href="../../css/case-studies.css">
+<div class="folio project-story">
+  <header class="story-opening folio-dark">
+    <div class="folio-copy">
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 01</div>
+      <h1>Wycena elewacji przed ukończeniem projektu<span>.</span></h1>
+      <p>Wykonawca musiał złożyć ofertę, gdy projektanci jeszcze ustalali, które elementy elewacji można zachować. Potrzebował jasnego podziału kosztów.</p>
+      <div class="folio-actions">
+        <a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+
+    <section class="study-example" aria-labelledby="illustration">
+      <h2 id="illustration" class="micro">Przykład · Fikcyjne wymiary i stawki</h2>
+      <img class="study-plate" src="../../images/details/tender-stages.svg" alt="" width="800" height="1560" fetchpriority="high">
+      <fieldset>
+        <legend class="visually-hidden">Wybierz etap prac elewacyjnych</legend>
+        <label><input type="radio" name="view" value="1" checked><span>Stan istniejący</span></label>
+        <label><input type="radio" name="view" value="2"><span>Demontaż</span></label>
+        <label><input type="radio" name="view" value="3"><span>Nowe płyty</span></label>
+      </fieldset>
+      <div class="study-result" role="status" aria-atomic="true">
+        <p data-view="1"><strong>12 płyt · 90 m²</strong>Cztery płyty na każdej z trzech kondygnacji. Każda ma 2,50 × 3,00 m. Pomarańczowe kreskowanie oznacza zakres wymiany.</p>
+        <p data-view="2"><strong>90 m² × 35 GBP/m² = 3 150 GBP</strong>Zdejmujemy płyty i zachowujemy konstrukcję. Stawkę za demontaż odnosimy wyłącznie do zaznaczonej powierzchni.</p>
+        <p data-view="3"><strong>90 m² × 180 GBP/m² = 16 200 GBP</strong>Po doliczeniu 3 150 GBP za demontaż obie pozycje dają 19 350 GBP. Osobno wyceniamy dostęp i projekt.</p>
+      </div>
+    </section>
+  </header>
+
+  <section id="project" class="folio-section">
+    <div>
+      <div class="micro slash">Przetarg dwuetapowy</div>
+      <h2>Które koszty wykonawca mógł już potwierdzić?</h2>
+    </div>
+    <div>
+      <p>Odpowiadaliśmy za część handlową i kosztową oferty. Oddzieliliśmy koszty projektowania od kosztów robót. Przy każdej usłudze projektowej zaznaczyliśmy, czy mamy ofertę, czy przyjęliśmy kwotę szacunkową.</p>
+      <p>Po otrzymaniu oferty od konstruktora zaktualizowaliśmy jego wynagrodzenie w kosztorysie. Pozostałe założenia zostawiliśmy wyraźnie oznaczone. Wykonawca widział, z czego wynika zmiana budżetu.</p>
+      <h3>Wynik</h3>
+      <p>Wykonawca wygrał przetarg i rozpoczął etap prac przygotowawczych na podstawie umowy PCSA. Razem z projektantami mógł dopracować projekt i zweryfikować koszty robót.</p>
+      <p><a class="no-external" href="../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Kosztorysowanie i planowanie budżetu <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section class="folio-end">
+    <div>
+      <div class="micro slash">Kolejna realizacja</div>
+      <h2><a class="no-external" href="kontrola-dokumentacji-bsr.html">Jedna rewizja, dwa różne raporty <span aria-hidden="true">→</span></a></h2>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../kontakt.html">Porozmawiajmy o przetargu <i aria-hidden="true">↗</i></a>
+      <a class="folio-link no-external" href="../index.html#projects">Wszystkie realizacje</a>
+    </div>
+  </section>
+</div>
+```

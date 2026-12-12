@@ -9,9 +9,10 @@ author-meta: Robert Kowalski
 ```{=html}
 <link rel="stylesheet" href="css/home-consent.css">
 <link rel="stylesheet" href="css/practice.css">
+<link rel="stylesheet" href="css/case-studies.css">
 <div class="home-shortcuts">
   <a class="no-external" href="#example">Sample takeoff</a>
-  <a class="no-external" href="#case">Projects</a>
+  <a class="no-external" href="#projects">Projects</a>
   <a class="no-external" href="#services">Services</a>
   <a class="no-external" href="#practice">Practice</a>
   <a class="ask cta-primary no-external" href="contact.html">Send drawings <i aria-hidden="true">↗</i></a>
@@ -173,30 +174,46 @@ author-meta: Robert Kowalski
   <div class="practice-copy">
     <div class="micro slash">Robert Kowalski &nbsp; / &nbsp; Construction Estimator</div>
     <h2>I measure the work. When you call about a rate, you speak to me.</h2>
-    <p>I’ve spent 20 years measuring and pricing construction work in the UK, Australia and Poland. I check every quantity against the drawings and explain any assumptions in the bill.</p>
+    <p>I’ve spent 20 years measuring and pricing construction work in the UK, Australia and Poland. For 15 of those years, I’ve helped the same UK contractor price tenders and plan the cost of façade repairs.</p>
     <a class="paper-link no-external" href="contact.html">Discuss your tender ↗</a>
   </div>
 </section>
 
-<section class="home-section work">
-  <div class="micro slash">Other projects</div>
-  <h2>Tender packages</h2>
-  <article>
-    <div>Drylining and screed</div>
-    <h3>£7m package, residential tower, central London</h3>
-    <p>Partitions, linings and MF ceilings measured by wall type from the GA plans; screed by zone. Bill in the subcontractor's own format.</p>
-  </article>
-  <article>
-    <div>Facade remediation · Gateway 2</div>
-    <h3>£15m package, Birmingham</h3>
-    <p>Scope and cost from the FRAEW report and survey drawings, priced with access and phasing for the Gateway 2 submission.</p>
-  </article>
-  <article>
-    <div>Structural · Australia</div>
-    <h3>AUD 26m defence project, nine buildings</h3>
-    <p>Formwork, reinforcement and concrete by element from the structural set, priced in the contractor's schedule format.</p>
-  </article>
-  <p class="note">We keep tender information confidential.</p>
+<section class="home-section portfolio" id="projects" aria-labelledby="projects-title">
+  <div class="micro slash">Selected work</div>
+  <div class="portfolio-heading">
+    <h2 id="projects-title">Before we send the file<span>.</span></h2>
+    <p>The projects are real. We use fictional drawings, references and figures in the examples to protect our clients.</p>
+  </div>
+  <div class="portfolio-grid">
+    <a class="no-external project-link" href="case-studies/two-stage-tender.html">
+      <div class="project-image">
+        <img class="study-plate" src="images/details/tender-stages.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>01</b> &nbsp; / &nbsp; Two-stage tender</span>
+      <h3>A bid before the design was final</h3>
+      <p>We separated design fees from construction costs. The contractor won the tender.</p>
+      <span class="project-more">Explore the tender <i aria-hidden="true">↗</i></span>
+    </a>
+    <a class="no-external project-link" href="case-studies/bsr-document-check.html">
+      <div class="project-image">
+        <img class="study-plate" src="images/details/report-check.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>02</b> &nbsp; / &nbsp; BSR response</span>
+      <h3>One revision, two reports</h3>
+      <p>We caught a conflicting test reference and missing attachments before the response reached the regulator.</p>
+      <span class="project-more">Compare the files <i aria-hidden="true">↗</i></span>
+    </a>
+    <a class="no-external project-link" href="case-studies/bathroom-takeoff.html">
+      <div class="project-image">
+        <img class="study-plate" src="images/details/room-types.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>03</b> &nbsp; / &nbsp; Waterproofing takeoff</span>
+      <h3>Right count, wrong bathroom</h3>
+      <p>The subcontractor corrected the room schedule before using it to price the waterproofing.</p>
+      <span class="project-more">Check the takeoff <i aria-hidden="true">↗</i></span>
+    </a>
+  </div>
 </section>
 
 <section class="home-section pair" id="process">

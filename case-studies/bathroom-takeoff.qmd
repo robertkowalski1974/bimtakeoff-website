@@ -1,0 +1,64 @@
+---
+title: "Right count, wrong bathroom"
+description: "The subcontractor corrected the room schedule before using it to price the waterproofing. Check the takeoff in a worked example."
+page-layout: full
+anchor-sections: false
+author-meta: Robert Kowalski
+---
+
+```{=html}
+<link rel="stylesheet" href="../css/case-studies.css">
+<div class="folio project-story">
+  <header class="story-opening folio-dark">
+    <div class="folio-copy">
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Case studies</a> &nbsp; / &nbsp; 03</div>
+      <h1>Right count, wrong bathroom<span>.</span></h1>
+      <p>The number of bathrooms matched the drawings. But the summary assigned a group of rooms to the wrong layout. Each repeat would have carried the same measurement error into the price.</p>
+      <div class="folio-actions">
+        <a class="folio-link no-external" href="#project">What we did <i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+
+    <section class="study-example" aria-labelledby="illustration">
+      <h2 id="illustration" class="micro">Illustration · Invented plans and quantities</h2>
+      <img class="study-plate" src="../images/details/room-types.svg" alt="" width="800" height="1560" fetchpriority="high">
+      <fieldset>
+        <legend class="visually-hidden">Compare the scheduled and drawn room types</legend>
+        <label><input type="radio" name="view" value="1" checked><span>Type A</span></label>
+        <label><input type="radio" name="view" value="2"><span>Type B</span></label>
+        <label><input type="radio" name="view" value="3"><span>Difference</span></label>
+      </fieldset>
+      <div class="study-result" role="status" aria-atomic="true">
+        <p data-view="1"><strong>8 × (2.00 m × 2.40 m) = 38.40 m²</strong>The schedule lists eight type A bathrooms. Measure the full floor between finished walls, including the area under fittings.</p>
+        <p data-view="2"><strong>8 × (2.50 m × 2.40 m) = 48.00 m²</strong>The plan shows type B. Each bathroom is 500 mm wider. The number of rooms stays at eight.</p>
+        <p data-view="3"><strong>+9.60 m² across 8 rooms</strong>The extra strip is 0.50 × 2.40 m per room. Multiply 1.20 m² by eight to see the change in floor waterproofing.</p>
+      </div>
+    </section>
+  </header>
+
+  <section id="project" class="folio-section">
+    <div>
+      <div class="micro slash">Waterproofing takeoff</div>
+      <h2>Which drawing did the total come from?</h2>
+    </div>
+    <div>
+      <p>The subcontractor needed a waterproofing measurement for each bathroom type. They would multiply those measurements by the number of rooms in their schedule.</p>
+      <p>We checked the summary against the block schedules and drawings. The summary used a room type from a different block. We sent the contractor the drawing references and the finish that distinguished the two layouts.</p>
+      <h3>Outcome</h3>
+      <p>The subcontractor confirmed the discrepancy and corrected the type in their own schedule before pricing. They could use the original measurements for each type.</p>
+      <p><a class="no-external" href="../services/automated-quantity-takeoff.html">Quantity takeoff and bills of quantities <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section class="folio-end">
+    <div>
+      <div class="micro slash">Next case study</div>
+      <h2><a class="no-external" href="two-stage-tender.html">A bid before the design was final <span aria-hidden="true">→</span></a></h2>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../contact.html#sample">Request a sample takeoff <i aria-hidden="true">↗</i></a>
+      <a class="folio-link no-external" href="../index.html#projects">All case studies</a>
+    </div>
+  </section>
+</div>
+```

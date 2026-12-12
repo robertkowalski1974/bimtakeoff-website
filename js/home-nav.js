@@ -12,7 +12,7 @@
       : ['Sample takeoff', 'Projects', 'Services', 'Practice'];
     links = document.createElement('div');
     links.className = 'home-shortcuts';
-    ['example', 'case', 'services', 'practice'].forEach((id, i) => {
+    ['example', 'projects', 'services', 'practice'].forEach((id, i) => {
       const link = document.createElement('a');
       link.className = 'no-external';
       link.href = home + '#' + id;

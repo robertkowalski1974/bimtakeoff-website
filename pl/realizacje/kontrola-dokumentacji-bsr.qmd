@@ -1,0 +1,65 @@
+---
+title: "Dwa raporty z tym samym numerem rewizji"
+description: "Przed wysyłką wykryliśmy błędny numer badania oraz brakujące załączniki. Porównaj pliki na fikcyjnym przykładzie."
+page-layout: full
+anchor-sections: false
+author-meta: Robert Kowalski
+lang: pl
+---
+
+```{=html}
+<link rel="stylesheet" href="../../css/case-studies.css">
+<div class="folio project-story">
+  <header class="story-opening folio-dark">
+    <div class="folio-copy">
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 02</div>
+      <h1>Dwa raporty z tym samym numerem rewizji<span>.</span></h1>
+      <p>Tylko jeden z dwóch raportów o elewacji zawierał właściwy numer badania płyty. Który plik wysłać do brytyjskiego nadzoru budowlanego (BSR)?</p>
+      <div class="folio-actions">
+        <a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+
+    <section class="study-example" aria-labelledby="illustration">
+      <h2 id="illustration" class="micro">Przykład · Fikcyjne dokumenty i oznaczenia</h2>
+      <img class="study-plate" src="../../images/details/report-check.svg" alt="" width="800" height="1560" fetchpriority="high">
+      <fieldset>
+        <legend class="visually-hidden">Wybierz etap kontroli dokumentacji</legend>
+        <label><input type="radio" name="view" value="1" checked><span>Porównanie</span></label>
+        <label><input type="radio" name="view" value="2"><span>Certyfikat</span></label>
+        <label><input type="radio" name="view" value="3"><span>Załączniki</span></label>
+      </fieldset>
+      <div class="study-result" role="status" aria-atomic="true">
+        <p data-view="1"><strong>R07 · TX-314 czy TX-341?</strong>Oba pliki mają oznaczenie R07. Porównaj zaznaczone numery i sprawdź je w certyfikacie.</p>
+        <p data-view="2"><strong>TX-341 pasuje do pliku B</strong>Certyfikat wskazuje badanie TX-341. Plik A nadal odsyła do TX-314. Do odpowiedzi wybieramy plik B.</p>
+        <p data-view="3"><strong>Plik B i 3 załączniki</strong>Każdej pozycji w spisie musi odpowiadać plik w folderze. Przed wysyłką otwieramy wszystkie trzy.</p>
+      </div>
+    </section>
+  </header>
+
+  <section id="project" class="folio-section">
+    <div>
+      <div class="micro slash">Odpowiedź dla BSR</div>
+      <h2>Czy każdy załącznik ze spisu jest w folderze?</h2>
+    </div>
+    <div>
+      <p>Porównaliśmy numer badania z certyfikatem płyty i poprosiliśmy autora raportu o korektę. Sprawdziliśmy poprawiony plik i wstawiliśmy go we wszystkich częściach odpowiedzi, które zawierały raport.</p>
+      <p>Inny dokument wymieniał załączniki, których brakowało w folderze. Uzupełniliśmy pliki i sprawdziliśmy komplet dokumentów z listą pytań BSR. Następnie przekazaliśmy całość klientowi do weryfikacji.</p>
+      <h3>Wynik</h3>
+      <p>Po uzyskaniu zgody klienta wysłaliśmy odpowiedź do BSR. Tego samego dnia urząd potwierdził odbiór i przekazał dokumentację do oceny. Na tym etapie czekaliśmy jeszcze na decyzję.</p>
+      <p><a class="no-external" href="../branze/remediacja.html">Wycena prac przy modernizacji budynków <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section class="folio-end">
+    <div>
+      <div class="micro slash">Kolejna realizacja</div>
+      <h2><a class="no-external" href="przedmiar-lazienek.html">Prawidłowa liczba, błędny typ łazienki <span aria-hidden="true">→</span></a></h2>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../kontakt.html">Omówmy dokumentację <i aria-hidden="true">↗</i></a>
+      <a class="folio-link no-external" href="../index.html#projects">Wszystkie realizacje</a>
+    </div>
+  </section>
+</div>
+```

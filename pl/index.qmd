@@ -9,9 +9,10 @@ author-meta: Robert Kowalski
 ```{=html}
 <link rel="stylesheet" href="../css/home-consent.css">
 <link rel="stylesheet" href="../css/practice.css">
+<link rel="stylesheet" href="../css/case-studies.css">
 <div class="home-shortcuts">
   <a class="no-external" href="#example">Przykład</a>
-  <a class="no-external" href="#case">Realizacje</a>
+  <a class="no-external" href="#projects">Realizacje</a>
   <a class="no-external" href="#services">Usługi</a>
   <a class="no-external" href="#practice">O mnie</a>
   <a class="ask cta-primary no-external" href="kontakt.html">Wyślij projekt <i aria-hidden="true">↗</i></a>
@@ -173,30 +174,46 @@ author-meta: Robert Kowalski
   <div class="practice-copy">
     <div class="micro slash">Robert Kowalski &nbsp; / &nbsp; Kosztorysant</div>
     <h2>Sam przygotowuję przedmiar. Gdy dzwonisz z pytaniem o stawkę, rozmawiasz ze mną.</h2>
-    <p>Od 20 lat przygotowuję przedmiary i wyceny w Polsce, Wielkiej Brytanii i Australii. Każdą ilość sprawdzam na rysunkach i wyjaśniam przyjęte założenia.</p>
+    <p>Od 20 lat przygotowuję przedmiary i wyceny w Polsce, Wielkiej Brytanii i Australii. Od 15 lat współpracuję z jednym z brytyjskich wykonawców. Przygotowuję dla niego oferty przetargowe i kosztorysy remontów elewacji.</p>
     <a class="paper-link no-external" href="kontakt.html">Porozmawiajmy o wycenie ↗</a>
   </div>
 </section>
 
-<section class="home-section work">
-  <div class="micro slash">Pozostałe realizacje</div>
-  <h2>Pakiety ofertowe</h2>
-  <article>
-    <div>Sucha zabudowa i wylewki</div>
-    <h3>Pakiet 7 mln GBP, wieżowiec mieszkalny, centrum Londynu</h3>
-    <p>Ściany działowe, okładziny i sufity według typów przegród z rzutów; wylewki według stref. Przedmiar w formacie podwykonawcy.</p>
-  </article>
-  <article>
-    <div>Remediacja elewacji · Gateway 2</div>
-    <h3>Pakiet 15 mln GBP, Birmingham</h3>
-    <p>Zakres i koszt z raportu FRAEW i inwentaryzacji, z dostępem i etapowaniem do wniosku Gateway 2 (brytyjski nadzór budowlany dla budynków wysokiego ryzyka).</p>
-  </article>
-  <article>
-    <div>Konstrukcja · Australia</div>
-    <h3>Projekt dla resortu obrony, 26 mln AUD, dziewięć budynków</h3>
-    <p>Deskowanie, zbrojenie i beton według elementów z projektu konstrukcji, wycenione w formacie zestawienia wykonawcy.</p>
-  </article>
-  <p class="note">Zachowujemy poufność danych przetargowych.</p>
+<section class="home-section portfolio" id="projects" aria-labelledby="projects-title">
+  <div class="micro slash">Realizacje</div>
+  <div class="portfolio-heading">
+    <h2 id="projects-title">Co sprawdzamy przed wysyłką<span>.</span></h2>
+    <p>Opisujemy rzeczywiste zlecenia bez nazw klientów. Rysunki, oznaczenia i liczby w przykładach są fikcyjne.</p>
+  </div>
+  <div class="portfolio-grid">
+    <a class="no-external project-link" href="realizacje/przetarg-dwuetapowy.html">
+      <div class="project-image">
+        <img class="study-plate" src="../images/details/tender-stages.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>01</b> &nbsp; / &nbsp; Przetarg dwuetapowy</span>
+      <h3>Oferta przed ukończeniem projektu</h3>
+      <p>Oddzieliliśmy koszty projektowania od kosztów robót. Wykonawca wygrał przetarg.</p>
+      <span class="project-more">Zobacz wycenę <i aria-hidden="true">↗</i></span>
+    </a>
+    <a class="no-external project-link" href="realizacje/kontrola-dokumentacji-bsr.html">
+      <div class="project-image">
+        <img class="study-plate" src="../images/details/report-check.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>02</b> &nbsp; / &nbsp; Odpowiedź dla BSR</span>
+      <h3>Jedna rewizja, dwa różne raporty</h3>
+      <p>Przed wysyłką wykryliśmy błędny numer badania oraz brakujące załączniki.</p>
+      <span class="project-more">Porównaj pliki <i aria-hidden="true">↗</i></span>
+    </a>
+    <a class="no-external project-link" href="realizacje/przedmiar-lazienek.html">
+      <div class="project-image">
+        <img class="study-plate" src="../images/details/room-types.svg" alt="" width="800" height="1560" loading="lazy">
+      </div>
+      <span class="micro"><b>03</b> &nbsp; / &nbsp; Przedmiar hydroizolacji</span>
+      <h3>Prawidłowa liczba, błędny typ łazienki</h3>
+      <p>Podwykonawca poprawił zestawienie pomieszczeń przed wyceną hydroizolacji.</p>
+      <span class="project-more">Sprawdź przedmiar <i aria-hidden="true">↗</i></span>
+    </a>
+  </div>
 </section>
 
 <section class="home-section pair" id="process">

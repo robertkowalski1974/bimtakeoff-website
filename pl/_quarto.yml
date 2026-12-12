@@ -14,7 +14,7 @@ website:
   open-graph:
     locale: pl_PL
     site-name: "BIM Takeoff"
-    image: "../images/BIM TAKEOFF V2-2.jpg"
+    image: "https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg"
   
   navbar:
     background: "#2C2C2C"
@@ -24,6 +24,8 @@ website:
     left:
       - text: "Strona główna"
         href: index.qmd
+      - text: "Realizacje"
+        href: index.qmd#projects
       - text: "Usługi"
         menu:
           # Pięć filarów, w kolejności z tabeli na stronie głównej.
@@ -167,7 +169,7 @@ format:
         <link rel="stylesheet" href="/../css/folio.css?v=20261212b">
         <link rel="stylesheet" href="/../css/reading.css?v=20261212b">
         <link rel="stylesheet" href="/../css/utility.css?v=20261212b">
-        <script defer src="/../js/home-nav.js?v=20261212b"></script>
+        <script defer src="/../js/home-nav.js?v=20261212c"></script>
 
         <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
         <script>
@@ -297,7 +299,7 @@ format:
 
           <!-- Scroll Effects & Animations -->
           <script src="/../js/scroll-effects.js"></script>
-          <script src="/../js/language-switcher.js?v=20260906"></script>
+          <script src="/../js/language-switcher.js?v=20261212c"></script>
           <!-- Praevius Logo in Navbar -->
           <script src="/../js/praevius-navbar.js"></script>
           <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->

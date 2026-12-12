@@ -1,0 +1,65 @@
+---
+title: "Liczba łazienek się zgadzała. Typ był błędny"
+description: "Podwykonawca poprawił zestawienie pomieszczeń przed wyceną hydroizolacji. Sprawdź przedmiar na fikcyjnym przykładzie."
+page-layout: full
+anchor-sections: false
+author-meta: Robert Kowalski
+lang: pl
+---
+
+```{=html}
+<link rel="stylesheet" href="../../css/case-studies.css">
+<div class="folio project-story">
+  <header class="story-opening folio-dark">
+    <div class="folio-copy">
+      <div class="micro slash"><a class="no-external" href="../index.html#projects">Realizacje</a> &nbsp; / &nbsp; 03</div>
+      <h1>Liczba łazienek się zgadzała. Typ był błędny<span>.</span></h1>
+      <p>Liczba łazienek w zestawieniu zgadzała się z rysunkami. Część pomieszczeń przypisano jednak do innego typu. Błąd w powierzchni powtórzyłby się w każdej z tych łazienek.</p>
+      <div class="folio-actions">
+        <a class="folio-link no-external" href="#project">Jak to rozwiązaliśmy <i aria-hidden="true">↓</i></a>
+      </div>
+    </div>
+
+    <section class="study-example" aria-labelledby="illustration">
+      <h2 id="illustration" class="micro">Przykład · Fikcyjne rzuty i ilości</h2>
+      <img class="study-plate" src="../../images/details/room-types.svg" alt="" width="800" height="1560" fetchpriority="high">
+      <fieldset>
+        <legend class="visually-hidden">Porównaj typ łazienki z zestawienia z typem na rzucie</legend>
+        <label><input type="radio" name="view" value="1" checked><span>Typ A</span></label>
+        <label><input type="radio" name="view" value="2"><span>Typ B</span></label>
+        <label><input type="radio" name="view" value="3"><span>Różnica</span></label>
+      </fieldset>
+      <div class="study-result" role="status" aria-atomic="true">
+        <p data-view="1"><strong>8 × (2,00 m × 2,40 m) = 38,40 m²</strong>Wykaz obejmuje osiem łazienek typu A. Mierzymy całą posadzkę między wykończonymi ścianami, również pod wyposażeniem.</p>
+        <p data-view="2"><strong>8 × (2,50 m × 2,40 m) = 48,00 m²</strong>Na rzucie widzimy typ B. Każda łazienka jest o 500 mm szersza. Liczba pomieszczeń pozostaje taka sama.</p>
+        <p data-view="3"><strong>+9,60 m² w 8 łazienkach</strong>Dodatkowy pas ma 0,50 × 2,40 m w każdej łazience. Mnożymy 1,20 m² przez osiem, żeby obliczyć różnicę w przedmiarze.</p>
+      </div>
+    </section>
+  </header>
+
+  <section id="project" class="folio-section">
+    <div>
+      <div class="micro slash">Przedmiar hydroizolacji</div>
+      <h2>Który rzut był podstawą przedmiaru?</h2>
+    </div>
+    <div>
+      <p>Podwykonawca potrzebował przedmiaru hydroizolacji dla każdego typu łazienki. Następnie miał pomnożyć powierzchnie przez liczbę pomieszczeń ze swojego zestawienia.</p>
+      <p>Porównaliśmy zestawienie zbiorcze z wykazami dla poszczególnych budynków i z rysunkami. Znaleźliśmy w nim typ z innego budynku. Wskazaliśmy numery rysunków i rodzaj wykończenia, który pozwalał rozróżnić oba typy.</p>
+      <h3>Wynik</h3>
+      <p>Podwykonawca potwierdził rozbieżność i poprawił typ łazienki w swoim zestawieniu przed wyceną. Mógł wykorzystać pierwotny przedmiar dla każdego typu.</p>
+      <p><a class="no-external" href="../uslugi/automatyczny-przedmiar-obmiar.html">Przedmiary robót <span aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+  <section class="folio-end">
+    <div>
+      <div class="micro slash">Kolejna realizacja</div>
+      <h2><a class="no-external" href="przetarg-dwuetapowy.html">Oferta przed ukończeniem projektu <span aria-hidden="true">→</span></a></h2>
+    </div>
+    <div class="folio-actions">
+      <a class="cta-primary no-external" href="../kontakt.html#probny">Zamów przedmiar próbny <i aria-hidden="true">↗</i></a>
+      <a class="folio-link no-external" href="../index.html#projects">Wszystkie realizacje</a>
+    </div>
+  </section>
+</div>
+```

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1560" viewBox="0 0 800 1560">
+  <title>A / B · mm</title>
+  <defs>
+    <linearGradient id="blueprint" x2="1" y2="1">
+      <stop stop-color="#394e52"/><stop offset="1" stop-color="#152a30"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#92b9b8" opacity=".34"/>
+    </pattern>
+    <pattern id="tiles" width="40.5" height="40.5" patternUnits="userSpaceOnUse">
+      <path fill="#d58629" d="M0 0h41v41H0z"/>
+      <path d="M40.5 0H0v40.5" stroke="#fff1d2" fill="none" opacity=".68"/>
+      <path d="M8 0L0 8M18 0L0 18M28 0L0 28M38 0L0 38M40 8L8 40M40 18L18 40M40 28L28 40M40 38L38 40" stroke="#7f501e" fill="none" opacity=".2"/>
+    </pattern>
+    <pattern id="wall" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0h6v6H0z" fill="#dddcd0"/>
+      <path d="M0 6L6 0" stroke="#758483" stroke-width="1"/>
+    </pattern>
+    <g id="sheet">
+      <path fill="url(#blueprint)" d="M0 0h800v520H0z"/>
+      <path fill="url(#grid)" d="M0 0h800v520H0z"/>
+      <g fill="none" stroke="#d7e9e9" stroke-width="1.2">
+        <path stroke-dasharray="23 5 2 5" opacity=".45" d="M0 99h800M0 445h800M221 0v520M580 0v520"/>
+        <path d="M45 37h30M60 22v30M725 37h30M740 22v30M45 484h30M60 469v30M725 484h30M740 469v30"/>
+        <path d="M92 110h123M92 434h123M108 110v324M101 117l14-14m-14 338 14-14"/>
+      </g>
+      <text transform="translate(88 272) rotate(-90)" text-anchor="middle" font-size="29">2 400</text>
+      <text x="739" y="458" text-anchor="end" font-size="20">mm</text>
+    </g>
+    <g id="fixed">
+      <path d="M-21-19H0v362h-21zM0 324h42v19H0z" fill="url(#wall)" stroke="#fffdf3" stroke-width="2"/>
+      <path d="M0 324h42v19H0M0 0v324" fill="none" stroke="#162b30" stroke-width="3"/>
+      <g fill="#e2e4d7" stroke="#253636" stroke-width="2">
+        <rect x="1" y="8" width="66" height="104" rx="3"/>
+        <rect x="18" y="17" width="40" height="86" rx="10"/>
+        <circle cx="34" cy="60" r="3"/>
+        <path d="M8 58h18v5H8z"/>
+        <path d="M11 148h36a25 25 0 0 1 0 50H11z"/>
+        <rect x="2" y="144" width="15" height="58" rx="2"/>
+        <ellipse cx="46" cy="173" rx="18" ry="17"/>
+        <path d="M42 324v-108h6v108zM42 322v22h5v-22zM145 322v22h5v-22z"/>
+        <path d="M47 216a106 106 0 0 1 103 108" fill="none" stroke-dasharray="4 2"/>
+      </g>
+    </g>
+    <g id="moving">
+      <path d="M0-19h21v362H0z" fill="url(#wall)" stroke="#fffdf3" stroke-width="2"/>
+      <path d="M0 0v324h-120" fill="none" stroke="#1b3037" stroke-width="3"/>
+      <g stroke="#fdfcf3" fill="none">
+        <path d="M-135 0v121H0M-135 0l67 60L0 0M-135 121l67-61L0 121" stroke-width="1.4"/>
+        <path d="M-135 1v119h28M-4 40h-28M-3 15v55" stroke-width="6"/>
+        <rect x="-76" y="52" width="16" height="16" fill="#2b4044"/>
+        <circle cx="-32" cy="40" r="13" stroke-width="2.5"/>
+      </g>
+      <path d="M0 0v-58M0-42l-7 7 14-14" stroke="#e5eee7" fill="none" stroke-width="1.5"/>
+    </g>
+    <g id="wide">
+      <use href="#fixed"/>
+      <path d="M0-19h337.5V0H0zM150 324h187.5v19H150z" fill="url(#wall)" stroke="#fffdf3" stroke-width="2"/>
+      <use href="#moving" x="337.5"/>
+      <path d="M0 0v-58M-7-35L7-49M0-42h337.5" fill="none" stroke-width="1.4" stroke="#edf3ee"/>
+      <text x="168.75" y="-56" font-size="30" text-anchor="middle">2 500</text>
+    </g>
+  </defs>
+  <g font-family="monospace" fill="#f3f5e9">
+    <use href="#sheet"/>
+    <g transform="translate(265 110)">
+      <path fill="url(#tiles)" d="M0 0h270v324H0z"/>
+      <use href="#fixed"/>
+      <path d="M0-19h270V0H0z" fill="url(#wall)" stroke="#fffdf3" stroke-width="2"/>
+      <path d="M150 324h120v19H150z" fill="url(#wall)" stroke="#fffdf3" stroke-width="2"/>
+      <use href="#moving" x="270"/>
+      <path d="M0 0v-58M-7-35L7-49M0-42h270" fill="none" stroke-width="1.4" stroke="#edf3ee"/>
+      <text x="135" y="-56" font-size="30" text-anchor="middle">2 000</text>
+    </g>
+    <text x="673" y="285" font-size="72">A</text>
+    <g transform="translate(0 520)">
+      <use href="#sheet"/>
+      <g transform="translate(231 110)">
+        <path fill="url(#tiles)" d="M0 0h337.5v324H0z"/>
+        <use href="#wide"/>
+      </g>
+      <text x="673" y="285" font-size="72">B</text>
+    </g>
+    <g transform="translate(0 1040)">
+      <use href="#sheet"/>
+      <g transform="translate(231 110)">
+        <path opacity=".2" fill="url(#tiles)" d="M0 0h270v324H0z"/>
+        <path fill="url(#tiles)" d="M270 0h67.5v324H270z"/>
+        <use href="#wide"/>
+        <path d="M270 0v324" stroke="#fff8d3" stroke-width="3" stroke-dasharray="9 6"/>
+        <path d="M271 180h66.5l57-40h100m-211 33-11 7 11 7m42-14 11 7-11 7" fill="none" stroke="#fff" stroke-width="2"/>
+        <text x="440" y="128" text-anchor="middle" font-size="34" fill="#ffb332">+500</text>
+      </g>
+    </g>
+  </g>
+</svg>

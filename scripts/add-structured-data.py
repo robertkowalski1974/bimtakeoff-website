@@ -495,11 +495,15 @@ def build_breadcrumb_schema(file_path, base_dir, html):
             # Intermediate directory
             accumulated_path += "/" + seg
             label = breadcrumb_label_for_segment(seg, pl)
+            target = accumulated_path + "/"
+            # The case study list is a homepage section in both languages.
+            if accumulated_path in ("/case-studies", "/pl/realizacje"):
+                target = url_prefix + "/#projects"
             items.append({
                 "@type": "ListItem",
                 "position": position,
                 "name": label,
-                "item": BASE_URL + accumulated_path + "/",
+                "item": BASE_URL + target,
             })
             position += 1
 
