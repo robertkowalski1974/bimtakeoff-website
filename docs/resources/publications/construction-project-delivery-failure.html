@@ -32,7 +32,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -71,16 +70,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
 <link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -88,6 +81,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -148,7 +147,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -221,9 +220,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -280,7 +280,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "author": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": [
       "BIM 5D Cost Estimation",
       "Quantity Surveying",
@@ -450,7 +450,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -525,13 +531,6 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <header class="quarto-title-block default" id="title-block-header">
 <div class="quarto-title">
 <h1 class="title">The Endemic Failure of Construction Project Delivery: Why 91.5% of Projects Fail</h1>
-<div class="quarto-categories">
-<div class="quarto-category">Project Management</div>
-<div class="quarto-category">Cost Overruns</div>
-<div class="quarto-category">Construction Industry</div>
-<div class="quarto-category">Megaprojects</div>
-<div class="quarto-category">Research Analysis</div>
-</div>
 </div>
 <div>
 <div class="description">
@@ -553,67 +552,69 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="the-endemic-failure-of-construction-project-delivery">
+<div class="bim-reading bim-reading-article">
+<div class="bim-reading-masthead">
+<p><a class="bim-reading-kicker" href="../../resources/publications/index.html">Publications</a></p>
+<section class="level1" id="the-endemic-failure-of-construction-project-delivery">
 <h1>The Endemic Failure of Construction Project Delivery</h1>
-<section class="level3" id="why-the-iron-law-of-megaprojects-remains-unbroken">
-<h3 class="anchored" data-anchor-id="why-the-iron-law-of-megaprojects-remains-unbroken">Why the Iron Law of Megaprojects Remains Unbroken</h3>
+<p class="bim-reading-subtitle" id="why-the-iron-law-of-megaprojects-remains-unbroken">
+Why the Iron Law of Megaprojects Remains Unbroken
+</p>
+<p class="bim-reading-deck">
+A research-based analysis of structural and behavioural factors driving construction overruns
+</p>
+<p class="bim-reading-byline">
+Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-29">29 November 2025</time>
+</p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>A research-based analysis of structural and behavioural factors driving construction overruns</p>
 </div>
+<div aria-hidden="true" class="bim-reading-cover reading-study art-logistics">
 </div>
-</div>
-<div class="container">
-<div class="callout-box" style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-prose">
+<div class="bim-reading-note">
 <p>Construction projects fail with remarkable consistency. Across 16,000 infrastructure and building projects spanning 136 countries and more than a century of data, Professor Bent Flyvbjerg’s research at Oxford University reveals an uncomfortable truth: <strong>91.5% of projects exceed their budgets, their schedules, or both</strong>. The mean cost overrun stands at 62%. Less than 1% of projects deliver on time, within budget, and achieve their promised benefits.</p>
 </div>
 <p>These statistics persist despite decades of apparent progress in project management methodologies, digital tools, and procurement reform. The construction industry’s inability to reliably deliver projects represents not merely a technical challenge but a structural pathology rooted in misaligned incentives, cognitive limitations, and systemic fragmentation.</p>
 <p>This analysis examines why the “iron law of megaprojects”—over budget, over time, over and over again—remains essentially unbroken after seventy years of documented evidence. The phenomenon transcends geography, political systems, and project types. From the Sydney Opera House’s 1,400% cost overrun in the 1960s to HS2’s escalation from £30.9 billion to over £80 billion today, the pattern endures. Understanding why requires moving beyond simplistic explanations of incompetence or corruption toward the deeper structural and behavioural factors that make overruns almost inevitable under current industry conditions.</p>
 <hr/>
 <section class="level2" id="a-statistical-portrait-reveals-universal-dysfunction">
-<h2 class="anchored" data-anchor-id="a-statistical-portrait-reveals-universal-dysfunction">A Statistical Portrait Reveals Universal Dysfunction</h2>
+<h2 data-anchor-id="a-statistical-portrait-reveals-universal-dysfunction">A Statistical Portrait Reveals Universal Dysfunction</h2>
 <p>The quantitative evidence for endemic project failure is overwhelming and remarkably consistent across sources. McKinsey’s research indicates that <strong>98% of megaprojects suffer cost overruns exceeding 30%</strong>, with 77% running at least 40% behind schedule. The UK Infrastructure and Projects Authority reported in 2023-24 that only 17% of major government projects were rated “probable of successful delivery”—down dramatically from 48% just a decade earlier. Australia’s Grattan Institute found that nearly half of all public megaprojects exceeding $1 billion experienced significant overruns, collectively totalling $34 billion in excess spending since 2001.</p>
-<div class="feature-grid">
-<section class="level4 feature-card" id="rail-projects">
-<h4 class="anchored" data-anchor-id="rail-projects">Rail Projects</h4>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="rail-projects">
+<h4 data-anchor-id="rail-projects">Rail Projects</h4>
 <p><strong>44.7% average cost overrun</strong> combined with demand forecasts that typically overestimate ridership by 51.4%.</p>
 </section>
-<section class="level4 feature-card" id="bridges-tunnels">
-<h4 class="anchored" data-anchor-id="bridges-tunnels">Bridges &amp; Tunnels</h4>
+<section class="level4 bim-reading-note" id="bridges-tunnels">
+<h4 data-anchor-id="bridges-tunnels">Bridges &amp; Tunnels</h4>
 <p><strong>35% average cost growth</strong> across documented projects in the reference database.</p>
 </section>
-<section class="level4 feature-card" id="nuclear-power">
-<h4 class="anchored" data-anchor-id="nuclear-power">Nuclear Power</h4>
+<section class="level4 bim-reading-note" id="nuclear-power">
+<h4 data-anchor-id="nuclear-power">Nuclear Power</h4>
 <p><strong>120% mean cost overrun</strong> representing the extreme case of project escalation.</p>
 </section>
-<section class="level4 feature-card" id="solar-power">
-<h4 class="anchored" data-anchor-id="solar-power">Solar Power</h4>
+<section class="level4 bim-reading-note" id="solar-power">
+<h4 data-anchor-id="solar-power">Solar Power</h4>
 <p><strong>Only 1% average overrun</strong> with declining trends—suggesting certain delivery models may differ fundamentally.</p>
 </section>
 </div>
 <p>Schedule performance mirrors these patterns. McKinsey reports that only 25% of projects complete within 10% of their original deadline, with large projects typically taking 20% longer than planned. The average slippage across troubled megaprojects amounts to approximately 20 months. KPMG’s Global Construction Survey found that only half of project owners reported completing projects on time, while the IDC/Procore survey documented an average delay of 70 days per project—substantial when translated into financing costs, lost revenue, and disrupted operations.</p>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<div class="bim-reading-note bim-reading-note--information">
 <p>Perhaps most troubling is the historical persistence of these failures. Flyvbjerg’s research demonstrates that <strong>cost overrun rates have remained essentially constant over seven decades</strong>, despite continuous improvements in forecasting methodologies, computing power, and project management techniques. The average overrun documented in studies from the 1950s closely resembles figures from the 2020s.</p>
 </div>
 <p>This remarkable stability suggests that technical explanations—poor data, inadequate methods—cannot fully account for the phenomenon. If forecasting techniques had genuinely improved, the distribution of errors should have narrowed around zero. Instead, the systematic bias toward underestimation persists, pointing toward more fundamental causes.</p>
 <hr/>
 </section>
 <section class="level2" id="optimism-bias-and-strategic-misrepresentation-drive-systematic-underestimation">
-<h2 class="anchored" data-anchor-id="optimism-bias-and-strategic-misrepresentation-drive-systematic-underestimation">Optimism Bias and Strategic Misrepresentation Drive Systematic Underestimation</h2>
+<h2 data-anchor-id="optimism-bias-and-strategic-misrepresentation-drive-systematic-underestimation">Optimism Bias and Strategic Misrepresentation Drive Systematic Underestimation</h2>
 <p>The theoretical framework for understanding project overruns owes much to Nobel laureate Daniel Kahneman and his colleague Amos Tversky, whose research on cognitive biases in the 1970s identified what they termed the “planning fallacy”—the tendency to underestimate time, costs, and risks while overestimating benefits when planning future actions. Flyvbjerg operationalised this concept for infrastructure projects, distinguishing between two related but distinct phenomena:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="optimism-bias" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="optimism-bias"><i aria-hidden="true" class="bi bi-emoji-smile" style="color: var(--bim-orange);"></i> Optimism Bias</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="optimism-bias">
+<h3 data-anchor-id="optimism-bias">Optimism Bias</h3>
 <p>Unconscious psychological tendency toward overly favourable estimates. Project planners focus on project-specific details rather than examining how similar projects have performed historically.</p>
 </section>
-<section class="level3" id="strategic-misrepresentation" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="strategic-misrepresentation"><i aria-hidden="true" class="bi bi-bar-chart" style="color: var(--bim-orange);"></i> Strategic Misrepresentation</h3>
+<section class="level3 bim-reading-note" id="strategic-misrepresentation">
+<h3 data-anchor-id="strategic-misrepresentation">Strategic Misrepresentation</h3>
 <p>Deliberate distortion of forecasts to secure project approval. In competitive environments, contractors submitting the lowest bid win work; politicians face pressure to present favourable benefit-cost ratios.</p>
 </section>
 </div>
@@ -623,7 +624,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="the-inside-view-problem-explains-persistent-forecasting-failure">
-<h2 class="anchored" data-anchor-id="the-inside-view-problem-explains-persistent-forecasting-failure">The Inside View Problem Explains Persistent Forecasting Failure</h2>
+<h2 data-anchor-id="the-inside-view-problem-explains-persistent-forecasting-failure">The Inside View Problem Explains Persistent Forecasting Failure</h2>
 <p>Why do project teams consistently fail to learn from the abundant evidence of past overruns? The answer lies in how humans naturally approach forecasting tasks. When estimating costs for a new hospital, transit line, or commercial development, planners instinctively focus on project-specific details: the site conditions, the design requirements, the contractor capabilities, the current market. This “inside view” generates estimates based on scenarios constructed from the available information about the particular case.</p>
 <p>The “outside view” takes a fundamentally different approach. Rather than imagining how this specific project will unfold, it asks: how have similar projects actually performed? Reference class forecasting, developed by Kahneman and Tversky and later applied to infrastructure by Flyvbjerg, requires:</p>
 <ol type="1">
@@ -631,26 +632,26 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <li>Establishing the distribution of outcomes for that group</li>
 <li>Positioning the current project within that distribution</li>
 </ol>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-note">
 <p><strong>Case Study: Edinburgh Tram Project</strong></p>
 <p>When Edinburgh’s tram project applied reference class forecasting in 2004, conventional estimating produced a £320 million forecast. Reference class analysis indicated that rail projects of similar scope typically required <strong>57% higher contingency</strong> than standard approaches suggested, yielding a recommendation of £400 million.</p>
 </div>
 <p>The challenge is that project teams almost never spontaneously adopt the outside view. As Lovallo and Kahneman observed: <em>“The thought of going out and gathering simple statistics about related projects seldom enters a manager’s mind.”</em> Project participants have powerful incentives to emphasise uniqueness—unique site conditions, unique design innovations, unique team capabilities—that justify deviation from historical norms. Flyvbjerg identifies this as “uniqueness bias,” arguing that <strong>project managers who believe their project is genuinely unique represent a liability</strong> because they discount relevant distributional evidence.</p>
 <p>Related cognitive biases compound the problem:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 32px 0;">
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Anchoring Effects</strong></p>
 <p>Planners insufficiently adjust from initial figures, even when those figures were arbitrary starting points.</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-note">
 <p><strong>Confirmation Bias</strong></p>
 <p>Teams seek information supporting optimistic assumptions while discounting contradictory evidence.</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-note">
 <p><strong>Overconfidence</strong></p>
 <p>Individuals place excessive faith in their own judgments, underestimating uncertainty ranges.</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-note">
 <p><strong>Availability Heuristic</strong></p>
 <p>Easily recalled successes become more cognitively accessible than the broader statistical record of failure.</p>
 </div>
@@ -658,10 +659,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="principal-agent-problems-embed-conflicting-incentives-throughout-project-delivery">
-<h2 class="anchored" data-anchor-id="principal-agent-problems-embed-conflicting-incentives-throughout-project-delivery">Principal-Agent Problems Embed Conflicting Incentives Throughout Project Delivery</h2>
+<h2 data-anchor-id="principal-agent-problems-embed-conflicting-incentives-throughout-project-delivery">Principal-Agent Problems Embed Conflicting Incentives Throughout Project Delivery</h2>
 <p>Beyond cognitive factors, construction projects suffer from structural misalignments between the interests of different participants—what economists term principal-agent problems. The client (principal) hires a contractor (agent) to deliver a project, but cannot fully observe or verify the contractor’s effort, capabilities, or information. Information asymmetry pervades every contractual relationship.</p>
-<section class="level3" id="forms-of-information-asymmetry" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="forms-of-information-asymmetry">Forms of Information Asymmetry</h3>
+<section class="level3 bim-reading-note" id="forms-of-information-asymmetry">
+<h3 data-anchor-id="forms-of-information-asymmetry">Forms of Information Asymmetry</h3>
 <ul>
 <li><strong>Hidden Action:</strong> The principal cannot observe whether the agent exerted maximum effort or cut corners</li>
 <li><strong>Hidden Information:</strong> The principal cannot assess the agent’s true knowledge about costs, risks, or technical requirements</li>
@@ -673,22 +674,22 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="case-studies-from-four-continents-illustrate-common-failure-patterns">
-<h2 class="anchored" data-anchor-id="case-studies-from-four-continents-illustrate-common-failure-patterns">Case Studies From Four Continents Illustrate Common Failure Patterns</h2>
-<div class="feature-grid">
-<section class="level4 feature-card" id="uk-high-speed-2">
-<h4 class="anchored" data-anchor-id="uk-high-speed-2">UK: High Speed 2</h4>
+<h2 data-anchor-id="case-studies-from-four-continents-illustrate-common-failure-patterns">Case Studies From Four Continents Illustrate Common Failure Patterns</h2>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="uk-high-speed-2">
+<h4 data-anchor-id="uk-high-speed-2">UK: High Speed 2</h4>
 <p>The National Audit Office found that the Department for Transport and HS2 Ltd “underestimated the task, leading to optimistic estimates being used to set budgets and delivery dates.” Initial 2010 estimate of £30.9 billion escalated to <strong>over £80 billion</strong> by 2025 for a reduced scope covering only London to Birmingham. Ground conditions proved worse than assumed, adding £5 billion to civil engineering costs.</p>
 </section>
-<section class="level4 feature-card" id="usa-california-high-speed-rail">
-<h4 class="anchored" data-anchor-id="usa-california-high-speed-rail">USA: California High-Speed Rail</h4>
+<section class="level4 bim-reading-note" id="usa-california-high-speed-rail">
+<h4 data-anchor-id="usa-california-high-speed-rail">USA: California High-Speed Rail</h4>
 <p>The 2008 ballot proposition promised an 800-mile system from San Diego to Sacramento for $33 billion. By 2024, Federal Railroad Administration analysis estimated <strong>$106-128 billion</strong>—a quadrupling—while the currently funded scope covers merely 171 miles between Bakersfield and Merced.</p>
 </section>
-<section class="level4 feature-card" id="germany-berlin-brandenburg-airport">
-<h4 class="anchored" data-anchor-id="germany-berlin-brandenburg-airport">Germany: Berlin Brandenburg Airport</h4>
+<section class="level4 bim-reading-note" id="germany-berlin-brandenburg-airport">
+<h4 data-anchor-id="germany-berlin-brandenburg-airport">Germany: Berlin Brandenburg Airport</h4>
 <p>Originally budgeted at €2.83 billion with opening planned for October 2011, the airport finally opened in October 2020 at a cost exceeding €6.5 billion—<strong>nine years late and over 130% over budget</strong>. Fire protection systems failed mandatory acceptance tests, and the fire safety designer was not a qualified engineer.</p>
 </section>
-<section class="level4 feature-card" id="uk-scotlands-parliament">
-<h4 class="anchored" data-anchor-id="uk-scotlands-parliament">UK: Scotland’s Parliament</h4>
+<section class="level4 bim-reading-note" id="uk-scotlands-parliament">
+<h4 data-anchor-id="uk-scotlands-parliament">UK: Scotland’s Parliament</h4>
 <p>Initial estimates of £10-40 million escalated to £414 million—<strong>a 935% overrun</strong>—driven by 2,000 design changes and a construction management contract that transferred all risk to taxpayers.</p>
 </section>
 </div>
@@ -696,14 +697,14 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="scope-creep-affects-virtually-every-project-and-cascades-through-delivery">
-<h2 class="anchored" data-anchor-id="scope-creep-affects-virtually-every-project-and-cascades-through-delivery">Scope Creep Affects Virtually Every Project and Cascades Through Delivery</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);">
+<h2 data-anchor-id="scope-creep-affects-virtually-every-project-and-cascades-through-delivery">Scope Creep Affects Virtually Every Project and Cascades Through Delivery</h2>
+<div class="bim-reading-note">
 <p>Research indicates that <strong>97% of construction projects experience scope creep</strong> in some form. Changes after contract award represent one of the most reliable predictors of cost and schedule escalation.</p>
 </div>
 <p>Design-Bid-Build procurement separates design completion from construction start, frequently resulting in incomplete documentation at tender. Contractors then discover ambiguities, conflicts, and omissions during execution, triggering requests for information, design clarifications, and ultimately change orders.</p>
 <p>A global study of 1 million Requests for Information across 1,300 major projects found an average of <strong>796 RFIs per project</strong>, with 22% receiving no response. Each RFI requires approximately eight hours to receive, log, review, and respond, representing substantial unproductive labour.</p>
-<section class="level3" id="the-nonlinear-cost-of-changes" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="the-nonlinear-cost-of-changes">The Nonlinear Cost of Changes</h3>
+<section class="level3 bim-reading-note" id="the-nonlinear-cost-of-changes">
+<h3 data-anchor-id="the-nonlinear-cost-of-changes">The Nonlinear Cost of Changes</h3>
 <p>The cost impact of changes is highly nonlinear:</p>
 <ul>
 <li><strong>Concept Design Stage:</strong> Inexpensive to incorporate</li>
@@ -715,26 +716,26 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="construction-productivity-has-declined-for-fifty-years">
-<h2 class="anchored" data-anchor-id="construction-productivity-has-declined-for-fifty-years">Construction Productivity Has Declined for Fifty Years</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<h2 data-anchor-id="construction-productivity-has-declined-for-fifty-years">Construction Productivity Has Declined for Fifty Years</h2>
+<div class="bim-reading-note bim-reading-note--information">
 <p>Perhaps the most striking feature of construction’s performance problem is the long-term productivity trajectory. Analysis by researchers at the University of Chicago and Federal Reserve Bank of Richmond demonstrates that <strong>real output per construction worker in 2020 was approximately 30-40% lower than in 1970</strong>. Over the same period, manufacturing productivity increased ninefold. Agriculture achieved a sixteen-fold improvement since 1947.</p>
 </div>
 <p>Construction stands alone among major industries in exhibiting sustained negative productivity growth. Multiple factors explain this anomaly:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;">
-<section class="level3" id="low-rd-investment" style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="low-rd-investment"><i aria-hidden="true" class="bi bi-search" style="color: var(--bim-orange);"></i> Low R&amp;D Investment</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="low-rd-investment">
+<h3 data-anchor-id="low-rd-investment">Low R&amp;D Investment</h3>
 <p>The construction industry invests less than 1% of revenue in research and development, compared with 3-4% for manufacturing and over 10% for technology sectors.</p>
 </section>
-<section class="level3" id="digital-lag" style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="digital-lag"><i aria-hidden="true" class="bi bi-laptop" style="color: var(--bim-orange);"></i> Digital Lag</h3>
+<section class="level3 bim-reading-note" id="digital-lag">
+<h3 data-anchor-id="digital-lag">Digital Lag</h3>
 <p>McKinsey’s digitisation index ranks construction second-to-last in the US and last in Europe.</p>
 </section>
-<section class="level3" id="workforce-shortage" style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="workforce-shortage"><i aria-hidden="true" class="bi bi-people" style="color: var(--bim-orange);"></i> Workforce Shortage</h3>
+<section class="level3 bim-reading-note" id="workforce-shortage">
+<h3 data-anchor-id="workforce-shortage">Workforce Shortage</h3>
 <p>The US construction industry needs approximately <strong>439,000 new workers in 2025</strong> simply to balance supply and demand.</p>
 </section>
-<section class="level3" id="rework-epidemic" style="padding: 20px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="rework-epidemic"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange);"></i> Rework Epidemic</h3>
+<section class="level3 bim-reading-note" id="rework-epidemic">
+<h3 data-anchor-id="rework-epidemic">Rework Epidemic</h3>
 <p>Industry data indicates that <strong>roughly 30% of work performed on construction sites constitutes rework</strong>. Poor communication alone costs US construction an estimated <strong>$31.3 billion annually</strong>.</p>
 </section>
 </div>
@@ -742,10 +743,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="systemic-factors-distinguish-construction-from-industries-that-deliver-reliably">
-<h2 class="anchored" data-anchor-id="systemic-factors-distinguish-construction-from-industries-that-deliver-reliably">Systemic Factors Distinguish Construction From Industries That Deliver Reliably</h2>
+<h2 data-anchor-id="systemic-factors-distinguish-construction-from-industries-that-deliver-reliably">Systemic Factors Distinguish Construction From Industries That Deliver Reliably</h2>
 <p>Several structural characteristics distinguish construction from industries that have successfully addressed quality and productivity challenges:</p>
-<section class="level3" id="the-margin-problem" style="padding: 24px; background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="the-margin-problem">The Margin Problem</h3>
+<section class="level3 bim-reading-note" id="the-margin-problem">
+<h3 data-anchor-id="the-margin-problem">The Margin Problem</h3>
 <p>The industry’s <strong>low profit margins—averaging 2-6% net compared with historical norms of 15%</strong>—create perverse incentives throughout the value chain:</p>
 <ul>
 <li>Thin margins discourage investment in training, technology, and capability building</li>
@@ -758,9 +759,9 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="political-economy-shapes-which-projects-get-built-and-how-honestly-they-are-estimated">
-<h2 class="anchored" data-anchor-id="political-economy-shapes-which-projects-get-built-and-how-honestly-they-are-estimated">Political Economy Shapes Which Projects Get Built and How Honestly They Are Estimated</h2>
+<h2 data-anchor-id="political-economy-shapes-which-projects-get-built-and-how-honestly-they-are-estimated">Political Economy Shapes Which Projects Get Built and How Honestly They Are Estimated</h2>
 <p>The pattern of project selection and approval systematically favours optimistic proposals over realistic ones. In competitive environments where multiple projects seek limited funding, those presenting the most favourable benefit-cost ratios tend to win approval.</p>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<div class="bim-reading-note bim-reading-note--information">
 <p><strong>The Selection Paradox</strong></p>
 <p>If Project A honestly estimates costs at $10 billion and Project B strategically underestimates at $6 billion, Project B appears more attractive—even if both will ultimately cost $12 billion. Political cycles reinforce this dynamic: governments face pressure to announce projects before elections, often before design work has progressed sufficiently to support credible estimates.</p>
 </div>
@@ -774,19 +775,19 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="the-evidence-points-toward-structural-rather-than-incidental-explanations">
-<h2 class="anchored" data-anchor-id="the-evidence-points-toward-structural-rather-than-incidental-explanations">The Evidence Points Toward Structural Rather Than Incidental Explanations</h2>
+<h2 data-anchor-id="the-evidence-points-toward-structural-rather-than-incidental-explanations">The Evidence Points Toward Structural Rather Than Incidental Explanations</h2>
 <p>The persistence of construction project overruns across decades, geographies, and political systems suggests causes more fundamental than individual project failures or country-specific dysfunctions:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="technical-explanations-insufficient" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #dc3545;">
-<h3 class="anchored" data-anchor-id="technical-explanations-insufficient">Technical Explanations Insufficient</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note bim-reading-note--warning" id="technical-explanations-insufficient">
+<h3 data-anchor-id="technical-explanations-insufficient">Technical Explanations Insufficient</h3>
 <p>Poor data and inadequate methodologies cannot account for the stability of overrun rates despite massive improvements in forecasting capabilities. If the problem were merely technical, learning and technological progress should have produced measurable improvement.</p>
 </section>
-<section class="level3" id="behavioural-explanations-limited" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #ffc107;">
-<h3 class="anchored" data-anchor-id="behavioural-explanations-limited">Behavioural Explanations Limited</h3>
+<section class="level3 bim-reading-note" id="behavioural-explanations-limited">
+<h3 data-anchor-id="behavioural-explanations-limited">Behavioural Explanations Limited</h3>
 <p>Optimism bias and planning fallacy account for individual errors but struggle to explain why organisations fail to correct for known biases over time. Reference class forecasting has been available since the 1970s yet remains underutilised.</p>
 </section>
-<section class="level3" id="structural-explanations-most-coherent" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid #28a745;">
-<h3 class="anchored" data-anchor-id="structural-explanations-most-coherent">Structural Explanations Most Coherent</h3>
+<section class="level3 bim-reading-note bim-reading-note--positive" id="structural-explanations-most-coherent">
+<h3 data-anchor-id="structural-explanations-most-coherent">Structural Explanations Most Coherent</h3>
 <p>Fragmentation, misaligned incentives, adversarial contracting, and political economy provide the most complete account. The industry operates within a system where honest estimation is frequently punished and risk allocation discourages appropriate pricing.</p>
 </section>
 </div>
@@ -794,44 +795,44 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <hr/>
 </section>
 <section class="level2" id="conclusion">
-<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
-<div style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;">
-<h3 class="anchored" style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<h2 data-anchor-id="conclusion">Conclusion</h2>
+<div class="bim-reading-strong">
+<h3>
 The Iron Law Persists
 </h3>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
-Construction project overruns are not aberrations but predictable outcomes of industry structure, human psychology, and political economy. The statistical evidence is unambiguous: <strong style="color: var(--bim-orange);">nine out of ten projects exceed cost or schedule targets</strong>, and this rate has remained essentially constant for seven decades.
+<p>
+Construction project overruns are not aberrations but predictable outcomes of industry structure, human psychology, and political economy. The statistical evidence is unambiguous: <strong>nine out of ten projects exceed cost or schedule targets</strong>, and this rate has remained essentially constant for seven decades.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
+<p>
 Academic research identifies optimism bias, strategic misrepresentation, and the planning fallacy as psychological mechanisms driving systematic underestimation. Principal-agent problems, industry fragmentation, and misaligned incentives create structural conditions that reward optimistic bidding and punish honest forecasting.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6;">
-The iron law of megaprojects endures not because the industry lacks knowledge of better approaches, but because <strong style="color: var(--bim-orange);">the system within which projects are selected, procured, and delivered makes honest estimation and reliable execution the exception rather than the rule</strong>.
+<p>
+The iron law of megaprojects endures not because the industry lacks knowledge of better approaches, but because <strong>the system within which projects are selected, procured, and delivered makes honest estimation and reliable execution the exception rather than the rule</strong>.
 </p>
 </div>
 <p>The international case studies—HS2, California High-Speed Rail, Berlin Brandenburg, Scotland’s Parliament—illustrate common failure modes across different governance systems and procurement models. Cost escalations of 100-900% occur in democracies and autocracies, public and private sectors, developed and emerging economies. The consistency suggests that the problem lies deeper than implementation details or individual incompetence.</p>
 <p>Understanding these dynamics does not automatically suggest solutions—the forces maintaining current equilibrium are powerful and self-reinforcing. But clarity about causes at least directs attention away from superficial explanations toward the deeper structural and behavioural factors that make construction’s performance problems so remarkably persistent.</p>
 <hr/>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Accurate Cost Estimation Matters More Than Ever
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
+<p>
 In an industry where 91.5% of projects fail to meet targets, accurate BIM-based cost estimation provides a critical foundation for realistic project planning. BIM Takeoff delivers precision quantity takeoffs and cost analysis backed by 20 years of international experience.
 </p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../../contact.html">Contact Us</a> <a class="cta-secondary" href="../../services/cost-estimation-budget-planning.html">View Our Services</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../../contact.html">Contact Us</a> <a class="bim-reading-link" href="../../services/cost-estimation-budget-planning.html">View Our Services</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>BIM 5D Cost Estimation</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>BIM 5D Cost Estimation</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>±3-5% Estimation Accuracy</strong>
+<p>
+<strong>±3-5% Estimation Accuracy</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
+<p>
+<strong>20 Years International Experience</strong>
 </p>
 </div>
 </div>
@@ -839,9 +840,9 @@ In an industry where 91.5% of projects fail to meet targets, accurate BIM-based 
 <hr/>
 </section>
 <section class="level2" id="key-research-sources">
-<h2 class="anchored" data-anchor-id="key-research-sources">Key Research Sources</h2>
-<section class="level3" id="primary-research-sources" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="primary-research-sources">Primary Research Sources</h3>
+<h2 data-anchor-id="key-research-sources">Key Research Sources</h2>
+<section class="level3 bim-reading-note" id="primary-research-sources">
+<h3 data-anchor-id="primary-research-sources">Primary Research Sources</h3>
 <ul>
 <li><strong>Flyvbjerg, B. (Oxford University):</strong> “Over Budget, Over Time, Over and Over Again” - Analysis of 16,000 projects across 136 countries</li>
 <li><strong>Kahneman, D. &amp; Tversky, A.:</strong> Research on cognitive biases and the planning fallacy</li>
@@ -856,40 +857,12 @@ In an industry where 91.5% of projects fail to meet targets, accurate BIM-based 
 </ul>
 </section>
 </section>
+<section class="level2 bim-reading-next" id="read-next">
+<h2 data-anchor-id="read-next">Read next</h2>
+<p><a class="bim-reading-link" href="../../resources/publications/construction-industry-40-trillion-crisis.html">The $40 Trillion Construction Crisis: Challenges Reshaping a Global Industry</a></p>
+</section>
 </div>
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
-
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -911,13 +884,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

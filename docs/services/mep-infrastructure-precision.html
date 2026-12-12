@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,66 +277,50 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What LOD (Level of Detail) do you need for accurate MEP costing?",
+      "name": "What model detail do you need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. At LOD 300, we work with schematic routing and equipment schedules. LOD 350+ provides fabrication-level detail including all fittings, supports, and accessories. If your model is LOD 200, we can supplement with specifications and schematic drawings, and we note this as an assumption in the report."
+        "text": "Send the latest coordinated model if you have one, together with schematics, specifications and equipment schedules. We record anything those sources leave unresolved."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you handle MEP coordination costs?",
+      "name": "Can you estimate from an uncoordinated design?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We include coordination in our estimates as both time (coordination meetings, clash resolution) and material (re-routing costs, additional fittings). For complex projects, coordination can add 3-5% to MEP costs. We also model design development risk - how much design is still to be finalized and what impact that has on pricing certainty."
+        "text": "Yes, with a stated basis. We identify routes or allowances still affected by coordination and revisit them as information develops."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you cost MEP for projects with uncoordinated models?",
+      "name": "How do you price testing and commissioning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, but we add coordination contingency (5-10%) to account for clashes that will be discovered and resolved during construction. We can also run clash detection as part of our service and provide a clash resolution cost estimate, helping you understand the coordination risk in monetary terms."
+        "text": "We identify the required tests, balancing, functional checks, integrated commissioning and handover deliverables from the specification."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you include testing & commissioning in estimates?",
+      "name": "Can you compare against published benchmarks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. T&C is often 3-8% of MEP installation costs and frequently overlooked. We include: pre-commissioning, functional testing, performance verification, integration testing, witness testing, seasonal commissioning, and 12-month defects monitoring. Each system has specific testing requirements we price accordingly."
+        "text": "Where comparable data is available, we state the source, date and scope of the comparison alongside the measured estimate."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you price BMS/controls integration?",
+      "name": "How do you deal with long-lead equipment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "BMS costs include: hardware (controllers, sensors, actuators), software licenses, programming, graphics/dashboards, integration with specialist systems, training, and documentation. Typically 5-15% of MEP costs depending on building intelligence level. We price to BSRIA BG 50/2023 guidance for BMS specification levels."
+        "text": "We use available budget quotations and distinguish the price basis from lead times and quotation validity."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you benchmark our MEP costs against industry standards?",
+      "name": "Can you include work in an existing building?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we benchmark against BCIS, Spon’s, and published market data. We provide £/sqm comparisons by building type, MEP proportion of total project cost, and system-by-system unit rates. This helps identify if your specification is over/under compared to market norms for similar buildings."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What about MEP for renovations/existing buildings?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Renovation MEP is more complex due to: surveys of existing services, asbestos/contamination risks, working in occupied buildings, phasing/temporary services, tying into existing systems, and unknowns behind walls/ceilings. We typically add 15-25% contingency for existing building MEP work and recommend intrusive surveys to reduce uncertainty."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle long lead equipment pricing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For major equipment (chillers, generators, switchgear, UPS), we obtain budget quotations from manufacturers/suppliers and include delivery lead times in our assessment. We flag critical path items and recommend early procurement. We also model currency risk for imported equipment and inflation scenarios for long-lead items."
+        "text": "Yes. Send available surveys and operational constraints so we can account for enabling work, access and shutdowns."
       }
     }
   ]
@@ -508,7 +492,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -592,497 +582,127 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-services">
+<div class="folio-copy">
+<span aria-hidden="true" id="mep-infrastructure-precision-costing"></span>
+<div class="micro slash">Building services</div>
+<h1>MEP estimating for building services and infrastructure<span>.</span></h1>
+<p>Mechanical, electrical and public health packages measured by system, including builders’ work, controls and commissioning where they form part of the scope.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss an MEP estimate <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="mep-infrastructure-precision-costing">
-<h1>MEP Infrastructure Precision Costing</h1>
-<section class="level3" id="complex-systems-estimated-with-surgical-precision">
-<h3 class="anchored" data-anchor-id="complex-systems-estimated-with-surgical-precision">Complex Systems Estimated with Surgical Precision</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="complex-systems-estimated-with-surgical-precision"></span>
+<span aria-hidden="true" id="the-mep-cost-challenge"></span>
+<span aria-hidden="true" id="traditional-mep-estimating-fails"></span>
+<span aria-hidden="true" id="the-hidden-costs"></span>
+<span aria-hidden="true" id="our-bim-first-solution"></span>
+<span aria-hidden="true" id="mep-systems-we-cost"></span>
+<span aria-hidden="true" id="hvac-systems"></span>
+<span aria-hidden="true" id="electrical-systems"></span>
+<span aria-hidden="true" id="plumbing-drainage"></span>
+<span aria-hidden="true" id="fire-protection"></span>
+<span aria-hidden="true" id="data-comms"></span>
+<span aria-hidden="true" id="building-controls"></span>
+<span aria-hidden="true" id="our-mep-costing-process"></span>
+<span aria-hidden="true" id="model-coordination-review"></span>
+<span aria-hidden="true" id="system-by-system-extraction"></span>
+<span aria-hidden="true" id="specialist-sub-system-costing"></span>
+<span aria-hidden="true" id="integration-coordination-costing"></span>
+<span aria-hidden="true" id="risk-contingency-assessment"></span>
+<span aria-hidden="true" id="final-cost-reporting"></span>
+<span aria-hidden="true" id="specialist-mep-applications"></span>
+<span aria-hidden="true" id="complex-environments-we-excel-in"></span>
+<span aria-hidden="true" id="data-centres"></span>
+<span aria-hidden="true" id="healthcare-facilities"></span>
+<span aria-hidden="true" id="industrial-manufacturing"></span>
+<span aria-hidden="true" id="laboratories"></span>
+<span aria-hidden="true" id="why-choose-bim-takeoff-for-mep-costing"></span>
+<span aria-hidden="true" id="mep-specialist-knowledge"></span>
+<span aria-hidden="true" id="complex-systems-experience"></span>
+<span aria-hidden="true" id="bim-native-approach"></span>
+<span aria-hidden="true" id="system-by-system-checking"></span>
+<h2>Price each system on its actual scope</h2>
+</div>
+<div>
+<p>We measure plant, distribution and terminal equipment from models, services drawings, schematics and schedules. The estimate can cover heating and cooling, ventilation, electrical distribution, lighting, public health, external utilities, fire systems and controls.</p>
+<p>For work in an occupied or operational building, we record shutdown windows, temporary services and interfaces with retained equipment. Where the design is developing, we separate confirmed quantities, budget quotations and allowances for unresolved work.</p>
+</div>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Detailed MEP takeoffs from coordinated BIM models. Clash-free quantities checked against the drawings.</p>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>A replacement air-handling unit</h2>
+<figure aria-hidden="true" class="folio-sketch art-services figure"></figure>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Full M&amp;E Coordination</strong> - Mechanical, Electrical, Plumbing, Fire
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Clash Detection Integrated</strong> - Pre-validated quantities
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Complex Systems Specialist</strong> - Data centres, industrial, healthcare
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>MEP cost estimation</strong> covers the mechanical, electrical, and plumbing systems that typically represent 30-50% of a building’s total construction cost. Accurate MEP estimation requires specialist knowledge of HVAC systems, electrical distribution, plumbing, fire suppression, and building management systems. BIM Takeoff extracts MEP quantities directly from coordinated BIM models, capturing complex routing, fittings, and connections that 2D takeoff methods routinely undercount.</p>
-</div>
-<section class="level2" id="the-mep-cost-challenge">
-<h2 class="anchored" data-anchor-id="the-mep-cost-challenge">The MEP Cost Challenge</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="traditional-mep-estimating-fails" style="">
-<h3 class="anchored" data-anchor-id="traditional-mep-estimating-fails">Traditional MEP Estimating Fails</h3>
-<p>Mechanical, Electrical &amp; Plumbing represent 30-50% of project costs but are often poorly estimated:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Allowance-based pricing (£/sqm, £/kW)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Incomplete takeoffs miss small-bore pipework
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Clashes discovered during installation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Coordination costs underestimated
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Testing &amp; commissioning overlooked
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Integration complexity not priced
-</p>
-</div>
-<section class="level4 callout-box" id="the-hidden-costs" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-hidden-costs">The Hidden Costs</h4>
+<div>
+<p>We price the unit and major equipment against the schedule. The route and lifting method affect installation. Ductwork transitions, supports, electrical supply and controls commissioning each have their own item or stated scope assumption.</p>
 <blockquote class="blockquote">
-<p>“On a data centre project, MEP is 60% of total cost. A 10% MEP estimating error means 6% project overrun - potentially £6M on a £100M project. Precision matters.”</p>
+<p><strong>Trade interface.</strong> Does the controls contractor provide the field sensors and integration with the existing building management system? We record the relevant controls schedule and identify the items that need an agreed owner before tender return.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-bim-first-solution" style="">
-<h3 class="anchored" data-anchor-id="our-bim-first-solution">Our BIM-First Solution</h3>
-<p>Coordinated 3D model extraction with full system integration:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Clash-free quantities</strong> from coordinated models
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Every component counted</strong> - fittings, fixings, accessories
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>System-by-system validation</strong> by MEP specialists
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Coordination &amp; testing costs included
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Controls &amp; BMS integration priced
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Manufacturer performance criteria factored
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<h2>What you receive</h2>
+</div>
+<div>
+<p>An editable bill with quantities and costs by system, supplier quote references where available, and a separate register for commissioning, coordination and trade interfaces. The estimate shows the basis for any budget allowance on long-lead equipment.</p>
 </div>
 </section>
-<section class="level2" id="mep-systems-we-cost">
-<h2 class="anchored" data-anchor-id="mep-systems-we-cost">MEP Systems We Cost</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="hvac-systems">
-<h3 class="anchored" data-anchor-id="hvac-systems"><i aria-hidden="true" class="bi bi-snow" style="color: var(--bim-orange); margin-right: 12px;"></i>HVAC Systems</h3>
-<p><strong>Heating, Cooling &amp; Ventilation</strong></p>
-<ul>
-<li>Chillers &amp; boilers</li>
-<li>AHUs &amp; FCUs</li>
-<li>Ductwork (all sizes)</li>
-<li>VAV &amp; VRF systems</li>
-<li>Heat pumps</li>
-<li>Pipework &amp; insulation</li>
-<li>Controls &amp; BMS</li>
-</ul>
-<p><strong>Complexity:</strong> High-rise, clean rooms, laboratories</p>
-</section>
-<section class="level3 feature-card" id="electrical-systems">
-<h3 class="anchored" data-anchor-id="electrical-systems"><i aria-hidden="true" class="bi bi-lightning-charge-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Electrical Systems</h3>
-<p><strong>Power &amp; Distribution</strong></p>
-<ul>
-<li>HV/LV switchgear</li>
-<li>Transformers &amp; UPS</li>
-<li>Generators &amp; ATS</li>
-<li>Distribution boards</li>
-<li>Cable containment</li>
-<li>Lighting &amp; controls</li>
-<li>Emergency systems</li>
-</ul>
-<p><strong>Specialties:</strong> Data centres (Tier III/IV), industrial loads</p>
-</section>
-<section class="level3 feature-card" id="plumbing-drainage">
-<h3 class="anchored" data-anchor-id="plumbing-drainage"><i aria-hidden="true" class="bi bi-droplet-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Plumbing &amp; Drainage</h3>
-<p><strong>Water &amp; Waste</strong></p>
-<ul>
-<li>Hot/cold water systems</li>
-<li>Domestic water booster sets</li>
-<li>Drainage above/below ground</li>
-<li>Rainwater harvesting</li>
-<li>Greywater recycling</li>
-<li>Pumping stations</li>
-<li>Water treatment</li>
-</ul>
-<p><strong>Applications:</strong> High-rise, industrial process water</p>
-</section>
-<section class="level3 feature-card" id="fire-protection">
-<h3 class="anchored" data-anchor-id="fire-protection"><i aria-hidden="true" class="bi bi-fire" style="color: var(--bim-orange); margin-right: 12px;"></i>Fire Protection</h3>
-<p><strong>Life Safety Systems</strong></p>
-<ul>
-<li>Sprinkler systems</li>
-<li>Fire alarms &amp; detection</li>
-<li>Smoke control/extract</li>
-<li>Dry/wet risers</li>
-<li>FM200/gas suppression</li>
-<li>Emergency lighting</li>
-<li>Voice alarms</li>
-</ul>
-<p><strong>Standards:</strong> BS 9999, BS EN 12845, NFPA</p>
-</section>
-<section class="level3 feature-card" id="data-comms">
-<h3 class="anchored" data-anchor-id="data-comms"><i aria-hidden="true" class="bi bi-hdd-network-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Data &amp; Comms</h3>
-<p><strong>IT Infrastructure</strong></p>
-<ul>
-<li>Structured cabling</li>
-<li>Fiber optic networks</li>
-<li>Server room cooling</li>
-<li>UPS &amp; power distribution</li>
-<li>Cable management</li>
-<li>CCTV &amp; access control</li>
-<li>AV systems</li>
-</ul>
-<p><strong>Expertise:</strong> Hyperscale data centres, mission-critical</p>
-</section>
-<section class="level3 feature-card" id="building-controls">
-<h3 class="anchored" data-anchor-id="building-controls"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>Building Controls</h3>
-<p><strong>Integration &amp; Automation</strong></p>
-<ul>
-<li>BMS/SCADA systems</li>
-<li>DDC controllers</li>
-<li>Metering &amp; monitoring</li>
-<li>Integration protocols</li>
-<li>Dashboards &amp; analytics</li>
-<li>Predictive maintenance</li>
-<li>IoT sensors</li>
-</ul>
-<p><strong>Platforms:</strong> All major BMS suppliers</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>What model detail do you need?</summary>
+<p>Send the latest coordinated model if you have one, together with schematics, specifications and equipment schedules. We record anything those sources leave unresolved.</p>
+</details>
+<details>
+<summary>Can you estimate from an uncoordinated design?</summary>
+<p>Yes, with a stated basis. We identify routes or allowances still affected by coordination and revisit them as information develops.</p>
+</details>
+<details>
+<summary>How do you price testing and commissioning?</summary>
+<p>We identify the required tests, balancing, functional checks, integrated commissioning and handover deliverables from the specification.</p>
+</details>
+<details>
+<summary>Can you compare against published benchmarks?</summary>
+<p>Where comparable data is available, we state the source, date and scope of the comparison alongside the measured estimate.</p>
+</details>
+<details>
+<summary>How do you deal with long-lead equipment?</summary>
+<p>We use available budget quotations and distinguish the price basis from lead times and quotation validity.</p>
+</details>
+<details>
+<summary>Can you include work in an existing building?</summary>
+<p>Yes. Send available surveys and operational constraints so we can account for enabling work, access and shutdowns.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="our-mep-costing-process">
-<h2 class="anchored" data-anchor-id="our-mep-costing-process">Our MEP Costing Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="model-coordination-review">
-<h4 class="anchored" data-anchor-id="model-coordination-review">Model Coordination Review</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Review MEP BIM models (Revit MEP, AutoCAD MEP)</li>
-<li>Run clash detection (Navisworks, Solibri)</li>
-<li>Validate system completeness</li>
-<li>Check specification compliance</li>
-<li>Verify equipment schedules</li>
-<li>Assess LOD (Level of Detail)</li>
-</ul>
-<p><strong>Deliverable:</strong> Model quality report with clash register</p>
-</section>
-<section class="level4 process-step" id="system-by-system-extraction">
-<h4 class="anchored" data-anchor-id="system-by-system-extraction">System-by-System Extraction</h4>
-<p><strong>Duration:</strong> 4-6 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Extract quantities per system</li>
-<li>Include all fittings &amp; accessories</li>
-<li>Account for coordination routes</li>
-<li>Calculate labour allowances</li>
-<li>Include testing &amp; commissioning</li>
-<li>Price controls integration</li>
-<li>Add performance testing</li>
-</ul>
-<p><strong>Deliverable:</strong> Detailed MEP Bill of Quantities</p>
-</section>
-<section class="level4 process-step" id="specialist-sub-system-costing">
-<h4 class="anchored" data-anchor-id="specialist-sub-system-costing">Specialist Sub-System Costing</h4>
-<p><strong>Duration:</strong> 3-4 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Price complex equipment (chillers, UPS, generators)</li>
-<li>Cost specialist installations (clean rooms, labs)</li>
-<li>Include factory testing/witnessing</li>
-<li>Calculate crane/plant requirements</li>
-<li>Price temporary services</li>
-<li>Include spares &amp; training</li>
-</ul>
-<p><strong>Deliverable:</strong> Sub-system cost schedules</p>
-</section>
-<section class="level4 process-step" id="integration-coordination-costing">
-<h4 class="anchored" data-anchor-id="integration-coordination-costing">Integration &amp; Coordination Costing</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>BMS integration programming</li>
-<li>Multi-discipline coordination</li>
-<li>Testing &amp; commissioning sequences</li>
-<li>Performance verification</li>
-<li>Handover documentation</li>
-<li>O&amp;M manual production</li>
-</ul>
-<p><strong>Deliverable:</strong> Integration cost breakdown</p>
-</section>
-<section class="level4 process-step" id="risk-contingency-assessment">
-<h4 class="anchored" data-anchor-id="risk-contingency-assessment">Risk &amp; Contingency Assessment</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Identify MEP-specific risks</li>
-<li>Assess design development stage</li>
-<li>Price coordination contingencies</li>
-<li>Model equipment lead times</li>
-<li>Evaluate installation complexity</li>
-<li>Recommend risk mitigation</li>
-</ul>
-<p><strong>Deliverable:</strong> MEP risk register with contingency recommendation</p>
-</section>
-<section class="level4 process-step" id="final-cost-reporting">
-<h4 class="anchored" data-anchor-id="final-cost-reporting">Final Cost Reporting</h4>
-<p><strong>Duration:</strong> 2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Consolidate all MEP costs</li>
-<li>Create system-by-system breakdown</li>
-<li>Prepare elemental cost plan</li>
-<li>Compare to benchmarks</li>
-<li>Present findings &amp; recommendations</li>
-<li>Provide value engineering options</li>
-</ul>
-<p><strong>Deliverable:</strong> Comprehensive MEP cost report</p>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-for-precise-mep-costing"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send your services pack</h2>
+<p>Send the services drawings, schematics, equipment schedules, specification and tender deadline. Include supplier quotations and known exclusions if available.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Timeline:</strong> 14-20 working days<br/>
-<strong>Total Project Duration:</strong> 3-4 weeks for complete MEP cost plan</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
-<section class="level2" id="specialist-mep-applications">
-<h2 class="anchored" data-anchor-id="specialist-mep-applications">Specialist MEP Applications</h2>
-<section class="level3" id="complex-environments-we-excel-in" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="complex-environments-we-excel-in">Complex Environments We Excel In</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="data-centres" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="data-centres">Data Centres</h4>
-<p><strong>Mission-Critical Infrastructure</strong></p>
-<ul>
-<li>Tier III/IV compliance</li>
-<li>N+1, 2N redundancy</li>
-<li>Hot/cold aisle containment</li>
-<li>Power density 15-25 kW/rack</li>
-<li>Precision cooling</li>
-<li>Generator sizing &amp; UPS</li>
-<li>Cable management systems</li>
-</ul>
-<p><strong>MEP Proportion:</strong> 60-70% of project cost</p>
-</section>
-<section class="level4" id="healthcare-facilities" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="healthcare-facilities">Healthcare Facilities</h4>
-<p><strong>Critical Care Environments</strong></p>
-<ul>
-<li>HTM 03-01 ventilation</li>
-<li>Medical gas systems</li>
-<li>Infection control measures</li>
-<li>Theatre ventilation</li>
-<li>Critical power systems</li>
-<li>Nurse call integration</li>
-<li>Decontamination facilities</li>
-</ul>
-<p><strong>MEP Proportion:</strong> 45-55% of project cost</p>
-</section>
-<section class="level4" id="industrial-manufacturing" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="industrial-manufacturing">Industrial Manufacturing</h4>
-<p><strong>Process &amp; Production</strong></p>
-<ul>
-<li>Compressed air systems</li>
-<li>Process cooling/heating</li>
-<li>Dust/fume extraction</li>
-<li>High-load electrics (3-phase)</li>
-<li>Effluent treatment</li>
-<li>Steam generation</li>
-<li>ATEX compliance</li>
-</ul>
-<p><strong>MEP Proportion:</strong> 40-50% of project cost</p>
-</section>
-<section class="level4" id="laboratories" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="laboratories">Laboratories</h4>
-<p><strong>Research Facilities</strong></p>
-<ul>
-<li>Fume cupboard systems</li>
-<li>Process gases</li>
-<li>Specialist ventilation</li>
-<li>Contamination control</li>
-<li>Wash-down facilities</li>
-<li>Emergency systems</li>
-<li>Environmental monitoring</li>
-</ul>
-<p><strong>MEP Proportion:</strong> 50-60% of project cost</p>
-</section>
 </div>
-</section>
-</section>
-</div>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What LOD (Level of Detail) do you need for accurate MEP costing?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. At LOD 300, we work with schematic routing and equipment schedules. LOD 350+ provides fabrication-level detail including all fittings, supports, and accessories. If your model is LOD 200, we can supplement with specifications and schematic drawings, and we note this as an assumption in the report.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle MEP coordination costs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We include coordination in our estimates as both time (coordination meetings, clash resolution) and material (re-routing costs, additional fittings). For complex projects, coordination can add 3-5% to MEP costs. We also model design development risk - how much design is still to be finalized and what impact that has on pricing certainty.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you cost MEP for projects with uncoordinated models?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, but we add coordination contingency (5-10%) to account for clashes that will be discovered and resolved during construction. We can also run clash detection as part of our service and provide a clash resolution cost estimate, helping you understand the coordination risk in monetary terms.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you include testing &amp; commissioning in estimates?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. T&amp;C is often 3-8% of MEP installation costs and frequently overlooked. We include: pre-commissioning, functional testing, performance verification, integration testing, witness testing, seasonal commissioning, and 12-month defects monitoring. Each system has specific testing requirements we price accordingly.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you price BMS/controls integration?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: BMS costs include: hardware (controllers, sensors, actuators), software licenses, programming, graphics/dashboards, integration with specialist systems, training, and documentation. Typically 5-15% of MEP costs depending on building intelligence level. We price to BSRIA BG 50/2023 guidance for BMS specification levels.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you benchmark our MEP costs against industry standards?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we benchmark against BCIS, Spon’s, and published market data. We provide £/sqm comparisons by building type, MEP proportion of total project cost, and system-by-system unit rates. This helps identify if your specification is over/under compared to market norms for similar buildings.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What about MEP for renovations/existing buildings?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Renovation MEP is more complex due to: surveys of existing services, asbestos/contamination risks, working in occupied buildings, phasing/temporary services, tying into existing systems, and unknowns behind walls/ceilings. We typically add 15-25% contingency for existing building MEP work and recommend intrusive surveys to reduce uncertainty.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle long lead equipment pricing?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For major equipment (chillers, generators, switchgear, UPS), we obtain budget quotations from manufacturers/suppliers and include delivery lead times in our assessment. We flag critical path items and recommend early procurement. We also model currency risk for imported equipment and inflation scenarios for long-lead items.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-mep-costing">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-mep-costing">Why Choose BIM Takeoff for MEP Costing?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; margin: 48px 0;">
-<section class="level3" id="mep-specialist-knowledge" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="mep-specialist-knowledge"><i aria-hidden="true" class="bi bi-diagram-3-fill" style="color: var(--bim-orange);"></i> MEP Specialist Knowledge</h3>
-<p><strong>Engineers &amp; Cost Consultants</strong></p>
-<p>We work with M&amp;E engineers who understand system design, not just cost data. We speak the same language as your MEP consultants and can validate design assumptions, identify missing systems, and flag over/under-specification. This engineering knowledge ensures our estimates reflect real-world installation complexity.</p>
-</section>
-<section class="level3" id="complex-systems-experience" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="complex-systems-experience"><i aria-hidden="true" class="bi bi-boxes" style="color: var(--bim-orange);"></i> Complex Systems Experience</h3>
-<p><strong>Data Centres to Operating Theatres</strong></p>
-<p>We’ve costed MEP for demanding applications: Tier IV data centres with 2N+1 redundancy, hospital operating theatres with HTM 03-01 compliance, pharmaceutical clean rooms with ISO Class 5, and industrial facilities with hazardous area equipment.</p>
-</section>
-<section class="level3" id="bim-native-approach" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="bim-native-approach"><i aria-hidden="true" class="bi bi-cpu-fill" style="color: var(--bim-orange);"></i> BIM-Native Approach</h3>
-<p><strong>Coordinated Model Extraction</strong></p>
-<p>We work directly with federated MEP models, running clash detection before quantity extraction. This means our quantities are clash-free and installation-ready. We also provide coordination reports identifying design issues that could impact cost - giving you visibility before problems arise on site.</p>
-</section>
-<section class="level3" id="system-by-system-checking" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="system-by-system-checking"><i aria-hidden="true" class="bi bi-bar-chart-fill" style="color: var(--bim-orange);"></i> System-by-System Checking</h3>
-<p><strong>Measured, Not Allowanced</strong></p>
-<p>Our MEP estimates come from complete system extraction against coordinated models, not £/sqm allowances. Every system is checked individually — fittings, fixings, and accessories included — with specialist engineering input and allowance for testing, commissioning, and integration.</p>
-</section>
-</div>
-</section>
-<section class="level2" id="ready-for-precise-mep-costing">
-<h2 class="anchored" data-anchor-id="ready-for-precise-mep-costing">Ready for Precise MEP Costing?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Let MEP Uncertainty Derail Your Project
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Get clash-free, system-validated MEP quantities from specialists who understand the engineering.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send Us Your Drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Share your coordinated MEP models or drawings and we’ll scope the work
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See a sample system-by-system cost breakdown before you commit
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>M&amp;E Engineering Knowledge</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Priced Per Package, Quoted Before We Start</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Clash Detection Included</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years Complex Systems Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1104,13 +724,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

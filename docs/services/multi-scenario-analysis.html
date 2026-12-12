@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,74 +277,58 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When in the design process should we conduct multi-scenario analysis?",
+      "name": "When is the best time to commission a comparison?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The earlier, the better! Ideally during RIBA Stage 2 (Concept Design) when design is still fluid and changes are low-cost. We can still provide value at Stage 3 (Spatial Coordination), though options become more constrained. Post-Stage 4, analysis is typically limited to value engineering specific elements."
+        "text": "When the design team still has room to act on the result. We can also compare substitutions or sequencing options during tender or construction."
       }
     },
     {
       "@type": "Question",
-      "name": "How many scenarios should we evaluate?",
+      "name": "How many options should we compare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We typically recommend 5-7 scenarios for most projects. This provides sufficient breadth without overwhelming decision-makers. For complex projects with multiple variables, we may evaluate 10-12 scenarios. For simple decisions (e.g., single material choice), 3-4 scenarios may suffice."
+        "text": "Start with the alternatives that could change the decision. We agree the level of detail once the baseline and constraints are clear."
       }
     },
     {
       "@type": "Question",
-      "name": "What if we don’t have BIM models for each scenario?",
+      "name": "Can you compare lifecycle as well as capital cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can work with conceptual sketches, single-line diagrams, or written descriptions for early-stage analysis. For higher-accuracy analysis, we recommend simple BIM models for each major scenario (LOD 200-300 is sufficient). We can also assist with rapid concept modelling if needed."
+        "text": "Yes. We agree a study period, operating assumptions and which maintenance and replacement costs to include."
       }
     },
     {
       "@type": "Question",
-      "name": "How accurate are the cost comparisons?",
+      "name": "Can you include carbon or programme?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. At concept stage (RIBA 2), expect a wider margin than at spatial coordination (RIBA 3), where more information is fixed. The key is that all scenarios use consistent methodology, so relative comparisons remain valid even if absolute costs carry a margin of uncertainty."
+        "text": "Yes, where the design information and scenarios support comparable figures or clearly stated assumptions."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help us achieve specific savings targets?",
+      "name": "Do all the options need a BIM model?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! If you have a target (e.g., “reduce capital cost by 15%”), we’ll design scenarios specifically to achieve that goal while minimizing impact on performance. We’ll identify multiple pathways to the target, allowing you to choose the best tradeoff between cost, time, and quality."
+        "text": "No. We can compare drawings or sketches at a level of detail all the options support. We show where further information would change the comparison."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you consider sustainability in your analysis?",
+      "name": "Can you compare procurement routes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. Every scenario includes embodied carbon calculation and operational energy assessment as standard. We can also include detailed BREEAM credit analysis, circular economy potential, material provenance, and whole-life carbon modelling if sustainability is a key priority."
+        "text": "Yes. We can compare the scope, allowances and responsibilities under the proposed routes using the same baseline."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens after we select the optimal scenario?",
+      "name": "Can you update the analysis after the design changes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We provide a detailed implementation roadmap including specification notes, procurement strategies, and risk mitigation measures for your chosen scenario. Many clients then engage us for detailed cost estimation, value engineering refinement, or ongoing cost control as the design develops."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you analyse non-construction scenarios like procurement routes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes! We frequently analyse procurement strategy options (traditional, design-build, management contracting, NEC vs JCT contracts), phasing strategies, temporary works solutions, and logistics alternatives. The same multi-criteria framework applies to any significant project decision."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle subjective factors like aesthetics or stakeholder preferences?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The decision matrix includes weighted criteria set by your stakeholders. You can assign higher weights to factors like design quality, brand alignment, or user experience. This ensures the analysis respects both objective metrics (cost, time) and subjective priorities (aesthetics, stakeholder preferences)."
+        "text": "Yes. We keep the original baseline visible and show which inputs changed in the new comparison."
       }
     }
   ]
@@ -516,7 +500,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -600,480 +590,133 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-options">
+<div class="folio-copy">
+<span aria-hidden="true" id="multi-scenario-analysis-value-engineering"></span>
+<div class="micro slash">Design choices</div>
+<h1>Cost comparisons for design and procurement options<span>.</span></h1>
+<p>Compare practical alternatives against one agreed baseline, with the cost, programme and scope assumptions visible for each option.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss a design comparison <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="multi-scenario-analysis-value-engineering">
-<h1>Multi-Scenario Analysis &amp; Value Engineering</h1>
-<section class="level3" id="make-confident-decisions-with-data-driven-comparisons">
-<h3 class="anchored" data-anchor-id="make-confident-decisions-with-data-driven-comparisons">Make Confident Decisions with Data-Driven Comparisons</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="make-confident-decisions-with-data-driven-comparisons"></span>
+<span aria-hidden="true" id="why-single-option-designs-cost-you-money"></span>
+<span aria-hidden="true" id="traditional-design-approach"></span>
+<span aria-hidden="true" id="the-cost-of-limited-options"></span>
+<span aria-hidden="true" id="our-multi-scenario-solution"></span>
+<span aria-hidden="true" id="our-multi-dimensional-analysis-framework"></span>
+<span aria-hidden="true" id="we-evaluate-every-scenario-across-6-key-metrics"></span>
+<span aria-hidden="true" id="capital-cost"></span>
+<span aria-hidden="true" id="programme-impact"></span>
+<span aria-hidden="true" id="life-cycle-cost"></span>
+<span aria-hidden="true" id="technical-performance"></span>
+<span aria-hidden="true" id="risk-assessment"></span>
+<span aria-hidden="true" id="sustainability"></span>
+<span aria-hidden="true" id="our-proven-5-step-analysis-process"></span>
+<span aria-hidden="true" id="step-1-scenario-definition-workshop"></span>
+<span aria-hidden="true" id="step-2-rapid-cost-modelling"></span>
+<span aria-hidden="true" id="step-3-life-cycle-performance-analysis"></span>
+<span aria-hidden="true" id="step-4-risk-programme-impact-assessment"></span>
+<span aria-hidden="true" id="step-5-decision-matrix-recommendations"></span>
+<span aria-hidden="true" id="common-scenario-types-we-analyse"></span>
+<span aria-hidden="true" id="structural-systems"></span>
+<span aria-hidden="true" id="building-envelope"></span>
+<span aria-hidden="true" id="mep-systems"></span>
+<span aria-hidden="true" id="finishes-materials"></span>
+<span aria-hidden="true" id="core-deliverables"></span>
+<span aria-hidden="true" id="optional-enhancements"></span>
+<h2>Set the comparison before pricing</h2>
+</div>
+<div>
+<p>We agree the decision, the baseline and the constraints each option must meet. Every option uses the same pricing date, cost boundaries and performance brief. We record departures where an alternative changes access, sequencing, maintenance or another trade’s scope.</p>
+<p>Useful comparisons include structural grids, façade systems, building services, construction methods, procurement routes and phasing. We can include capital cost, lifecycle cost, programme or embodied carbon where the inputs can support a meaningful comparison.</p>
+</div>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Compare 5-10 design alternatives in parallel.<br/>
-Identify optimal value without compromising quality.</p>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>Two frame options for the same building</h2>
+<figure aria-hidden="true" class="folio-sketch art-options figure"></figure>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Parallel Comparisons</strong> - Evaluate multiple options simultaneously
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cost-Performance Matrix</strong> - Balance budget against functionality
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Savings Identified</strong> - Without sacrificing quality
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Multi-scenario cost analysis</strong> produces side-by-side cost comparisons for different design options, materials, construction methods, or specification levels, enabling evidence-based decision-making during value engineering. Rather than costing a single option and hoping it fits the budget, multi-scenario analysis models several alternatives simultaneously, showing cost, programme, and risk implications of each. BIM Takeoff uses parametric BIM models to generate scenario comparisons in days rather than weeks.</p>
-</div>
-<section class="level2" id="why-single-option-designs-cost-you-money">
-<h2 class="anchored" data-anchor-id="why-single-option-designs-cost-you-money">Why Single-Option Designs Cost You Money</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="traditional-design-approach" style="">
-<h3 class="anchored" data-anchor-id="traditional-design-approach">Traditional Design Approach</h3>
-<p>Most projects explore only one solution path:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Designer’s first solution becomes final
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> No cost-benefit comparison of alternatives
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Value engineering only when over budget
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Late-stage changes are expensive
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Missed opportunities for optimisation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Stakeholders lack decision-making data
-</p>
-</div>
-<section class="level4 callout-box" id="the-cost-of-limited-options" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-cost-of-limited-options">The Cost of Limited Options</h4>
+<div>
+<p>A steel frame and a concrete frame can meet the same space brief. The comparison covers more than the frame material. We identify changes to foundations, floor depth, crane use, fire protection and the point at which following trades can start.</p>
 <blockquote class="blockquote">
-<p>“A project with no scenario analysis has nothing to compare its costs against. The best solution is rarely the first one conceived.”</p>
+<p><strong>Comparison boundary.</strong> Is the fire protection already included in the steelwork quotation? We identify the quoted scope and put any required allowance in the comparison once.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-multi-scenario-solution" style="">
-<h3 class="anchored" data-anchor-id="our-multi-scenario-solution">Our Multi-Scenario Solution</h3>
-<p>Systematic evaluation of design alternatives with quantified impact:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>5-10 scenarios</strong> evaluated in parallel
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Quantified comparisons</strong> of cost, time, performance
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Early-stage optimisation</strong> before detailed design
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Data-driven decisions</strong> with clear tradeoffs
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cost savings</strong> identified proactively
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Stakeholder consensus</strong> through transparent analysis
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="whats-included-in-your-analysis"></span>
+<h2>What goes to the decision meeting</h2>
 </div>
-</section>
-<section class="level2" id="our-multi-dimensional-analysis-framework">
-<h2 class="anchored" data-anchor-id="our-multi-dimensional-analysis-framework">Our Multi-Dimensional Analysis Framework</h2>
-<section class="level3" id="we-evaluate-every-scenario-across-6-key-metrics" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="we-evaluate-every-scenario-across-6-key-metrics">We Evaluate Every Scenario Across 6 Key Metrics</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 32px 0;">
-<section class="level4" id="capital-cost" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="capital-cost"><i aria-hidden="true" class="bi bi-currency-pound" style="color: var(--bim-orange); margin-right: 8px;"></i>Capital Cost</h4>
+<div>
 <ul>
-<li>Initial construction cost</li>
-<li>Material procurement</li>
-<li>Labour and equipment</li>
-<li>Preliminaries and contingencies</li>
+<li>A side-by-side option table, with differences from the agreed baseline.</li>
+<li>Quantity and rate evidence for the main cost changes.</li>
+<li>A record of assumptions, consequential changes and items that need design or supplier confirmation.</li>
+<li>Sensitivity checks on the variables that could change the result, where agreed.</li>
 </ul>
-</section>
-<section class="level4" id="programme-impact" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="programme-impact"><i aria-hidden="true" class="bi bi-clock-history" style="color: var(--bim-orange); margin-right: 8px;"></i>Programme Impact</h4>
-<ul>
-<li>Construction duration</li>
-<li>Critical path effects</li>
-<li>Sequencing efficiency</li>
-<li>Weather sensitivity</li>
-</ul>
-</section>
-<section class="level4" id="life-cycle-cost" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="life-cycle-cost"><i aria-hidden="true" class="bi bi-graph-up-arrow" style="color: var(--bim-orange); margin-right: 8px;"></i>Life Cycle Cost</h4>
-<ul>
-<li>30-year operational costs</li>
-<li>Maintenance requirements</li>
-<li>Energy consumption</li>
-<li>Replacement cycles</li>
-</ul>
-</section>
-<section class="level4" id="technical-performance" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="technical-performance"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 8px;"></i>Technical Performance</h4>
-<ul>
-<li>Structural efficiency</li>
-<li>Energy performance</li>
-<li>Acoustic/thermal properties</li>
-<li>Durability and resilience</li>
-</ul>
-</section>
-<section class="level4" id="risk-assessment" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="risk-assessment"><i aria-hidden="true" class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 8px;"></i>Risk Assessment</h4>
-<ul>
-<li>Construction complexity</li>
-<li>Material availability</li>
-<li>Labour skill requirements</li>
-<li>Market volatility exposure</li>
-</ul>
-</section>
-<section class="level4" id="sustainability" style="background: white; padding: 24px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="sustainability"><i aria-hidden="true" class="bi bi-tree-fill" style="color: var(--bim-orange); margin-right: 8px;"></i>Sustainability</h4>
-<ul>
-<li>Embodied carbon</li>
-<li>Operational carbon</li>
-<li>BREEAM impact</li>
-<li>Circular economy potential</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Result:</strong> Comprehensive decision matrix allowing stakeholders to select optimal solution based on weighted priorities.</p>
 </div>
 </section>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
 </div>
-<section class="level2" id="our-proven-5-step-analysis-process">
-<h2 class="anchored" data-anchor-id="our-proven-5-step-analysis-process">Our Proven 5-Step Analysis Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="step-1-scenario-definition-workshop">
-<h4 class="anchored" data-anchor-id="step-1-scenario-definition-workshop">Step 1: Scenario Definition Workshop</h4>
-<p><strong>Duration:</strong> 4-8 hours</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Facilitate workshop with design team and stakeholders</li>
-<li>Identify key decision points and variables</li>
-<li>Define 5-10 realistic alternative scenarios</li>
-<li>Establish evaluation criteria and weightings</li>
-<li>Set baseline scenario for comparison</li>
-</ul>
-<p><strong>What You Receive:</strong> Scenario definition report with evaluation framework</p>
-</section>
-<section class="level4 process-step" id="step-2-rapid-cost-modelling">
-<h4 class="anchored" data-anchor-id="step-2-rapid-cost-modelling">Step 2: Rapid Cost Modelling</h4>
-<p><strong>Duration:</strong> 3-5 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Extract quantities from BIM models or drawings</li>
-<li>Develop cost estimates for each scenario</li>
-<li>Include material alternatives and specifications</li>
-<li>Calculate preliminaries and risk allowances</li>
-<li>Factor in market conditions and procurement routes</li>
-</ul>
-<p><strong>What You Receive:</strong> Detailed cost comparison matrix for all scenarios</p>
-</section>
-<section class="level4 process-step" id="step-3-life-cycle-performance-analysis">
-<h4 class="anchored" data-anchor-id="step-3-life-cycle-performance-analysis">Step 3: Life Cycle &amp; Performance Analysis</h4>
-<p><strong>Duration:</strong> 2-4 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>30-year life cycle cost modelling</li>
-<li>Energy performance simulation</li>
-<li>Carbon footprint calculation</li>
-<li>Maintenance cost forecasting</li>
-<li>Whole-life value assessment</li>
-</ul>
-<p><strong>What You Receive:</strong> Comprehensive life cycle analysis report</p>
-</section>
-<section class="level4 process-step" id="step-4-risk-programme-impact-assessment">
-<h4 class="anchored" data-anchor-id="step-4-risk-programme-impact-assessment">Step 4: Risk &amp; Programme Impact Assessment</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Construction sequence analysis</li>
-<li>Supply chain risk evaluation</li>
-<li>Labour availability assessment</li>
-<li>Weather and seasonal impacts</li>
-<li>Market volatility sensitivity</li>
-</ul>
-<p><strong>What You Receive:</strong> Risk-adjusted programme and cost ranges</p>
-</section>
-<section class="level4 process-step" id="step-5-decision-matrix-recommendations">
-<h4 class="anchored" data-anchor-id="step-5-decision-matrix-recommendations">Step 5: Decision Matrix &amp; Recommendations</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Compile all data into visual decision matrix</li>
-<li>Apply stakeholder weightings to criteria</li>
-<li>Identify Pareto-optimal solutions</li>
-<li>Provide clear recommendations with justification</li>
-<li>Prepare presentation for decision-makers</li>
-</ul>
-<p><strong>What You Receive:</strong> Executive summary, detailed report, and presentation materials</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Duration:</strong> 10-20 working days from kickoff to final recommendations</p>
+<div>
+<details>
+<summary>When is the best time to commission a comparison?</summary>
+<p>When the design team still has room to act on the result. We can also compare substitutions or sequencing options during tender or construction.</p>
+</details>
+<details>
+<summary>How many options should we compare?</summary>
+<p>Start with the alternatives that could change the decision. We agree the level of detail once the baseline and constraints are clear.</p>
+</details>
+<details>
+<summary>Can you compare lifecycle as well as capital cost?</summary>
+<p>Yes. We agree a study period, operating assumptions and which maintenance and replacement costs to include.</p>
+</details>
+<details>
+<summary>Can you include carbon or programme?</summary>
+<p>Yes, where the design information and scenarios support comparable figures or clearly stated assumptions.</p>
+</details>
+<details>
+<summary>Do all the options need a BIM model?</summary>
+<p>No. We can compare drawings or sketches at a level of detail all the options support. We show where further information would change the comparison.</p>
+</details>
+<details>
+<summary>Can you compare procurement routes?</summary>
+<p>Yes. We can compare the scope, allowances and responsibilities under the proposed routes using the same baseline.</p>
+</details>
+<details>
+<summary>Can you update the analysis after the design changes?</summary>
+<p>Yes. We keep the original baseline visible and show which inputs changed in the new comparison.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="common-scenario-types-we-analyse">
-<h2 class="anchored" data-anchor-id="common-scenario-types-we-analyse">Common Scenario Types We Analyse</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<div style="">
-<section class="level3" id="structural-systems">
-<h3 class="anchored" data-anchor-id="structural-systems">Structural Systems</h3>
-<ul>
-<li>RC frame vs steel frame vs post-tensioned</li>
-<li>Precast vs cast-in-situ concrete</li>
-<li>Composite vs traditional steel solutions</li>
-<li>Foundation alternatives (piles, rafts, pads)</li>
-<li>Floor systems (flat slab, beam &amp; slab, post-tensioned)</li>
-</ul>
-</section>
-<section class="level3" id="building-envelope">
-<h3 class="anchored" data-anchor-id="building-envelope">Building Envelope</h3>
-<ul>
-<li>Facade system options (curtain wall, cladding, render)</li>
-<li>Glazing specifications (U-values, solar control)</li>
-<li>Insulation strategies (internal, external, cavity)</li>
-<li>Roof construction alternatives</li>
-<li>Air tightness strategies</li>
-</ul>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-to-optimise-your-design"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send the options you need to compare</h2>
+<p>Send the current design, alternatives under consideration, performance constraints and the decision date.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div style="">
-<section class="level3" id="mep-systems">
-<h3 class="anchored" data-anchor-id="mep-systems">MEP Systems</h3>
-<ul>
-<li>HVAC options (VRF, central plant, fan coil units)</li>
-<li>Energy sources (gas, electric, heat pumps, renewable)</li>
-<li>Lighting strategies (LED specifications, controls)</li>
-<li>BMS complexity levels</li>
-<li>Renewable energy integration</li>
-</ul>
-</section>
-<section class="level3" id="finishes-materials">
-<h3 class="anchored" data-anchor-id="finishes-materials">Finishes &amp; Materials</h3>
-<ul>
-<li>Floor finishes (polished concrete, tiles, carpet)</li>
-<li>Wall finishes (plasterboard, render, paint systems)</li>
-<li>Ceiling systems (suspended, exposed, acoustic)</li>
-<li>Door and window specifications</li>
-<li>External hard landscaping options</li>
-</ul>
-</section>
-</div>
-</div>
-</section>
-<section class="level2" id="whats-included-in-your-analysis">
-<h2 class="anchored" data-anchor-id="whats-included-in-your-analysis">What’s Included in Your Analysis</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="core-deliverables" style="">
-<h3 class="anchored" data-anchor-id="core-deliverables">Core Deliverables</h3>
-<p>Every multi-scenario analysis includes:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cost Comparison Matrix</strong> (all scenarios)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Life Cycle Analysis</strong> (30-year horizon)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Programme Impact Assessment</strong>
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Risk Evaluation Reports</strong>
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Decision Matrix Dashboard</strong>
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Executive Summary &amp; Recommendations</strong>
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Presentation Materials</strong> for stakeholders
-</p>
-</div>
-</section>
-<section class="level3" id="optional-enhancements" style="">
-<h3 class="anchored" data-anchor-id="optional-enhancements">Optional Enhancements</h3>
-<p>Strengthen your analysis with:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Carbon Impact Modelling</strong> - Detailed embodied/operational CO2
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BREEAM Credit Analysis</strong> - Impact on certification
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Energy Simulation</strong> - Detailed thermal modelling
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Sensitivity Analysis</strong> - Test assumptions &amp; variables
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Market Testing</strong> - Validate costs with suppliers
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Stakeholder Workshop</strong> - Facilitated decision session
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Follow-up Iterations</strong> - Additional scenario testing
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: When in the design process should we conduct multi-scenario analysis?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: The earlier, the better! Ideally during RIBA Stage 2 (Concept Design) when design is still fluid and changes are low-cost. We can still provide value at Stage 3 (Spatial Coordination), though options become more constrained. Post-Stage 4, analysis is typically limited to value engineering specific elements.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How many scenarios should we evaluate?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We typically recommend 5-7 scenarios for most projects. This provides sufficient breadth without overwhelming decision-makers. For complex projects with multiple variables, we may evaluate 10-12 scenarios. For simple decisions (e.g., single material choice), 3-4 scenarios may suffice.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if we don’t have BIM models for each scenario?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We can work with conceptual sketches, single-line diagrams, or written descriptions for early-stage analysis. For higher-accuracy analysis, we recommend simple BIM models for each major scenario (LOD 200-300 is sufficient). We can also assist with rapid concept modelling if needed.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are the cost comparisons?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. At concept stage (RIBA 2), expect a wider margin than at spatial coordination (RIBA 3), where more information is fixed. The key is that all scenarios use consistent methodology, so relative comparisons remain valid even if absolute costs carry a margin of uncertainty.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help us achieve specific savings targets?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes! If you have a target (e.g., “reduce capital cost by 15%”), we’ll design scenarios specifically to achieve that goal while minimizing impact on performance. We’ll identify multiple pathways to the target, allowing you to choose the best tradeoff between cost, time, and quality.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you consider sustainability in your analysis?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. Every scenario includes embodied carbon calculation and operational energy assessment as standard. We can also include detailed BREEAM credit analysis, circular economy potential, material provenance, and whole-life carbon modelling if sustainability is a key priority.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What happens after we select the optimal scenario?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We provide a detailed implementation roadmap including specification notes, procurement strategies, and risk mitigation measures for your chosen scenario. Many clients then engage us for detailed cost estimation, value engineering refinement, or ongoing cost control as the design develops.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you analyse non-construction scenarios like procurement routes?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes! We frequently analyse procurement strategy options (traditional, design-build, management contracting, NEC vs JCT contracts), phasing strategies, temporary works solutions, and logistics alternatives. The same multi-criteria framework applies to any significant project decision.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle subjective factors like aesthetics or stakeholder preferences?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: The decision matrix includes weighted criteria set by your stakeholders. You can assign higher weights to factors like design quality, brand alignment, or user experience. This ensures the analysis respects both objective metrics (cost, time) and subjective priorities (aesthetics, stakeholder preferences).</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-optimise-your-design">
-<h2 class="anchored" data-anchor-id="ready-to-optimise-your-design">Ready to Optimise Your Design?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Lock Into Your First Design Idea
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-The best solution is rarely obvious at first glance. Let data guide your decisions.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send Us Your Drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Get a scenario analysis started
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See how we measure and present quantities
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>5-10 Scenarios Evaluated in Parallel</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>6-Metric Evaluation Framework</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Savings Opportunities Identified Early</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1095,13 +738,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

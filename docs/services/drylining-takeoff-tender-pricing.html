@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,42 +277,42 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you price into the main contractor’s bill rather than your own?",
+      "name": "Can you price into the main contractor’s bill?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, and that is usually the better answer. We re-cut his bill to your package, keep his item references so the two documents reconcile line for line, and price against them. Where his description does not match the drawings, the difference goes in the query register."
+        "text": "Yes. We retain item references and identify omissions or overlaps separately."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you measure the screed as well as the drylining?",
+      "name": "Do you also measure screed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Screed is measured by zone and by depth, with the acoustic layer, edge insulation and bay layout taken separately. It is the same pack of drawings, so it is measured at the same time."
+        "text": "Yes. We group screed by zone and depth and measure acoustic layers, edge insulation and joints separately."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens at the boundary with SFS, firestopping and decoration?",
+      "name": "What about SFS, fire stopping and decoration?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Those items are measured and listed, and each one is flagged with the trade we believe it belongs to. You then decide whether to price it, exclude it or query it, rather than finding it after award."
+        "text": "We flag each interface in the scope schedule and identify the assumed trade so you can confirm responsibility."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the wall type schedule and the GA plans disagree?",
+      "name": "What if the wall schedule disagrees with a plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We measure to one of them, say which, and put the conflict in the tender query register with the drawing and clause reference so it can be resolved before the return date."
+        "text": "We name the source used and put the conflicting reference and affected item in the tender query register."
       }
     },
     {
       "@type": "Question",
-      "name": "How accurate are the quantities?",
+      "name": "How are unclear quantities handled?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it."
+        "text": "We record the assumption beside the quantity and show its source on the marked-up drawings."
       }
     }
   ]
@@ -484,7 +484,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -568,146 +574,128 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<link href="../css/home.css" rel="stylesheet"/>
-<link href="../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-<div>
-<div class="micro slash">Drylining and screed</div>
+<div class="folio">
+<header class="folio-opening art-dry">
+<div class="folio-copy">
+<div class="micro slash">Trade package</div>
 <h1>Drylining takeoff and tender pricing<span>.</span></h1>
-<p>We measure partitions, linings and ceilings by wall type, and screed by zone. We price the work in the bill your main contractor issued.</p>
-<a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+<p>Partitions, linings, ceilings and screed measured by system and location, with responsibility at the trade boundaries shown in the tender return.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss a drylining tender <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div aria-hidden="true" class="study-image detail-dry"></div>
 </div>
-<div class="container">
-<section class="level2" id="who-this-is-for">
-<h2 class="anchored" data-anchor-id="who-this-is-for">Who this is for</h2>
-<p>Drylining and screed subcontractors bidding to a main contractor. Sometimes the main contractor, checking what came back. The package is usually the same shape: a GA set, a wall type schedule, a room data sheet, a specification, and a return date that is closer than anyone would like.</p>
-</section>
-<section class="level2" id="how-we-measure-it">
-<h2 class="anchored" data-anchor-id="how-we-measure-it">How we measure it</h2>
-<p>Measurement runs by wall type, not by a global area. The wall type schedule and the GA plans are read together, and every type is measured separately so the rate that goes against it is the right rate.</p>
-<div class="feature-grid">
-<section class="level3 card-base" id="partitions-and-linings">
-<h3 class="anchored" data-anchor-id="partitions-and-linings">Partitions and linings</h3>
-<p>Each stud and board type measured to its own line: stud size and centres, board layers and thickness, acoustic and fire rating, height band, and the head detail where the partition runs to slab or stops at ceiling. Deflection heads, movement joints and abutments picked up as separate items.</p>
-</section>
-<section class="level3 card-base" id="ceilings">
-<h3 class="anchored" data-anchor-id="ceilings">Ceilings</h3>
-<p>MF and grid ceilings measured by type and by room, with bulkheads, drops, perimeter trim and access panels taken separately. Void depth and the services above it are recorded, because they drive the hanger and the labour, not the ceiling area.</p>
-</section>
-<section class="level3 card-base" id="pattresses-and-secondary-support">
-<h3 class="anchored" data-anchor-id="pattresses-and-secondary-support">Pattresses and secondary support</h3>
-<p>Plywood and board pattresses for sanitaryware, TV brackets, handrails, kitchen units and door furniture, counted from the room data sheets and the M&amp;E and joinery layouts rather than assumed as a percentage.</p>
-</section>
-<section class="level3 card-base" id="screed-by-zone">
-<h3 class="anchored" data-anchor-id="screed-by-zone">Screed by zone</h3>
-<p>Screed measured by zone and by depth, with the specified type, the acoustic layer, edge insulation, movement joints and bay layout, and the areas under kitchen units or plant separated out where the specification treats them differently.</p>
-</section>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="who-this-is-for"></span>
+<span aria-hidden="true" id="how-we-measure-it"></span>
+<span aria-hidden="true" id="partitions-and-linings"></span>
+<span aria-hidden="true" id="ceilings"></span>
+<span aria-hidden="true" id="pattresses-and-secondary-support"></span>
+<span aria-hidden="true" id="screed-by-zone"></span>
+<span aria-hidden="true" id="send-the-pack"></span>
+<span aria-hidden="true" id="we-come-back-within-one-working-day"></span>
+<span aria-hidden="true" id="you-get-the-takeoff-or-priced-bill"></span>
+<h2>Measure the system the subcontractor will install</h2>
 </div>
-</section>
-<section class="level2" id="boundary-items-with-the-next-trade-flagged">
-<h2 class="anchored" data-anchor-id="boundary-items-with-the-next-trade-flagged">Boundary items, with the next trade flagged</h2>
-<p>Most of the money lost on a drylining tender is lost at the edges of the package. Every item that could belong to another trade is measured, listed and marked with whose scope we believe it is:</p>
-<ul>
-<li>SFS infill and its board line, where the facade package stops and the drylining starts</li>
-<li>Firestopping at compartment lines, service penetrations and the head of partition</li>
-<li>Decoration: whether the package ends at a taped and jointed finish or a painted one</li>
-<li>Fire-rated riser and lift shaft linings, and who forms the access</li>
-<li>Ceiling grid interfaces with sprinkler, lighting and AOV layouts</li>
-<li>Making good after other trades, and the cost of returning to a completed floor</li>
-</ul>
-<p>These go into the tender query register with the specification clause or the drawing reference behind each one, so the queries go to the main contractor as one document before the deadline rather than as a defence after award.</p>
-</section>
-<section class="level2" id="what-you-get">
-<h2 class="anchored" data-anchor-id="what-you-get">What you get</h2>
-<ul>
-<li><strong>A measured takeoff or a priced bill</strong>, by wall type, by floor and by block, with the working shown.</li>
-<li><strong>The main contractor’s bill re-cut to your package.</strong> Where the contractor has issued a bill written for the whole job, we strip it to the drylining and screed scope, keep his item references so the two documents still reconcile, and price against them.</li>
-<li><strong>Your format.</strong> The contractor’s SC3 or subcontract bill form, your own estimating layout in Excel, or a CITE/eBQ file for import.</li>
-<li><strong>Measured to the standard your bill is written to</strong> — NRM2 or SMM7.</li>
-<li><strong>The assumption list and the tender query register</strong>, issued with the takeoff, not after it.</li>
-</ul>
-</section>
-<section class="level2" id="what-to-send">
-<h2 class="anchored" data-anchor-id="what-to-send">What to send</h2>
-<p>The GA plans as PDF or DWG, the wall type schedule, the room data sheets, the drylining and screed specification or the NBS output, the tender bill or pricing schedule if the contractor has issued one, and your return date. Ceiling and M&amp;E layouts help with pattresses, bulkheads and void depths. IFC or Revit if you have a model. We do not need one.</p>
-</section>
-<section class="level2" id="how-it-works">
-<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="send-the-pack">
-<h4 class="anchored" data-anchor-id="send-the-pack">Send the pack</h4>
-<p>Drawings, the wall type schedule, the specification, the tender bill if there is one, and your return date.</p>
-</section>
-<section class="level4 process-step" id="we-come-back-within-one-working-day">
-<h4 class="anchored" data-anchor-id="we-come-back-within-one-working-day">We come back within one working day</h4>
-<p>You get the scope we would measure, a fixed fee and a delivery date set against your return date.</p>
-</section>
-<section class="level4 process-step" id="you-get-the-takeoff-or-priced-bill">
-<h4 class="anchored" data-anchor-id="you-get-the-takeoff-or-priced-bill">You get the takeoff or priced bill</h4>
-<p>In your format, with the assumptions listed and the queries written up.</p>
-</section>
+<div>
+<table class="table" data-quarto-postprocess="true">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Work</th>
+<th data-quarto-table-cell-role="th">What we record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Partitions and linings</td>
+<td>Wall type, length, height, board build-up, insulation, opening rules and head details</td>
+</tr>
+<tr class="even">
+<td>Suspended and MF ceilings</td>
+<td>Ceiling type, level, perimeter trims, bulkheads, access panels and work above the ceiling</td>
+</tr>
+<tr class="odd">
+<td>Secondary supports</td>
+<td>Pattresses, framing and supports for fittings and service access</td>
+</tr>
+<tr class="even">
+<td>Screed</td>
+<td>Area by zone and depth, with acoustic layers, edge insulation and joints measured separately</td>
+</tr>
+</tbody>
+</table>
+<p>We check the general arrangement plans against the wall schedule, reflected ceiling plans, sections and specification. The bill keeps the main contractor’s item references when you need to price into an issued tender form.</p>
 </div>
 </section>
-<section class="level2" id="what-it-costs">
-<h2 class="anchored" data-anchor-id="what-it-costs">What it costs</h2>
-<p>Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
+<section class="folio-section folio-muted">
+<div>
+<span aria-hidden="true" id="boundary-items-with-the-next-trade-flagged"></span>
+<div class="micro slash">Worked example</div>
+<h2>A partition above a suspended ceiling</h2>
+<figure aria-hidden="true" class="folio-sketch art-dry figure"></figure>
+</div>
+<div>
+<p>A fire-rated corridor wall continues to the soffit, above a suspended ceiling. We measure the full height and annotate the section that defines the head detail. The ceiling remains a separate item, with access and sequence evident in the pricing notes.</p>
+<blockquote class="blockquote">
+<p><strong>Trade interface.</strong> We list who is assumed to provide head-of-wall seals, service penetration fire stopping and any steel framing above the partition. You can confirm these items with the main contractor before return.</p>
+</blockquote>
+</div>
 </section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently asked questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you price into the main contractor’s bill rather than your own?</strong></p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="what-you-get"></span>
+<span aria-hidden="true" id="what-to-send"></span>
+<span aria-hidden="true" id="how-it-works"></span>
+<span aria-hidden="true" id="what-it-costs"></span>
+<h2>From mark-up to return</h2>
 </div>
-<div class="faq-answer">
-<p>A: Yes, and that is usually the better answer. We re-cut his bill to your package, keep his item references so the two documents reconcile line for line, and price against them. Where his description does not match the drawings, the difference goes in the query register.</p>
+<div>
+<p>You receive marked-up drawings, an editable bill or priced tender schedule, and a query and qualification list. Pricing can include agreed labour, materials and plant. We record any assumptions for work at height, sequencing or access so you can review them before submission.</p>
+<nav aria-label="Related services"><p><a class="folio-link no-external" href="trade-specific-specialist-services.html">Specialist trade packages</a> · <a class="folio-link no-external" href="cost-estimation-budget-planning.html">Tender pricing and budget planning</a></p></nav>
 </div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you measure the screed as well as the drylining?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. Screed is measured by zone and by depth, with the acoustic layer, edge insulation and bay layout taken separately. It is the same pack of drawings, so it is measured at the same time.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What happens at the boundary with SFS, firestopping and decoration?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Those items are measured and listed, and each one is flagged with the trade we believe it belongs to. You then decide whether to price it, exclude it or query it, rather than finding it after award.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if the wall type schedule and the GA plans disagree?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We measure to one of them, say which, and put the conflict in the tender query register with the drawing and clause reference so it can be resolved before the return date.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are the quantities?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</div>
-</div>
-</div>
-<p>Related: <a href="../services/trade-specific-specialist-services.html">specialist trade packages</a> for the other trades we measure, and <a href="../services/cost-estimation-budget-planning.html">tender pricing and bid support</a> for pricing, preliminaries and qualifications once the quantities are set.</p>
 </section>
-<section class="level2" id="send-us-the-drawings-for-your-next-drylining-tender">
-<h2 class="anchored" data-anchor-id="send-us-the-drawings-for-your-next-drylining-tender">Send us the drawings for your next drylining tender</h2>
-<div class="callout-box text-center">
-<p>Send one floor and see what comes back. If your return date is inside 72 hours, ring instead.</p>
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>Can you price into the main contractor’s bill?</summary>
+<p>Yes. We retain item references and identify omissions or overlaps separately.</p>
+</details>
+<details>
+<summary>Do you also measure screed?</summary>
+<p>Yes. We group screed by zone and depth and measure acoustic layers, edge insulation and joints separately.</p>
+</details>
+<details>
+<summary>What about SFS, fire stopping and decoration?</summary>
+<p>We flag each interface in the scope schedule and identify the assumed trade so you can confirm responsibility.</p>
+</details>
+<details>
+<summary>What if the wall schedule disagrees with a plan?</summary>
+<p>We name the source used and put the conflicting reference and affected item in the tender query register.</p>
+</details>
+<details>
+<summary>How are unclear quantities handled?</summary>
+<p>We record the assumption beside the quantity and show its source on the marked-up drawings.</p>
+</details>
+</div>
+</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="send-us-the-drawings-for-your-next-drylining-tender"></span>
+<h2>Send your drylining package</h2>
+<p>Send the GA plans, wall types, ceiling plans, specification, issued bill and return date. Include the screed drawings if screed forms part of the package.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -732,13 +720,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

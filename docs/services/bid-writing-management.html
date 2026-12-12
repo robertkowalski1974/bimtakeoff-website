@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,74 +277,58 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much lead time do you need to support a tender?",
+      "name": "Can you write the quality submission without pricing the bid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ideally 3-4 weeks for a comprehensive tender. However, we routinely handle urgent opportunities with 10-14 days’ notice. For extremely tight deadlines (7 days or less), we can provide targeted support on specific elements like pricing or compliance checking, though full-service support is challenging."
+        "text": "Yes. We need the parts of the scope and programme that support the answers. Share commercial detail where it affects an agreed pricing task."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help us win competitive tenders where we’re not the lowest price?",
+      "name": "How much lead time do you need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Most modern tenders use quality/price splits (e.g., 60/40 or 70/30). Strong technical writing helps you score well on quality criteria, which can outweigh a higher price. We focus on demonstrating value, not just lowest cost."
+        "text": "Send the return date, word limits and current draft. We confirm what can be completed in the time available."
       }
     },
     {
       "@type": "Question",
-      "name": "Do we need to share our full cost buildup with you?",
+      "name": "Can you support small contractors?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not necessarily. For pricing services, yes, we need full transparency to verify accuracy. For technical writing only, we can work with your summary pricing and net rates without seeing margin breakdowns. We sign NDAs as standard and treat all client information with absolute confidentiality."
+        "text": "Yes. We can review a draft, write selected answers or coordinate the technical return."
       }
     },
     {
       "@type": "Question",
-      "name": "What’s your success rate on tenders you’ve supported?",
+      "name": "Can you support a framework application?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Win rates depend on price competitiveness, client relationships, and the competitive field. We focus on removing the avoidable causes of loss: non-compliance, weak technical narratives, and pricing errors."
+        "text": "Yes. We map eligibility, delivery capacity and evidence to the requirements of each lot."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help with framework applications and long-term appointments?",
+      "name": "Can you help identify opportunities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! Framework bids require different approaches - demonstrating consistent capability, capacity, and delivery track record rather than project-specific solutions. We’ve successfully supported applications to major frameworks including local authority construction frameworks, NHS frameworks, Scape, Procure Partnerships, and Crown Commercial Service agreements."
+        "text": "Tender monitoring and initial screening can be agreed as part of the scope."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with smaller contractors and SMEs?",
+      "name": "What happens after the bid?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. Many small/medium contractors lack in-house bid teams but need professional submissions to compete. We scale our services to match your needs and budget. For SMEs bidding £500K-2M projects, we typically provide pricing support and technical writing. We’re experienced at making smaller firms appear as professional as major contractors."
+        "text": "We can help with clarifications and handover to the delivery team. The award depends on the assessment and the competition."
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if we win? Do you provide post-contract support?",
+      "name": "How do you charge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! Many clients engage us for post-contract services including detailed cost planning, value engineering implementation, change order pricing, progress payment applications, and final account negotiations. We can also provide ongoing BIM coordination and quantity surveying support throughout project delivery."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help identify suitable tender opportunities?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We offer tender-watching services where we monitor contract notice platforms (Find a Tender, Contracts Finder, sector-specific portals) for opportunities matching your capabilities. We provide weekly summaries with bid/no-bid recommendations, saving hours of searching and freeing you to focus on high-probability opportunities."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much do bid writing services cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees depend on tender complexity, value and the services required. We provide fixed-price quotes within 24 hours of reviewing tender documents."
+        "text": "We quote per agreed package before starting."
       }
     }
   ]
@@ -516,7 +500,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -600,504 +590,137 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="professional-bid-writing-tender-management">
-<h1>Professional Bid Writing &amp; Tender Management</h1>
-<section class="level3" id="win-more-tenders-with-compelling-compliant-submissions">
-<h3 class="anchored" data-anchor-id="win-more-tenders-with-compelling-compliant-submissions">Win More Tenders with Compelling, Compliant Submissions</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Compelling, compliant bid preparation. From pricing strategy to technical narratives.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Complete Tender Packages</strong> - Technical &amp; commercial excellence
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Competitive Pricing</strong> - Balance margin with win probability
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Rapid Turnaround</strong> - Meet tight submission deadlines
-</p>
+<div class="folio">
+<header class="folio-opening art-bid">
+<div class="folio-copy">
+<span aria-hidden="true" id="professional-bid-writing-tender-management"></span>
+<div class="micro slash">Tender submissions</div>
+<h1>Construction bid writing and management<span>.</span></h1>
+<p>Scored answers, supporting evidence and a coordinated return for contractors responding to tenders and framework applications.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss your bid <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="win-more-tenders-with-compelling-compliant-submissions"></span>
+<span aria-hidden="true" id="why-most-tenders-lose-before-evaluation"></span>
+<span aria-hidden="true" id="common-bid-failures"></span>
+<span aria-hidden="true" id="our-professional-bid-solution"></span>
+<span aria-hidden="true" id="our-comprehensive-bid-services"></span>
+<span aria-hidden="true" id="end-to-end-tender-support"></span>
+<span aria-hidden="true" id="bidno-bid-analysis"></span>
+<span aria-hidden="true" id="pricing-strategy"></span>
+<span aria-hidden="true" id="technical-writing"></span>
+<span aria-hidden="true" id="compliance-management"></span>
+<span aria-hidden="true" id="programme-planning"></span>
+<span aria-hidden="true" id="presentation-support"></span>
+<span aria-hidden="true" id="our-proven-6-step-bid-process"></span>
+<span aria-hidden="true" id="step-1-rapid-opportunity-assessment"></span>
+<span aria-hidden="true" id="step-2-bid-planning-team-mobilization"></span>
+<span aria-hidden="true" id="step-3-technical-solution-development"></span>
+<span aria-hidden="true" id="step-4-commercial-pricing"></span>
+<span aria-hidden="true" id="step-5-bid-review-refinement"></span>
+<span aria-hidden="true" id="step-6-submission-presentation"></span>
+<span aria-hidden="true" id="tender-types-we-support"></span>
+<span aria-hidden="true" id="main-contractor-tenders"></span>
+<span aria-hidden="true" id="trade-package-tenders"></span>
+<span aria-hidden="true" id="public-sector-procurement"></span>
+<span aria-hidden="true" id="international-tenders"></span>
+<span aria-hidden="true" id="private-sector-opportunities"></span>
+<span aria-hidden="true" id="full-tender-management"></span>
+<span aria-hidden="true" id="optional-enhancements"></span>
+<h2>Make each answer traceable to the question</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Construction bid writing and bid management</strong> is the process of preparing and submitting competitive tender responses that maximise win probability. Evaluation criteria typically weigh price alongside methodology, programme, and risk management. BIM Takeoff provides end-to-end tender support from pricing documents and method statements to programme development and submission management.</p>
-</div>
-<section class="level2" id="why-most-tenders-lose-before-evaluation">
-<h2 class="anchored" data-anchor-id="why-most-tenders-lose-before-evaluation">Why Most Tenders Lose Before Evaluation</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="common-bid-failures" style="">
-<h3 class="anchored" data-anchor-id="common-bid-failures">Common Bid Failures</h3>
-<p>Contractors lose winnable tenders through avoidable mistakes:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Non-compliant submissions (auto-rejected)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Generic responses copied from previous bids
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Pricing errors and omissions
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Weak technical narratives
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Last-minute rush compromises quality
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> No competitive positioning or differentiation
-</p>
-</div>
-</section>
-<section class="level3" id="our-professional-bid-solution" style="">
-<h3 class="anchored" data-anchor-id="our-professional-bid-solution">Our Professional Bid Solution</h3>
-<p>Strategic, compliant submissions that win:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>100% compliance</strong> - pass all mandatory checks
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Bespoke responses</strong> - tailored to evaluation criteria
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Accurate pricing</strong> - verified quantities &amp; rates
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Compelling narratives</strong> - demonstrate capability
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Early preparation</strong> - quality over rush
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Competitive strategy</strong> - position against rivals
-</p>
+<div>
+<p>We turn the tender instructions and scoring criteria into a response schedule. Each answer has an owner, a word limit, an agreed evidence source and a review deadline. We draft and edit method statements, delivery plans, case studies and social value responses using your team’s evidence.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>Show how you would keep a live site operating</h2>
+<figure aria-hidden="true" class="folio-sketch art-bid figure"></figure>
+</div>
+<div>
+<p>If an invitation to tender asks how deliveries will avoid disruption at an occupied site, we use the logistics and programme information to describe the route, booking controls and the person responsible. We link the written answer to the relevant plan.</p>
+<blockquote class="blockquote">
+<p><strong>Evidence question.</strong> Has the site team confirmed the proposed delivery window and diversion route? We record both as decisions to close before the tender team signs off the method statement.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="our-comprehensive-bid-services">
-<h2 class="anchored" data-anchor-id="our-comprehensive-bid-services">Our Comprehensive Bid Services</h2>
-<section class="level3" id="end-to-end-tender-support" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="end-to-end-tender-support">End-to-End Tender Support</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="bidno-bid-analysis" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="bidno-bid-analysis"><i aria-hidden="true" class="bi bi-clipboard-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Bid/No-Bid Analysis</h4>
-<p><strong>Pre-Tender Decision Support</strong></p>
-<ul>
-<li>Project size and complexity fit</li>
-<li>Client relationship and payment history</li>
-<li>Competitive landscape assessment</li>
-<li>Resource availability check</li>
-<li>Expected margin vs risk</li>
-<li>Strategic alignment evaluation</li>
-</ul>
-<p><strong>Output:</strong> Go/No-Go recommendation with justification</p>
-</section>
-<section class="level4" id="pricing-strategy" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="pricing-strategy"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Pricing Strategy</h4>
-<p><strong>Commercial Excellence</strong></p>
-<ul>
-<li>Bill of Quantities preparation</li>
-<li>Material and labour rate verification</li>
-<li>Subcontractor quotation management</li>
-<li>Preliminaries cost modelling</li>
-<li>Risk allowance calculation</li>
-<li>Margin optimisation analysis</li>
-</ul>
-<p><strong>Output:</strong> Complete pricing schedule with audit trail</p>
-</section>
-<section class="level4" id="technical-writing" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="technical-writing"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange); margin-right: 12px;"></i>Technical Writing</h4>
-<p><strong>Compelling Narratives</strong></p>
-<ul>
-<li>Method statements and programmes</li>
-<li>Health &amp; safety plans</li>
-<li>Quality assurance procedures</li>
-<li>Environmental management</li>
-<li>Case studies and CVs</li>
-<li>Innovation and value engineering</li>
-</ul>
-<p><strong>Output:</strong> Professional technical submission</p>
-</section>
-<section class="level4" id="compliance-management" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="compliance-management"><i aria-hidden="true" class="bi bi-list-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Compliance Management</h4>
-<p><strong>Zero-Defect Submissions</strong></p>
-<ul>
-<li>Mandatory requirement checklist</li>
-<li>Document completeness verification</li>
-<li>Format and structure compliance</li>
-<li>Deadline and submission tracking</li>
-<li>Quality assurance review</li>
-<li>Final pre-submission check</li>
-</ul>
-<p><strong>Output:</strong> Fully compliant tender package</p>
-</section>
-<section class="level4" id="programme-planning" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="programme-planning"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Programme Planning</h4>
-<p><strong>Realistic Schedules</strong></p>
-<ul>
-<li>Detailed construction programme</li>
-<li>Critical path analysis</li>
-<li>Resource loading and leveling</li>
-<li>Milestone alignment with client needs</li>
-<li>Risk and contingency allowances</li>
-<li>Phasing and logistics planning</li>
-</ul>
-<p><strong>Output:</strong> Professional MS Project/P6 programme</p>
-</section>
-<section class="level4" id="presentation-support" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="presentation-support"><i aria-hidden="true" class="bi bi-people-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Presentation Support</h4>
-<p><strong>Interview Excellence</strong></p>
-<ul>
-<li>Presentation deck preparation</li>
-<li>Key message development</li>
-<li>Anticipate evaluation questions</li>
-<li>Mock interview rehearsals</li>
-<li>Visual materials and graphics</li>
-<li>Team briefing and coaching</li>
-</ul>
-<p><strong>Output:</strong> Winning presentation and confident team</p>
-</section>
+<section class="folio-section" id="framework-applications">
+<div>
+<h2>Framework applications</h2>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Select individual services or engage us for complete tender management from tender notice to contract award.</strong></p>
+<div>
+<p>For framework bids, we set up a reusable evidence library and map your case studies, accreditations and delivery capacity to the relevant lots. For a single project, we focus the technical return on that site, programme and delivery team.</p>
 </div>
 </section>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="whats-included-in-our-bid-services"></span>
+<h2>A submission ready for your approval</h2>
 </div>
-<section class="level2" id="our-proven-6-step-bid-process">
-<h2 class="anchored" data-anchor-id="our-proven-6-step-bid-process">Our Proven 6-Step Bid Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="step-1-rapid-opportunity-assessment">
-<h4 class="anchored" data-anchor-id="step-1-rapid-opportunity-assessment">Step 1: Rapid Opportunity Assessment</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Review tender documents and requirements</li>
-<li>Conduct Bid/No-Bid analysis</li>
-<li>Assess competitive positioning</li>
-<li>Evaluate resource availability</li>
-<li>Estimate bid costs and expected margin</li>
-<li>Provide Go/No-Go recommendation</li>
-</ul>
-<p><strong>What You Receive:</strong> Strategic recommendation with supporting analysis</p>
-</section>
-<section class="level4 process-step" id="step-2-bid-planning-team-mobilization">
-<h4 class="anchored" data-anchor-id="step-2-bid-planning-team-mobilization">Step 2: Bid Planning &amp; Team Mobilization</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Develop bid plan and responsibility matrix</li>
-<li>Establish submission timeline and milestones</li>
-<li>Assign writers and technical specialists</li>
-<li>Schedule clarification meetings with client</li>
-<li>Initiate subcontractor engagement</li>
-<li>Create document templates and structure</li>
-</ul>
-<p><strong>What You Receive:</strong> Comprehensive bid plan and team briefing</p>
-</section>
-<section class="level4 process-step" id="step-3-technical-solution-development">
-<h4 class="anchored" data-anchor-id="step-3-technical-solution-development">Step 3: Technical Solution Development</h4>
-<p><strong>Duration:</strong> 5-10 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Design methodology and construction sequence</li>
-<li>Develop health &amp; safety strategies</li>
-<li>Create quality and environmental plans</li>
-<li>Prepare construction programme (MS Project/P6)</li>
-<li>Identify value engineering opportunities</li>
-<li>Draft technical narratives for each evaluation criteria</li>
-</ul>
-<p><strong>What You Receive:</strong> Complete technical submission draft</p>
-</section>
-<section class="level4 process-step" id="step-4-commercial-pricing">
-<h4 class="anchored" data-anchor-id="step-4-commercial-pricing">Step 4: Commercial Pricing</h4>
-<p><strong>Duration:</strong> 3-7 days (parallel with Step 3)</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Prepare detailed Bill of Quantities</li>
-<li>Obtain and evaluate subcontractor quotes</li>
-<li>Verify material and labour rates</li>
-<li>Calculate preliminaries and site overheads</li>
-<li>Assess and price risks</li>
-<li>Optimise margin and competitiveness</li>
-</ul>
-<p><strong>What You Receive:</strong> Detailed pricing schedule ready for review</p>
-</section>
-<section class="level4 process-step" id="step-5-bid-review-refinement">
-<h4 class="anchored" data-anchor-id="step-5-bid-review-refinement">Step 5: Bid Review &amp; Refinement</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Red Team review (independent assessment)</li>
-<li>Compliance check against all requirements</li>
-<li>Evaluate against likely competitor approaches</li>
-<li>Refine pricing and technical narrative</li>
-<li>Strengthen weak areas identified in review</li>
-<li>Final quality assurance before submission</li>
-</ul>
-<p><strong>What You Receive:</strong> Enhanced bid ready for submission</p>
-</section>
-<section class="level4 process-step" id="step-6-submission-presentation">
-<h4 class="anchored" data-anchor-id="step-6-submission-presentation">Step 6: Submission &amp; Presentation</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Format and finalize all documents</li>
-<li>Submit electronically or physically (as required)</li>
-<li>Obtain submission confirmation</li>
-<li>Prepare presentation materials (if required)</li>
-<li>Conduct mock interview and team briefing</li>
-<li>Support during client interview/presentation</li>
-</ul>
-<p><strong>What You Receive:</strong> Submitted tender and presentation-ready team</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Duration:</strong> 12-25 working days depending on tender complexity and return period</p>
+<div>
+<p>You receive a compliance and evidence matrix, drafted technical responses, a query tracker and a final submission checklist. We can also support opportunity screening, presentation preparation and post-tender clarifications where agreed.</p>
+<nav aria-label="Related services"><p><a class="folio-link no-external" href="../tender-winning.html">Tender pricing and bid support</a></p></nav>
 </div>
 </section>
-<section class="level2" id="tender-types-we-support">
-<h2 class="anchored" data-anchor-id="tender-types-we-support">Tender Types We Support</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="main-contractor-tenders">
-<h3 class="anchored" data-anchor-id="main-contractor-tenders"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Main Contractor Tenders</h3>
-<p>Design-build, traditional, management contracting, construction management, two-stage tenders</p>
-</section>
-<section class="level3 feature-card" id="trade-package-tenders">
-<h3 class="anchored" data-anchor-id="trade-package-tenders"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;"></i>Trade Package Tenders</h3>
-<p>Mechanical, electrical, plumbing, structural steelwork, facades, civil works, specialist trades</p>
-</section>
-<section class="level3 feature-card" id="framework-applications">
-<h3 class="anchored" data-anchor-id="framework-applications"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Framework Applications</h3>
-<p>Multi-year frameworks, call-off contracts, DPS (Dynamic Purchasing Systems), panel appointments</p>
-</section>
-<section class="level3 feature-card" id="public-sector-procurement">
-<h3 class="anchored" data-anchor-id="public-sector-procurement"><i aria-hidden="true" class="bi bi-bank" style="color: var(--bim-orange); margin-right: 12px;"></i>Public Sector Procurement</h3>
-<p>OJEU/Find a Tender, local authority tenders, NHS, MOD, universities, social housing</p>
-</section>
-<section class="level3 feature-card" id="international-tenders">
-<h3 class="anchored" data-anchor-id="international-tenders"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange); margin-right: 12px;"></i>International Tenders</h3>
-<p>FIDIC contracts, World Bank procedures, development bank projects, international JVs</p>
-</section>
-<section class="level3 feature-card" id="private-sector-opportunities">
-<h3 class="anchored" data-anchor-id="private-sector-opportunities"><i aria-hidden="true" class="bi bi-briefcase" style="color: var(--bim-orange); margin-right: 12px;"></i>Private Sector Opportunities</h3>
-<p>Blue-chip clients, developers, estate owners, PFI/PPP projects, negotiated contracts</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>Can you write the quality submission without pricing the bid?</summary>
+<p>Yes. We need the parts of the scope and programme that support the answers. Share commercial detail where it affects an agreed pricing task.</p>
+</details>
+<details>
+<summary>How much lead time do you need?</summary>
+<p>Send the return date, word limits and current draft. We confirm what can be completed in the time available.</p>
+</details>
+<details>
+<summary>Can you support small contractors?</summary>
+<p>Yes. We can review a draft, write selected answers or coordinate the technical return.</p>
+</details>
+<details>
+<summary>Can you support a framework application?</summary>
+<p>Yes. We map eligibility, delivery capacity and evidence to the requirements of each lot.</p>
+</details>
+<details>
+<summary>Can you help identify opportunities?</summary>
+<p>Tender monitoring and initial screening can be agreed as part of the scope.</p>
+</details>
+<details>
+<summary>What happens after the bid?</summary>
+<p>We can help with clarifications and handover to the delivery team. The award depends on the assessment and the competition.</p>
+</details>
+<details>
+<summary>How do you charge?</summary>
+<p>We quote per agreed package before starting.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="whats-included-in-our-bid-services">
-<h2 class="anchored" data-anchor-id="whats-included-in-our-bid-services">What’s Included in Our Bid Services</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="full-tender-management" style="">
-<h3 class="anchored" data-anchor-id="full-tender-management">Full Tender Management</h3>
-<p>Comprehensive support from receipt to submission:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Bid/No-Bid Analysis</strong> and strategic advice
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Detailed Bill of Quantities</strong> with audit trail
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Complete Technical Submission</strong> (all narratives)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Construction Programme</strong> (MS Project/Primavera)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Compliance Documentation</strong> (H&amp;S, Quality, Environmental)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Red Team Review</strong> and refinement
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Formatted Submission</strong> ready for upload/delivery
-</p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-to-win-your-next-tender"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send the tender requirements</h2>
+<p>Send the invitation to tender, scoring criteria, word limits, submission date and any draft or case study material already available.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-</section>
-<section class="level3" id="optional-enhancements" style="">
-<h3 class="anchored" data-anchor-id="optional-enhancements">Optional Enhancements</h3>
-<p>Strengthen your tender with:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BIM Execution Plan</strong> - ISO 19650 compliant
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>4D Planning Animation</strong> - Visual programme
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Site Logistics Plans</strong> - 2D/3D drawings
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Value Engineering Proposals</strong> - Cost savings identified
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Presentation Materials</strong> - PowerPoint &amp; graphics
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Interview Coaching</strong> - Team preparation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Post-Tender Negotiation</strong> - Support during clarifications
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How much lead time do you need to support a tender?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Ideally 3-4 weeks for a comprehensive tender. However, we routinely handle urgent opportunities with 10-14 days’ notice. For extremely tight deadlines (7 days or less), we can provide targeted support on specific elements like pricing or compliance checking, though full-service support is challenging.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help us win competitive tenders where we’re not the lowest price?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. Most modern tenders use quality/price splits (e.g., 60/40 or 70/30). Strong technical writing helps you score well on quality criteria, which can outweigh a higher price. We focus on demonstrating value, not just lowest cost.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do we need to share our full cost buildup with you?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Not necessarily. For pricing services, yes, we need full transparency to verify accuracy. For technical writing only, we can work with your summary pricing and net rates without seeing margin breakdowns. We sign NDAs as standard and treat all client information with absolute confidentiality.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your success rate on tenders you’ve supported?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Win rates depend on price competitiveness, client relationships, and the competitive field. We focus on removing the avoidable causes of loss: non-compliance, weak technical narratives, and pricing errors.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help with framework applications and long-term appointments?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes! Framework bids require different approaches - demonstrating consistent capability, capacity, and delivery track record rather than project-specific solutions. We’ve successfully supported applications to major frameworks including local authority construction frameworks, NHS frameworks, Scape, Procure Partnerships, and Crown Commercial Service agreements.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work with smaller contractors and SMEs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. Many small/medium contractors lack in-house bid teams but need professional submissions to compete. We scale our services to match your needs and budget. For SMEs bidding £500K-2M projects, we typically provide pricing support and technical writing. We’re experienced at making smaller firms appear as professional as major contractors.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What happens if we win? Do you provide post-contract support?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes! Many clients engage us for post-contract services including detailed cost planning, value engineering implementation, change order pricing, progress payment applications, and final account negotiations. We can also provide ongoing BIM coordination and quantity surveying support throughout project delivery.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help identify suitable tender opportunities?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. We offer tender-watching services where we monitor contract notice platforms (Find a Tender, Contracts Finder, sector-specific portals) for opportunities matching your capabilities. We provide weekly summaries with bid/no-bid recommendations, saving hours of searching and freeing you to focus on high-probability opportunities.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How much do bid writing services cost?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees depend on tender complexity, value and the services required. We provide fixed-price quotes within 24 hours of reviewing tender documents.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-win-your-next-tender">
-<h2 class="anchored" data-anchor-id="ready-to-win-your-next-tender">Ready to Win Your Next Tender?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Let Poor Bids Cost You Contracts
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Professional bid support pays for itself with a single win.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Discuss Opportunity
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Share your tender for rapid assessment
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sample Take-off
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Submit your drawings for a free sample section
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Get Fixed Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Scope, fee and delivery date within one working day
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Priced Per Package, Quoted Before We Start</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Full Compliance Checked Before Submission</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Public &amp; Private Sector Experience</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1119,13 +742,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/pl/branze/magazyny-logistyka.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Kosztorysowanie magazynów i obiektów logistycznych. Przedmiary i kosztorysy w 3–7 dni. Budynki prefabrykowane." name="description"/>
+<meta content="Przedmiary i kosztorysy dla hal magazynowych i centrów logistycznych. Ilości okładzin i detali doków według modułów oraz etapów." name="description"/>
 <title>BIM Takeoff - Kosztorysowanie Magazynów i Centrów Logistycznych | BIM 5D</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -124,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Kosztorysowanie Magazynów i Centrów Logistycznych | BIM 5D" name="twitter:title"/>
-<meta content="Kosztorysowanie magazynów i obiektów logistycznych. Przedmiary i kosztorysy w 3–7 dni. Budynki prefabrykowane." name="twitter:description"/>
+<meta content="Przedmiary i kosztorysy dla hal magazynowych i centrów logistycznych. Ilości okładzin i detali doków według modułów oraz etapów." name="twitter:description"/>
 <!-- Organization Structured Data (Polish version) -->
 <script type="application/ld+json">
 {
@@ -199,7 +198,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Kosztorysowanie Magazynów i Centrów Logistycznych | BIM 5D" property="og:title"/>
-<meta content="Kosztorysowanie magazynów i obiektów logistycznych. Przedmiary i kosztorysy w 3–7 dni. Budynki prefabrykowane." property="og:description"/>
+<meta content="Przedmiary i kosztorysy dla hal magazynowych i centrów logistycznych. Ilości okładzin i detali doków według modułów oraz etapów." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -210,66 +209,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Jak duże projekty magazynowe obsługujecie?",
+      "name": "Czy można rozpisać przedmiar według etapów odbioru?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Mierzymy zarówno pojedyncze hale, jak i wielomodułowe parki logistyczne. Metoda jest ta sama niezależnie od skali: pozycje przedmiaru wynikają z rysunków i specyfikacji. Nazw i danych projektów nie podajemy - obowiązuje nas poufność wobec klientów."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy wyceniacie prefabrykowane systemy budowlane (Butler, Kirby, etc.)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Oczywiście. Mamy bogate doświadczenie ze wszystkimi głównymi prefabrykowanymi systemami budowlanymi, w tym Butler, Kirby, Astron, Rubb i Frisomat. Nasze bazy kosztowe zawierają standardowe konfiguracje dla tych systemów."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak szybko możecie dostarczyć wstępny kosztorys budżetowy dla celów planistycznych?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Dla wstępnego kosztorysu budżetowego opartego na rysunkach koncepcyjnych zazwyczaj możemy dostarczyć przedział kosztowy w ciągu 1-2 dni. Wykorzystuje to benchmarki i szacowanie parametryczne zamiast szczegółowych przedmiarów."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Co jeśli klient zmieni wymaganie wysokości w świetle po waszym kosztorysie?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Ponieważ pracujemy z BIM 5D, możemy szybko przeliczyć wpływ kosztowy zmian wysokości, zazwyczaj w ciągu kilku godzin. Obejmuje to implikacje konstrukcyjne, dostosowania elewacyjne i modyfikacje MEP."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy włączacie zautomatyzowane systemy transportu materiałów do swoich kosztorysów?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Możemy uwzględnić rezerwę na zautomatyzowane systemy składowania i pobierania (ASRS), systemy przenośników i sortowania. Dla złożonej automatyzacji zazwyczaj współpracujemy ze specjalistycznymi dostawcami, aby uzyskać dokładne budżety."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie dostarczyć rozpisanie kosztów według stref dla etapowej konstrukcji?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, regularnie przygotowujemy rozpisanie kosztów według fazy konstrukcji lub strefy najemcy. Jest to szczególnie przydatne dla deweloperstwa spekulacyjnego, gdzie różne jednostki mogą być budowane lub wykończone w różnym czasie."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak radzicie sobie z warunkami specyficznymi dla terenu, takimi jak słabe podłoże?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Polegamy na raportach z badań gruntowych dostarczonych przez klienta do oceny wymagań fundamentowych. W przypadku słabego podłoża uwzględniamy odpowiednie rozwiązania fundamentowe (palowanie, ulepszenie gruntu, etc.) w oparciu o zalecenia geotechniczne."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jaka jest wasza struktura opłat dla projektów magazynowych?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego."
+        "text": "Przypisujemy ilości do części hali lub stref zgodnie z kolejnością robót. Wspólny dostęp i roboty przygotowawcze wykazujemy w etapie przewidzianym w dokumentacji."
       }
     }
   ]
@@ -418,7 +361,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -496,410 +445,79 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div>
 <div class="description">
-    Kosztorysowanie magazynów i obiektów logistycznych. Przedmiary i kosztorysy w 3–7 dni. Budynki prefabrykowane.
+    Przedmiary i kosztorysy dla hal magazynowych i centrów logistycznych. Ilości okładzin i detali doków według modułów oraz etapów.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-warehouses">
+<div class="folio-copy">
+<div class="micro slash">Magazyny i logistyka</div>
+<h1 id="kosztorysowanie-magazynów-i-centrów-logistycznych">Przedmiar hali z podziałem na moduły<span>.</span></h1>
+<p>Mierzymy okładziny, konstrukcje i posadzki hal magazynowych oraz centrów dystrybucyjnych. Ilości rozpisujemy według części hali, powtarzalnych modułów i etapów.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="kosztorysowanie-magazynów-i-centrów-logistycznych">
-<h1>Kosztorysowanie Magazynów i Centrów Logistycznych</h1>
-<section class="level3" id="precyzyjne-rozwiązania-dla-magazynów-wysokiego-składowania-i-centrów-dystrybucji">
-<h3 class="anchored" data-anchor-id="precyzyjne-rozwiązania-dla-magazynów-wysokiego-składowania-i-centrów-dystrybucji">Precyzyjne Rozwiązania dla Magazynów Wysokiego Składowania i Centrów Dystrybucji</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="magazyny-i-logistyka-wyzwania-branży">
+<div>
+<span id="złożoność-projektów-magazynowych"></span>
+<span id="dlaczego-warto-wybrać-bim-takeoff-dla-magazynów"></span>
+<div class="micro slash">Przykład poglądowy</div>
+<h2>Które doki mają ten sam detal elewacji?</h2>
+<p>Centrum dystrybucyjne ma szereg jednakowych bram dokowych. W module skrajnym dochodzą drzwi dla personelu i dodatkowe wykończenie narożnika. Obie zmiany wpływają na ilość okładziny i obróbek.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-warehouses figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Od hal jednoprzestrzennych po duże centra dystrybucji.<br/>
-Gotowe w ciągu 3–7 dni.</p>
+<section class="folio-section" id="nasz-proces-kosztorysowania-magazynów">
+<div>
+<div class="micro slash">Przedmiar</div>
+<h2>Zgrupuj typowe moduły i zmierz odstępstwa</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Przedmiar i kosztorys</strong> - Pozycje, ilości, stawki i założenia
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Optymalizacja Elementów Powtarzalnych</strong> - Słupy, belki, elewacje
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Doświadczenie:</strong> Udokumentowana praktyka w UK, UE i Australii
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="magazyny-i-logistyka-wyzwania-branży">
-<h2 class="anchored" data-anchor-id="magazyny-i-logistyka-wyzwania-branży">Magazyny i Logistyka: Wyzwania Branży</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="wyzwania-branżowe" style="">
-<h3 class="anchored" data-anchor-id="wyzwania-branżowe">Wyzwania Branżowe</h3>
-<p>Nowoczesne magazyny to projekty o krytycznych terminach realizacji i wysokich wymaganiach:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Napięte terminy</strong> - Klienci potrzebują obiektów operacyjnych jak najszybciej
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Duża skala</strong> - 50 000+ m² z tysiącami elementów powtarzalnych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Presja kosztowa</strong> - Konkurencyjne marże budowlane
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Złożona logistyka</strong> - Krytyczny timing dostaw materiałów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Zmiany projektowe</strong> - Wymagania najemców w ostatniej chwili
-</p>
-</div>
-<section class="level4 callout-box" id="ryzyko" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="ryzyko">Ryzyko</h4>
-<blockquote class="blockquote">
-<p>„Każdy tydzień opóźnienia w centrum dystrybucji to utracony czynsz i przedłużone koszty zaplecza budowy. Kosztorys, który przychodzi za późno, nie przystaje do harmonogramów logistycznych.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-dla-magazynów" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-dla-magazynów">Nasze Rozwiązanie dla Magazynów</h3>
-<p>Specjalistyczne usługi BIM 5D dla obiektów logistycznych i dystrybucyjnych:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3–7 dni</strong> na kompletne kosztorysowanie
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Biblioteka elementów powtarzalnych</strong> - Automatyzacja słupów, belek, elewacji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Doświadczenie w budynkach prefabrykowanych</strong> - Systemy Butler, Kirby, Astron
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Planowanie logistyki</strong> - Harmonogramy składowania i dostaw materiałów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zarządzanie zmianami</strong> - Wpływ kosztowy w czasie rzeczywistym
-</p>
-</div>
-<section class="level4 callout-box" id="jak-pracujemy" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h4>
+<div>
 <ul>
-<li><strong>Mierzymy</strong> z rysunków i specyfikacji, które otrzymujemy</li>
-<li><strong>Wydajemy przedmiar</strong> w układzie pozycji, gotowy do wyceny</li>
-<li><strong>Kosztorys z widocznymi</strong> ilościami, stawkami i założeniami</li>
-<li><strong>Rynki</strong> Wielka Brytania, Unia Europejska i Australia</li>
+<li>Sprawdzamy liczbę modułów na elewacjach i w zestawieniu bram. Łączymy miejsca o tych samych wymiarach i detalach.</li>
+<li>Mierzymy powierzchnie płyt według systemu i elewacji. Osobno wykazujemy obróbki otworów, narożników i zakończeń.</li>
+<li>Porównujemy elementy przy każdej bramie z zakresem robót. Wskazujemy, gdzie trzeba ustalić wykonawcę podkonstrukcji, uszczelnień i osłon.</li>
 </ul>
-</section>
-</section>
+<h3>Co otrzymasz</h3>
+<p>Przedmiar poszczególnych modułów i zestawienie według części hali lub etapów. Wykaz wskazuje powtarzalne pozycje, wyjątki i pytania wpływające na wycenę.</p>
 </div>
 </section>
-<section class="level2" id="usługi-dedykowane-dla-magazynów">
-<h2 class="anchored" data-anchor-id="usługi-dedykowane-dla-magazynów">Usługi Dedykowane dla Magazynów</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="szybkie-kosztorysowanie">
-<h3 class="anchored" data-anchor-id="szybkie-kosztorysowanie"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;"></i>Szybkie Kosztorysowanie</h3>
-<p><strong>Realizacja 3-7 Dni</strong></p>
-<p>Idealne dla: - Przetargów typu Design &amp; Build - Deweloperstwa spekulacyjnego - Negocjacji przedumów najmu - Analiz wartości inżynierskiej</p>
-<p><a href="../uslugi/szybka-kontrola-kosztow.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="optymalizacja-elementów-powtarzalnych">
-<h3 class="anchored" data-anchor-id="optymalizacja-elementów-powtarzalnych"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange); margin-right: 12px;"></i>Optymalizacja Elementów Powtarzalnych</h3>
-<p><strong>Automatyczna Ekstrakcja</strong></p>
-<p>Automatyczna ekstrakcja tysięcy elementów: - Słupów i belek stalowych - Płatwi i ram dachowych - Paneli elewacyjnych - Doków załadunkowych i bram</p>
-<p><a href="../uslugi/automatyczny-przedmiar-obmiar.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="logistyka-budowlana">
-<h3 class="anchored" data-anchor-id="logistyka-budowlana"><i aria-hidden="true" class="bi bi-truck" style="color: var(--bim-orange); margin-right: 12px;"></i>Logistyka Budowlana</h3>
-<p><strong>Planowanie Dostaw Materiałów</strong></p>
-<p>Kluczowe dla: - Sekwencji paneli elewacyjnych - Harmonogramów montażu stali - Planowania betonowania - Koordynacji dostępu do placu budowy</p>
-<p><a href="../uslugi/logistyka-budowlana.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="analiza-wieloscenariuszowa">
-<h3 class="anchored" data-anchor-id="analiza-wieloscenariuszowa"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Analiza Wieloscenariuszowa</h3>
-<p><strong>Porównanie Opcji Projektowych</strong></p>
-<p>Analiza wpływu: - Wariantów wysokości (10m vs 12m vs 15m) - Wyboru materiałów elewacyjnych - Typów fundamentów - Poziomu wykończenia dla najemcy</p>
-<p><a href="../uslugi/analiza-wieloscenariuszowa.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="pisanie-ofert-i-zarządzanie-przetargami">
-<h3 class="anchored" data-anchor-id="pisanie-ofert-i-zarządzanie-przetargami"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange); margin-right: 12px;"></i>Pisanie Ofert i Zarządzanie Przetargami</h3>
-<p><strong>Kompleksowe Wsparcie Przetargowe</strong></p>
-<p>Pełna obsługa: - Przedmiary robót - Szczegółowa wycena - Rozpisanie kosztów przygotowania - Kompletacja dokumentacji przetargowej</p>
-<p><a href="../uslugi/pisanie-ofert-i-zarzadzanie-przetargami.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="tradycyjny-przedmiar">
-<h3 class="anchored" data-anchor-id="tradycyjny-przedmiar"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Tradycyjny Przedmiar</h3>
-<p><strong>Wsparcie Rysunków 2D</strong></p>
-<p>Gdy BIM niedostępny: - Kosztorysy projektów archiwalnych - Budżety na etapie planowania - Szybkie studia wykonalności - Analizy porównawcze</p>
-<p><a href="../uslugi/tradycyjny-przedmiar-ilosci.html">Dowiedz się więcej →</a></p>
-</section>
+<section class="folio-section folio-muted" id="często-zadawane-pytania">
+<div>
+<h2>Pytania przed wyceną</h2>
 </div>
-</section>
-<section class="level2" id="złożoność-projektów-magazynowych">
-<h2 class="anchored" data-anchor-id="złożoność-projektów-magazynowych">Złożoność Projektów Magazynowych</h2>
-<section class="level3" id="zrozumienie-skali-twojego-projektu" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="zrozumienie-skali-twojego-projektu">Zrozumienie Skali Twojego Projektu</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="standardowy-magazyn-jednoprzestrzenny" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="standardowy-magazyn-jednoprzestrzenny">Standardowy Magazyn Jednoprzestrzenny</h4>
-<p><strong>Powierzchnia:</strong> 5 000 - 20 000 m²<br/>
-<strong>Wysokość:</strong> 10-12m w świetle<br/>
-<strong>Złożoność:</strong> Niska-Średnia<br/>
-<strong>Termin:</strong> 3-4 dni</p>
-<p><strong>Charakterystyka:</strong> - Jeden najemca - Standardowa konstrukcja stalowa - Podstawowa elewacja i pokrycie dachowe - 5-10 doków załadunkowych - Minimalna część biurowa</p>
-</section>
-<section class="level4" id="wielomodułowe-centrum-dystrybucji" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="wielomodułowe-centrum-dystrybucji">Wielomodułowe Centrum Dystrybucji</h4>
-<p><strong>Powierzchnia:</strong> 20 000 - 50 000 m²<br/>
-<strong>Wysokość:</strong> 12-15m w świetle<br/>
-<strong>Złożoność:</strong> Średnia-Wysoka<br/>
-<strong>Termin:</strong> 5-6 dni</p>
-<p><strong>Charakterystyka:</strong> - 2-4 przestrzenie najemców - Zautomatyzowane systemy regałowe - Wzmocniona ochrona przeciwpożarowa - 15-25 doków załadunkowych - Antresole biurowe</p>
-</section>
-<section class="level4" id="wielkoskalowy-obiekt-realizacji-zamówień" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="wielkoskalowy-obiekt-realizacji-zamówień">Wielkoskalowy obiekt realizacji zamówień</h4>
-<p><strong>Powierzchnia:</strong> 50 000 - 100 000+ m²<br/>
-<strong>Wysokość:</strong> 15m+ w świetle<br/>
-<strong>Złożoność:</strong> Wysoka<br/>
-<strong>Termin:</strong> 6-7 dni</p>
-<p><strong>Charakterystyka:</strong> - Jeden mega-najemca - Infrastruktura automatyzacji - Złożone instalacje MEP - 50+ doków załadunkowych - Rozbudowane zaplecze biurowo-socjalne</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="nasz-proces-kosztorysowania-magazynów">
-<h2 class="anchored" data-anchor-id="nasz-proces-kosztorysowania-magazynów">Nasz Proces Kosztorysowania Magazynów</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="wstępny-przegląd-i-konfiguracja">
-<h4 class="anchored" data-anchor-id="wstępny-przegląd-i-konfiguracja">Wstępny Przegląd i Konfiguracja</h4>
-<p><strong>Dzień 1 (4-6 godzin)</strong></p>
-<p><strong>Co robimy:</strong> - Analiza modelu BIM (IFC/Revit) lub rysunków 2D - Weryfikacja siatki konstrukcyjnej i rozpiętości - Potwierdzenie wymagań wysokości w świetle - Identyfikacja wymagań specyficznych dla najemcy - Konfiguracja bibliotek elementów powtarzalnych</p>
-<p><strong>Klient dostarcza:</strong> - Rysunki/modele architektoniczno-konstrukcyjne - Dokumentację specyfikacji - Informacje o terenie - Ewentualne wymagania wykończeniowe najemcy</p>
-<p><strong>Wynik:</strong> Plan projektu i potwierdzenie harmonogramu</p>
-</section>
-<section class="level4 process-step" id="automatyczna-ekstrakcja-ilości">
-<h4 class="anchored" data-anchor-id="automatyczna-ekstrakcja-ilości">Automatyczna Ekstrakcja Ilości</h4>
-<p><strong>Dni 1-2</strong></p>
-<p><strong>Co robimy:</strong> - Automatyczna ekstrakcja wszystkich elementów konstrukcyjnych - Przedmiar systemów elewacyjnych i dachowych - Obliczenie objętości fundamentów - Zliczenie doków załadunkowych i bram - Pomiar powierzchni podłóg i długości ścian</p>
-<p><strong>Technologia:</strong> - Narzędzia ekstrakcji BIM 5D - Automatyzacja elementów powtarzalnych - Weryfikacja krzyżowa z dokumentacją 2D</p>
-<p><strong>Wynik:</strong> Kompletny przedmiar robót</p>
-</section>
-<section class="level4 process-step" id="zastosowanie-kosztów-i-analiza">
-<h4 class="anchored" data-anchor-id="zastosowanie-kosztów-i-analiza">Zastosowanie Kosztów i Analiza</h4>
-<p><strong>Dni 2-4</strong></p>
-<p><strong>Co robimy:</strong> - Wycena według aktualnych stawek rynkowych - Uwzględnienie lokalizacji projektu - Włączenie aspektów logistycznych - Obliczenie kosztów przygotowania (12-15%) - Dodanie odpowiedniego zabezpieczenia (5-10%) - Przygotowanie scenariuszy alternatywnych na żądanie</p>
-<p><strong>Źródła danych:</strong> - BCIS (UK) / Rawlinsons (Australia) - Aktualne oferty dostawców - Benchmarki ostatnich projektów</p>
-<p><strong>Wynik:</strong> Szczegółowy kosztorys z rozpisaniem</p>
-</section>
-<section class="level4 process-step" id="przegląd-jakości-i-raportowanie">
-<h4 class="anchored" data-anchor-id="przegląd-jakości-i-raportowanie">Przegląd Jakości i Raportowanie</h4>
-<p><strong>Dni 4-5</strong></p>
-<p><strong>Co robimy:</strong> - Weryfikacja techniczna - Porównanie z benchmarkami - Weryfikacja obliczeń - Przygotowanie wizualnego rozpisania kosztów - Stworzenie streszczenia zarządzającego - Ustalenie terminu prezentacji/spotkania</p>
-<p><strong>Dokumenty:</strong> - Streszczenie zarządzające (2-3 strony) - Szczegółowe rozpisanie kosztów według elementów - Przedmiar z ilościami i stawkami - Analiza kosztu za m² - Scenariusze alternatywne (na żądanie)</p>
-<p><strong>Format:</strong> PDF + skoroszyty Excel</p>
-</section>
-<section class="level4 process-step" id="prezentacja-i-przekazanie">
-<h4 class="anchored" data-anchor-id="prezentacja-i-przekazanie">Prezentacja i Przekazanie</h4>
-<p><strong>Dzień 5-7</strong></p>
-<p><strong>Co robimy:</strong> - Prezentacja wyników zespołowi projektowemu - Omówienie kluczowych czynników kosztowych - Przegląd opcji wartości inżynierskiej - Dyskusja ryzyk i założeń - Odpowiedzi na pytania - Zapewnienie bieżącego wsparcia</p>
-<p><strong>Opcje spotkań:</strong> - Osobiście (tylko Wielka Brytania) - Online (wszystkie lokalizacje) - Pisemne pytania i odpowiedzi przez email</p>
-<p><strong>Wsparcie:</strong> 30 dni wsparcia po wdrożeniu wliczone w cenę</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Standardowy czas realizacji:</strong> 5–7 dni roboczych od otrzymania modelu BIM do finalnego raportu<br/>
-<strong>Tryb przyspieszony:</strong> Dostępny dla pilnych projektów (3–4 dni)</p>
-</div>
-</section>
-<section class="level2" id="dlaczego-warto-wybrać-bim-takeoff-dla-magazynów">
-<h2 class="anchored" data-anchor-id="dlaczego-warto-wybrać-bim-takeoff-dla-magazynów">Dlaczego Warto Wybrać BIM Takeoff dla Magazynów?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="wieloletnie-doświadczenie-branżowe" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="wieloletnie-doświadczenie-branżowe">Wieloletnie doświadczenie branżowe</h3>
+<div>
+<details>
+<summary>Czy można rozpisać przedmiar według etapów odbioru?</summary>
+<p>Przypisujemy ilości do części hali lub stref zgodnie z kolejnością robót. Wspólny dostęp i roboty przygotowawcze wykazujemy w etapie przewidzianym w dokumentacji.</p>
+</details>
+<h3 id="usługi-dedykowane-dla-magazynów">Powiązane usługi</h3>
 <ul>
-<li><strong>Szerokie portfolio projektów magazynowych</strong></li>
-<li><strong>Liczne projekty wielkoskalowe</strong> na trzech kontynentach</li>
-<li><strong>3 rynki</strong> (UK, UE, Australia)</li>
-<li><strong>Wszystkie systemy budowlane</strong> (Butler, Kirby, Astron, etc.)</li>
+<li><a class="folio-link no-external" href="../uslugi/szybka-kontrola-kosztow.html">Kontrola kosztów</a></li>
+<li><a class="folio-link no-external" href="../uslugi/automatyczny-przedmiar-obmiar.html">Przedmiar z modelu BIM</a></li>
+<li><a class="folio-link no-external" href="../uslugi/logistyka-budowlana.html">Logistyka budowy</a></li>
+<li><a class="folio-link no-external" href="../uslugi/analiza-wieloscenariuszowa.html">Porównanie wariantów</a></li>
+<li><a class="folio-link no-external" href="../uslugi/pisanie-ofert-i-zarzadzanie-przetargami.html">Wsparcie w przetargach</a></li>
+<li><a class="folio-link no-external" href="../uslugi/tradycyjny-przedmiar-ilosci.html">Przedmiar z rysunków</a></li>
 </ul>
-</section>
-<section class="level3" id="termin" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="termin">Termin</h3>
-<ul>
-<li><strong>3–7 dni</strong> typowy czas realizacji</li>
-<li><strong>Tego samego dnia</strong> aktualizacje zmian projektowych</li>
-<li><strong>3–4 dni</strong> tryb przyspieszony</li>
-</ul>
-</section>
-<section class="level3" id="podstawa-ilości" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="podstawa-ilości">Podstawa ilości</h3>
-<p>Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level3" id="przewaga-technologiczna" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="przewaga-technologiczna">Przewaga Technologiczna</h3>
-<ul>
-<li><strong>Natywne workflow BIM 5D</strong></li>
-<li><strong>Automatyczna</strong> ekstrakcja ilości</li>
-<li><strong>W czasie rzeczywistym</strong> aktualizacje kosztów</li>
-<li><strong>Współpraca w chmurze</strong></li>
-</ul>
-</section>
-<section class="level3" id="ekspertyza-logistyczna" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="ekspertyza-logistyczna">Ekspertyza Logistyczna</h3>
-<ul>
-<li><strong>Planowanie składowania</strong> materiałów</li>
-<li><strong>Optymalizacja sekwencji</strong> dostaw</li>
-<li><strong>Koordynacja dostępu</strong> do terenu</li>
-<li><strong>Harmonogramowanie just-in-time</strong></li>
-</ul>
-</section>
-<section class="level3" id="międzynarodowe-standardy" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="międzynarodowe-standardy">Międzynarodowe standardy</h3>
-<ul>
-<li><strong>Standardy BIM ISO 19650</strong></li>
-<li><strong>Zasady pomiaru NRM2</strong></li>
-<li><strong>Normy UK, UE, australijskie</strong></li>
-<li><strong>Raportowanie wielowalutowe</strong></li>
-</ul>
-</section>
 </div>
 </section>
-<section class="level2" id="często-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="często-zadawane-pytania">Często Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak duże projekty magazynowe obsługujecie?</strong></p>
+<section class="folio-end" id="gotowi-przyspieszyć-swój-projekt-magazynowy">
+<div>
+<h2>Prześlij elewacje i zestawienie doków</h2>
+<p>Dołącz typowe detale, bramy nietypowe i dostępne rysunki dostawców. Wskaż części hali lub etapy do wyceny.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Napisz do nas</a>
 </div>
-<div class="faq-answer">
-<p>O: Mierzymy zarówno pojedyncze hale, jak i wielomodułowe parki logistyczne. Metoda jest ta sama niezależnie od skali: pozycje przedmiaru wynikają z rysunków i specyfikacji. Nazw i danych projektów nie podajemy - obowiązuje nas poufność wobec klientów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy wyceniacie prefabrykowane systemy budowlane (Butler, Kirby, etc.)?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Oczywiście. Mamy bogate doświadczenie ze wszystkimi głównymi prefabrykowanymi systemami budowlanymi, w tym Butler, Kirby, Astron, Rubb i Frisomat. Nasze bazy kosztowe zawierają standardowe konfiguracje dla tych systemów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak szybko możecie dostarczyć wstępny kosztorys budżetowy dla celów planistycznych?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Dla wstępnego kosztorysu budżetowego opartego na rysunkach koncepcyjnych zazwyczaj możemy dostarczyć przedział kosztowy w ciągu 1-2 dni. Wykorzystuje to benchmarki i szacowanie parametryczne zamiast szczegółowych przedmiarów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co jeśli klient zmieni wymaganie wysokości w świetle po waszym kosztorysie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Ponieważ pracujemy z BIM 5D, możemy szybko przeliczyć wpływ kosztowy zmian wysokości, zazwyczaj w ciągu kilku godzin. Obejmuje to implikacje konstrukcyjne, dostosowania elewacyjne i modyfikacje MEP.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy włączacie zautomatyzowane systemy transportu materiałów do swoich kosztorysów?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Możemy uwzględnić rezerwę na zautomatyzowane systemy składowania i pobierania (ASRS), systemy przenośników i sortowania. Dla złożonej automatyzacji zazwyczaj współpracujemy ze specjalistycznymi dostawcami, aby uzyskać dokładne budżety.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie dostarczyć rozpisanie kosztów według stref dla etapowej konstrukcji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, regularnie przygotowujemy rozpisanie kosztów według fazy konstrukcji lub strefy najemcy. Jest to szczególnie przydatne dla deweloperstwa spekulacyjnego, gdzie różne jednostki mogą być budowane lub wykończone w różnym czasie.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak radzicie sobie z warunkami specyficznymi dla terenu, takimi jak słabe podłoże?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Polegamy na raportach z badań gruntowych dostarczonych przez klienta do oceny wymagań fundamentowych. W przypadku słabego podłoża uwzględniamy odpowiednie rozwiązania fundamentowe (palowanie, ulepszenie gruntu, etc.) w oparciu o zalecenia geotechniczne.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaka jest wasza struktura opłat dla projektów magazynowych?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowi-przyspieszyć-swój-projekt-magazynowy">
-<h2 class="anchored" data-anchor-id="gotowi-przyspieszyć-swój-projekt-magazynowy">Gotowi Przyspieszyć Swój Projekt Magazynowy?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Prześlij dokumentację, odeślemy przedmiar
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Mierzone przedmiary i wycenione kosztorysy dla magazynów, centrów dystrybucji i parków logistycznych.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Umów Rozmowę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Omów swój projekt bezpośrednio z Robertem Kowalskim
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+48 508 209 313</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Otrzymaj wycenę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Odpowiedź w ciągu jednego dnia roboczego
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Prześlij fragment dokumentacji, zmierzymy go bez opłaty
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../kontakt.html#probny" style="color: var(--bim-orange); text-decoration: underline;">Prześlij fragment →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Magazyny i centra dystrybucji</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Systemy prefabrykowane: Butler, Kirby, Astron</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Realizacja 3–7 dni</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Widoczne ilości, stawki i założenia</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
@@ -924,13 +542,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1327,18 +938,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

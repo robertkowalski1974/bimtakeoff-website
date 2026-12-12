@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/industries/industrial-manufacturing.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Industrial facility cost estimation for manufacturing plants and processing centres. Heavy MEP, structural loads, process integration, 5-10 days." name="description"/>
+<meta content="Quantity takeoffs and cost estimates for manufacturing and industrial works, including plant foundations, equipment bases and structural interfaces." name="description"/>
 <title>BIM Takeoff - Industrial &amp; Manufacturing Cost Estimation | BIM 5D</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Industrial &amp; Manufacturing Cost Estimation | BIM 5D" name="twitter:title"/>
-<meta content="Industrial facility cost estimation for manufacturing plants and processing centres. Heavy MEP, structural loads, process integration, 5-10 days." name="twitter:description"/>
+<meta content="Quantity takeoffs and cost estimates for manufacturing and industrial works, including plant foundations, equipment bases and structural interfaces." name="twitter:description"/>
 <!-- Organization Structured Data (Global) -->
 <script type="application/ld+json">
 {
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -266,7 +266,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 }
 </script>
 <meta content="BIM Takeoff - Industrial &amp; Manufacturing Cost Estimation | BIM 5D" property="og:title"/>
-<meta content="Industrial facility cost estimation for manufacturing plants and processing centres. Heavy MEP, structural loads, process integration, 5-10 days." property="og:description"/>
+<meta content="Quantity takeoffs and cost estimates for manufacturing and industrial works, including plant foundations, equipment bases and structural interfaces." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
@@ -277,66 +277,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What makes industrial estimation different from commercial construction?",
+      "name": "How do you record changes to an equipment layout?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Industrial facilities need greater structural capacity due to machinery loads, overhead cranes (up to 50+ tonnes), and heavy floor loading (500-1,000+ kg/sqm). MEP systems are more complex with process utilities (compressed air, process water, waste treatment) and higher power demands than commercial buildings. Traditional estimation often underestimates these specialised requirements."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you estimate facilities with overhead crane systems?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we have extensive experience costing overhead crane installations from 5-tonne jib cranes to 50+ tonne bridge cranes. Our estimates include crane runway beams, support structures, electrical distribution, controls, and installation complexity. We verify structural capacity requirements with the crane specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle heavy floor loading requirements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We systematically analyse floor loading zones and design appropriate foundation and slab systems. For loads exceeding 500 kg/sqm, we calculate reinforcement requirements, thicker slabs, and enhanced foundation systems. Our structural cost modelling accounts for machinery vibration isolation where required."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you cost process utility systems like compressed air?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. We quantify all process utilities including compressed air generation & distribution, process water systems, waste treatment, chemical storage, and specialised drainage. Our estimates reflect industrial-grade specifications and the complexity of integrating utilities with production equipment."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you include production equipment in estimates?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We focus on building fabric, structural systems, MEP infrastructure, and material handling equipment (cranes, conveyors). Production machinery is typically excluded but we include all building modifications required for equipment installation (foundations, services connections, access platforms). We clarify scope boundaries at project start."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you model phased construction to minimise production downtime?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we regularly prepare phased delivery estimates that minimise operational disruption. We can model construction sequences, temporary services, partial facility operation, and the cost impact of working around active production areas. This is critical for facility expansions and modernisation projects."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you assess the cost of adding crane capacity?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For facility upgrades like adding crane systems or increasing capacity, we can typically provide costs within 3-4 days. This includes structural modifications, crane equipment, electrical distribution, and installation complexity. Our 5D BIM workflow allows rapid assessment of modification impacts."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s your fee structure for industrial projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees vary based on facility type, size, and complexity, and process or pharmaceutical facilities carry pricing that reflects the added complexity. Express service carries a premium. Contact us for a specific quote."
+        "text": "We identify affected bases and openings by reference. We revise the quantities against the new drawing and show which items changed."
       }
     }
   ]
@@ -489,7 +433,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -567,504 +517,78 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 <div>
 <div class="description">
-    Industrial facility cost estimation for manufacturing plants and processing centres. Heavy MEP, structural loads, process integration, 5-10 days.
+    Quantity takeoffs and cost estimates for manufacturing and industrial works, including plant foundations, equipment bases and structural interfaces.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-industrial">
+<div class="folio-copy">
+<div class="micro slash">Industrial and manufacturing</div>
+<h1 id="industrial-manufacturing-facilities">Cost estimates for manufacturing facilities<span>.</span></h1>
+<p>We measure structural works for production and process facilities, including foundations, slabs and crane supports. We check where the structural package meets the equipment supply.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="industrial-manufacturing-facilities">
-<h1>Industrial &amp; Manufacturing Facilities</h1>
-<section class="level3" id="precision-costing-for-production-infrastructure">
-<h3 class="anchored" data-anchor-id="precision-costing-for-production-infrastructure">Precision Costing for Production Infrastructure</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="industrial-facilities-complex-production-infrastructure">
+<div>
+<span id="industrial-project-types"></span>
+<div class="micro slash">Illustrative example</div>
+<h2>Who supplies the fixings for the equipment base?</h2>
+<p>A new production line requires a reinforced plinth beside a slab recess. The plinth and the recess appear on the structural drawings. The holding-down bolts and grout are detailed in the equipment information.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-industrial figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>From Light Assembly to Heavy Manufacturing &amp; Processing Plants.<br/>
-Delivered in 5-10 days, measured to your drawings.</p>
+<section class="folio-section" id="key-cost-drivers-in-industrial-projects">
+<div>
+<span id="our-industrial-estimation-process"></span>
+<div class="micro slash">Quantity takeoff</div>
+<h2>Measure the slab, plinth and fixings separately</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Industrial Expertise</strong> - Heavy loads, process integration, service demands
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Manufacturing Focus</strong> - Production flow, material handling, utilities
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>International Experience</strong> - UK, EU &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="industrial-facilities-complex-production-infrastructure">
-<h2 class="anchored" data-anchor-id="industrial-facilities-complex-production-infrastructure">Industrial Facilities: Complex Production Infrastructure</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="industry-challenges" style="">
-<h3 class="anchored" data-anchor-id="industry-challenges">Industry Challenges</h3>
-<p>Industrial construction faces unique structural and operational demands:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Heavy structural loads</strong> - Machinery, cranes, storage systems
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Process integration</strong> - Production flow &amp; material handling
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Heavy MEP demands</strong> - Power, compressed air, process utilities
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Environmental controls</strong> - Temperature, humidity, clean rooms
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Operational constraints</strong> - Phasing around production schedules
-</p>
-</div>
-<section class="level4 callout-box" id="the-risk" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-risk">The Risk</h4>
-<blockquote class="blockquote">
-<p>“Industrial facilities need higher structural capacity than commercial buildings, and MEP systems account for a large share of total costs. Traditional estimation often underestimates process integration complexity, foundation requirements, and service infrastructure demands, leading to significant budget overruns.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="our-industrial-solution" style="">
-<h3 class="anchored" data-anchor-id="our-industrial-solution">Our Industrial Solution</h3>
-<p>Specialised 5D BIM for manufacturing and production infrastructure:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>5-10 days</strong> for complete estimate (vs 8-12 weeks traditional)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Heavy load analysis</strong> - Structural capacity for machinery
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Process utilities</strong> - Compressed air, process water, waste systems
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Material handling</strong> - Crane systems, conveyors, loading bays
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Production flow</strong> - Layout optimisation &amp; operational efficiency
-</p>
-</div>
-<section class="level4 callout-box" id="proven-results" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="proven-results">Proven Results</h4>
+<div>
 <ul>
-<li><strong>Comprehensive industrial experience</strong> across UK, EU, Australia</li>
-<li><strong>Major manufacturing projects</strong> successfully delivered</li>
-<li><strong>Average 7 days</strong> from BIM model to detailed estimate</li>
+<li>Compare the structural sections with the latest supplier layout. Record the plinth dimensions, recess depth and equipment references.</li>
+<li>Measure concrete and formwork by element. Take off reinforcement from the schedules or mark an agreed allowance where no schedule exists.</li>
+<li>Count bolt groups and pockets. Record grout and any edge protection shown on the drawings, together with the proposed trade allocation.</li>
 </ul>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</section>
-</section>
+<h3>What you receive</h3>
+<p>A schedule by equipment location and construction phase, with the bill items for the agreed trade package. Queries identify the supplier information needed to complete the takeoff.</p>
 </div>
 </section>
-<section class="level2" id="industrial-specific-services">
-<h2 class="anchored" data-anchor-id="industrial-specific-services">Industrial-Specific Services</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="heavy-structure-design">
-<h3 class="anchored" data-anchor-id="heavy-structure-design"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>Heavy Structure Design</h3>
-<p><strong>High-Load Capacity Analysis</strong></p>
-<p>Expertise in: - Heavy machinery foundations - Overhead crane support structures - Mezzanine &amp; storage platforms - Reinforced floor slabs (300+ kg/sqm) - Vibration isolation systems</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="process-utilities">
-<h3 class="anchored" data-anchor-id="process-utilities"><i aria-hidden="true" class="bi bi-plugin" style="color: var(--bim-orange); margin-right: 12px;"></i>Process Utilities</h3>
-<p><strong>Production Support Systems</strong></p>
-<p>Complete costing for: - Compressed air systems - Process water &amp; treatment - Waste &amp; drainage systems - Chemical storage &amp; handling - Emergency shutdown systems</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="heavy-power-infrastructure">
-<h3 class="anchored" data-anchor-id="heavy-power-infrastructure"><i aria-hidden="true" class="bi bi-lightning-charge" style="color: var(--bim-orange); margin-right: 12px;"></i>Heavy Power Infrastructure</h3>
-<p><strong>High-Demand Electrical Systems</strong></p>
-<p>Analysis of: - High-voltage distribution - Motor control centres - Transformer substations - Backup generators - Power factor correction</p>
-<p><a href="../services/fast-track-cost-control.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="material-handling">
-<h3 class="anchored" data-anchor-id="material-handling"><i aria-hidden="true" class="bi bi-arrows-move" style="color: var(--bim-orange); margin-right: 12px;"></i>Material Handling</h3>
-<p><strong>Production Flow Systems</strong></p>
-<p>Detailed costing for: - Overhead crane systems - Conveyor installations - Automated guided vehicles (AGV) - Loading dock facilities - Storage &amp; retrieval systems</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="environmental-control">
-<h3 class="anchored" data-anchor-id="environmental-control"><i aria-hidden="true" class="bi bi-thermometer-snow" style="color: var(--bim-orange); margin-right: 12px;"></i>Environmental Control</h3>
-<p><strong>Process Climate Management</strong></p>
-<p>Specialised systems including: - Industrial HVAC &amp; ventilation - Clean room installations - Temperature &amp; humidity control - Dust &amp; fume extraction - Hazardous area ventilation</p>
-<p><a href="../services/multi-scenario-analysis.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="production-integration">
-<h3 class="anchored" data-anchor-id="production-integration"><i aria-hidden="true" class="bi bi-hammer" style="color: var(--bim-orange); margin-right: 12px;"></i>Production Integration</h3>
-<p><strong>Operational Continuity Planning</strong></p>
-<p>Strategic analysis of: - Phased construction delivery - Production downtime minimisation - Temporary services provision - Commissioning schedules - Equipment installation sequences</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
+<section class="folio-section folio-muted" id="frequently-asked-questions">
+<div>
+<h2>Tender questions</h2>
 </div>
-</section>
-<section class="level2" id="industrial-project-types">
-<h2 class="anchored" data-anchor-id="industrial-project-types">Industrial Project Types</h2>
-<section class="level3" id="understanding-manufacturing-facility-complexity" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="understanding-manufacturing-facility-complexity">Understanding Manufacturing Facility Complexity</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="light-manufacturing" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="light-manufacturing">Light Manufacturing</h4>
-<p><strong>Size:</strong> 2,000-5,000 sqm<br/>
-<strong>Type:</strong> Assembly &amp; light production<br/>
-<strong>Complexity:</strong> Medium<br/>
-<strong>Timeline:</strong> 5-6 days<br/>
-<strong>Typical Cost:</strong> £1,200-1,800/sqm</p>
-<p><strong>Characteristics:</strong> - Standard industrial portal frames - Moderate floor loading (300-500 kg/sqm) - Basic 3-phase power - Standard HVAC &amp; lighting - Loading docks &amp; yard space - Office &amp; amenity areas</p>
-</section>
-<section class="level4" id="heavy-manufacturing" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="heavy-manufacturing">Heavy Manufacturing</h4>
-<p><strong>Size:</strong> 5,000-20,000 sqm<br/>
-<strong>Type:</strong> Metal working &amp; fabrication<br/>
-<strong>Complexity:</strong> High<br/>
-<strong>Timeline:</strong> 7-9 days<br/>
-<strong>Typical Cost:</strong> £1,800-2,800/sqm</p>
-<p><strong>Characteristics:</strong> - Reinforced structures - High floor loads (500-1,000+ kg/sqm) - Overhead crane systems (5-50 tonne) - Heavy power distribution - Compressed air &amp; process utilities - Environmental controls - Waste treatment systems</p>
-</section>
-<section class="level4" id="process-pharmaceutical" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="process-pharmaceutical">Process &amp; Pharmaceutical</h4>
-<p><strong>Size:</strong> 5,000-30,000+ sqm<br/>
-<strong>Type:</strong> Food, pharma, chemical processing<br/>
-<strong>Complexity:</strong> Very High<br/>
-<strong>Timeline:</strong> 9-10 days<br/>
-<strong>Typical Cost:</strong> £2,500-4,500/sqm</p>
-<p><strong>Characteristics:</strong> - Clean room environments - Controlled temperature/humidity - Process piping &amp; vessels - Automated material handling - Quality control labs - Strict regulatory compliance - Extensive MEP integration</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="key-cost-drivers-in-industrial-projects">
-<h2 class="anchored" data-anchor-id="key-cost-drivers-in-industrial-projects">Key Cost Drivers in Industrial Projects</h2>
-<section class="level3" id="typical-heavy-manufacturing-breakdown-per-sqm" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h3 class="anchored" data-anchor-id="typical-heavy-manufacturing-breakdown-per-sqm">Typical Heavy Manufacturing Breakdown (per sqm)</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 24px 0;">
-<section class="level4" id="structure-envelope-35-40" style="">
-<h4 class="anchored" data-anchor-id="structure-envelope-35-40">Structure &amp; Envelope (35-40%)</h4>
+<div>
+<details>
+<summary>How do you record changes to an equipment layout?</summary>
+<p>We identify affected bases and openings by reference. We revise the quantities against the new drawing and show which items changed.</p>
+</details>
+<h3 id="industrial-specific-services">Related services</h3>
+<span id="why-choose-bim-takeoff-for-industrial-projects"></span>
 <ul>
-<li>Heavy-duty foundations: £180-280/sqm</li>
-<li>Steel portal frame/columns: £280-420/sqm</li>
-<li>Reinforced floor slabs: £220-350/sqm</li>
-<li>Industrial cladding/roofing: £180-280/sqm</li>
-<li>Crane runway beams: £120-200/sqm</li>
-<li><strong>Subtotal:</strong> £980-1,530/sqm</li>
-</ul>
-</section>
-<section class="level4" id="mep-services-35-40" style="">
-<h4 class="anchored" data-anchor-id="mep-services-35-40">MEP Services (35-40%)</h4>
-<ul>
-<li>Heavy electrical distribution: £280-420/sqm</li>
-<li>Compressed air systems: £120-180/sqm</li>
-<li>Process water &amp; drainage: £100-160/sqm</li>
-<li>Industrial HVAC/extraction: £180-280/sqm</li>
-<li>Fire protection systems: £80-140/sqm</li>
-<li><strong>Subtotal:</strong> £760-1,180/sqm</li>
-</ul>
-</section>
-<section class="level4" id="material-handling-10-15" style="">
-<h4 class="anchored" data-anchor-id="material-handling-10-15">Material Handling (10-15%)</h4>
-<ul>
-<li>Overhead crane systems: £180-300/sqm</li>
-<li>Conveyor installations: £80-140/sqm</li>
-<li>Loading dock equipment: £40-80/sqm</li>
-<li>Storage systems: £60-100/sqm</li>
-<li><strong>Subtotal:</strong> £360-620/sqm</li>
-</ul>
-</section>
-<section class="level4" id="other-elements-15-20" style="">
-<h4 class="anchored" data-anchor-id="other-elements-15-20">Other Elements (15-20%)</h4>
-<ul>
-<li>Office &amp; amenity areas: £140-220/sqm</li>
-<li>External works &amp; yard: £100-160/sqm</li>
-<li>Environmental controls: £80-140/sqm</li>
-<li>Preliminaries (10-12%): £220-340/sqm</li>
-<li>Contingency (5-8%): £120-200/sqm</li>
-<li><strong>Subtotal:</strong> £660-1,060/sqm</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); border-radius: 8px;">
-<h3 class="anchored" style="color: #FFFFFF; margin-top: 0;">
-Total Typical Range: £2,760-4,390/sqm
-</h3>
-<p style="color: #FFFFFF; font-style: italic;">
-(Heavy manufacturing standard, excluding land, fees, and production equipment)
-</p>
-<p style="color: #FFFFFF;">
-<strong>NOTE:</strong> Actual costs vary significantly based on:
-</p>
-<ul style="color: #FFFFFF; text-align: left; display: inline-block;">
-<li>
-Production process requirements
-</li>
-<li>
-Floor loading &amp; crane capacity
-</li>
-<li>
-Power density &amp; distribution
-</li>
-<li>
-Environmental control complexity
-</li>
-<li>
-Material handling systems
-</li>
-<li>
-Regulatory compliance level
-</li>
+<li><a class="folio-link no-external" href="../services/automated-quantity-takeoff.html">Model-based quantity takeoff</a></li>
+<li><a class="folio-link no-external" href="../services/fast-track-cost-control.html">Cost control</a></li>
+<li><a class="folio-link no-external" href="../services/construction-logistics.html">Construction logistics</a></li>
+<li><a class="folio-link no-external" href="../services/multi-scenario-analysis.html">Option comparisons</a></li>
 </ul>
 </div>
 </section>
-</section>
-<section class="level2" id="our-industrial-estimation-process">
-<h2 class="anchored" data-anchor-id="our-industrial-estimation-process">Our Industrial Estimation Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-review-process-analysis">
-<h4 class="anchored" data-anchor-id="initial-review-process-analysis">Initial Review &amp; Process Analysis</h4>
-<p><strong>Day 1-2 (6-8 hours)</strong></p>
-<p><strong>What We Do:</strong> - Review BIM model (IFC/Revit) or 2D drawings - Analyse production process requirements - Assess structural loading demands - Identify material handling systems - Review utility &amp; service requirements</p>
-<p><strong>Client Provides:</strong> - Architectural &amp; structural layouts - Production flow diagrams - Machinery load schedules - MEP service requirements - Site infrastructure details</p>
-<p><strong>Output:</strong> Project plan with process integration review</p>
-</section>
-<section class="level4 process-step" id="structural-system-quantification">
-<h4 class="anchored" data-anchor-id="structural-system-quantification">Structural System Quantification</h4>
-<p><strong>Days 2-4</strong></p>
-<p><strong>What We Do:</strong> - Quantify heavy-duty foundations - Calculate steel frame requirements - Measure reinforced floor slabs - Count crane support structures - Assess loading dock facilities</p>
-<p><strong>Technology:</strong> - BIM 5D structural extraction - Load capacity verification - Foundation design analysis - Material optimisation</p>
-<p><strong>Output:</strong> Complete structural BOQ</p>
-</section>
-<section class="level4 process-step" id="mep-utilities-analysis">
-<h4 class="anchored" data-anchor-id="mep-utilities-analysis">MEP &amp; Utilities Analysis</h4>
-<p><strong>Days 3-6</strong></p>
-<p><strong>What We Do:</strong> - Quantify electrical distribution - Calculate process utilities (air, water) - Measure industrial HVAC systems - Count extraction &amp; ventilation - Assess fire protection requirements</p>
-<p><strong>Coverage:</strong> - Production floor services - Support area utilities - External infrastructure - Emergency systems - Environmental controls</p>
-<p><strong>Output:</strong> MEP systems quantity take-off</p>
-</section>
-<section class="level4 process-step" id="material-handling-equipment">
-<h4 class="anchored" data-anchor-id="material-handling-equipment">Material Handling &amp; Equipment</h4>
-<p><strong>Days 4-7</strong></p>
-<p><strong>What We Do:</strong> - Cost overhead crane systems - Calculate conveyor installations - Quantify storage systems - Assess loading equipment - Measure access platforms</p>
-<p><strong>Integration:</strong> - Production flow optimisation - Equipment installation sequences - Structural interface coordination - Service connection planning</p>
-<p><strong>Output:</strong> Material handling cost analysis</p>
-</section>
-<section class="level4 process-step" id="cost-application-modelling">
-<h4 class="anchored" data-anchor-id="cost-application-modelling">Cost Application &amp; Modelling</h4>
-<p><strong>Days 6-8</strong></p>
-<p><strong>What We Do:</strong> - Apply industrial-specific rates - Factor in heavy load premiums - Calculate process integration costs - Include commissioning requirements - Model alternative scenarios - Add contingency (8-12%)</p>
-<p><strong>Database Sources:</strong> - Industrial construction benchmarks - Heavy equipment specialists - Process engineering contractors - Recent manufacturing projects</p>
-<p><strong>Output:</strong> Detailed cost estimate by system</p>
-</section>
-<section class="level4 process-step" id="quality-review-presentation">
-<h4 class="anchored" data-anchor-id="quality-review-presentation">Quality Review &amp; Presentation</h4>
-<p><strong>Days 8-10</strong></p>
-<p><strong>What We Do:</strong> - Structural engineering peer review - Process integration verification - Load capacity confirmation - Benchmark comparison - Risk assessment</p>
-<p><strong>Deliverables:</strong> - Executive summary (3-5 pages) - Cost breakdown by zone/system - Structural &amp; MEP BOQ - Material handling schedule - Alternative scenarios - Risk register</p>
-<p><strong>Format:</strong> PDF + Excel workbooks</p>
-<p><strong>Support:</strong> 60 days post-delivery included</p>
-</section>
+<section class="folio-end" id="ready-to-estimate-your-industrial-project">
+<div>
+<h2>Send the foundation and equipment layouts</h2>
+<p>Include structural sections, supplier details and the installation sequence if available. Flag items supplied or installed by the equipment vendor.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Email us</a>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Typical Total Duration:</strong> 7-10 working days from BIM model receipt to final report<br/>
-<strong>Express Service:</strong> Available for urgent projects (5-7 days) at 25% premium</p>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-industrial-projects">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-industrial-projects">Why Choose BIM Takeoff for Industrial Projects?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="industrial-expertise" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="industrial-expertise">Industrial Expertise</h3>
-<ul>
-<li><strong>Comprehensive experience</strong> in manufacturing facilities</li>
-<li><strong>Heavy industry projects</strong> delivered successfully</li>
-<li><strong>Process integration</strong> understanding</li>
-<li><strong>3 markets</strong> (UK, EU, Australia)</li>
-</ul>
-</section>
-<section class="level3" id="structural-focus" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="structural-focus">Structural Focus</h3>
-<ul>
-<li><strong>Heavy load</strong> analysis expertise</li>
-<li><strong>Crane systems</strong> cost modelling</li>
-<li><strong>Foundation design</strong> optimisation</li>
-<li><strong>Material handling</strong> integration</li>
-</ul>
-</section>
-<section class="level3" id="proven-accuracy" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="proven-accuracy">Proven Accuracy</h3>
-<ul>
-<li><strong>Process-integrated</strong> cost modelling</li>
-<li><strong>Load-verified</strong> structural estimates</li>
-<li><strong>Risk-adjusted</strong> contingencies</li>
-</ul>
-</section>
-<section class="level3" id="rapid-delivery" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="rapid-delivery">Rapid Delivery</h3>
-<ul>
-<li><strong>7-10 days</strong> typical turnaround</li>
-<li><strong>5-7 days</strong> express service</li>
-<li><strong>Same-day</strong> change analysis</li>
-</ul>
-</section>
-<section class="level3" id="technology-advantage" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="technology-advantage">Technology Advantage</h3>
-<ul>
-<li><strong>5D BIM</strong> workflows</li>
-<li><strong>Automated</strong> quantity extraction</li>
-<li><strong>Real-time</strong> cost updates</li>
-<li><strong>Process flow</strong> modelling</li>
-</ul>
-</section>
-<section class="level3" id="quality-assurance" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="quality-assurance">Quality Assurance</h3>
-<ul>
-<li><strong>Structural peer review</strong> included</li>
-<li><strong>Process integration</strong> verification</li>
-<li><strong>Benchmark comparison</strong> validation</li>
-<li><strong>60-day support</strong> period</li>
-</ul>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What makes industrial estimation different from commercial construction?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Industrial facilities need greater structural capacity due to machinery loads, overhead cranes (up to 50+ tonnes), and heavy floor loading (500-1,000+ kg/sqm). MEP systems are more complex with process utilities (compressed air, process water, waste treatment) and higher power demands than commercial buildings. Traditional estimation often underestimates these specialised requirements.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you estimate facilities with overhead crane systems?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we have extensive experience costing overhead crane installations from 5-tonne jib cranes to 50+ tonne bridge cranes. Our estimates include crane runway beams, support structures, electrical distribution, controls, and installation complexity. We verify structural capacity requirements with the crane specifications.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle heavy floor loading requirements?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We systematically analyse floor loading zones and design appropriate foundation and slab systems. For loads exceeding 500 kg/sqm, we calculate reinforcement requirements, thicker slabs, and enhanced foundation systems. Our structural cost modelling accounts for machinery vibration isolation where required.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you cost process utility systems like compressed air?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. We quantify all process utilities including compressed air generation &amp; distribution, process water systems, waste treatment, chemical storage, and specialised drainage. Our estimates reflect industrial-grade specifications and the complexity of integrating utilities with production equipment.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you include production equipment in estimates?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We focus on building fabric, structural systems, MEP infrastructure, and material handling equipment (cranes, conveyors). Production machinery is typically excluded but we include all building modifications required for equipment installation (foundations, services connections, access platforms). We clarify scope boundaries at project start.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you model phased construction to minimise production downtime?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we regularly prepare phased delivery estimates that minimise operational disruption. We can model construction sequences, temporary services, partial facility operation, and the cost impact of working around active production areas. This is critical for facility expansions and modernisation projects.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you assess the cost of adding crane capacity?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For facility upgrades like adding crane systems or increasing capacity, we can typically provide costs within 3-4 days. This includes structural modifications, crane equipment, electrical distribution, and installation complexity. Our 5D BIM workflow allows rapid assessment of modification impacts.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your fee structure for industrial projects?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees vary based on facility type, size, and complexity, and process or pharmaceutical facilities carry pricing that reflects the added complexity. Express service carries a premium. Contact us for a specific quote.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-estimate-your-industrial-project">
-<h2 class="anchored" data-anchor-id="ready-to-estimate-your-industrial-project">Ready to Estimate Your Industrial Project?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Stop Underestimating Heavy Industry Complexity
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Get the structural and process integration expertise your manufacturing project demands. Proven heavy industry experience across UK, EU &amp; Australia.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Schedule Call
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your production requirements with us
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Get Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-We respond within one working day, Monday to Friday, with a detailed proposal
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Book Consultation
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your industrial project requirements
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../contact.html" style="color: var(--bim-orange); text-decoration: underline;">Schedule Now →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Heavy Load Structural Expertise</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Process Integration Specialists</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>7-10 Day Turnaround</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -1089,13 +613,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

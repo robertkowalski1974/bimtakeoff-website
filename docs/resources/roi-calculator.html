@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -417,7 +417,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -501,299 +507,201 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="roi-calculator-calculate-your-bim-5d-savings">
-<h1>ROI Calculator: Calculate Your BIM 5D Savings</h1>
-<section class="level3" id="see-your-potential-savings-in-60-seconds">
-<h3 class="anchored" data-anchor-id="see-your-potential-savings-in-60-seconds">See Your Potential Savings in 60 Seconds</h3>
-</section>
-</section>
-<div class="hero-subtitle">
+<div class="roi-page utility-page">
+<div class="utility-opening roi-opening">
+<section class="level1 utility-shell" id="roi-calculator-calculate-your-bim-5d-savings">
+<h1>BIM 5D ROI calculator</h1>
+<section class="level2" id="see-your-potential-savings-in-60-seconds">
+<h2 data-anchor-id="see-your-potential-savings-in-60-seconds">What could a measured takeoff save?</h2>
 <p>Estimate what a measured takeoff saves your estimating team. The figures below are an illustration built from the assumptions you enter, not a promise. Change any assumption and the result changes.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Multi-currency support:</strong> PLN, GBP, EUR, USD, AUD
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Project-specific calculations</strong> for all building types
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Based on our own tender work</strong> in the UK, Australia and Poland
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<p>::: {.container}</p>
-<div class="roi-problem-statement" style="background: #FFF8F0; padding: 32px; border-left: 4px solid var(--bim-orange); margin: 40px 0; border-radius: 8px;">
-<section class="level3" id="the-challenge">
-<h3 class="anchored" data-anchor-id="the-challenge">The Challenge</h3>
-<p>Traditional quantity surveying can take 6-8 weeks, and the estimate often drifts from the out-turn cost. Poor estimates lead to budget overruns, delays, and costly rework. Housing cooperatives and developers lose money to preventable costs.</p>
 </section>
-<section class="level3" id="our-approach">
-<h3 class="anchored" data-anchor-id="our-approach">Our Approach</h3>
-<p>A measured BIM 5D takeoff is delivered in 3-10 days, built from the drawings and specification you send. Where the information is incomplete, we list the assumption rather than absorb it — so you can see exactly what the figures below rest on.</p>
 </section>
 </div>
+<div class="utility-shell">
 <div id="calculator-container">
-<div class="calculator-layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 40px;">
-<!-- LEFT COLUMN: Input Form -->
-<section class="level2 calculator-inputs" id="your-project-details" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);">
-<h2 class="anchored" data-anchor-id="your-project-details">Your Project Details</h2>
+<div class="calculator-layout">
+<section class="level2 calculator-inputs" id="your-project-details">
+<h2 data-anchor-id="your-project-details">Project details</h2>
 <form id="roi-form">
-<div class="form-group" style="margin-bottom: 24px;">
-<p><label for="currency-selector" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);"> <i aria-hidden="true" class="bi bi-currency-exchange"></i> Currency </label> <select class="form-control" id="currency-selector" style="width: 100%; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; font-size: 16px; background: white;"> <option value="EUR">🇪🇺 Euro (EUR)</option> <option value="GBP">🇬🇧 British Pound (GBP)</option> <option value="PLN">🇵🇱 Polish Złoty (PLN)</option> <option value="USD">🇺🇸 US Dollar (USD)</option> <option value="AUD">🇦🇺 Australian Dollar (AUD)</option> </select></p>
+<div class="form-group">
+<label for="currency-selector">
+Currency
+</label>
+<select class="form-control" id="currency-selector">
+<option value="EUR">🇪🇺 Euro (EUR)</option>
+<option value="GBP">🇬🇧 British Pound (GBP)</option>
+<option value="PLN">🇵🇱 Polish Złoty (PLN)</option>
+<option value="USD">🇺🇸 US Dollar (USD)</option>
+<option value="AUD">🇦🇺 Australian Dollar (AUD)</option>
+</select>
 </div>
-<div class="form-group" style="margin-bottom: 24px;">
-<p><label for="project-type" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);"> Project Type </label> <select class="form-control" id="project-type" style="width: 100%; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; font-size: 16px; background: white;"> <option value="residential">Residential (Multi-family housing)</option> <option value="commercial">Commercial (Office, Retail)</option> <option value="industrial">Industrial (Warehouse, Logistics)</option> <option value="thermal">Thermal Modernization</option> <option value="infrastructure">Infrastructure</option> <option value="mixed">Mixed-use Development</option> </select></p>
+<div class="form-group">
+<label for="project-type">
+Project Type
+</label>
+<select class="form-control" id="project-type">
+<option value="residential">Residential (Multi-family housing)</option>
+<option value="commercial">Commercial (Office, Retail)</option>
+<option value="industrial">Industrial (Warehouse, Logistics)</option>
+<option value="thermal">Thermal Modernization</option>
+<option value="infrastructure">Infrastructure</option>
+<option value="mixed">Mixed-use Development</option>
+</select>
 </div>
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="project-value" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);"> Project Value <span id="project-value-display" style="color: var(--bim-orange); float: right; font-weight: 700;">5,000,000</span> </label> <input id="project-value" max="50000000" min="500000" step="100000" style="width: 100%; height: 8px; border-radius: 4px; background: var(--bim-light-gray); outline: none; -webkit-appearance: none;" type="range" value="5000000"/>
-<div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 4px;">
-<p><span>500K</span> <span>50M</span></p>
+<div class="form-group">
+<label for="project-value">
+Project Value
+<span id="project-value-display">5,000,000</span>
+</label>
+<input id="project-value" max="50000000" min="500000" step="100000" type="range" value="5000000"/>
+<div aria-hidden="true" class="roi-range-limits">
+<span>500K</span>
+<span>50M</span>
 </div>
-<p><input id="project-value-input" max="50000000" min="500000" step="100000" style="width: 100%; padding: 8px; border: 2px solid var(--bim-light-gray); border-radius: 4px; margin-top: 8px; font-size: 16px;" type="number" value="5000000"/></p>
+<label class="roi-sr-only" for="project-value-input">Enter project value</label>
+<input id="project-value-input" max="50000000" min="500000" step="100000" type="number" value="5000000"/>
 </div>
-<div class="form-group" style="margin-bottom: 24px;">
-<label style="display: block; font-weight: 600; margin-bottom: 12px; color: var(--bim-charcoal);"> Current Estimation Timeline </label>
-<div style="display: flex; flex-direction: column; gap: 12px;">
-<p><label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;"> <input name="timeline" style="margin-right: 12px; width: 20px; height: 20px;" type="radio" value="quick"/> <span>Quick estimate (1-2 weeks)</span> </label> <label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;"> <input checked="" name="timeline" style="margin-right: 12px; width: 20px; height: 20px;" type="radio" value="standard"/> <span>Standard process (4-6 weeks)</span> </label> <label class="radio-option" style="display: flex; align-items: center; padding: 12px; border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; transition: all 0.3s;"> <input name="timeline" style="margin-right: 12px; width: 20px; height: 20px;" type="radio" value="detailed"/> <span>Detailed procurement (8-12 weeks)</span> </label></p>
+<fieldset class="form-group roi-timeline">
+<legend>Current Estimation Timeline</legend>
+<label class="radio-option">
+<input name="timeline" type="radio" value="quick"/>
+<span>Quick estimate (1-2 weeks)</span>
+</label>
+<label class="radio-option">
+<input checked="" name="timeline" type="radio" value="standard"/>
+<span>Standard process (4-6 weeks)</span>
+</label>
+<label class="radio-option">
+<input name="timeline" type="radio" value="detailed"/>
+<span>Detailed procurement (8-12 weeks)</span>
+</label>
+</fieldset>
+<div class="form-group">
+<label for="cost-variance">
+Variance you see today between estimate and out-turn
+<span id="variance-display">15%</span>
+<i aria-hidden="true" class="bi bi-info-circle" title="How much do your final costs typically differ from initial estimates?"></i>
+</label>
+<input aria-describedby="roi-variance-help" id="cost-variance" max="30" min="5" step="1" type="range" value="15"/>
+<div aria-hidden="true" class="roi-range-limits">
+<span>±5%</span>
+<span>±30%</span>
 </div>
+<p class="roi-field-help" id="roi-variance-help">Pick what matches your own tender records.</p>
 </div>
-<div class="form-group" style="margin-bottom: 24px;">
-<label for="cost-variance" style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--bim-charcoal);"> Variance you see today between estimate and out-turn <span id="variance-display" style="color: var(--bim-orange); float: right; font-weight: 700;">15%</span> <i aria-hidden="true" class="bi bi-info-circle" style="color: var(--bim-medium-gray); font-size: 0.9rem; cursor: help;" title="How much do your final costs typically differ from initial estimates?"></i> </label> <input id="cost-variance" max="30" min="5" step="1" style="width: 100%; height: 8px; border-radius: 4px; background: var(--bim-light-gray); outline: none; -webkit-appearance: none;" type="range" value="15"/>
-<div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 4px;">
-<p><span>±5%</span> <span>±30%</span></p>
-</div>
-<p style="font-size: 0.85rem; color: var(--bim-medium-gray); margin-top: 8px; margin-bottom: 0;">
-Pick what matches your own tender records.
-</p>
-</div>
-<button id="calculate-btn" style="width: 100%; padding: 16px; background: var(--bim-orange); color: var(--bim-charcoal); border: none; border-radius: 4px; font-size: 18px; font-weight: 700; cursor: pointer; transition: all 0.3s; margin-top: 8px;" type="button">
+<button id="calculate-btn" type="button">
 Calculate My Savings
 </button>
 </form>
 </section>
-<!-- RIGHT COLUMN: Results Panel -->
-<div id="results-panel" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); opacity: 0; transform: translateY(20px); transition: all 0.5s; pointer-events: none;">
-<section class="level2" id="your-potential-savings">
-<h2 class="anchored" data-anchor-id="your-potential-savings">Your Potential Savings</h2>
+<section class="level2 roi-results" id="your-potential-savings">
+<h2 data-anchor-id="your-potential-savings">Estimated savings</h2>
+<p class="roi-empty">Enter your project details and calculate to see the estimate.</p>
+<div id="results-panel">
 <div id="results-content">
-<div class="result-card" style="background: linear-gradient(135deg, #FFF8F0 0%, #FFE8CC 100%); padding: 24px; border-radius: 8px; border-left: 4px solid var(--bim-orange); margin-bottom: 20px;">
-<div style="font-size: 0.9rem; color: var(--bim-medium-gray); margin-bottom: 4px;">
-💰 Total Cost Savings
-</div>
-<div id="total-savings" style="font-size: 2.5rem; font-weight: 700; color: var(--bim-orange); line-height: 1;">
-0
-</div>
-</div>
-<div style="display: grid; gap: 16px; margin-bottom: 24px;">
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">⏱️</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">
-Time Savings
-</div>
-<div id="time-savings" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">
-0 days
-</div>
-</div>
-</div>
-</div>
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">📊</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">
-Your variance assumption
-</div>
-<div id="accuracy-improvement" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">
-±15%
-</div>
-</div>
-</div>
-</div>
-<div class="metric-card" style="background: white; padding: 16px; border-radius: 6px; border: 2px solid var(--bim-light-gray);">
-<div style="display: flex; align-items: center; gap: 12px;">
-<span style="font-size: 1.5rem;">🎯</span>
-<div>
-<div style="font-size: 0.85rem; color: var(--bim-medium-gray);">
-Return on Investment
-</div>
-<div id="roi-percentage" style="font-size: 1.3rem; font-weight: 700; color: var(--bim-charcoal);">
-0%
-</div>
-</div>
-</div>
-</div>
-</div>
-<div id="breakdown-teaser" style="background: #F8F8F8; padding: 20px; border-radius: 6px; text-align: center; margin-bottom: 20px;">
-<p style="margin: 0 0 12px 0; color: var(--bim-medium-gray); font-size: 0.95rem;">
-See detailed breakdown including:
-</p>
-<ul style="list-style: none; padding: 0; margin: 0 0 16px 0; color: var(--bim-charcoal);">
-<li>
-✓ Change order reduction
-</li>
-<li>
-✓ Rework avoidance
-</li>
-<li>
-✓ Project timeline optimization
-</li>
-<li>
-✓ Risk mitigation value
-</li>
+<dl class="roi-amount">
+<dt>Estimated gross savings</dt>
+<dd id="total-savings">0</dd>
+</dl>
+<dl class="roi-result-lines">
+<div><dt>Time Savings</dt><dd id="time-savings">0 days</dd></div>
+<div><dt>Your variance assumption</dt><dd id="accuracy-improvement">±15%</dd></div>
+<div><dt>Return on Investment</dt><dd id="roi-percentage">0%</dd></div>
+</dl>
+<div id="breakdown-teaser">
+<p>See detailed breakdown including:</p>
+<ul>
+<li>Change order reduction</li>
+<li>Rework avoidance</li>
+<li>Project timeline optimization</li>
+<li>Risk mitigation value</li>
 </ul>
-<button id="get-report-btn" style="width: 100%; padding: 14px; background: var(--bim-orange); color: var(--bim-charcoal); border: none; border-radius: 4px; font-size: 16px; font-weight: 700; cursor: pointer; transition: all 0.3s;">
+<button class="roi-button" id="get-report-btn" type="button">
 Download Full ROI Report
 </button>
 </div>
 </div>
+</div>
 </section>
 </div>
 </div>
-<!-- Trust Indicators -->
-<div class="trust-section" style="text-align: center; padding: 40px 0; border-top: 2px solid var(--bim-light-gray); margin-top: 40px;">
-<div style="display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; max-width: 900px; margin: 0 auto;">
-<div class="trust-item">
-<div style="font-size: 2rem; font-weight: 700; color: var(--bim-orange);">
-20
+<div class="roi-context">
+<div class="roi-problem-statement">
+<section class="level2" id="the-challenge">
+<h2 data-anchor-id="the-challenge">The Challenge</h2>
+<p>Traditional quantity surveying can take 6-8 weeks, and the estimate often drifts from the out-turn cost. Poor estimates lead to budget overruns, delays, and costly rework. Housing cooperatives and developers lose money to preventable costs.</p>
+</section>
+<section class="level2" id="our-approach">
+<h2 data-anchor-id="our-approach">Our Approach</h2>
+<p>A measured BIM 5D takeoff is delivered in 3-10 days, built from the drawings and specification you send. Where the information is incomplete, we list the assumption rather than absorb it — so you can see the basis for the figures.</p>
+</section>
 </div>
-<div style="color: var(--bim-medium-gray); margin-top: 4px;">
-Years Measuring and Pricing
-</div>
-</div>
-<div class="trust-item">
-<div style="font-size: 2rem; font-weight: 700; color: var(--bim-orange);">
-3
-</div>
-<div style="color: var(--bim-medium-gray); margin-top: 4px;">
-Markets: UK, Australia, Poland
-</div>
-</div>
-<div class="trust-item">
-<div style="font-size: 2rem; font-weight: 700; color: var(--bim-orange);">
-3-10
-</div>
-<div style="color: var(--bim-medium-gray); margin-top: 4px;">
-Days Delivery
+<dl class="roi-facts">
+<div><dt>Years Measuring and Pricing</dt><dd>20</dd></div>
+<div><dt>Markets: UK, Australia, Poland</dt><dd>3</dd></div>
+<div><dt>Days Delivery</dt><dd>3-10</dd></div>
+</dl>
+<p>Priced per package, quoted before we start.</p>
+<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
 </div>
 </div>
-</div>
-<div style="max-width: 700px; margin: 24px auto 0; text-align: center; color: var(--bim-medium-gray);">
-<p style="margin: 4px 0;">
-Priced per package, quoted before we start.
-</p>
-<p style="margin: 4px 0;">
-Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.
-</p>
-</div>
-</div>
-</div>
-<!-- CTA Section -->
-<section style="padding: 80px 20px; background: linear-gradient(135deg, #2C2C2C 0%, #1a1a1a 100%); margin-top: 60px;">
-<div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-<h2 class="fw-bold mb-4 anchored" style="color: #FFFFFF; font-size: 2.5rem;">Ready to Realize These Savings?</h2>
-<p style="color: #E0E0E0; font-size: 1.2rem; margin-bottom: 40px;">
+<section class="utility-end roi-contact">
+<div class="utility-shell">
+<h2>Discuss the figures for your project.</h2>
+<p>
       Get in touch today for a free consultation and discover how BIM 5D cost estimation 
       can transform your project delivery
     </p>
-<div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-<a class="btn btn-primary" href="../contact.html" style="background: #FF9900; border: none; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
+<div class="utility-actions">
+<a class="roi-button" href="../contact.html">
         Send us your drawings
       </a>
-<a class="btn btn-outline-light" href="../contact.html#sample" style="border: 2px solid #FFFFFF; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
+<a class="roi-button roi-button-secondary" href="../contact.html#sample">
         Free sample takeoff
       </a>
 </div>
-<!-- Contact Information -->
-<div style="margin-top: 60px; padding-top: 40px; border-top: 1px solid rgba(255, 255, 255, 0.1);">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: left;">
-<div style="color: #E0E0E0;">
-<div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i>
-</div>
-<div style="font-weight: 600; margin-bottom: 5px;">Phone</div>
-<a href="tel:+442032399967" style="color: #FFFFFF; text-decoration: none;">+44 (0) 20 3239 9967</a>
-</div>
-<div style="color: #E0E0E0;">
-<div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-envelope-fill"></i>
-</div>
-<div style="font-weight: 600; margin-bottom: 5px;">Email</div>
-<a href="mailto:info@bimtakeoff.com" style="color: #FFFFFF; text-decoration: none;">info@bimtakeoff.com</a>
-</div>
-<div style="color: #E0E0E0;">
-<div style="color: #FF9900; font-size: 1.5rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-globe"></i>
-</div>
-<div style="font-weight: 600; margin-bottom: 5px;">Global Reach</div>
-<div>🇬🇧 UK | 🇵🇱 Poland | 🇦🇺 Australia</div>
-</div>
-</div>
-</div>
+<dl class="roi-contact-details">
+<div><dt>Phone</dt><dd><a href="tel:+442032399967">+44 (0) 20 3239 9967</a></dd></div>
+<div><dt>Email</dt><dd><a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></dd></div>
+<div><dt>Global Reach</dt><dd>🇬🇧 UK | 🇵🇱 Poland | 🇦🇺 Australia</dd></div>
+</dl>
 </div>
 </section>
-<!-- Lead Capture Modal with Pipedrive Form -->
-<div id="lead-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 10000; align-items: center; justify-content: center;">
-<div class="modal-content" style="background: white; padding: 40px; border-radius: 12px; max-width: 600px; width: 90%; margin: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); position: relative; max-height: 90vh; overflow-y: auto;">
-<button id="close-modal" style="position: absolute; top: 16px; right: 16px; background: none; border: none; font-size: 28px; cursor: pointer; color: var(--bim-medium-gray); line-height: 1; z-index: 10;">
-×
-</button>
-<div class="modal-header" style="margin-bottom: 24px;">
-<h2 class="anchored" style="margin: 0 0 12px 0; color: var(--bim-charcoal); font-size: 1.8rem;">
-Get Your Detailed ROI Report
-</h2>
-<p style="color: var(--bim-medium-gray); margin: 0; font-size: 1rem;">
-We’ll prepare your personalized analysis and email it to you within 5 minutes
-</p>
+<div aria-labelledby="roi-lead-heading" aria-modal="true" class="roi-dialog" id="lead-modal" role="dialog">
+<div class="modal-content">
+<button aria-label="Close form" id="close-modal" type="button">×</button>
+<div class="modal-header">
+<h2 id="roi-lead-heading">Get Your Detailed ROI Report</h2>
+<p>Complete the form to open your five-page report and save it as a PDF.</p>
 </div>
 <!-- PIPEDRIVE WEB FORM EMBEDDED HERE -->
-<div id="pipedrive-form-container" style="margin: 20px 0;">
+<div id="pipedrive-form-container">
 <div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/6qhf9PqIpqTLYNXaz5B62foo0fklkKq1LMDczVq1eaj9Nho3d2GrDLemXMjywHIJCX">
 <script src="https://webforms.pipedrive.com/f/loader"></script>
 </div>
 </div>
-<div class="modal-footer" style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--bim-light-gray);">
-<p style="display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--bim-medium-gray); margin: 0;">
-<svg fill="currentColor" height="16" style="flex-shrink: 0; color: #28a745;" viewbox="0 0 24 24" width="16">
+<div class="modal-footer">
+<p>
+<svg aria-hidden="true" fill="currentColor" height="16" viewbox="0 0 24 24" width="16">
 <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6z"></path>
 </svg>
-<span>Your data is secure and RODO/GDPR compliant. We’ll never share your information.</span>
+<span>Your data is secure and RODO/GDPR compliant. We'll never share your information.</span>
 </p>
 </div>
 </div>
 </div>
 <!-- Thank You Modal -->
-<div id="thankyou-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 10000; align-items: center; justify-content: center;">
-<div class="modal-content" style="background: white; padding: 40px; border-radius: 12px; max-width: 500px; width: 90%; margin: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); text-align: center;">
-<div style="font-size: 4rem; margin-bottom: 20px;">
-✅
+<div aria-labelledby="roi-thanks-heading" class="roi-dialog" id="thankyou-modal" role="dialog">
+<div class="modal-content">
+<h2 id="roi-thanks-heading">Thank You!</h2>
+<p>Your report is ready to view in this browser.</p>
+<div class="roi-modal-next" style="background: var(--bim-light-gray)">
+<p>Ready to start saving?</p>
+<a class="roi-button" href="../contact.html">
+Send us your drawings
+</a>
 </div>
-<h2 class="anchored" style="color: var(--bim-charcoal); margin-bottom: 16px;">
-Thank You!
-</h2>
-<p style="color: var(--bim-medium-gray); margin-bottom: 24px; font-size: 1.1rem;">
-Your ROI report has been sent to your email. Check your inbox in the next few minutes.
-</p>
-<div style="background: var(--bim-light-gray); padding: 20px; border-radius: 6px; margin-bottom: 24px;">
-<p style="margin: 0 0 16px 0; font-weight: 600;">
-Ready to start saving?
-</p>
-<p><a href="../contact.html" style="display: inline-block; padding: 14px 32px; background: var(--bim-orange); color: var(--bim-charcoal); text-decoration: none; border-radius: 4px; font-weight: 700; transition: all 0.3s;"> Send us your drawings </a></p>
-</div>
-<button id="close-thankyou" style="padding: 12px; background: transparent; color: var(--bim-medium-gray); border: 2px solid var(--bim-light-gray); border-radius: 4px; cursor: pointer; width: 100%;">
+<button class="roi-button roi-button-secondary" id="close-thankyou" type="button">
 Close
 </button>
 </div>
@@ -815,209 +723,8 @@ window.loadJsPDF = function() {
   });
 };
 </script>
-<script defer="" src="../js/roi-calculator.js"></script>
-<style>
-/* Mobile Responsive - Calculator */
-@media (max-width: 1024px) {
-  .calculator-layout {
-    grid-template-columns: 1fr !important;
-    gap: 24px !important;
-  }
-}
-
-@media (max-width: 768px) {
-  .calculator-layout {
-    grid-template-columns: 1fr !important;
-  }
-
-  .calculator-inputs,
-  #results-panel {
-    padding: 24px !important;
-  }
-
-  #results-panel {
-    margin-top: 24px;
-  }
-
-  .trust-section > div {
-    gap: 24px !important;
-  }
-
-  #total-savings {
-    font-size: 2rem !important;
-  }
-
-  .metric-card {
-    padding: 12px !important;
-  }
-
-  /* Touch-friendly form controls */
-  select.form-control,
-  input[type="number"],
-  .radio-option {
-    min-height: 48px;
-    font-size: 16px !important; /* Prevents iOS zoom */
-  }
-
-  #calculate-btn,
-  #get-report-btn {
-    min-height: 52px;
-    font-size: 16px !important;
-  }
-
-  /* Modal mobile fixes */
-  #lead-modal .modal-content,
-  #thankyou-modal .modal-content {
-    max-height: 95vh;
-    overflow-y: auto;
-    padding: 24px !important;
-    margin: 10px !important;
-  }
-}
-
-@media (max-width: 480px) {
-  .calculator-inputs,
-  #results-panel {
-    padding: 16px !important;
-  }
-
-  #total-savings {
-    font-size: 1.75rem !important;
-  }
-
-  .result-card {
-    padding: 16px !important;
-  }
-
-  .metric-card > div {
-    flex-direction: column;
-    align-items: flex-start !important;
-    gap: 8px !important;
-  }
-
-  .trust-item div:first-child {
-    font-size: 1.5rem !important;
-  }
-
-  /* CTA section mobile */
-  section[style*="padding: 80px"] {
-    padding: 40px 16px !important;
-  }
-}
-
-/* Radio button hover effect */
-.radio-option:hover {
-  border-color: var(--bim-orange) !important;
-  background: #FFF8F0;
-}
-
-.radio-option input:checked {
-  accent-color: var(--bim-orange);
-}
-
-/* Button hover effects */
-#calculate-btn:hover {
-  background: var(--bim-orange-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(255, 153, 0, 0.3);
-}
-
-#get-report-btn:hover {
-  background: var(--bim-orange-hover);
-  transform: translateY(-2px);
-}
-
-/* Slider styling */
-input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bim-orange);
-  cursor: pointer;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-}
-
-input[type="range"]::-moz-range-thumb {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--bim-orange);
-  cursor: pointer;
-  border: none;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-}
-
-/* Modal animations */
-#lead-modal[style*="display: flex"],
-#thankyou-modal[style*="display: flex"] {
-  animation: fadeIn 0.3s ease-out;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-.modal-content {
-  animation: slideUp 0.3s ease-out;
-}
-
-@keyframes slideUp {
-  from {
-    transform: translateY(30px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-/* Pipedrive Form Modal Styling */
-#pipedrive-form-container {
-  min-height: 400px;
-}
-
-#pipedrive-form-container iframe {
-  border: none !important;
-  width: 100% !important;
-  min-height: 500px;
-}
-
-/* Make modal scrollable on mobile */
-@media (max-width: 768px) {
-  #lead-modal .modal-content {
-    max-height: 95vh;
-    overflow-y: auto;
-    padding: 20px;
-  }
-
-  #pipedrive-form-container iframe {
-    min-height: 600px;
-  }
-}
-
-/* Ensure Pipedrive form matches our brand */
-.pipedriveWebForms {
-  font-family: Inter, sans-serif !important;
-}
-
-/* Loading state for form */
-#pipedrive-form-container:empty::before {
-  content: "Loading form...";
-  display: block;
-  text-align: center;
-  padding: 40px;
-  color: var(--bim-medium-gray);
-  font-size: 1.1rem;
-}
-</style>
+<script defer="" src="../js/roi-calculator.js?v=20261212b"></script>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1039,13 +746,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -68,23 +67,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -212,7 +211,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "author": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": [
       "BIM 5D Cost Estimation",
       "Quantity Surveying",
@@ -225,6 +224,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "url": "https://www.bimtakeoff.com"
   },
   "mainEntityOfPage": "https://www.bimtakeoff.com/pl/zasoby/publikacje/styropian-na-elewacji-polskie-przepisy-vs-brytyjskie.html",
+  "datePublished": "2025-11-29",
   "description": "Analiza przepisów dot. styropianu na elewacjach budynków wielorodzinnych w Polsce i UK. Polski limit 25 m vs brytyjski zakaz powyżej 18 m."
 }
 </script>
@@ -377,7 +377,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -452,13 +458,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <header class="quarto-title-block default" id="title-block-header">
 <div class="quarto-title">
 <h1 class="title">Styropian na elewacji wielorodzinnego bloku – polskie przepisy kontra brytyjski rygoryzm</h1>
-<div class="quarto-categories">
-<div class="quarto-category">Bezpieczeństwo Pożarowe</div>
-<div class="quarto-category">Przepisy Budowlane</div>
-<div class="quarto-category">Termomodernizacja</div>
-<div class="quarto-category">ETICS</div>
-<div class="quarto-category">Regulacje</div>
-</div>
 </div>
 <div>
 <div class="description">
@@ -480,61 +479,63 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../../images/header-background.jpg" preload="none"> <source data-src="../../../images/hero-video.webm" type="video/webm"/> <source data-src="../../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="styropian-na-elewacji-wielorodzinnego-bloku">
+<div class="bim-reading bim-reading-article">
+<div class="bim-reading-masthead">
+<p><a class="bim-reading-kicker" href="../../zasoby/publikacje/index.html">Publikacje</a></p>
+<section class="level1" id="styropian-na-elewacji-wielorodzinnego-bloku">
 <h1>Styropian na elewacji wielorodzinnego bloku</h1>
-<section class="level3" id="polskie-przepisy-kontra-brytyjski-rygoryzm">
-<h3 class="anchored" data-anchor-id="polskie-przepisy-kontra-brytyjski-rygoryzm">Polskie przepisy kontra brytyjski rygoryzm</h3>
+<p class="bim-reading-subtitle" id="polskie-przepisy-kontra-brytyjski-rygoryzm">
+Polskie przepisy kontra brytyjski rygoryzm
+</p>
+<p class="bim-reading-deck">
+Analiza porównawcza regulacji bezpieczeństwa pożarowego elewacji w Polsce i Wielkiej Brytanii
+</p>
+<p class="bim-reading-byline">
+Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-29">29 listopada 2025</time>
+</p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Analiza porównawcza regulacji bezpieczeństwa pożarowego elewacji w Polsce i Wielkiej Brytanii</p>
 </div>
+<div aria-hidden="true" class="bim-reading-cover reading-study art-investor">
 </div>
-</div>
-<div class="container">
-<div class="callout-box" style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-prose">
+<div class="bim-reading-note">
 <p>Polskie przepisy dopuszczają stosowanie styropianu (EPS) na budynkach mieszkalnych wielorodzinnych do wysokości <strong>25 metrów</strong> – znacznie powyżej brytyjskiego limitu 18 metrów, gdzie od 2018 roku obowiązuje całkowity zakaz materiałów palnych. To fundamentalna różnica regulacyjna, która wynika z odmiennego podejścia do oceny ryzyka pożarowego i stanowi kluczową informację dla inwestorów planujących termomodernizację w Polsce. Jednocześnie trwające prace legislacyjne nad nowelizacją Warunków Technicznych sugerują, że polskie przepisy mogą wkrótce ulec zaostrzeniu, zbliżając się do standardów zachodnioeuropejskich.</p>
 </div>
 <hr/>
 <section class="level2" id="polskie-przepisy-przeciwpożarowe-granica-25-metrów-jako-próg-krytyczny">
-<h2 class="anchored" data-anchor-id="polskie-przepisy-przeciwpożarowe-granica-25-metrów-jako-próg-krytyczny">Polskie przepisy przeciwpożarowe – granica 25 metrów jako próg krytyczny</h2>
+<h2 data-anchor-id="polskie-przepisy-przeciwpożarowe-granica-25-metrów-jako-próg-krytyczny">Polskie przepisy przeciwpożarowe – granica 25 metrów jako próg krytyczny</h2>
 <p>Kluczowym aktem prawnym regulującym stosowanie materiałów izolacyjnych na elewacjach budynków jest <strong>Rozporządzenie Ministra Infrastruktury z 12 kwietnia 2002 r.</strong> w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie (tekst jednolity: Dz.U. 2022 poz. 1225, ostatnia nowelizacja z maja 2024 r.).</p>
-<div class="feature-grid">
-<section class="level4 feature-card" id="budynki-niskie-n">
-<h4 class="anchored" data-anchor-id="budynki-niskie-n">Budynki niskie (N)</h4>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="budynki-niskie-n">
+<h4 data-anchor-id="budynki-niskie-n">Budynki niskie (N)</h4>
 <p><strong>Do 12 m wysokości</strong> — styropian dozwolony bez ograniczeń przy spełnieniu wymagań NRO.</p>
 </section>
-<section class="level4 feature-card" id="budynki-średniowysokie-sw">
-<h4 class="anchored" data-anchor-id="budynki-średniowysokie-sw">Budynki średniowysokie (SW)</h4>
+<section class="level4 bim-reading-note" id="budynki-średniowysokie-sw">
+<h4 data-anchor-id="budynki-średniowysokie-sw">Budynki średniowysokie (SW)</h4>
 <p><strong>12-25 m wysokości</strong> — styropian dozwolony, system ETICS musi spełniać wymagania NRO.</p>
 </section>
-<section class="level4 feature-card" id="budynki-wysokie-w">
-<h4 class="anchored" data-anchor-id="budynki-wysokie-w">Budynki wysokie (W)</h4>
+<section class="level4 bim-reading-note" id="budynki-wysokie-w">
+<h4 data-anchor-id="budynki-wysokie-w">Budynki wysokie (W)</h4>
 <p><strong>25-55 m wysokości</strong> — wymagane materiały niepalne klasy A1 lub A2-s1,d0.</p>
 </section>
-<section class="level4 feature-card" id="budynki-wysokościowe-ww">
-<h4 class="anchored" data-anchor-id="budynki-wysokościowe-ww">Budynki wysokościowe (WW)</h4>
+<section class="level4 bim-reading-note" id="budynki-wysokościowe-ww">
+<h4 data-anchor-id="budynki-wysokościowe-ww">Budynki wysokościowe (WW)</h4>
 <p><strong>Powyżej 55 m</strong> — bezwzględny wymóg materiałów niepalnych na całej elewacji.</p>
 </section>
 </div>
 <p>Decydujący jest <strong>§ 216 ust. 8</strong> rozporządzenia, który jednoznacznie stwierdza: <em>„W budynku, na wysokości powyżej 25 m od poziomu terenu, okładzina elewacyjna i jej zamocowanie mechaniczne, a także izolacja cieplna ściany zewnętrznej, powinny być wykonane z materiałów niepalnych.”</em></p>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<div class="bim-reading-note bim-reading-note--information">
 <p><strong>Wyjątek historyczny:</strong> § 216 ust. 9 dopuszcza ocieplenie styropianem samogasnącym budynków mieszkalnych wzniesionych przed 1 kwietnia 1995 r. o wysokości do 11 kondygnacji — jednak pod warunkiem zapewnienia nierozprzestrzeniania ognia w sposób zgodny z aktualną wiedzą techniczną.</p>
 </div>
 <p>W praktyce oznacza to, że <strong>styropian (EPS) klasy reakcji na ogień E</strong> może być stosowany na budynkach niskich i średniowysokich bez ograniczeń, pod warunkiem wykonania systemu ETICS spełniającego wymagania nierozprzestrzeniania ognia (NRO). Budynki wysokie i wysokościowe wymagają natomiast materiałów klasy <strong>A1 lub A2-s1,d0</strong> według normy PN-EN 13501-1, co w praktyce oznacza konieczność zastosowania wełny mineralnej skalnej lub szklanej.</p>
 <hr/>
 </section>
 <section class="level2" id="pasy-ogniochronne-zalecenie-branżowe-nie-wymóg-prawny">
-<h2 class="anchored" data-anchor-id="pasy-ogniochronne-zalecenie-branżowe-nie-wymóg-prawny">Pasy ogniochronne – zalecenie branżowe, nie wymóg prawny</h2>
+<h2 data-anchor-id="pasy-ogniochronne-zalecenie-branżowe-nie-wymóg-prawny">Pasy ogniochronne – zalecenie branżowe, nie wymóg prawny</h2>
 <p>Jedną z najczęściej błędnie interpretowanych kwestii jest status pasów ogniochronnych z wełny mineralnej. W obecnym stanie prawnym <strong>pasy te nie są obligatoryjne</strong> — stanowią jedynie zalecenie zawarte w Wytycznych SITP WP-03:2018 opracowanych przez Stowarzyszenie Inżynierów i Techników Pożarnictwa.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="zalecenia-sitp-wp-032018" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="zalecenia-sitp-wp-032018"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange);"></i> Zalecenia SITP WP-03:2018</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="zalecenia-sitp-wp-032018">
+<h3 data-anchor-id="zalecenia-sitp-wp-032018">Zalecenia SITP WP-03:2018</h3>
 <ul>
 <li>Poziome bariery o minimalnej wysokości <strong>20 cm</strong> z materiału klasy A1 lub A2-s1,d0</li>
 <li>Rozmieszczanie co 2 kondygnacje powyżej trzeciego piętra</li>
@@ -542,8 +543,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li>Dodatkowo: pasy nad cokołem, przy zakończeniu ocieplenia oraz wokół otworów okiennych</li>
 </ul>
 </section>
-<section class="level3" id="stanowisko-psps" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="stanowisko-psps"><i aria-hidden="true" class="bi bi-exclamation-triangle" style="color: var(--bim-orange);"></i> Stanowisko PSPS</h3>
+<section class="level3 bim-reading-note" id="stanowisko-psps">
+<h3 data-anchor-id="stanowisko-psps">Stanowisko PSPS</h3>
 <p>Polskie Stowarzyszenie Producentów Styropianu kwestionuje zasadność wytycznych, powołując się na:</p>
 <ul>
 <li>Badania ICiMB z 2020 r. według normy BS 8414-1</li>
@@ -555,9 +556,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="projekt-nowego-rozporządzenia-rewolucja-w-przepisach-od-2026-roku">
-<h2 class="anchored" data-anchor-id="projekt-nowego-rozporządzenia-rewolucja-w-przepisach-od-2026-roku">Projekt nowego rozporządzenia – rewolucja w przepisach od 2026 roku</h2>
+<h2 data-anchor-id="projekt-nowego-rozporządzenia-rewolucja-w-przepisach-od-2026-roku">Projekt nowego rozporządzenia – rewolucja w przepisach od 2026 roku</h2>
 <p>Ministerstwo Rozwoju i Technologii opublikowało w czerwcu 2025 r. projekt nowelizacji rozporządzenia o warunkach technicznych, który może fundamentalnie zmienić zasady stosowania styropianu na elewacjach. Planowane wejście w życie to <strong>20 września 2026 r.</strong></p>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-note">
 <p><strong>Planowane zmiany:</strong></p>
 <ul>
 <li><strong>Obowiązkowe pasy ogniochronne</strong> z materiałów klasy A1 lub A2-s1,d0 w palnych ociepleniach budynków wielorodzinnych powyżej 3 kondygnacji nadziemnych</li>
@@ -565,12 +566,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </div>
 <p>Stanowisko Państwowej Straży Pożarnej jednoznacznie popiera zaostrzenie przepisów. St. bryg. Ernest Ziębaczewski z Komendy Głównej PSP wskazuje na doświadczenia z innych krajów europejskich — Niemiec, Francji, Czech, Słowacji, Węgier — gdzie bariery ogniowe są standardem.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;">
-<div style="padding: 20px; background: #d4edda; border-radius: 8px; border-left: 4px solid #28a745;">
+<div class="bim-reading-columns">
+<div class="bim-reading-note bim-reading-note--positive">
 <p><strong>Poznań 2025 (ul. Naramowicka)</strong></p>
 <p>Bariery ogniowe zatrzymały rozprzestrzenianie się ognia — dowód skuteczności systemu pasów ogniochronnych.</p>
 </div>
-<div style="padding: 20px; background: #f8d7da; border-radius: 8px; border-left: 4px solid #dc3545;">
+<div class="bim-reading-note bim-reading-note--warning">
 <p><strong>Wrocław 2017 / Gdańsk 2024</strong></p>
 <p>Elewacje bez barier spłonęły całkowicie — tragiczne skutki braku zabezpieczeń.</p>
 </div>
@@ -578,28 +579,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="termomodernizacja-spółdzielni-programy-wsparcia-i-wymagania-techniczne">
-<h2 class="anchored" data-anchor-id="termomodernizacja-spółdzielni-programy-wsparcia-i-wymagania-techniczne">Termomodernizacja spółdzielni – programy wsparcia i wymagania techniczne</h2>
+<h2 data-anchor-id="termomodernizacja-spółdzielni-programy-wsparcia-i-wymagania-techniczne">Termomodernizacja spółdzielni – programy wsparcia i wymagania techniczne</h2>
 <p>Spółdzielnie mieszkaniowe planujące termomodernizację mają do dyspozycji kilka kluczowych programów dofinansowania:</p>
-<div class="feature-grid">
-<section class="level4 feature-card" id="fundusz-termomodernizacji-i-remontów-ftir">
-<h4 class="anchored" data-anchor-id="fundusz-termomodernizacji-i-remontów-ftir">Fundusz Termomodernizacji i Remontów (FTiR)</h4>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="fundusz-termomodernizacji-i-remontów-ftir">
+<h4 data-anchor-id="fundusz-termomodernizacji-i-remontów-ftir">Fundusz Termomodernizacji i Remontów (FTiR)</h4>
 <p><strong>Premia 26% kosztów</strong> przedsięwzięcia, z możliwością zwiększenia do <strong>41%</strong> przy połączeniu z inwestycją w OZE i grantem termomodernizacyjnym. Zarządzany przez BGK.</p>
 </section>
-<section class="level4 feature-card" id="ciepłe-mieszkanie">
-<h4 class="anchored" data-anchor-id="ciepłe-mieszkanie">Ciepłe Mieszkanie</h4>
+<section class="level4 bim-reading-note" id="ciepłe-mieszkanie">
+<h4 data-anchor-id="ciepłe-mieszkanie">Ciepłe Mieszkanie</h4>
 <p><strong>Dofinansowanie do 60% kosztów</strong> dla wspólnot mieszkaniowych (3-7 lokali). Dedykowany budynkom wielorodzinnym.</p>
 </section>
-<section class="level4 feature-card" id="program-feniks">
-<h4 class="anchored" data-anchor-id="program-feniks">Program FEnIKS</h4>
+<section class="level4 bim-reading-note" id="program-feniks">
+<h4 data-anchor-id="program-feniks">Program FEnIKS</h4>
 <p><strong>Pożyczki preferencyjne</strong> dla spółdzielni przy wymogu osiągnięcia minimum <strong>30% oszczędności energii pierwotnej</strong>.</p>
 </section>
-<section class="level4 feature-card" id="czyste-powietrze">
-<h4 class="anchored" data-anchor-id="czyste-powietrze">Czyste Powietrze</h4>
+<section class="level4 bim-reading-note" id="czyste-powietrze">
+<h4 data-anchor-id="czyste-powietrze">Czyste Powietrze</h4>
 <p><strong>Uwaga:</strong> Program NIE obejmuje budynków wielorodzinnych zarządzanych przez spółdzielnie — jest dedykowany wyłącznie domom jednorodzinnym.</p>
 </section>
 </div>
-<section class="level3" id="wymagania-techniczne-dla-termomodernizacji" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="wymagania-techniczne-dla-termomodernizacji">Wymagania techniczne dla termomodernizacji</h3>
+<section class="level3 bim-reading-note" id="wymagania-techniczne-dla-termomodernizacji">
+<h3 data-anchor-id="wymagania-techniczne-dla-termomodernizacji">Wymagania techniczne dla termomodernizacji</h3>
 <p>Każda termomodernizacja finansowana z premii BGK wymaga <strong>audytu energetycznego</strong> zgodnego z rozporządzeniem MI z 17 marca 2009 r. Audyt musi zawierać:</p>
 <ul>
 <li>Ocenę stanu technicznego budynku</li>
@@ -612,9 +613,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="brytyjskie-przepisy-bsr-rygoryzm-wynikły-z-tragedii">
-<h2 class="anchored" data-anchor-id="brytyjskie-przepisy-bsr-rygoryzm-wynikły-z-tragedii">Brytyjskie przepisy BSR – rygoryzm wynikły z tragedii</h2>
+<h2 data-anchor-id="brytyjskie-przepisy-bsr-rygoryzm-wynikły-z-tragedii">Brytyjskie przepisy BSR – rygoryzm wynikły z tragedii</h2>
 <p>Tragedia Grenfell Tower z 14 czerwca 2017 r., w której zginęło <strong>72 osoby</strong>, fundamentalnie zmieniła podejście Wielkiej Brytanii do bezpieczeństwa pożarowego elewacji. Bezpośrednią przyczyną rozprzestrzenienia się ognia były panele ACM z rdzeniem polietylenowym (Reynobond PE) oraz izolacja PIR Celotex RS5000 — materiały, które w Polsce pozostają legalne na budynkach do 25 m wysokości.</p>
-<div class="callout-box" style="background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%); border-left: 4px solid #dc3545;">
+<div class="bim-reading-note bim-reading-note--warning">
 <p><strong>Brytyjskie regulacje po Grenfell:</strong></p>
 <ul>
 <li><strong>Od 21 grudnia 2018 r.:</strong> Całkowity zakaz materiałów palnych na budynkach powyżej <strong>18 metrów</strong> (~6 kondygnacji)</li>
@@ -624,16 +625,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </div>
 <p><strong>Building Safety Act 2022</strong> wprowadził dodatkowo:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 32px 0;">
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Odpowiedzialność prawna</strong></p>
 <p>System z możliwością sankcji karnych dla osób odpowiedzialnych za bezpieczeństwo budynku (Accountable Person).</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-note">
 <p><strong>Wydłużone terminy roszczeń</strong></p>
 <p>Okres dochodzenia roszczeń wydłużony z 6 do <strong>15 lat</strong> (retrospektywnie dla remediacji okładzin nawet do <strong>30 lat</strong>).</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+<div class="bim-reading-note">
 <p><strong>Building Safety Regulator</strong></p>
 <p>Nowy dedykowany regulator bezpieczeństwa budowlanego (od 2023 r.).</p>
 </div>
@@ -641,8 +642,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="porównanie-podejść-fundamentalne-różnice-w-filozofii-regulacji">
-<h2 class="anchored" data-anchor-id="porównanie-podejść-fundamentalne-różnice-w-filozofii-regulacji">Porównanie podejść – fundamentalne różnice w filozofii regulacji</h2>
-<div style="overflow-x: auto; margin: 32px 0;">
+<h2 data-anchor-id="porównanie-podejść-fundamentalne-różnice-w-filozofii-regulacji">Porównanie podejść – fundamentalne różnice w filozofii regulacji</h2>
+<div class="bim-reading-table">
 <table class="table">
 <colgroup>
 <col style="width: 24%"/>
@@ -690,7 +691,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </tbody>
 </table>
 </div>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<div class="bim-reading-note bim-reading-note--information">
 <p><strong>Fundamentalna różnica w filozofii:</strong></p>
 <ul>
 <li><strong>Polska:</strong> Model oparty na <strong>klasyfikacji materiałów</strong> i wymaganiach systemowych (NRO)</li>
@@ -700,29 +701,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="europejski-kierunek-zmian-i-wpływ-na-polskę">
-<h2 class="anchored" data-anchor-id="europejski-kierunek-zmian-i-wpływ-na-polskę">Europejski kierunek zmian i wpływ na Polskę</h2>
+<h2 data-anchor-id="europejski-kierunek-zmian-i-wpływ-na-polskę">Europejski kierunek zmian i wpływ na Polskę</h2>
 <p>Unia Europejska stopniowo zaostrza wymagania dotyczące bezpieczeństwa pożarowego budynków:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="rozporządzenie-cpr-eu-20243110" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="rozporządzenie-cpr-eu-20243110"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange);"></i> Rozporządzenie CPR (EU) 2024/3110</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="rozporządzenie-cpr-eu-20243110">
+<h3 data-anchor-id="rozporządzenie-cpr-eu-20243110">Rozporządzenie CPR (EU) 2024/3110</h3>
 <p>Obowiązujące od stycznia 2025 r. — utrzymuje bezpieczeństwo pożarowe jako jedno z podstawowych wymagań dla wyrobów budowlanych i zapowiada prace nad zharmonizowaną europejską metodą oceny właściwości pożarowych fasad.</p>
 </section>
-<section class="level3" id="dyrektywa-epbd-20241275" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="dyrektywa-epbd-20241275"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange);"></i> Dyrektywa EPBD (2024/1275)</h3>
+<section class="level3 bim-reading-note" id="dyrektywa-epbd-20241275">
+<h3 data-anchor-id="dyrektywa-epbd-20241275">Dyrektywa EPBD (2024/1275)</h3>
 <p>Po raz pierwszy explicite wymienia bezpieczeństwo pożarowe jako kryterium, które państwa członkowskie muszą uwzględnić w odniesieniu do nowych budynków.</p>
 </section>
 </div>
 <p>Komisja Europejska od 2016 r. pracuje nad harmonizacją metod testowych, wykorzystując jako podstawę brytyjski BS 8414 i niemiecki DIN 4102-20. Brak jednolitego standardu sprawia, że poszczególne kraje stosują różne podejścia:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 32px 0;">
-<div style="padding: 16px; background: #d4edda; border-radius: 8px; text-align: center;">
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Niemcy, Czechy</strong></p>
 <p>Zakaz palnych materiałów na wysokich budynkach</p>
 </div>
-<div style="padding: 16px; background: #fff3cd; border-radius: 8px; text-align: center;">
+<div class="bim-reading-note">
 <p><strong>Francja</strong></p>
 <p>Testy LEPIR II + obowiązkowe bariery</p>
 </div>
-<div style="padding: 16px; background: #f8d7da; border-radius: 8px; text-align: center;">
+<div class="bim-reading-note">
 <p><strong>Holandia, Grecja</strong></p>
 <p>Brak szczególnych ograniczeń materialnych</p>
 </div>
@@ -731,24 +732,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="praktyczne-rekomendacje-dla-inwestorów-i-spółdzielni">
-<h2 class="anchored" data-anchor-id="praktyczne-rekomendacje-dla-inwestorów-i-spółdzielni">Praktyczne rekomendacje dla inwestorów i spółdzielni</h2>
+<h2 data-anchor-id="praktyczne-rekomendacje-dla-inwestorów-i-spółdzielni">Praktyczne rekomendacje dla inwestorów i spółdzielni</h2>
 <p>Planując termomodernizację budynku wielorodzinnego w Polsce, należy uwzględnić kilka kluczowych czynników decyzyjnych:</p>
-<div class="feature-grid">
-<section class="level4 feature-card" id="budynki-do-12-m-niskie">
-<h4 class="anchored" data-anchor-id="budynki-do-12-m-niskie">Budynki do 12 m (niskie)</h4>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="budynki-do-12-m-niskie">
+<h4 data-anchor-id="budynki-do-12-m-niskie">Budynki do 12 m (niskie)</h4>
 <p><strong>Styropian w pełni legalny</strong> i ekonomicznie uzasadniony. Stosowanie pasów ogniochronnych zalecane, ale nieobowiązkowe.</p>
 </section>
-<section class="level4 feature-card" id="budynki-12-25-m-średniowysokie">
-<h4 class="anchored" data-anchor-id="budynki-12-25-m-średniowysokie">Budynki 12-25 m (średniowysokie)</h4>
+<section class="level4 bim-reading-note" id="budynki-12-25-m-średniowysokie">
+<h4 data-anchor-id="budynki-12-25-m-średniowysokie">Budynki 12-25 m (średniowysokie)</h4>
 <p><strong>Styropian dozwolony</strong>, ale z uwagi na planowane zmiany przepisów warto rozważyć proaktywne stosowanie barier ogniowych lub wybór wełny mineralnej.</p>
 </section>
-<section class="level4 feature-card" id="budynki-powyżej-25-m">
-<h4 class="anchored" data-anchor-id="budynki-powyżej-25-m">Budynki powyżej 25 m</h4>
+<section class="level4 bim-reading-note" id="budynki-powyżej-25-m">
+<h4 data-anchor-id="budynki-powyżej-25-m">Budynki powyżej 25 m</h4>
 <p><strong>Wyłącznie materiały niepalne</strong> klasy A1 lub A2-s1,d0 (wełna mineralna skalna lub szklana). Jakiekolwiek próby stosowania styropianu stanowią naruszenie prawa.</p>
 </section>
 </div>
-<section class="level3" id="alternatywy-dla-tradycyjnego-styropianu-eps" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="alternatywy-dla-tradycyjnego-styropianu-eps">Alternatywy dla tradycyjnego styropianu EPS</h3>
+<section class="level3 bim-reading-note" id="alternatywy-dla-tradycyjnego-styropianu-eps">
+<h3 data-anchor-id="alternatywy-dla-tradycyjnego-styropianu-eps">Alternatywy dla tradycyjnego styropianu EPS</h3>
 <table class="table">
 <colgroup>
 <col style="width: 23%"/>
@@ -782,7 +783,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </table>
 <p><strong>Uwaga:</strong> PIR również podlega zakazowi powyżej 25 m jako materiał palny — fakt często pomijany w materiałach marketingowych producentów.</p>
 </section>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-note">
 <p><strong>Lista kontrolna przed rozpoczęciem inwestycji:</strong></p>
 <ul>
 <li>✓ Aktualna Krajowa Ocena Techniczna ITB lub Europejska Ocena Techniczna</li>
@@ -795,43 +796,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <hr/>
 </section>
 <section class="level2" id="wnioski-końcowe">
-<h2 class="anchored" data-anchor-id="wnioski-końcowe">Wnioski końcowe</h2>
-<div style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;">
-<h3 class="anchored" style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<h2 data-anchor-id="wnioski-końcowe">Wnioski końcowe</h2>
+<div class="bim-reading-strong">
+<h3>
 Kluczowe wnioski
 </h3>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
-Polski system regulacji bezpieczeństwa pożarowego elewacji pozostaje znacząco mniej restrykcyjny niż brytyjski. Próg <strong style="color: var(--bim-orange);">25 metrów</strong> dla materiałów niepalnych versus brytyjskie <strong style="color: var(--bim-orange);">18 metrów</strong> oznacza, że typowy 9-kondygnacyjny blok mieszkalny w Polsce może być legalnie ocieplony styropianem, podczas gdy w Wielkiej Brytanii wymagałby wełny mineralnej.
+<p>
+Polski system regulacji bezpieczeństwa pożarowego elewacji pozostaje znacząco mniej restrykcyjny niż brytyjski. Próg <strong>25 metrów</strong> dla materiałów niepalnych versus brytyjskie <strong>18 metrów</strong> oznacza, że typowy 9-kondygnacyjny blok mieszkalny w Polsce może być legalnie ocieplony styropianem, podczas gdy w Wielkiej Brytanii wymagałby wełny mineralnej.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
-Jednak kierunek zmian legislacyjnych jest jednoznaczny — <strong style="color: var(--bim-orange);">Polska zmierza ku zaostrzeniu przepisów</strong>, wprowadzeniu obowiązkowych barier ogniowych i zbliżeniu do standardów zachodnioeuropejskich.
+<p>
+Jednak kierunek zmian legislacyjnych jest jednoznaczny — <strong>Polska zmierza ku zaostrzeniu przepisów</strong>, wprowadzeniu obowiązkowych barier ogniowych i zbliżeniu do standardów zachodnioeuropejskich.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6;">
+<p>
 Wybór materiałów niepalnych lub proaktywne stosowanie barier ogniowych może okazać się rozsądną strategią zabezpieczającą przed koniecznością kosztownych modyfikacji w przyszłości.
 </p>
 </div>
 <p>Kluczowe pozostaje stosowanie <strong>kompletnych, certyfikowanych systemów ETICS</strong> od jednego producenta, prawidłowe wykonawstwo eliminujące mostki termiczne i kominy wentylacyjne, oraz współpraca z audytorem energetycznym posiadającym odpowiednie kompetencje. Bezpieczeństwo pożarowe i efektywność energetyczna nie muszą stać w sprzeczności — wymagają jednak świadomego projektowania i starannego wykonania.</p>
 <hr/>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Planujesz termomodernizację?
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
+<p>
 BIM Takeoff oferuje profesjonalne wsparcie w zakresie kosztorysowania i planowania termomodernizacji. Nasze 20-letnie doświadczenie międzynarodowe pomoże Ci wybrać optymalne rozwiązania zgodne z aktualnymi i przyszłymi przepisami.
 </p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../../kontakt.html">Skontaktuj się</a> <a class="cta-secondary" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Nasze usługi</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../../kontakt.html">Skontaktuj się</a> <a class="bim-reading-link" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Nasze usługi</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Kosztorysowanie BIM 5D</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>Kosztorysowanie BIM 5D</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Dokładność szacowania ±3–5%</strong>
+<p>
+<strong>Dokładność szacowania ±3–5%</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat międzynarodowego doświadczenia</strong>
+<p>
+<strong>20 lat międzynarodowego doświadczenia</strong>
 </p>
 </div>
 </div>
@@ -839,9 +840,9 @@ BIM Takeoff oferuje profesjonalne wsparcie w zakresie kosztorysowania i planowan
 <hr/>
 </section>
 <section class="level2" id="kluczowe-źródła">
-<h2 class="anchored" data-anchor-id="kluczowe-źródła">Kluczowe źródła</h2>
-<section class="level3" id="główne-akty-prawne-i-dokumenty" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
-<h3 class="anchored" data-anchor-id="główne-akty-prawne-i-dokumenty">Główne akty prawne i dokumenty</h3>
+<h2 data-anchor-id="kluczowe-źródła">Kluczowe źródła</h2>
+<section class="level3 bim-reading-note" id="główne-akty-prawne-i-dokumenty">
+<h3 data-anchor-id="główne-akty-prawne-i-dokumenty">Główne akty prawne i dokumenty</h3>
 <ul>
 <li><strong>Rozporządzenie Ministra Infrastruktury z 12 kwietnia 2002 r.</strong> w sprawie warunków technicznych (Dz.U. 2022 poz. 1225)</li>
 <li><strong>Wytyczne SITP WP-03:2018</strong> — Stowarzyszenie Inżynierów i Techników Pożarnictwa</li>
@@ -854,40 +855,12 @@ BIM Takeoff oferuje profesjonalne wsparcie w zakresie kosztorysowania i planowan
 </ul>
 </section>
 </section>
+<section class="level2 bim-reading-next" id="czytaj-także">
+<h2 data-anchor-id="czytaj-także">Czytaj także</h2>
+<p><a class="bim-reading-link" href="../../zasoby/publikacje/kryzys-budownictwa-40-bilionow-dolarow.html">Kryzys budownictwa za 40 bilionów dolarów: Wyzwania przekształcające globalną branżę</a></p>
+</section>
 </div>
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
-
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -909,13 +882,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1312,18 +1278,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../../js/scroll-effects.js"></script>
+<script src="../../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../../js/consent-banner.js?v=20261212"></script>
 <script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

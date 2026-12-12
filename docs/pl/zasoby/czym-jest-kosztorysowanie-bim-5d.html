@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -68,23 +67,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -403,7 +402,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -480,13 +485,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <header class="quarto-title-block default" id="title-block-header">
 <div class="quarto-title">
 <h1 class="title">Czym jest kosztorysowanie BIM 5D? Kompletny przewodnik</h1>
-<div class="quarto-categories">
-<div class="quarto-category">BIM</div>
-<div class="quarto-category">Kosztorysowanie</div>
-<div class="quarto-category">Przedmiary</div>
-<div class="quarto-category">Technologia Budowlana</div>
-<div class="quarto-category">Przewodnik</div>
-</div>
 </div>
 <div>
 <div class="description">
@@ -508,58 +506,59 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="czym-jest-kosztorysowanie-bim-5d">
+<div class="bim-reading bim-reading-article bim-reading-guide">
+<div class="bim-reading-masthead">
+<p><a class="bim-reading-kicker" href="../zasoby/publikacje/index.html">Przewodnik</a></p>
+<section class="level1" id="czym-jest-kosztorysowanie-bim-5d">
 <h1>Czym jest kosztorysowanie BIM 5D?</h1>
-<section class="level3" id="kompletny-przewodnik-dla-profesjonalistów-branży-budowlanej">
-<h3 class="anchored" data-anchor-id="kompletny-przewodnik-dla-profesjonalistów-branży-budowlanej">Kompletny przewodnik dla profesjonalistów branży budowlanej</h3>
+<p class="bim-reading-subtitle" id="kompletny-przewodnik-dla-profesjonalistów-branży-budowlanej">
+Kompletny przewodnik dla profesjonalistów branży budowlanej
+</p>
+<p class="bim-reading-deck">
+Jak modelowanie informacji o budynku (BIM) transformuje kosztorysowanie z tygodni ręcznych pomiarów w dni opartej na modelu dokładności.
+</p>
+<p class="bim-reading-byline">
+Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2026-04-06">6 kwietnia 2026</time>
+</p>
+<p><a class="bim-reading-link" href="../../resources/what-is-bim-5d-cost-estimation.html">Wersja angielska</a></p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Jak modelowanie informacji o budynku (BIM) transformuje kosztorysowanie z tygodni ręcznych pomiarów w dni opartej na modelu dokładności.</p>
 </div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
+<div class="bim-reading-prose">
+<div class="definition-block bim-reading-note">
 <p><strong>Kosztorysowanie BIM 5D</strong> to proces ekstrakcji dokładnych ilości materiałów z modelu BIM (Building Information Model) i łączenia ich z bazami kosztowymi oraz harmonogramami budowy w celu opracowania kompleksowych budżetów projektów. „5D” odnosi się do pięciu wymiarów BIM: trzech wymiarów przestrzennych (geometria 3D), czwartego wymiaru (czas i harmonogramowanie) i piątego wymiaru (koszt). Ilości pochodzą wprost z modelu, więc przedmiar dla typowego projektu powstaje w ciągu 3–5 dni roboczych zamiast tygodni ręcznego pomiaru z dokumentacji 2D.</p>
 </div>
 <p>Kosztorysowanie BIM 5D stanowi fundamentalną zmianę w podejściu branży budowlanej do budżetowania i planowania kosztów. Zamiast mierzyć ilości z rysunków 2D—skalować powierzchnie, liczyć elementy i ręcznie stosować stawki—podejście 5D wyodrębnia ilości bezpośrednio z trójwymiarowego modelu, który zawiera już dane geometryczne, materiałowe i specyfikacyjne niezbędne do dokładnego pomiaru.</p>
 <p>Efektem jest kosztorys, który powstaje szybciej, jest dokładniejszy, w pełni audytowalny i automatycznie aktualizowany w przypadku zmian projektowych. Dla kosztorysantów i konsultantów ds. kosztów BIM 5D nie jest zamiennikiem profesjonalnego osądu—jest narzędziem eliminującym powtarzalną pracę pomiarową i pozwalającym specjalistom skupić się na inżynierii wartości, ocenie ryzyka i strategicznym doradztwie kosztowym.</p>
 <section class="level2" id="wymiary-bim">
-<h2 class="anchored" data-anchor-id="wymiary-bim">Wymiary BIM</h2>
+<h2 data-anchor-id="wymiary-bim">Wymiary BIM</h2>
 <p>Modelowanie informacji o budynku (BIM) funkcjonuje w wielu “wymiarach”, z których każdy dodaje warstwę danych do modelu geometrycznego. Zrozumienie tych wymiarów jest kluczowe dla pojęcia, co osiąga kosztorysowanie BIM 5D i jakie miejsce zajmuje w szerszych ramach BIM.</p>
 <section class="level3" id="d-geometria-i-koordynacja-przestrzenna">
-<h3 class="anchored" data-anchor-id="d-geometria-i-koordynacja-przestrzenna">3D — Geometria i koordynacja przestrzenna</h3>
+<h3 data-anchor-id="d-geometria-i-koordynacja-przestrzenna">3D — Geometria i koordynacja przestrzenna</h3>
 <p>Fundament BIM. Model 3D BIM zawiera każdy element budynku—ściany, stropy, dachy, konstrukcje nośne, instalacje—jako inteligentne obiekty o zdefiniowanej geometrii, materiałach i właściwościach. W odróżnieniu od rysunków 2D, model 3D umożliwia automatyczne wykrywanie kolizji i koordynację przestrzenną między branżami.</p>
 </section>
 <section class="level3" id="d-czas-i-sekwencjonowanie-budowy">
-<h3 class="anchored" data-anchor-id="d-czas-i-sekwencjonowanie-budowy">4D — Czas i sekwencjonowanie budowy</h3>
+<h3 data-anchor-id="d-czas-i-sekwencjonowanie-budowy">4D — Czas i sekwencjonowanie budowy</h3>
 <p>4D BIM łączy model 3D z harmonogramem budowy. Każdy element jest przypisany do fazy lub czynności, co umożliwia wizualną symulację sekwencji budowy. Kierownicy projektów wykorzystują 4D BIM do identyfikacji konfliktów logistycznych, optymalizacji alokacji zasobów i komunikowania metodologii budowy interesariuszom.</p>
 </section>
 <section class="level3" id="d-koszt">
-<h3 class="anchored" data-anchor-id="d-koszt">5D — Koszt</h3>
+<h3 data-anchor-id="d-koszt">5D — Koszt</h3>
 <p>5D BIM dodaje wymiar kosztowy. Każdy element modelu jest połączony ze stawkami jednostkowymi z baz kosztowych, co umożliwia automatyczną ekstrakcję ilości i kalkulację kosztów. Model 5D generuje przedmiary robót, kosztorysy elementowe i szacunki budżetowe bezpośrednio z projektu. Gdy projekt ulega zmianom, kosztorys aktualizuje się automatycznie.</p>
 </section>
 <section class="level3" id="d-zrównoważony-rozwój-i-efektywność-energetyczna">
-<h3 class="anchored" data-anchor-id="d-zrównoważony-rozwój-i-efektywność-energetyczna">6D — Zrównoważony rozwój i efektywność energetyczna</h3>
+<h3 data-anchor-id="d-zrównoważony-rozwój-i-efektywność-energetyczna">6D — Zrównoważony rozwój i efektywność energetyczna</h3>
 <p>6D BIM włącza dane środowiskowe i energetyczne do modelu. Wspiera to oceny cyklu życia, kalkulacje śladu węglowego oraz ewaluacje BREEAM/LEED na etapie projektowania.</p>
 </section>
 <section class="level3" id="d-zarządzanie-nieruchomością-facility-management">
-<h3 class="anchored" data-anchor-id="d-zarządzanie-nieruchomością-facility-management">7D — Zarządzanie nieruchomością (Facility Management)</h3>
+<h3 data-anchor-id="d-zarządzanie-nieruchomością-facility-management">7D — Zarządzanie nieruchomością (Facility Management)</h3>
 <p>7D BIM przenosi dane o zasobach do fazy eksploatacyjnej. Model staje się cyfrowym bliźniakiem do planowania konserwacji, wymiany komponentów i zarządzania przestrzenią.</p>
 <p><strong>Kosztorysowanie BIM 5D znajduje się na przecięciu geometrii, czasu i kosztu</strong>—trzech wymiarów najistotniejszych dla wykonalności projektu, przetargów i kontroli kosztów.</p>
 </section>
 </section>
 <section class="level2" id="proces-kosztorysowania-bim-5d">
-<h2 class="anchored" data-anchor-id="proces-kosztorysowania-bim-5d">Proces kosztorysowania BIM 5D</h2>
+<h2 data-anchor-id="proces-kosztorysowania-bim-5d">Proces kosztorysowania BIM 5D</h2>
 <p>Proces kosztorysowania BIM 5D przebiega według ustrukturyzowanego schematu łączącego automatyczną ekstrakcję z nadzorem profesjonalnym. Poniżej przedstawiamy metodykę stosowaną przez BIM Takeoff na rynku brytyjskim, australijskim i polskim.</p>
 <section class="level3" id="krok-1-odbiór-i-audyt-modelu-bim">
-<h3 class="anchored" data-anchor-id="krok-1-odbiór-i-audyt-modelu-bim">Krok 1: Odbiór i audyt modelu BIM</h3>
+<h3 data-anchor-id="krok-1-odbiór-i-audyt-modelu-bim">Krok 1: Odbiór i audyt modelu BIM</h3>
 <p>Proces rozpoczyna się od otrzymania modelu BIM od zespołu projektowego. Modele dostarczane są najczęściej jako pliki IFC (Industry Foundation Classes, ISO 16739)—otwarty standard wymiany danych BIM—lub jako pliki natywne z platform autorskich, takich jak Autodesk Revit (.rvt), Graphisoft ArchiCAD (.pln) czy Trimble Tekla Structures (.db1).</p>
 <p>Audyt modelu obejmuje weryfikację:</p>
 <ul>
@@ -571,7 +570,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Jeśli model ma luki—co jest typowe na wczesnych etapach projektowania—są one dokumentowane i uzupełniane z rysunków 2D lub dokumentów specyfikacyjnych.</p>
 </section>
 <section class="level3" id="krok-2-automatyczna-ekstrakcja-ilości">
-<h3 class="anchored" data-anchor-id="krok-2-automatyczna-ekstrakcja-ilości">Krok 2: Automatyczna ekstrakcja ilości</h3>
+<h3 data-anchor-id="krok-2-automatyczna-ekstrakcja-ilości">Krok 2: Automatyczna ekstrakcja ilości</h3>
 <p>Po walidacji modelu ilości są wyodrębniane automatycznie. Oprogramowanie BIM odczytuje geometrię każdego elementu i oblicza:</p>
 <ul>
 <li><strong>Objętości</strong> (m<sup>3</sup>): beton, wykopy, zasypki</li>
@@ -584,7 +583,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Ten etap zastępuje to, co tradycyjnie zajmuje 4-6 tygodni ręcznego skalowania i liczenia z rysunków 2D.</p>
 </section>
 <section class="level3" id="krok-3-łączenie-z-bazami-kosztowymi">
-<h3 class="anchored" data-anchor-id="krok-3-łączenie-z-bazami-kosztowymi">Krok 3: Łączenie z bazami kosztowymi</h3>
+<h3 data-anchor-id="krok-3-łączenie-z-bazami-kosztowymi">Krok 3: Łączenie z bazami kosztowymi</h3>
 <p>Wyodrębnione ilości są łączone z bazami kosztowymi zawierającymi aktualne stawki rynkowe. Wykorzystywane bazy danych zależą od rynku projektu:</p>
 <ul>
 <li><strong>Wielka Brytania</strong>: BCIS (Building Cost Information Service) od RICS, Spon’s Architects’ and Builders’ Price Book oraz zwrotne dane przetargowe</li>
@@ -594,7 +593,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Każdy element modelu otrzymuje stawkę jednostkową (koszt za m<sup>2</sup>, za m<sup>3</sup>, za sztukę). System stosuje współczynniki lokalizacyjne, korekty rynkowe oraz narzuty projektowe na koszty ogólne budowy, narzuty, zysk i rezerwę.</p>
 </section>
 <section class="level3" id="krok-4-przegląd-ekspercki-i-walidacja">
-<h3 class="anchored" data-anchor-id="krok-4-przegląd-ekspercki-i-walidacja">Krok 4: Przegląd ekspercki i walidacja</h3>
+<h3 data-anchor-id="krok-4-przegląd-ekspercki-i-walidacja">Krok 4: Przegląd ekspercki i walidacja</h3>
 <p>Automatyczna ekstrakcja jest wiarygodna jedynie w takim stopniu, w jakim wiarygodny jest model i zastosowane stawki. Dlatego wynik oprogramowania przechodzi przez kolejne kontrole:</p>
 <ul>
 <li><strong>Kontrole algorytmiczne</strong>: Oprogramowanie sygnalizuje anomalie—ilości wykraczające poza oczekiwane zakresy, brakujące elementy, odstające stawki jednostkowe</li>
@@ -604,7 +603,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Ta warstwa walidacyjna odróżnia profesjonalne kosztorysowanie BIM 5D od surowego wyniku oprogramowania. Technologia wykonuje pomiary; profesjonalista zapewnia osąd.</p>
 </section>
 <section class="level3" id="krok-5-raportowanie-i-integracja">
-<h3 class="anchored" data-anchor-id="krok-5-raportowanie-i-integracja">Krok 5: Raportowanie i integracja</h3>
+<h3 data-anchor-id="krok-5-raportowanie-i-integracja">Krok 5: Raportowanie i integracja</h3>
 <p>Typowe produkty końcowe obejmują:</p>
 <ul>
 <li><strong>Kosztorys elementowy</strong> (format NRM1): koszty uporządkowane według elementów budynku—podbudowa, konstrukcja nośna, stropy, dach, ściany zewnętrzne, okna, ściany wewnętrzne, wykończenia, instalacje, roboty zewnętrzne</li>
@@ -616,70 +615,70 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="korzyści-z-kosztorysowania-bim-5d">
-<h2 class="anchored" data-anchor-id="korzyści-z-kosztorysowania-bim-5d">Korzyści z kosztorysowania BIM 5D</h2>
+<h2 data-anchor-id="korzyści-z-kosztorysowania-bim-5d">Korzyści z kosztorysowania BIM 5D</h2>
 <section class="level3" id="szybkość-dni-zamiast-tygodni">
-<h3 class="anchored" data-anchor-id="szybkość-dni-zamiast-tygodni">Szybkość: dni zamiast tygodni</h3>
+<h3 data-anchor-id="szybkość-dni-zamiast-tygodni">Szybkość: dni zamiast tygodni</h3>
 <p>Ręczny przedmiar 2D dla średniej wielkości budynku komercyjnego (5 000–10 000 m<sup>2</sup>) zajmuje tygodnie. Ekstrakcja BIM 5D dla tego samego projektu zajmuje 3–5 dni roboczych. Dla powtarzalnych typów budynków (hale magazynowe, bloki mieszkalne) proces może trwać 1–2 dni po ustaleniu szablonu kosztowego.</p>
 </section>
 <section class="level3" id="ilości-wprost-z-modelu">
-<h3 class="anchored" data-anchor-id="ilości-wprost-z-modelu">Ilości wprost z modelu</h3>
+<h3 data-anchor-id="ilości-wprost-z-modelu">Ilości wprost z modelu</h3>
 <p>Każda pozycja przedmiaru jest powiązana z konkretnym elementem modelu, więc nie ma miejsca na przeoczoną ścianę czy podwójnie policzoną powierzchnię. To, czego model nie zawiera, uzupełniamy z rysunków 2D i specyfikacji i opisujemy jako założenie, zamiast domykać kosztorys narzutem.</p>
 <p>Program badawczy Oxford Global Projects (Flyvbjerg, 2023) wykazał, że 62% projektów budowlanych na świecie doświadcza przekroczenia kosztów, ze średnim przekroczeniem na poziomie 40% pierwotnego budżetu. Poprawa dokładności kosztorysowania na etapie przygotowania inwestycji jest jedną z najskuteczniejszych interwencji przeciwdziałających temu systemowemu problemowi.</p>
 </section>
 <section class="level3" id="automatyczne-aktualizacje-przy-zmianach-projektowych">
-<h3 class="anchored" data-anchor-id="automatyczne-aktualizacje-przy-zmianach-projektowych">Automatyczne aktualizacje przy zmianach projektowych</h3>
+<h3 data-anchor-id="automatyczne-aktualizacje-przy-zmianach-projektowych">Automatyczne aktualizacje przy zmianach projektowych</h3>
 <p>W tradycyjnym obiegu zmiana projektowa oznacza ponowne ręczne mierzenie dotkniętych elementów—proces, który może trwać dni i wiąże się z ryzykiem błędów lub pominięć. W obiegu BIM 5D zaktualizowany model jest ponownie przetwarzany, a plan kosztów aktualizuje się automatycznie. Wpływ kosztowy każdej zmiany projektowej jest widoczny w ciągu godzin, nie tygodni.</p>
 </section>
 <section class="level3" id="pełna-audytowalność-i-identyfikowalność">
-<h3 class="anchored" data-anchor-id="pełna-audytowalność-i-identyfikowalność">Pełna audytowalność i identyfikowalność</h3>
+<h3 data-anchor-id="pełna-audytowalność-i-identyfikowalność">Pełna audytowalność i identyfikowalność</h3>
 <p>Każda ilość w planie kosztów BIM 5D jest powiązana z konkretnym elementem modelu. Interesariusze mogą kliknąć na pozycję kosztową i zobaczyć dokładny element 3D, który mierzy. Ta identyfikowalność eliminuje problem “czarnej skrzynki” tradycyjnych kosztorysów, gdzie ilości znajdują się w arkuszach kalkulacyjnych bez widocznego powiązania z projektem.</p>
 </section>
 <section class="level3" id="zmniejszone-ryzyko-przekroczenia-kosztów">
-<h3 class="anchored" data-anchor-id="zmniejszone-ryzyko-przekroczenia-kosztów">Zmniejszone ryzyko przekroczenia kosztów</h3>
+<h3 data-anchor-id="zmniejszone-ryzyko-przekroczenia-kosztów">Zmniejszone ryzyko przekroczenia kosztów</h3>
 <p>Łącząc szybkość, dokładność i automatyczne aktualizacje, kosztorysowanie BIM 5D adresuje podstawowe przyczyny przekroczeń kosztów w budownictwie: opóźnione kosztorysy, niedokładne ilości, nieśledzone zmiany projektowe i słabą widoczność kosztów. Efektem jest lepiej poinformowane podejmowanie decyzji na każdym etapie projektu.</p>
 </section>
 <section class="level3" id="analiza-wielowariantowa">
-<h3 class="anchored" data-anchor-id="analiza-wielowariantowa">Analiza wielowariantowa</h3>
+<h3 data-anchor-id="analiza-wielowariantowa">Analiza wielowariantowa</h3>
 <p>BIM 5D umożliwia szybką analizę “co jeśli”. Porównanie konstrukcji drewnianej ze stalową? Elewacji murowanej z fasadą wentylowaną? Każdy wariant można wycenić w ciągu godzin, zamieniając zestawy stawek lub dostosowując parametry modelu—co tradycyjnymi metodami zajęłoby tygodnie.</p>
 </section>
 </section>
 <section class="level2" id="standardy-branżowe-i-ramy-profesjonalne">
-<h2 class="anchored" data-anchor-id="standardy-branżowe-i-ramy-profesjonalne">Standardy branżowe i ramy profesjonalne</h2>
+<h2 data-anchor-id="standardy-branżowe-i-ramy-profesjonalne">Standardy branżowe i ramy profesjonalne</h2>
 <p>Kosztorysowanie BIM 5D funkcjonuje w ramach ugruntowanego systemu standardów zawodowych i norm międzynarodowych.</p>
 <section class="level3" id="nrm1-szacowanie-kosztów-i-planowanie-kosztowe">
-<h3 class="anchored" data-anchor-id="nrm1-szacowanie-kosztów-i-planowanie-kosztowe">NRM1: Szacowanie kosztów i planowanie kosztowe</h3>
+<h3 data-anchor-id="nrm1-szacowanie-kosztów-i-planowanie-kosztowe">NRM1: Szacowanie kosztów i planowanie kosztowe</h3>
 <p>Opublikowane przez RICS, NRM1 dostarcza standardową strukturę kosztorysów i planów kosztowych na każdym etapie projektowania. Plany kosztowe BIM 5D są strukturyzowane według kategorii elementowych NRM1, zapewniając spójność i porównywalność.</p>
 </section>
 <section class="level3" id="nrm2-szczegółowe-zasady-pomiaru">
-<h3 class="anchored" data-anchor-id="nrm2-szczegółowe-zasady-pomiaru">NRM2: Szczegółowe zasady pomiaru</h3>
+<h3 data-anchor-id="nrm2-szczegółowe-zasady-pomiaru">NRM2: Szczegółowe zasady pomiaru</h3>
 <p>NRM2 definiuje zasady pomiaru do sporządzania przedmiarów robót. Ekstrakcja ilości BIM 5D odbywa się zgodnie z konwencjami pomiarowymi NRM2, zapewniając, że wynik jest odpowiedni do przetargów konkurencyjnych.</p>
 </section>
 <section class="level3" id="iso-19650-zarządzanie-informacją-o-obiektach-budowlanych">
-<h3 class="anchored" data-anchor-id="iso-19650-zarządzanie-informacją-o-obiektach-budowlanych">ISO 19650: Zarządzanie informacją o obiektach budowlanych</h3>
+<h3 data-anchor-id="iso-19650-zarządzanie-informacją-o-obiektach-budowlanych">ISO 19650: Zarządzanie informacją o obiektach budowlanych</h3>
 <p>ISO 19650 (Części 1-5) ustanawia międzynarodowy standard zarządzania informacją w całym cyklu życia obiektu budowlanego z wykorzystaniem BIM. Określa zasady zarządzania informacją, konwencje nazewnictwa i współpracę w procesach, które stanowią podstawę realizacji 5D BIM.</p>
 </section>
 <section class="level3" id="bcis-building-cost-information-service">
-<h3 class="anchored" data-anchor-id="bcis-building-cost-information-service">BCIS: Building Cost Information Service</h3>
+<h3 data-anchor-id="bcis-building-cost-information-service">BCIS: Building Cost Information Service</h3>
 <p>BCIS, prowadzony przez RICS, jest główną bazą benchmarkową kosztów budowlanych w Wielkiej Brytanii. Plany kosztowe BIM 5D są walidowane w odniesieniu do analiz elementowych BCIS i indeksów kosztowych w celu zapewnienia stawek odpowiednich do rynku.</p>
 </section>
 <section class="level3" id="knrknnr-polskie-normy-nakładów">
-<h3 class="anchored" data-anchor-id="knrknnr-polskie-normy-nakładów">KNR/KNNR: Polskie normy nakładów</h3>
+<h3 data-anchor-id="knrknnr-polskie-normy-nakładów">KNR/KNNR: Polskie normy nakładów</h3>
 <p>Na polskim rynku KNR (Katalog Nakładów Rzeczowych) i KNNR (Kosztorysowe Normy Nakładów Rzeczowych) dostarczają ustandaryzowane normy nakładów pracy i materiałów dla robót budowlanych. Kosztorysy BIM 5D dla projektów w Polsce odwołują się do tych norm obok aktualnych stawek rynkowych z Sekocenbudu i Intercenbudu.</p>
 </section>
 <section class="level3" id="sekocenbud-i-intercenbud">
-<h3 class="anchored" data-anchor-id="sekocenbud-i-intercenbud">Sekocenbud i Intercenbud</h3>
+<h3 data-anchor-id="sekocenbud-i-intercenbud">Sekocenbud i Intercenbud</h3>
 <p>Sekocenbud (wydawnictwo Ośrodka Wdrożeń Ekonomiczno-Organizacyjnych Budownictwa OWEOB Promocja) i Intercenbud to wiodące polskie bazy danych kosztów budowlanych. Dostarczają aktualne stawki jednostkowe, ceny materiałów i wskaźniki kosztowe aktualizowane kwartalnie, stanowiąc podstawę rynkowych stawek w kosztorysach BIM 5D na polskim rynku.</p>
 </section>
 <section class="level3" id="nadzór-profesjonalny-rics">
-<h3 class="anchored" data-anchor-id="nadzór-profesjonalny-rics">Nadzór profesjonalny RICS</h3>
+<h3 data-anchor-id="nadzór-profesjonalny-rics">Nadzór profesjonalny RICS</h3>
 <p>Niezależnie od zastosowanej technologii, profesjonalne kosztorysy w Wielkiej Brytanii i na arenie międzynarodowej podlegają standardom zawodowym RICS. RICS wymaga, aby wyniki automatyczne podlegały przeglądowi i zatwierdzeniu przez wykwalifikowanego kosztorysanta.</p>
 </section>
 </section>
 <section class="level2" id="oprogramowanie-i-narzędzia">
-<h2 class="anchored" data-anchor-id="oprogramowanie-i-narzędzia">Oprogramowanie i narzędzia</h2>
+<h2 data-anchor-id="oprogramowanie-i-narzędzia">Oprogramowanie i narzędzia</h2>
 <p>Kosztorysowanie BIM 5D opiera się na ekosystemie narzędzi do tworzenia modeli BIM, wymiany danych i zarządzania kosztami.</p>
 <section class="level3" id="platformy-autorskie-bim">
-<h3 class="anchored" data-anchor-id="platformy-autorskie-bim">Platformy autorskie BIM</h3>
+<h3 data-anchor-id="platformy-autorskie-bim">Platformy autorskie BIM</h3>
 <ul>
 <li><strong>Autodesk Revit</strong>: Najszerzej stosowana platforma BIM na świecie. Modele Revit są eksportowane jako pliki IFC lub wykorzystywane natywnie z narzędziami kosztowymi kompatybilnymi z Revit.</li>
 <li><strong>Graphisoft ArchiCAD</strong>: Popularny w Europie, szczególnie w projektowaniu architektonicznym. ArchiCAD generuje wysokiej jakości eksporty IFC.</li>
@@ -687,11 +686,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level3" id="wymiana-danych-ifc-iso-16739">
-<h3 class="anchored" data-anchor-id="wymiana-danych-ifc-iso-16739">Wymiana danych: IFC (ISO 16739)</h3>
+<h3 data-anchor-id="wymiana-danych-ifc-iso-16739">Wymiana danych: IFC (ISO 16739)</h3>
 <p>IFC (Industry Foundation Classes) to otwarty, niezależny od dostawcy standard wymiany danych BIM. Zdefiniowany w ISO 16739, IFC zapewnia, że dane modelu—geometria, materiały, właściwości i klasyfikacje—mogą być wymieniane między różnymi platformami bez utraty informacji. <strong>BIM Takeoff akceptuje pliki IFC z dowolnej platformy autorskiej BIM</strong>, zapewniając klientom brak uzależnienia od konkretnego dostawcy oprogramowania.</p>
 </section>
 <section class="level3" id="narzędzia-do-zarządzania-kosztami-5d">
-<h3 class="anchored" data-anchor-id="narzędzia-do-zarządzania-kosztami-5d">Narzędzia do zarządzania kosztami 5D</h3>
+<h3 data-anchor-id="narzędzia-do-zarządzania-kosztami-5d">Narzędzia do zarządzania kosztami 5D</h3>
 <ul>
 <li><strong>CostX</strong>: Szeroko stosowane do przedmiarów BIM 5D, z natywną obsługą IFC i Revit oraz zintegrowanym planowaniem kosztów</li>
 <li><strong>Cubicost</strong>: Chmurowa platforma zarządzania kosztami BIM 5D</li>
@@ -700,7 +699,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level3" id="koordynacja-i-wizualizacja">
-<h3 class="anchored" data-anchor-id="koordynacja-i-wizualizacja">Koordynacja i wizualizacja</h3>
+<h3 data-anchor-id="koordynacja-i-wizualizacja">Koordynacja i wizualizacja</h3>
 <ul>
 <li><strong>Autodesk Navisworks</strong>: Agregacja i przegląd modeli</li>
 <li><strong>Solibri Model Checker</strong>: Walidacja modelu oparta na regułach i zapewnienie jakości</li>
@@ -709,143 +708,148 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="kto-potrzebuje-kosztorysowania-bim-5d">
-<h2 class="anchored" data-anchor-id="kto-potrzebuje-kosztorysowania-bim-5d">Kto potrzebuje kosztorysowania BIM 5D?</h2>
+<h2 data-anchor-id="kto-potrzebuje-kosztorysowania-bim-5d">Kto potrzebuje kosztorysowania BIM 5D?</h2>
 <p>Kosztorysowanie BIM 5D służy szerokiemu gronu interesariuszy branży budowlanej.</p>
 <section class="level3" id="wykonawcy-przygotowujący-przetargi">
-<h3 class="anchored" data-anchor-id="wykonawcy-przygotowujący-przetargi">Wykonawcy przygotowujący przetargi</h3>
+<h3 data-anchor-id="wykonawcy-przygotowujący-przetargi">Wykonawcy przygotowujący przetargi</h3>
 <p>Generalni wykonawcy i podwykonawcy wykorzystują BIM 5D do opracowania dokładnych, konkurencyjnych cen przetargowych. Szybkość ekstrakcji BIM 5D oznacza, że przetargi mogą być przygotowane w dniach, a nie tygodniach, co pozwala złożyć więcej ofert w tym samym czasie. Dokładność zmniejsza ryzyko zaniżenia cen (co obniża marże) lub zawyżenia (co przegrywa przetargi).</p>
 </section>
 <section class="level3" id="deweloperzy-na-etapie-studium-wykonalności">
-<h3 class="anchored" data-anchor-id="deweloperzy-na-etapie-studium-wykonalności">Deweloperzy na etapie studium wykonalności</h3>
+<h3 data-anchor-id="deweloperzy-na-etapie-studium-wykonalności">Deweloperzy na etapie studium wykonalności</h3>
 <p>Deweloperzy wykorzystują BIM 5D do wczesnej oceny opłacalności projektu. Łącząc model BIM na etapie koncepcyjnym (LOD 200) ze stawkami szacunkowymi, deweloperzy mogą ocenić, czy przedsięwzięcie jest finansowo wykonalne, zanim zdecydują się na szczegółowe projektowanie. Ta wczesna wiedza kosztowa zapobiega marnowaniu wydatków projektowych na nieopłacalne projekty.</p>
 </section>
 <section class="level3" id="kierownicy-projektów-śledzący-koszty">
-<h3 class="anchored" data-anchor-id="kierownicy-projektów-śledzący-koszty">Kierownicy projektów śledzący koszty</h3>
+<h3 data-anchor-id="kierownicy-projektów-śledzący-koszty">Kierownicy projektów śledzący koszty</h3>
 <p>W trakcie budowy BIM 5D zapewnia śledzenie kosztów w czasie rzeczywistym. W miarę wprowadzania zmian projektowych do modelu plan kosztów aktualizuje się automatycznie. Kierownicy projektów mogą monitorować wpływ budżetowy zmian, porównywać rzeczywiste wydatki z planowanymi i tworzyć dokładne prognozy przepływów pieniężnych.</p>
 </section>
 <section class="level3" id="towarzystwa-mieszkaniowe-planujące-programy">
-<h3 class="anchored" data-anchor-id="towarzystwa-mieszkaniowe-planujące-programy">Towarzystwa mieszkaniowe planujące programy</h3>
+<h3 data-anchor-id="towarzystwa-mieszkaniowe-planujące-programy">Towarzystwa mieszkaniowe planujące programy</h3>
 <p>Podmioty budownictwa społecznego z dużymi programami budowlanymi wykorzystują BIM 5D do standaryzacji planowania kosztów na wielu lokalizacjach. Po zamodelowaniu i wycenieniu typu mieszkaniowego plan kosztowy może być replikowany i dostosowywany do warunków konkretnej lokalizacji, co oszczędza znaczny czas w programie obejmującym setki jednostek.</p>
 </section>
 <section class="level3" id="organy-administracji-publicznej-oceniające-wnioski">
-<h3 class="anchored" data-anchor-id="organy-administracji-publicznej-oceniające-wnioski">Organy administracji publicznej oceniające wnioski</h3>
+<h3 data-anchor-id="organy-administracji-publicznej-oceniające-wnioski">Organy administracji publicznej oceniające wnioski</h3>
 <p>Klienci sektora publicznego wykorzystują BIM 5D do obiektywnej oceny ofert przetargowych. Oparty na modelu plan kosztowy zapewnia przejrzystość: każda ilość jest identyfikowalna, każda stawka jest widoczna, a porównania między ofertami mogą być dokonywane na jednolitej podstawie.</p>
 </section>
 </section>
 <section class="level2" id="faq">
-<h2 class="anchored" data-anchor-id="faq">Najczęściej zadawane pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
+<h2 data-anchor-id="faq">Najczęściej zadawane pytania</h2>
+<div class="bim-reading-faq-section">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Jaka jest dokładność kosztorysowania BIM 5D?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Jakość wyniku zależy przede wszystkim od jakości modelu: dobrze opracowany model LOD 300-350 z prawidłowymi przypisaniami materiałów daje pozycje gotowe do wyceny, natomiast model LOD 200 na wczesnym etapie projektowania nadaje się do szacunku kosztowego, a nie do przedmiaru przetargowego. Każdy kosztorys porównujemy z benchmarkami BCIS i Sekocenbud.</p>
 </div>
 </div>
-<div class="faq-item">
-<div class="faq-question">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Jakie formaty plików są potrzebne do kosztorysowania BIM 5D?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: Preferowany format to IFC (Industry Foundation Classes, ISO 16739)—otwarty standard wymiany danych BIM. Pliki IFC mogą być eksportowane z dowolnej platformy autorskiej BIM, w tym Autodesk Revit, Graphisoft ArchiCAD, Trimble Tekla Structures, Vectorworks i Allplan. Przyjmujemy również natywne pliki Revit (.rvt). Jeśli model BIM nie jest dostępny, możemy pracować z rysunkami 2D CAD (DWG/DXF) i rysunkami PDF, choć terminy wydłużą się o 2-5 dni na ręczny pomiar elementów nieobjętych modelem.</p>
 </div>
 </div>
-<div class="faq-item">
-<div class="faq-question">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Ile czasu zajmuje kosztorysowanie BIM 5D?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: Dla typowego projektu komercyjnego lub mieszkaniowego (3 000-15 000 m<sup>2</sup>) z dobrze opracowanym modelem BIM, proces trwa 3-5 dni roboczych od otrzymania modelu do dostarczenia gotowego planu kosztowego. Złożone projekty (szpitale, infrastruktura, zabudowa wielofunkcyjna) mogą wymagać 5-10 dni roboczych. Powtarzalne typy budynków (hale magazynowe, jednostki programów mieszkaniowych) mogą być realizowane w 1–2 dni po ustaleniu szablonu kosztowego. Ręczny przedmiar 2D dla tych samych projektów zajmuje tygodnie.</p>
 </div>
 </div>
-<div class="faq-item">
-<div class="faq-question">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Czy kosztorysowanie BIM 5D nadaje się do małych projektów?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: Tak, choć największe korzyści efektywnościowe występują przy średnich i dużych projektach, gdzie ręczne pomiary zajęłyby tygodnie. Dla małych projektów (poniżej 1 000 m<sup>2</sup>) BIM 5D jest najbardziej opłacalne, gdy zespół projektowy już opracował model BIM do innych celów (planowanie, koordynacja, wizualizacja). Jeśli model BIM nie istnieje i jedyną dokumentacją są rysunki 2D, metody tradycyjne mogą być bardziej proporcjonalne dla bardzo małych przedsięwzięć. Jednak jeśli model BIM jest dostępny, ekstrakcja BIM 5D jest zawsze szybsza niezależnie od wielkości projektu.</p>
 </div>
 </div>
-<div class="faq-item">
-<div class="faq-question">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Jak kosztorysowanie BIM 5D wypada w porównaniu z tradycyjnym kosztorysowaniem?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: BIM 5D i tradycyjne kosztorysowanie dają te same produkty końcowe—plany kosztowe, przedmiary robót, szacunki budżetowe—ale różnią się fundamentalnie metodą. Tradycyjne kosztorysowanie opiera się na ręcznym pomiarze z rysunków 2D: skalowaniu powierzchni, liczeniu elementów, obliczaniu objętości ręcznie lub za pomocą podstawowych narzędzi cyfrowych. BIM 5D wyodrębnia te ilości automatycznie z modelu 3D. Kluczowe różnice to szybkość (dni zamiast tygodni), audytowalność (każda ilość prowadzi do elementu modelu) oraz możliwość aktualizacji (automatyczne przeliczenie przy zmianie projektu zamiast ręcznego ponownego pomiaru). BIM 5D nie eliminuje potrzeby wykwalifikowanego kosztorysanta; zmienia rolę kosztorysanta z pomiarowej na walidacyjną, analityczną i doradczą.</p>
 </div>
 </div>
-<div class="faq-item">
-<div class="faq-question">
+<div class="bim-reading-faq-item">
+<div class="bim-reading-faq-question">
 <p><strong>P: Jaki jest koszt kosztorysowania BIM 5D?</strong></p>
 </div>
-<div class="faq-answer">
+<div class="bim-reading-faq-answer">
 <p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają wielkość projektu, jego złożoność oraz zakres wymaganych opracowań. Projekty obejmujące bieżące zarządzanie kosztami (śledzenie zmian projektowych, aktualizacje przepływów pieniężnych, wsparcie przetargowe) wyceniamy osobno. Prosimy o przesłanie dokumentacji - odpowiadamy w ciągu jednego dnia roboczego.</p>
 </div>
 </div>
 </div>
 </section>
 <section class="level2" id="zoptymalizuj-kosztorysowanie-z-bim-5d">
-<h2 class="anchored" data-anchor-id="zoptymalizuj-kosztorysowanie-z-bim-5d">Zoptymalizuj kosztorysowanie z BIM 5D</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<h2 data-anchor-id="zoptymalizuj-kosztorysowanie-z-bim-5d">Zoptymalizuj kosztorysowanie z BIM 5D</h2>
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Gotowi na przejście z tygodni do dni?
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
+<p>
 BIM Takeoff mierzy przedmiary i wydaje kosztorysy dla wykonawców i podwykonawców w Wielkiej Brytanii, Australii i Polsce. Prześlij dokumentację, a odeślemy pozycje z ilościami, stawkami i wypisanymi założeniami.
 </p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
+<h3>
 Przedmiar próbny
 </h3>
-<p style="color: var(--bim-white); margin: 0;">
+<p>
 Prześlij fragment dokumentacji, zmierzymy go bez opłaty
 </p>
 </div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
+<div class="bim-reading-note">
+<h3>
 Poznaj nasze usługi
 </h3>
-<p style="color: var(--bim-white); margin: 0;">
+<p>
 Zapoznaj się z pełną ofertą kosztorysowania BIM 5D i przedmiarów robót
 </p>
 </div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
+<div class="bim-reading-note">
+<h3>
 Wycena projektu
 </h3>
-<p style="color: var(--bim-white); margin: 0;">
+<p>
 Odpowiedź w ciągu jednego dnia roboczego
 </p>
 </div>
 </div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../kontakt.html">Prześlij dokumentację</a> <a class="bim-reading-link" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Pomiar zgodny z NRM2 i KNR/KNNR</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>Pomiar zgodny z NRM2 i KNR/KNNR</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Zgodność z ISO 19650</strong>
+<p>
+<strong>Zgodność z ISO 19650</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Rynki: Wielka Brytania, Australia, Polska</strong>
+<p>
+<strong>Rynki: Wielka Brytania, Australia, Polska</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Widoczne ilości, stawki i założenia</strong>
+<p>
+<strong>Widoczne ilości, stawki i założenia</strong>
 </p>
 </div>
 </div>
 </div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz pomocy teraz?</h3>
+<section class="level3 bim-reading-note" id="potrzebujesz-pomocy-teraz">
+<h3 data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz pomocy teraz?</h3>
 <p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
 <p><strong>Godziny pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
 </section>
 </section>
+<section class="level2 bim-reading-next" id="czytaj-także">
+<h2 data-anchor-id="czytaj-także">Czytaj także</h2>
+<p><a class="bim-reading-link" href="../zasoby/publikacje/index.html">Wszystkie publikacje</a></p>
+</section>
+</div>
 </div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -868,13 +872,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1271,18 +1268,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

@@ -1,0 +1,553 @@
+/* BIM Takeoff publications and guides */
+#quarto-document-content:has(.bim-reading):not(:has(.bim-reading-guide)) {
+  grid-column: screen-start / screen-end;
+  padding-inline: 0;
+  margin-bottom: 0;
+}
+
+#quarto-content.page-rows-contents:has(.bim-reading) {
+  grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom];
+}
+
+.bim-reading {
+  --reading-ink: #2c2c2c;
+  --reading-muted: #565550;
+  --reading-orange: #f90;
+  --reading-paper: #faf9f5;
+  --reading-panel: #f0eee7;
+  --reading-rule: #cfccc2;
+  --reading-gutter: clamp(20px, 5vw, 110px);
+  font: 400 1rem/1.6 var(--home-type, Inter, Arial, sans-serif);
+  color: var(--reading-ink);
+  background: var(--reading-paper);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.bim-reading :is(h1, h2, h3, h4) {
+  color: inherit;
+  font-family: inherit;
+  padding: 0;
+  border: 0;
+  text-wrap: balance;
+}
+
+.bim-reading :is(a, summary):focus-visible {
+  outline: 2px solid #925006;
+  outline-offset: 4px;
+}
+
+.bim-reading :is(h1, h2, h3, h4, [id]) {
+  scroll-margin-top: calc(var(--bar-height, 88px) + 1rem);
+}
+
+.bim-reading-masthead {
+  padding: clamp(36px, 6vw, 104px) var(--reading-gutter);
+  background: var(--reading-panel);
+  min-width: 0;
+}
+
+.bim-reading-index .bim-reading-masthead {
+  border-bottom: 1px solid var(--reading-rule);
+}
+
+.bim-reading-masthead h1 {
+  font-size: clamp(36px, 4.65vw, 87px);
+  line-height: .99;
+  letter-spacing: -.06em;
+  margin: 0;
+  font-weight: 565;
+  overflow-wrap: normal;
+  hyphens: auto;
+}
+
+.bim-reading-index .bim-reading-masthead h1 {
+  font-size: clamp(51px, 8.6vw, 156px);
+}
+
+.bim-reading-masthead :is(.bim-reading-subtitle, .bim-reading-deck) {
+  max-width: 56ch;
+  text-wrap: pretty;
+}
+
+.bim-reading-masthead .bim-reading-subtitle {
+  margin: .55em 0 0;
+  font-size: clamp(19px, 2.2vw, 39px);
+  line-height: 1.17;
+  letter-spacing: -.035em;
+  font-weight: 530;
+}
+
+.bim-reading-masthead .bim-reading-deck {
+  position: relative;
+  margin: clamp(20px, 2vw, 34px) 0 0;
+  padding-top: 15px;
+  font-size: clamp(16px, 1.38vw, 22px);
+  line-height: 1.48;
+  color: var(--reading-muted);
+}
+
+.bim-reading-deck::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 44px;
+  border-top: 2px solid var(--reading-orange);
+}
+
+.bim-reading-kicker, .bim-reading-guide-name,
+.bim-reading-byline, .bim-reading-row-topics, .bim-reading-row-date {
+  color: var(--reading-muted);
+  font-size: .79rem;
+  line-height: 1.45;
+  font-weight: 565;
+  letter-spacing: .025em;
+}
+
+.bim-reading-guide-name, .bim-reading-masthead .bim-reading-kicker {
+  margin: 0 0 .85rem;
+}
+
+.bim-reading-byline {
+  margin: 1.4rem 0 0;
+}
+
+.bim-reading-byline span, .bim-reading-row-date span {
+  color: #88500a;
+  margin-inline: .35em;
+}
+
+.bim-reading-masthead > p:has(> .bim-reading-kicker) {
+  margin: 0 0 .5rem;
+}
+
+.bim-reading-masthead p:has(> .bim-reading-link) {
+  margin: .8rem 0 0;
+}
+
+.bim-reading-masthead .bim-reading-kicker,
+.bim-reading .bim-reading-link, .bim-reading .bim-reading-action {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-weight: 610;
+}
+
+.bim-reading .bim-reading-action {
+  background: var(--reading-orange);
+  padding: .5rem 1rem;
+  text-decoration: none !important;
+}
+
+.bim-reading .bim-reading-action:hover {
+  background: #e58b00;
+}
+
+.bim-reading .bim-reading-link::after {
+  content: "↗" / "";
+  margin-inline-start: .55em;
+}
+
+.bim-reading-article:not(.bim-reading-guide):has(> .bim-reading-cover) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+}
+
+.bim-reading-article > .bim-reading-prose {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.reading-study {
+  position: relative;
+  overflow: hidden;
+  container-type: size;
+}
+.reading-study::before {
+  content: "";
+  position: absolute;
+  width: max(100%,100cqh);
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background: var(--plate) var(--part) / 201% 201% no-repeat;
+}
+.bim-reading-cover, .bim-reading-thumbnail {
+  margin: 0;
+  min-width: 0;
+  background: #e9e5d9;
+}
+
+.bim-reading-cover > p, .bim-reading-thumbnail > p {
+  height: 100%;
+  margin: 0;
+}
+
+.bim-reading-cover img, .bim-reading-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bim-reading-article:not(.bim-reading-guide) .bim-reading-cover {
+  min-height: 100%;
+  position: relative;
+}
+
+.bim-reading-article:not(.bim-reading-guide) .bim-reading-cover img {
+  position: absolute;
+  inset: 0;
+}
+
+.bim-reading-guide {
+  --reading-gutter: clamp(17px, 4vw, 64px);
+}
+
+.bim-reading-guide .bim-reading-cover {
+  aspect-ratio: 2 / 1;
+}
+
+.bim-reading-masthead .bim-reading-actions {
+  margin: .85rem 0 0;
+}
+
+.bim-reading-listing, .bim-reading-index-end {
+  margin-inline: auto;
+  width: min(100%, 108rem);
+  padding-inline: var(--reading-gutter);
+}
+
+.bim-reading-listing-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .35rem 2rem;
+  flex-wrap: wrap;
+  padding: clamp(27px, 4vw, 60px) 0 12px;
+  border-bottom: 2px solid var(--reading-ink);
+}
+
+.bim-reading-listing-heading h2, .bim-reading-listing-heading p {
+  margin: 0;
+}
+
+.bim-reading-listing-heading h2 {
+  font-weight: 580;
+  font-size: clamp(20px, 2.35vw, 37px);
+  letter-spacing: -.043em;
+}
+
+.bim-reading-listing-heading p {
+  color: var(--reading-muted);
+  max-width: 66ch;
+  font-size: .93rem;
+}
+
+.bim-reading-row {
+  display: grid;
+  grid-template-columns: minmax(155px, .34fr) minmax(0, 1fr);
+  gap: clamp(18px, 4.2vw, 76px);
+  align-items: start;
+  padding: clamp(23px, 3.2vw, 56px) 0;
+  border-bottom: 1px solid var(--reading-rule);
+}
+
+.bim-reading-row--lead {
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, 1fr);
+  align-items: center;
+  border-top: 3px solid var(--reading-orange);
+}
+
+.bim-reading-thumbnail {
+  aspect-ratio: 16 / 10;
+}
+
+.bim-reading-row--lead .bim-reading-thumbnail {
+  aspect-ratio: 1.43;
+}
+
+.bim-reading-row-copy {
+  min-width: 0;
+  max-width: 70ch;
+}
+
+.bim-reading-row-copy h3 {
+  font-weight: 565;
+  letter-spacing: -.043em;
+  margin: .25em 0 .35em;
+  line-height: 1.09;
+  font-size: clamp(22px, 2.7vw, 46px);
+  text-wrap: pretty;
+}
+
+.bim-reading-row--lead h3 {
+  font-size: clamp(27px, 3.15vw, 56px);
+  letter-spacing: -.052em;
+}
+
+.bim-reading-row-copy p {
+  margin: 0 0 .65rem;
+}
+
+.bim-reading-row-copy .bim-reading-row-topics {
+  font-size: .74rem;
+}
+
+.bim-reading-row-link {
+  text-decoration: none !important;
+}
+
+.bim-reading-row-link:hover, .bim-reading-row-link:focus-visible {
+  text-decoration: underline !important;
+  text-decoration-color: #9c5700 !important;
+  text-decoration-thickness: 1px !important;
+  text-underline-offset: .15em !important;
+}
+
+.bim-reading-insights {
+  font-size: .9rem;
+  color: var(--reading-muted);
+}
+
+.bim-reading-insights summary {
+  width: fit-content;
+  display: list-item;
+  min-height: 44px;
+  padding-block: .6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bim-reading-insights summary:hover {
+  color: var(--reading-ink);
+}
+
+.bim-reading-insights ul {
+  margin: 0;
+}
+
+.bim-reading-index-end {
+  padding-block: clamp(25px, 3.5vw, 70px);
+}
+
+.bim-reading-index-end > :not(.bim-reading-contact) {
+  max-width: 75ch;
+}
+
+.bim-reading-prose {
+  width: min(100%, 63rem);
+  margin: 0 auto;
+  padding: clamp(35px, 5vw, 88px) var(--reading-gutter);
+  font-size: clamp(16px, 1.215vw, 20px);
+  line-height: 1.68;
+}
+
+.bim-reading-prose p {
+  margin: 0 0 1.05em;
+}
+
+.bim-reading-prose :is(h2,h3,h4), .bim-reading-index-end :is(h2,h3) {
+  font-weight: 565;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  margin: 1.15em 0 .5em;
+}
+
+.bim-reading-prose h2, .bim-reading-index-end h2 {
+  font-size: clamp(27px, 2.75vw, 43px);
+}
+
+.bim-reading-prose h3, .bim-reading-index-end h3 {
+  font-size: clamp(21px, 2.04vw, 32px);
+}
+
+.bim-reading-prose h4 {
+  font-size: 1.16em;
+}
+
+.bim-reading-prose > :is(h2, h3, h4):first-child,
+.bim-reading-prose > section:first-child > :is(h2, h3, h4):first-child,
+.bim-reading :is(.bim-reading-note, .bim-reading-strong, .bim-reading-contact) > :is(h2, h3, h4):first-child {
+  margin-top: 0;
+}
+
+.bim-reading :is(.bim-reading-note, .definition-block, .bim-reading-strong, .bim-reading-callout) {
+  border-radius: 0;
+  color: var(--reading-ink);
+  box-shadow: none;
+  padding: clamp(15px, 2.65vw, 34px);
+  background: var(--reading-panel);
+  border-inline-start: 2px solid var(--reading-orange);
+  margin: 1.5em 0;
+}
+
+.bim-reading .bim-reading-note--positive { border-color: #4a7654; }
+.bim-reading .bim-reading-note--warning { border-color: #9b4134; }
+.bim-reading .bim-reading-note--information { border-color: #4a697a; }
+
+.bim-reading .bim-reading-strong {
+  background: #ebe6da;
+  border-top: 2px solid var(--reading-ink);
+  border-inline-start: 0;
+}
+
+.bim-reading .bim-reading-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: start;
+  gap: clamp(15px, 2vw, 32px);
+  margin: 1.6em 0;
+}
+
+.bim-reading-columns > :is(.bim-reading-note, .bim-reading-strong) {
+  margin: 0;
+  padding: .85em 0 0;
+  border-inline-start: 0;
+  border-top: 2px solid var(--reading-rule);
+  background: transparent;
+}
+
+.bim-reading-columns > .bim-reading-note--positive { border-color: #4a7654; }
+.bim-reading-columns > .bim-reading-note--warning { border-color: #9b4134; }
+.bim-reading-columns > .bim-reading-note--information { border-color: #4a697a; }
+
+.bim-reading .bim-reading-columns :is(p, ul):last-child,
+.bim-reading .bim-reading-note :is(p, ul):last-child,
+.bim-reading .definition-block p:last-child {
+  margin-bottom: 0;
+}
+
+.bim-reading .bim-reading-value {
+  font-size: clamp(26px, 3.5vw, 54px);
+  letter-spacing: -.05em;
+  margin-bottom: 0;
+  line-height: 1.1;
+  font-weight: 580;
+}
+
+.bim-reading .bim-reading-step {
+  display: flex;
+  gap: clamp(14px, 1.5vw, 23px);
+  margin-bottom: 1.35em;
+  border-top: 1px solid var(--reading-rule);
+  padding-top: 1em;
+}
+
+.bim-reading-step .bim-reading-step-number {
+  color: #7d4400;
+  font-variant-numeric: tabular-nums;
+  font-weight: 625;
+  min-width: 1.3em;
+}
+
+.bim-reading-step .bim-reading-step-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.bim-reading .bim-reading-contact {
+  padding: clamp(18px, 3vw, 42px);
+  margin-block: 2.2em;
+  background: #eae6da;
+  border-top: 3px solid var(--reading-orange);
+}
+
+.bim-reading .bim-reading-contact-inner {
+  max-width: 70ch;
+}
+
+.bim-reading .bim-reading-actions > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem 1.1rem;
+  margin: 0;
+}
+
+.bim-reading-contact-notes, .bim-reading-note-divider {
+  border-top: 1px solid var(--reading-rule);
+  padding-top: .75em;
+  margin-top: 1em;
+  font-size: .9em;
+}
+
+.bim-reading .bim-reading-contact-notes p {
+  margin: 0 0 .35em;
+}
+
+.bim-reading .bim-reading-next {
+  margin-block: 2.8em 0;
+  padding: .9em 0 0;
+  border-top: 2px solid var(--reading-ink);
+}
+
+.bim-reading-next h2 {
+  font-size: clamp(20px, 2.2vw, 34px);
+  margin-top: 0;
+}
+
+.bim-reading-next .bim-reading-link {
+  max-width: 65ch;
+}
+
+.bim-reading .bim-reading-faq-item {
+  padding-block: .95em;
+  border-top: 1px solid var(--reading-rule);
+}
+
+.bim-reading-faq-item .bim-reading-faq-question p {
+  margin-bottom: .35em;
+}
+
+.bim-reading .bim-reading-table {
+  overflow-x: auto;
+}
+
+.bim-reading table {
+  font-size: .9em;
+  margin-block: 1em 1.5em;
+}
+
+.bim-reading td, .bim-reading th {
+  border-color: var(--reading-rule);
+}
+
+.bim-reading blockquote {
+  border-inline-start: 2px solid var(--reading-orange);
+  padding-inline-start: 1.1em;
+  color: var(--reading-muted);
+}
+
+.bim-reading .callout {
+  border-radius: 0;
+}
+
+@media (max-width: 850px) {
+  .bim-reading-article:not(.bim-reading-guide):has(> .bim-reading-cover) {
+    display: block;
+  }
+  .bim-reading-article:not(.bim-reading-guide) .bim-reading-cover {
+    min-height: 0;
+    aspect-ratio: 16 / 8.5;
+  }
+  .bim-reading-row:not(.bim-reading-row--lead) {
+    grid-template-columns: minmax(115px, .32fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 570px) {
+  .bim-reading-row, .bim-reading-row:not(.bim-reading-row--lead) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .bim-reading-row .bim-reading-thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+  .bim-reading-prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}

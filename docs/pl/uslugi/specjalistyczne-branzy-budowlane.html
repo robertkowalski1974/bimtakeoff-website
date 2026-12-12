@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -68,23 +67,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -211,82 +210,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Czym różni się kosztorysowanie specjalistyczne od ogólnego?",
+      "name": "Czy wyceniacie wskazany system materiałowy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Chodzi o znajomość montażu, nie tylko cen. Systemy ognioodporne wymagają określonej sekwencji prac, elewacje są zależne od pogody i dostępu, a połączenia konstrukcyjne mają ukrytą pracochłonność. Wyceniamy te czynniki osobno, zamiast chować je w narzucie."
+        "text": "Tak. Korzystamy z dokumentacji rozwiązania określonego w projekcie lub uzgodnionego wariantu."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy pracujecie tylko z konkretnymi systemami materiałowymi?",
+      "name": "Czy można zlecić wycenę samego montażu lub materiałów?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Nie. Mamy doświadczenie ze wszystkimi głównymi systemami (Knauf, Gyproc, Siniat, Kingspan, Trespa, Hilti itp.) i możemy wycenić produkty dowolnego producenta. Nasza ekspertyza polega na zrozumieniu charakterystyk montażu i wydajności, a nie lojalności wobec marki. Często dostarczamy alternatywy optymalizacji wartości używając różnych systemów."
+        "text": "Tak. Uzgadniamy, kto zapewnia materiały, mocowania, sprzęt i dostęp."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie wycenić pakiety tylko materiałowe?",
+      "name": "Czy uwzględniacie odbiory i badania?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Dostarczamy kosztorysy dla pakietów tylko materiałowych, tylko montażowych lub kompletnych materiał + montaż. Każdy wymaga różnych rozważań dotyczących współczynników strat, logistyki i alokacji ryzyka. Dostawy zazwyczaj uwzględniają 5-8% strat, podczas gdy pakiety montażowe uwzględniają 10-15% strat w zależności od złożoności."
+        "text": "Wskazujemy wymagania z dokumentacji i ujmujemy koszty, które należą do uzgodnionego zakresu."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak obsługujecie wymogi zgodności?",
+      "name": "Czy porównujecie rozwiązania zamienne?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Od początku budżetujemy wszystkie koszty testów, certyfikacji i zatwierdzeń. Obejmuje to klasy ogniowe (AS 1530.4, BS 476, EN 13501), testy obciążeniowe konstrukcji, testy wydajności elewacji i zatwierdzenia urzędów. Te koszty, często 3-8% wartości pakietu, są regularnie pomijane w ogólnych kosztorysach."
+        "text": "Tak. Zestawiamy różnice w materiale, montażu, dostępie i stykach z innymi robotami. Zgodność potwierdza projektant."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jakie informacje potrzebujecie do przygotowania kosztorysu?",
+      "name": "Czy pracujecie dla zagranicznych wykonawców?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Idealnie: rysunki architektoniczne, specyfikacje, preferencje materiałowe i wszelkie wymogi wydajności (klasy ogniowe, wydajność akustyczna, obciążenia wiatrem). W przypadku złożonych projektów możemy poprosić o rysunki konstrukcyjne i plany koordynacyjne. Możemy pracować z wstępnymi informacjami i doprecyzować w miarę pojawiania się szczegółów."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy dostarczacie alternatywy optymalizacji wartości?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak. Każdy kosztorys specjalistyczny zawiera rekomendacje optymalizacji wartości: alternatywne systemy materiałowe, inne metody montażu i zamienniki równoważne pod względem parametrów. Przy każdej opcji podajemy różnicę kosztu i warunek, który trzeba spełnić, żeby ją zastosować."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jakie rozmiary projektów obsługujecie?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Pracujemy nad projektami od małych zabudów (500 m²) po duże inwestycje (50 000+ m²). Złożoność branży specjalistycznej ma większe znaczenie niż całkowity rozmiar projektu — elewacja budynku wysokiego jest bardziej złożona niż pakiet suchej zabudowy dużego magazynu. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy wspieracie procesy przetargowe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak. Zapewniamy pełne wsparcie przetargowe: przedmiar, szczegółowy podział kosztów, analiza ryzyka, przygotowanie dokumentów przetargowych i ocena wykonawców. Nasze kosztorysy dają pewność w składaniu ofert. Możemy również uczestniczyć w rozmowach przetargowych i negocjacjach."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak szybko możecie dostarczyć kosztorys?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Standardowy czas to 2–3 tygodnie dla pełnego kosztorysu specjalistycznego. Przy pilnych terminach pracujemy w trybie przyspieszonym: 5–7 dni roboczych. Wstępny kosztorys budżetowy do studium wykonalności wydajemy w ciągu 48 godzin."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy pracujecie międzynarodowo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak. Choć mamy siedzibę w Polsce, posiadamy szerokie doświadczenie ze standardami EU, UK i australijskimi. Ukończyliśmy projekty w całej Europie, Azji-Pacyfiku i na Bliskim Wschodzie. Nasze kosztorysy uwzględniają czynniki lokalizacji dla kosztów robocizny i materiałów."
+        "text": "Tak. Układ przedmiaru, zasady pomiaru i warunki wyceny uzgadniamy dla danego rynku i postępowania."
       }
     }
   ]
@@ -454,7 +413,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -544,492 +509,129 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 </header>
-<link href="../../css/home.css" rel="stylesheet"/>
-<link href="../../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
+<div class="folio">
+<header class="folio-opening art-frame">
+<div class="folio-copy">
+<div class="micro slash">Pakiety branżowe</div>
+<h1>Kosztorysowanie robót specjalistycznych<span>.</span></h1>
+<p>Przedmiary i wyceny suchej zabudowy, zabezpieczeń przeciwpożarowych, elewacji i konstrukcji. Pokazujemy, gdzie zakres jednej branży styka się z drugą.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów pakiet robót <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section" id="obszary-specjalistyczne">
 <div>
-<div class="micro slash">Zakres robót</div>
-<h1>Kosztorysy branżowe<span>.</span></h1>
-<p>Przygotowujemy przedmiary i wyceny suchej zabudowy, zabezpieczeń przeciwpożarowych, elewacji i konstrukcji. Każdy zakres sprawdzamy z dokumentacją przetargową.</p>
-<a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<span aria-hidden="true" id="dlaczego-branże-specjalistyczne-wymagają-specjalistów"></span>
+<span aria-hidden="true" id="problem"></span>
+<span aria-hidden="true" id="ukryte-koszty-się-sumują"></span>
+<span aria-hidden="true" id="nasze-rozwiązanie"></span>
+<span aria-hidden="true" id="nasz-sprawdzony-proces-kosztorysowania-specjalistycznego"></span>
+<span aria-hidden="true" id="etap-1-definicja-zakresu-specjalistycznego"></span>
+<span aria-hidden="true" id="etap-2-specjalistyczny-przedmiar-materiałowy"></span>
+<span aria-hidden="true" id="etap-3-analiza-robocizny"></span>
+<span aria-hidden="true" id="etap-4-budżet-zgodności-i-testów"></span>
+<span aria-hidden="true" id="etap-5-ocena-ryzyka-i-rezerwa"></span>
+<span aria-hidden="true" id="kluczowych-korzyści-kosztorysowania-specjalistycznego"></span>
+<span aria-hidden="true" id="ukryte-koszty-ujawnione"></span>
+<span aria-hidden="true" id="zgodność-wbudowana"></span>
+<span aria-hidden="true" id="rzeczywistość-montażu"></span>
+<span aria-hidden="true" id="wiedza-materiałowa"></span>
+<span aria-hidden="true" id="zarządzanie-ryzykiem"></span>
+<span aria-hidden="true" id="kto-prowadzi-kosztorysowanie"></span>
+<h2>Zakres pomiaru zależy od branży</h2>
 </div>
-<div aria-hidden="true" class="study-image detail-frame"></div>
-</div>
-<div class="container">
-<section class="level2" id="dlaczego-branże-specjalistyczne-wymagają-specjalistów">
-<h2 class="anchored" data-anchor-id="dlaczego-branże-specjalistyczne-wymagają-specjalistów">Dlaczego Branże Specjalistyczne Wymagają Specjalistów</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="problem" style="">
-<h3 class="anchored" data-anchor-id="problem">Problem</h3>
-<p>Ogólni kosztorysanci nie rozumieją złożoności branż specjalistycznych:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Sucha zabudowa:</strong> Brak wyceny szczegółów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Ochrona ppoż.:</strong> Pominięcie kosztów certyfikacji, testów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Elewacje:</strong> Przeoczenie sekwencji montażu, złożoności uszczelnienia
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Konstrukcje:</strong> Niedoszacowanie zbrojenia, detali połączeń, tolerancji
-</p>
-</div>
-<section class="level4 callout-box" id="ukryte-koszty-się-sumują" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="ukryte-koszty-się-sumują">Ukryte koszty się sumują</h4>
-<p>W branżach specjalistycznych to, czego nie widać w kosztorysie, i tak kosztuje podczas budowy. Testy i certyfikacja ochrony ppoż. są tego najczęstszym przykładem: pozycja zwykle pomijana, a rozliczana na końcu.</p>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie">Nasze rozwiązanie</h3>
-<p>Kosztorysowanie prowadzone przez kogoś, kto pracował na tych pakietach, nie tylko je liczył:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Praktyczne doświadczenie</strong> w montażu suchej zabudowy, systemów ppoż., elewacji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Pakiety branżowe</strong> wyceniane na trzech kontynentach
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Znamy ukryte koszty: nieefektywność pracy, straty materiału, ryzyko poprawek
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Rozumiemy zgodność: klasy ppoż., obliczenia statyczne, testy obciążenia
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Rzeczywiste kosztorysowanie: nie tylko przedmiar — faktyczne koszty wykonania
-</p>
+<div>
+<h3 id="sucha-zabudowa-i-przegrody">Sucha zabudowa i przegrody</h3>
+<p><span aria-hidden="true" id="co-obejmujemy"></span></p>
+<p><span aria-hidden="true" id="nasze-doświadczenie"></span></p>
+<p><span aria-hidden="true" id="typowy-zakres-pakietu"></span></p>
+<p><span aria-hidden="true" id="krytyczna-wiedza"></span></p>
+<p>Ścianki, okładziny i sufity dzielimy według systemu. W pomiarze uwzględniamy wysokość, warstwy płyt, wypełnienie, wzmocnienia i detale przy otworach.</p>
+<h3 id="systemy-ochrony-przeciwpożarowej">Systemy ochrony przeciwpożarowej</h3>
+<p><span aria-hidden="true" id="co-obejmujemy-1"></span></p>
+<p><span aria-hidden="true" id="nasze-doświadczenie-1"></span></p>
+<p><span aria-hidden="true" id="typowy-zakres-pakietu-1"></span></p>
+<p><span aria-hidden="true" id="krytyczna-wiedza-1"></span></p>
+<p>Przejścia instalacyjne, bariery w pustkach, uszczelnienia i zabezpieczenia konstrukcji liczymy według rozwiązania i miejsca montażu. Oddzielnie wskazujemy badania i dokumentację odbiorową, jeśli są w zakresie pakietu.</p>
+<h3 id="elewacje-i-okładziny">Elewacje i okładziny</h3>
+<p><span aria-hidden="true" id="co-obejmujemy-2"></span></p>
+<p><span aria-hidden="true" id="nasze-doświadczenie-2"></span></p>
+<p><span aria-hidden="true" id="typowy-zakres-pakietu-2"></span></p>
+<p><span aria-hidden="true" id="krytyczna-wiedza-2"></span></p>
+<p>Płyty, podkonstrukcję, izolację i obróbki zestawiamy według elewacji. Na rysunku oznaczamy styki z oknami, attykami, balkonami i fragmentami istniejącej elewacji.</p>
+<h3 id="roboty-konstrukcyjne">Roboty konstrukcyjne</h3>
+<p><span aria-hidden="true" id="co-obejmujemy-3"></span></p>
+<p><span aria-hidden="true" id="nasze-doświadczenie-3"></span></p>
+<p><span aria-hidden="true" id="typowy-zakres-pakietu-3"></span></p>
+<p><span aria-hidden="true" id="krytyczna-wiedza-3"></span></p>
+<p>Konstrukcję stalową, beton, zbrojenie i deskowanie wykazujemy oddzielnie. Jeśli nie wydano detali połączeń lub zestawień stali, podajemy podstawę przyjętej ilości.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Krawędź stropu przy fasadzie</h2>
+<figure aria-hidden="true" class="folio-sketch art-slab figure"></figure>
+</div>
+<div>
+<p>Projekt elewacji pokazuje pas zabezpieczenia przeciwpożarowego przy krawędzi stropu. Projekt konstrukcji podaje rozmieszczenie punktów mocowania podkonstrukcji. W przedmiarze rozdzielamy elementy, a na wycinku rysunku zaznaczamy ich wspólną lokalizację.</p>
+<blockquote class="blockquote">
+<p><strong>Granica pakietów.</strong> Kto odpowiada za zamocowanie i uszczelnienie pasa na styku stropu z fasadą? Wskazujemy detale i pakiety wymagające uzgodnienia.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="obszary-specjalistyczne">
-<h2 class="anchored" data-anchor-id="obszary-specjalistyczne">4 Obszary Specjalistyczne</h2>
-<div class="specialist-areas" style="margin: 48px 0;">
-<section class="level3 specialist-card" id="sucha-zabudowa-i-przegrody">
-<h3 class="anchored" data-anchor-id="sucha-zabudowa-i-przegrody"><i aria-hidden="true" class="bi bi-grid-3x3-gap-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Sucha Zabudowa i Przegrody</h3>
-<div aria-hidden="true" class="study-image detail-dry">
+<section class="folio-section">
+<div>
+<h2>Co przekazujemy</h2>
 </div>
-<section class="level4" id="co-obejmujemy">
-<h4 class="anchored" data-anchor-id="co-obejmujemy">Co Obejmujemy</h4>
-<ul>
-<li>Systemy suchej zabudowy (Knauf, Gyproc, Siniat, Rigips, Norgips)</li>
-<li>Montaż płyt gipsowo-kartonowych (standardowe, ognioodporne, akustyczne, wodoodporne)</li>
-<li>Sufity podwieszane (widoczne, ukryte, panele akustyczne)</li>
-<li>Izolacje akustyczne i kalkulacje STC/Rw</li>
-<li>Ścianki przeciwpożarowe</li>
-</ul>
-</section>
-<section class="level4" id="nasze-doświadczenie">
-<h4 class="anchored" data-anchor-id="nasze-doświadczenie">Nasze Doświadczenie</h4>
-<ul>
-<li>Sucha zabudowa wyceniana w biurach, magazynach i budynkach mieszkalnych</li>
-<li>Praca ze specyfikacjami Knauf, British Gypsum, CSR Gyprock, SAS, Armstrong, Rigips</li>
-<li>Rozumiemy stawki robocizny: dobór ekip, współczynniki wydajności, ograniczenia dostępu</li>
-<li>Znamy współczynniki strat materiałowych - realne, nie dobrze wyglądające na papierze</li>
-</ul>
-</section>
-<section class="level4" id="typowy-zakres-pakietu">
-<h4 class="anchored" data-anchor-id="typowy-zakres-pakietu">Typowy Zakres Pakietu</h4>
-<ul>
-<li>Pełny przedmiar ze specyfikacją materiałów</li>
-<li>Nakłady robocizny wg typu systemu</li>
-<li>Wymagania sprzętowe</li>
-<li>Koszty testów i certyfikacji</li>
-</ul>
-</section>
-<section class="level4" id="krytyczna-wiedza">
-<h4 class="anchored" data-anchor-id="krytyczna-wiedza">Krytyczna Wiedza</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Uszczelnienia akustyczne: często pomijane, dodają 3-5% do kosztów materiałów</li>
-<li>Systemy ognioodporne: wydajność pracy spada o 30-50%</li>
-<li>Prace na wysokości: powyżej 3,5m = 20% spadek wydajności</li>
-<li>Ściany łukowe: straty materiałowe wzrastają do 20-25%</li>
-</ul>
-</div>
-<p><strong>Rezultat:</strong> Szczegółowy kosztorys z sekwencją montażu, harmonogramem materiałów, alokacją pracy</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="systemy-ochrony-przeciwpożarowej">
-<h3 class="anchored" data-anchor-id="systemy-ochrony-przeciwpożarowej"><i aria-hidden="true" class="bi bi-fire" style="color: var(--bim-orange); margin-right: 12px;"></i>Systemy Ochrony Przeciwpożarowej</h3>
-<div aria-hidden="true" class="study-image detail-fire">
-</div>
-<section class="level4" id="co-obejmujemy-1">
-<h4 class="anchored" data-anchor-id="co-obejmujemy-1">Co Obejmujemy</h4>
-<ul>
-<li>Bierna ochrona przeciwpożarowa (przegrody ppoż., powłoki ogniodporne)</li>
-<li>Aktywne systemy ppoż.</li>
-<li>Drzwi, okna i przepusty ognioodporne</li>
-<li>Kurtyny pożarowe i systemy kontroli dymu</li>
-<li>Ochrona ppoż. konstrukcji (powłoki na stali/betonie)</li>
-</ul>
-</section>
-<section class="level4" id="nasze-doświadczenie-1">
-<h4 class="anchored" data-anchor-id="nasze-doświadczenie-1">Nasze Doświadczenie</h4>
-<ul>
-<li>Pakiety ochrony ppoż. w magazynach, centrach danych i budynkach wysokich</li>
-<li>Zgodność z AS 1530.4, BS 476, EN 13501, polskie przepisy</li>
-<li>Praca z systemami Trafalgar, Hilti, Nullifire, FireMaster, Rockwool, Titan</li>
-<li>Rozumiemy wymogi certyfikacyjne: testy, zgodność BCA/NCC</li>
-<li>Znamy złożoność wyceny robocizny: ograniczone miejsce, sekwencja montażu, koordynacja</li>
-</ul>
-</section>
-<section class="level4" id="typowy-zakres-pakietu-1">
-<h4 class="anchored" data-anchor-id="typowy-zakres-pakietu-1">Typowy Zakres Pakietu</h4>
-<ul>
-<li>Przegląd strategii pożarowej i harmonogram</li>
-<li>Specyfikacje materiałów z klasami ogniowymi (FRL 60/60/60, 90/90/90 itp.)</li>
-<li>Robocizna z czynnikami dostępu/koordynacji</li>
-<li>Testy i uruchomienie (testy dymowe, próby ciśnieniowe)</li>
-<li>Zatwierdzenia i dokumentacja certyfikacyjna</li>
-</ul>
-</section>
-<section class="level4" id="krytyczna-wiedza-1">
-<h4 class="anchored" data-anchor-id="krytyczna-wiedza-1">Krytyczna Wiedza</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Klasy ogniowe ≠ koszty montażu</li>
-<li>Uszczelnienie przepustów: za przepust (nie za m²)</li>
-<li>Powłoki ogniodporne: przygotowanie powierzchni = 40% całkowitych kosztów</li>
-<li>Testy i certyfikacja: mogą stanowić 5-8% wartości pakietu</li>
-<li>Koordynacja z innymi branżami: kluczowa dla sekwencjonowania</li>
-</ul>
-</div>
-<p><strong>Rezultat:</strong> Kosztorys ochrony ppoż. z pełną wyceną ryzyka</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="elewacje-i-okładziny">
-<h3 class="anchored" data-anchor-id="elewacje-i-okładziny"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Elewacje i Okładziny</h3>
-<div aria-hidden="true" class="study-image detail-facade">
-</div>
-<section class="level4" id="co-obejmujemy-2">
-<h4 class="anchored" data-anchor-id="co-obejmujemy-2">Co Obejmujemy</h4>
-<ul>
-<li>Systemy elewacji (terakota, płyty, panele metalowe)</li>
-<li>Systemy ścian osłonowych (jednostkowe, stick-built)</li>
-<li>Panele izolacyjne (PIR, wełna mineralna, panele warstwowe)</li>
-<li>Hydroizolacja i systemy uszczelniające</li>
-</ul>
-</section>
-<section class="level4" id="nasze-doświadczenie-2">
-<h4 class="anchored" data-anchor-id="nasze-doświadczenie-2">Nasze Doświadczenie</h4>
-<ul>
-<li>Elewacje magazynów, biur i wysokich budynków mieszkalnych</li>
-<li>Systemy materiałowe: Kingspan, Trespa, Equitone, Alucobond, Cemintel</li>
-<li>Uwzględnienie w wycenie obliczeń strukturalnych i koordynacji projektowej</li>
-<li>Złożone sekwencje montażu: rusztowania, dźwigi, opóźnienia pogodowe</li>
-<li>Znamy zmienność kosztów materiałów</li>
-</ul>
-</section>
-<section class="level4" id="typowy-zakres-pakietu-2">
-<h4 class="anchored" data-anchor-id="typowy-zakres-pakietu-2">Typowy Zakres Pakietu</h4>
-<ul>
-<li>Przedmiar elewacji wg elewacji i typu systemu</li>
-<li>Konstrukcja nośna (szyny, wsporniki, mocowania) w pełni szczegółowa</li>
-<li>Robocizna zależna od wysokości</li>
-<li>Dostęp (rusztowania, wynajem BMU, systemy bezpieczeństwa)</li>
-<li>Testy (wodoodporność, szczelność, charakterystyki termiczne)</li>
-</ul>
-</section>
-<section class="level4" id="krytyczna-wiedza-2">
-<h4 class="anchored" data-anchor-id="krytyczna-wiedza-2">Krytyczna Wiedza</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Elewacja = 15-25% kosztów budynku ale 40% ryzyk przetargowych</li>
-<li>Szybkość montażu: 8-15 m²/dzień w zależności od złożoności systemu</li>
-<li>Opóźnienia pogodowe: uwzględnij 10-20% rezerwy czasowej</li>
-<li>Wymiana uszczelnień: budżet 2-5% całości na prace naprawcze</li>
-<li>Sprzęt dostępowy: może stanowić 15-20% kosztu montażu na wysokości</li>
-</ul>
-</div>
-<p><strong>Rezultat:</strong> Kosztorys elewacji z metodologią montażu</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="roboty-konstrukcyjne">
-<h3 class="anchored" data-anchor-id="roboty-konstrukcyjne"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Roboty Konstrukcyjne</h3>
-<div aria-hidden="true" class="study-image detail-frame">
-</div>
-<section class="level4" id="co-obejmujemy-3">
-<h4 class="anchored" data-anchor-id="co-obejmujemy-3">Co Obejmujemy</h4>
-<ul>
-<li>Konstrukcje stalowe (ramy, kratownice, usztywnienia)</li>
-<li>Żelbet (stropy, słupy, rdzenie)</li>
-<li>Stropy i belki sprężone</li>
-<li>Wzmacnianie FRP (polimery włókniste)</li>
-<li>Połączenia konstrukcyjne i tolerancje</li>
-</ul>
-</section>
-<section class="level4" id="nasze-doświadczenie-3">
-<h4 class="anchored" data-anchor-id="nasze-doświadczenie-3">Nasze Doświadczenie</h4>
-<ul>
-<li>Pakiety konstrukcyjne magazynów, mostów i budynków wysokich</li>
-<li>Stal: prefabrykacja + montaż + malowanie + ochrona ppoż.</li>
-<li>Beton: szalunki + zbrojenie + wylanie + pielęgnacja + wykończenie</li>
-<li>Złożone obliczenia: ścieżki obciążeń, detale połączeń, sekwencje budowy</li>
-<li>Wycena materiałów: pręty = ryzyko surowcowe, stal konstrukcyjna = terminy prefabrykacji</li>
-</ul>
-</section>
-<section class="level4" id="typowy-zakres-pakietu-3">
-<h4 class="anchored" data-anchor-id="typowy-zakres-pakietu-3">Typowy Zakres Pakietu</h4>
-<ul>
-<li>Harmonogram konstrukcji stalowej (tonaż, typy połączeń, sekwencja montażu)</li>
-<li>Harmonogram betonu (objętości, gęstość zbrojenia, złożoność szalunków)</li>
-<li>Wymogi testowe (NDT, testy obciążeniowe, wytrzymałość betonu)</li>
-<li>Roboty tymczasowe (podpory, rusztowania, systemy bezpieczeństwa)</li>
-<li>Koordynacja z instalacjami i architekturą</li>
-</ul>
-</section>
-<section class="level4" id="krytyczna-wiedza-3">
-<h4 class="anchored" data-anchor-id="krytyczna-wiedza-3">Krytyczna Wiedza</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Stal konstrukcyjna: prefabrykacja 40%, montaż 35%, malowanie/ppoż. 25%</li>
-<li>Stropy sprężone: 15-20% więcej materiału ale 30% szybsza budowa</li>
-<li>Złożoność połączeń: połączenia momentowe kosztują wielokrotnie więcej niż przegubowe</li>
-<li>Wynajem pompy do betonu: 6000-10000 PLN/dzień z operatorem</li>
-<li>Wiązanie zbrojenia: średnio 8-12 godzin na tonę</li>
-</ul>
-</div>
-<p><strong>Rezultat:</strong> Kosztorys konstrukcji z metodologią budowy</p>
-</section>
-</section>
+<div>
+<p>Przedmiar lub kosztorys w uzgodnionym układzie, oznaczone rysunki oraz wykaz pytań i założeń. Możemy wycenić dostawę, montaż lub pełny zakres z materiałami. Wymagania dotyczące dostępu, kolejności prac i odbiorów pokazujemy tam, gdzie wpływają na koszt.</p>
 </div>
 </section>
-<section class="level2" id="nasz-sprawdzony-proces-kosztorysowania-specjalistycznego">
-<h2 class="anchored" data-anchor-id="nasz-sprawdzony-proces-kosztorysowania-specjalistycznego">Nasz Sprawdzony Proces Kosztorysowania Specjalistycznego</h2>
-<div class="process-timeline" style="margin: 48px 0; padding: 40px; background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border-radius: 12px;">
-<section class="level4 process-step" id="etap-1-definicja-zakresu-specjalistycznego" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="etap-1-definicja-zakresu-specjalistycznego">Etap 1: Definicja Zakresu Specjalistycznego</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Co robimy:</strong> - Dogłębny przegląd rysunków i specyfikacji - Identyfikacja złożoności branżowych (klasy ppoż., wymagania akustyczne, obciążenia wiatrem) - Ocena ograniczeń montażowych (dostęp, sekwencjonowanie, koordynacja) - Określenie dokładnych granic zakresu i interfejsów z innymi branżami</p>
-<p><strong>Kluczowy Rezultat:</strong> Dokument wyjaśniający zakres ze zidentyfikowanymi złożonościami</p>
-</section>
-<section class="level4 process-step" id="etap-2-specjalistyczny-przedmiar-materiałowy" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="etap-2-specjalistyczny-przedmiar-materiałowy">Etap 2: Specjalistyczny Przedmiar Materiałowy</h4>
-<p><strong>Czas trwania:</strong> 2-4 dni</p>
-<p><strong>Co robimy:</strong> - Pomiar ilości z dokładnością branżową - Uwzględnienie współczynników strat wg typu systemu (sucha zabudowa 10-15%, elewacje 8-12%) - Identyfikacja materiałów długoterminowych i ryzyk zakupowych - Weryfikacja kompatybilności materiałów i wymogów dopuszczeń</p>
-<p><strong>Rezultat:</strong> Szczegółowy przedmiar ze specyfikacjami producentów</p>
-<p><strong>Podstawa pomiaru:</strong> Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level4 process-step" id="etap-3-analiza-robocizny" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="etap-3-analiza-robocizny">Etap 3: Analiza Robocizny</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Co robimy:</strong> - Kalkulacja wielkości ekip i wskaźników wydajności - Uwzględnienie mnożników złożoności (ognioodporne = 1.3-1.5x, wysokość = 1.2-2x) - Sprzęt dostępowy i roboty tymczasowe - Opóźnienia pogodowe i ograniczenia placu budowy</p>
-<p><strong>Rezultat:</strong> Harmonogram pracy z alokacją zasobów</p>
-<p><strong>Na podstawie:</strong> Nakładów obserwowanych na montażu, nie tabel katalogowych</p>
-</section>
-<section class="level4 process-step" id="etap-4-budżet-zgodności-i-testów" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="etap-4-budżet-zgodności-i-testów">Etap 4: Budżet Zgodności i Testów</h4>
-<p><strong>Czas trwania:</strong> 1-2 dni</p>
-<p><strong>Co robimy:</strong> - Identyfikacja wymogów testowych (klasy ppoż., testy obciążeniowe, testy elewacji) - Budżet na certyfikacje i zatwierdzenia - Kontrola jakości i uruchomienie - Okresy gwarancji i odpowiedzialności za wady</p>
-<p><strong>Rezultat:</strong> Harmonogram kosztów zgodności</p>
-<p><strong>Często pomijane:</strong> 3-8% wartości pakietu w testach/certyfikacji</p>
-</section>
-<section class="level4 process-step" id="etap-5-ocena-ryzyka-i-rezerwa" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="etap-5-ocena-ryzyka-i-rezerwa">Etap 5: Ocena Ryzyka i Rezerwa</h4>
-<p><strong>Czas trwania:</strong> 1 dzień</p>
-<p><strong>Co robimy:</strong> - Identyfikacja ryzyk zmienności cen materiałów - Ocena ryzyk montażowych (pogoda, dostęp, koordynacja) - Kalkulacja odpowiedniej rezerwy (5-15% w zależności od złożoności pakietu) - Alternatywy optymalizacji wartości</p>
-<p><strong>Rezultat:</strong> Kompletny kosztorys specjalistyczny z rejestrem ryzyk</p>
-<p><strong>Optymalizacja wartości:</strong> Wskazane alternatywy materiałowe i montażowe</p>
-</section>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); color: var(--bim-white); border-radius: 8px;">
-<p><strong>Całkowity czas:</strong> 8–13 dni roboczych | <strong>Czas projektu:</strong> 2–3 tygodnie od początku do końca</p>
-<p><strong>Tryb przyspieszony:</strong> pilne kosztorysy w 5–7 dni roboczych</p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
 </div>
+<div>
+<details>
+<summary>Czy wyceniacie wskazany system materiałowy?</summary>
+<p>Tak. Korzystamy z dokumentacji rozwiązania określonego w projekcie lub uzgodnionego wariantu.</p>
+</details>
+<details>
+<summary>Czy można zlecić wycenę samego montażu lub materiałów?</summary>
+<p>Tak. Uzgadniamy, kto zapewnia materiały, mocowania, sprzęt i dostęp.</p>
+</details>
+<details>
+<summary>Czy uwzględniacie odbiory i badania?</summary>
+<p>Wskazujemy wymagania z dokumentacji i ujmujemy koszty, które należą do uzgodnionego zakresu.</p>
+</details>
+<details>
+<summary>Czy porównujecie rozwiązania zamienne?</summary>
+<p>Tak. Zestawiamy różnice w materiale, montażu, dostępie i stykach z innymi robotami. Zgodność potwierdza projektant.</p>
+</details>
+<details>
+<summary>Czy pracujecie dla zagranicznych wykonawców?</summary>
+<p>Tak. Układ przedmiaru, zasady pomiaru i warunki wyceny uzgadniamy dla danego rynku i postępowania.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="kluczowych-korzyści-kosztorysowania-specjalistycznego">
-<h2 class="anchored" data-anchor-id="kluczowych-korzyści-kosztorysowania-specjalistycznego">5 kluczowych korzyści kosztorysowania specjalistycznego</h2>
-<div class="benefits-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3 benefit-card" id="ukryte-koszty-ujawnione" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="ukryte-koszty-ujawnione"><i aria-hidden="true" class="bi bi-eye-slash" style="color: var(--bim-orange);"></i> 1. Ukryte koszty ujawnione</h3>
-<p>Wiemy czego inni nie widzą: - Wymogi uszczelnień akustycznych - Testy ppoż. i certyfikacja - Koszty sprzętu dostępowego elewacji - Roboty tymczasowe konstrukcyjne - Narzuty koordynacyjne - Rezerwy pogodowe</p>
-</section>
-<section class="level3 benefit-card" id="zgodność-wbudowana" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="zgodność-wbudowana"><i aria-hidden="true" class="bi bi-check-circle" style="color: var(--bim-orange);"></i> 2. Zgodność wbudowana</h3>
-<p>Od pierwszego dnia, nie odkrywana podczas budowy: - Klasy ogniowe (standardy AS, BS, EN) - Obliczenia konstrukcyjne - Testy obciążenia wiatrem - Testy wydajności akustycznej - Zatwierdzenia urzędów - Certyfikacja zewnętrzna</p>
-</section>
-<section class="level3 benefit-card" id="rzeczywistość-montażu" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="rzeczywistość-montażu"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange);"></i> 3. Rzeczywistość montażu</h3>
-<p>Stawki robocizny oparte na: - Faktycznej wydajności ekip - Ograniczeniach dostępu do placu - Czynnikach wpływu pogody - Wymogach koordynacji - <strong>Wykonywaliśmy te prace</strong> - nie teoretyczne liczby z podręczników</p>
-</section>
-<section class="level3 benefit-card" id="wiedza-materiałowa" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="wiedza-materiałowa"><i aria-hidden="true" class="bi bi-box-seam" style="color: var(--bim-orange);"></i> 4. Wiedza materiałowa</h3>
-<p>Głęboka ekspertyza producentów: - Wiemy które systemy współpracują - Rozumiemy czasy dostaw (4-16 tygodni) - Śledzimy ryzyko zmienności cen - Identyfikujemy równoważne alternatywy - Kingspan ≠ Metecno ≠ Ruukki w kosztach montażu</p>
-</section>
-<section class="level3 benefit-card" id="zarządzanie-ryzykiem" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="zarządzanie-ryzykiem"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange);"></i> 5. Zarządzanie ryzykiem</h3>
-<p>Każdy pakiet zawiera: - Kompleksowy rejestr ryzyk - Oceny prawdopodobieństwa - Analizę wpływu - Strategie mitygacji - Rekomendacje rezerw - Opcje optymalizacji wartości</p>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="gotowy-na-nowy-wymiar-kosztorysowania"></span>
+<span aria-hidden="true" id="potrzebujesz-natychmiastowej-pomocy"></span>
+<h2>Prześlij dokumentację branży</h2>
+<p>Prześlij rysunki i specyfikację branży, opis pakietu, wydany przedmiar oraz termin wyceny.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-</section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czym różni się kosztorysowanie specjalistyczne od ogólnego?</strong></p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div class="faq-answer">
-<p>O: Chodzi o znajomość montażu, nie tylko cen. Systemy ognioodporne wymagają określonej sekwencji prac, elewacje są zależne od pogody i dostępu, a połączenia konstrukcyjne mają ukrytą pracochłonność. Wyceniamy te czynniki osobno, zamiast chować je w narzucie.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy pracujecie tylko z konkretnymi systemami materiałowymi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Nie. Mamy doświadczenie ze wszystkimi głównymi systemami (Knauf, Gyproc, Siniat, Kingspan, Trespa, Hilti itp.) i możemy wycenić produkty dowolnego producenta. Nasza ekspertyza polega na zrozumieniu charakterystyk montażu i wydajności, a nie lojalności wobec marki. Często dostarczamy alternatywy optymalizacji wartości używając różnych systemów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie wycenić pakiety tylko materiałowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Dostarczamy kosztorysy dla pakietów tylko materiałowych, tylko montażowych lub kompletnych materiał + montaż. Każdy wymaga różnych rozważań dotyczących współczynników strat, logistyki i alokacji ryzyka. Dostawy zazwyczaj uwzględniają 5-8% strat, podczas gdy pakiety montażowe uwzględniają 10-15% strat w zależności od złożoności.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie wymogi zgodności?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Od początku budżetujemy wszystkie koszty testów, certyfikacji i zatwierdzeń. Obejmuje to klasy ogniowe (AS 1530.4, BS 476, EN 13501), testy obciążeniowe konstrukcji, testy wydajności elewacji i zatwierdzenia urzędów. Te koszty, często 3-8% wartości pakietu, są regularnie pomijane w ogólnych kosztorysach.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jakie informacje potrzebujecie do przygotowania kosztorysu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Idealnie: rysunki architektoniczne, specyfikacje, preferencje materiałowe i wszelkie wymogi wydajności (klasy ogniowe, wydajność akustyczna, obciążenia wiatrem). W przypadku złożonych projektów możemy poprosić o rysunki konstrukcyjne i plany koordynacyjne. Możemy pracować z wstępnymi informacjami i doprecyzować w miarę pojawiania się szczegółów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy dostarczacie alternatywy optymalizacji wartości?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Każdy kosztorys specjalistyczny zawiera rekomendacje optymalizacji wartości: alternatywne systemy materiałowe, inne metody montażu i zamienniki równoważne pod względem parametrów. Przy każdej opcji podajemy różnicę kosztu i warunek, który trzeba spełnić, żeby ją zastosować.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jakie rozmiary projektów obsługujecie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Pracujemy nad projektami od małych zabudów (500 m²) po duże inwestycje (50 000+ m²). Złożoność branży specjalistycznej ma większe znaczenie niż całkowity rozmiar projektu — elewacja budynku wysokiego jest bardziej złożona niż pakiet suchej zabudowy dużego magazynu. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy wspieracie procesy przetargowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Zapewniamy pełne wsparcie przetargowe: przedmiar, szczegółowy podział kosztów, analiza ryzyka, przygotowanie dokumentów przetargowych i ocena wykonawców. Nasze kosztorysy dają pewność w składaniu ofert. Możemy również uczestniczyć w rozmowach przetargowych i negocjacjach.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak szybko możecie dostarczyć kosztorys?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Standardowy czas to 2–3 tygodnie dla pełnego kosztorysu specjalistycznego. Przy pilnych terminach pracujemy w trybie przyspieszonym: 5–7 dni roboczych. Wstępny kosztorys budżetowy do studium wykonalności wydajemy w ciągu 48 godzin.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy pracujecie międzynarodowo?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Choć mamy siedzibę w Polsce, posiadamy szerokie doświadczenie ze standardami EU, UK i australijskimi. Ukończyliśmy projekty w całej Europie, Azji-Pacyfiku i na Bliskim Wschodzie. Nasze kosztorysy uwzględniają czynniki lokalizacji dla kosztów robocizny i materiałów.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowy-na-nowy-wymiar-kosztorysowania">
-<h2 class="anchored" data-anchor-id="gotowy-na-nowy-wymiar-kosztorysowania">Gotowy na Nowy Wymiar Kosztorysowania?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Nie Pozwól by Ukryta Złożoność Zwiększyła Twój Budżet
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Otrzymaj kosztorysy od specjalistów którzy faktycznie wykonywali te prace.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-<i aria-hidden="true" class="bi bi-clipboard-check"></i> Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Rysunki, specyfikacja i zakres pakietu. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-<i aria-hidden="true" class="bi bi-calculator"></i> Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Sucha zabudowa, ppoż., elewacje, konstrukcje</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat doświadczenia w EU, UK i Australii</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Założenia i wyłączenia wypisane w kosztorysie</strong>
-</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="kto-prowadzi-kosztorysowanie">
-<h2 class="anchored" data-anchor-id="kto-prowadzi-kosztorysowanie">Kto prowadzi kosztorysowanie</h2>
-<div class="credentials-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 48px 0; text-align: center;">
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-award-fill" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>Robert Kowalski</strong><br/>
-Kosztorysowanie i przedmiary</p>
-</div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-building" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>20 Lat</strong><br/>
-Doświadczenia</p>
-</div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-globe" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>Obsługujemy cały świat</strong><br/>
-Projekty Globalne</p>
-</div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-graph-up" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>NRM2, AS 4000, KNR</strong><br/>
-Standardy pomiaru</p>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-natychmiastowej-pomocy" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-natychmiastowej-pomocy">Potrzebujesz Natychmiastowej Pomocy?</h3>
-<p><strong>Zadzwoń:</strong> <a href="tel:+442032399967">+44 (0) 20 3239 9967</a> | <strong>Email:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
-<p><strong>Godziny pracy:</strong> poniedziałek–piątek, 9:00–17:00 CET | <strong>Czas reakcji:</strong> w ciągu jednego dnia roboczego</p>
-<p><strong>Tryb przyspieszony:</strong> dostępny dla pilnych przetargów (realizacja 48 h)</p>
-</section>
 </section>
 </div>
 </main> <!-- /main -->
@@ -1053,13 +655,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1456,18 +1051,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -210,42 +209,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Czy model jest potrzebny?",
+      "name": "Czy model jest potrzebny?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Nie. Większość dokumentacji, którą mierzymy, to rysunki 2D. Model przyspiesza pomiar elementów konstrukcyjnych i ułatwia powtórzenie przedmiaru po zmianie projektu, ale nie jest warunkiem."
+        "text": "Pracujemy też z dokumentacją 2D. Model ułatwia pomiar i ponowne zestawienie ilości po zmianach."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jakie formaty modelu odczytujecie?",
+      "name": "Jakie pliki IFC można przesłać?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: IFC wyeksportowany z Revita, ArchiCAD-a i Tekli. Napisz, z jakiego programu i w jakiej wersji IFC pochodzi plik — od tego zależy, ile danych da się z niego wyciągnąć."
+        "text": "Możesz przesłać eksport z Revita, Archicada lub Tekli. Podaj program i wersję IFC, abyśmy mogli sprawdzić zakres danych."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy ilości z modelu sprawdzacie ręcznie?",
+      "name": "Czy sprawdzacie ilości z modelu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, z rysunkami. Zestawienie z modelu jest punktem wyjścia, nie wynikiem. Elementy, których w modelu nie ma — wykończenia, roboty tymczasowe, roboty z pogranicza branż — mierzymy osobno."
+        "text": "Tak. Porównujemy je z rysunkami i detalami, a źródło ilości wskazujemy w zestawieniu."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy przedmiar da się wczytać do programu kosztorysowego?",
+      "name": "Czy przedmiar można wczytać do programu kosztorysowego?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Wydajemy plik do Normy PRO i Zuzi oraz plik wymiany ATH, a obok Excel i PDF. Pozycje mają podstawę nakładów KNR lub KNNR, więc wchodzą do kosztorysu bez przepisywania."
+        "text": "Możemy uzgodnić wydanie do Normy PRO lub Zuzi albo plik wymiany ATH."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Co, jeśli projekt zmieni się w trakcie?",
+      "name": "Co się dzieje po zmianie projektu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Przeliczamy zmienione elementy i wydajemy zestawienie różnic wobec poprzedniej wersji, żeby było widać, co się zmieniło i o ile. Zakres i cenę takiej aktualizacji uzgadniamy przed rozpoczęciem pracy."
+        "text": "Przeliczamy zmienione pozycje i możemy pokazać różnicę w stosunku do poprzedniej rewizji."
       }
     }
   ]
@@ -413,7 +412,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -497,145 +502,106 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="page-banner">
-<section class="level1 container" id="przedmiar-robót-z-modelu-bim-i-rysunków-2d">
-<h1>Przedmiar robót z modelu BIM i rysunków 2D</h1>
-<div class="page-banner-lead">
-<p>Ilości z modelu IFC, plików DWG albo rysunków PDF, sprawdzone ręcznie z dokumentacją i ułożone w pozycje, na których da się kosztorysować.</p>
+<div class="folio">
+<header class="folio-opening art-data">
+<div class="folio-copy">
+<span aria-hidden="true" id="przedmiar-robót-z-modelu-bim-i-rysunków-2d"></span>
+<div class="micro slash">Pomiar z IFC i rysunków</div>
+<h1>Przedmiar robót z modelu BIM i rysunków<span>.</span></h1>
+<p>Ilości z modelu IFC sprawdzamy z dokumentacją 2D. Roboty ujęte tylko na rysunkach mierzymy w tym samym układzie pozycji.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij model do sprawdzenia <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="przedmiar-czy-obmiar"></span>
+<span aria-hidden="true" id="dla-kogo"></span>
+<span aria-hidden="true" id="z-czego-mierzymy"></span>
+<span aria-hidden="true" id="model-ifc"></span>
+<span aria-hidden="true" id="pliki-dwg"></span>
+<span aria-hidden="true" id="rysunki-pdf"></span>
+<span aria-hidden="true" id="co-model-daje-a-czego-nie-da"></span>
+<span aria-hidden="true" id="wymóg-bim-w-zamówieniach-publicznych"></span>
+<span aria-hidden="true" id="przesyłasz-dokumentację"></span>
+<span aria-hidden="true" id="odpowiadamy-w-ciągu-jednego-dnia-roboczego"></span>
+<span aria-hidden="true" id="otrzymujesz-przedmiar"></span>
+<h2>Model i rysunki w jednym przedmiarze</h2>
+</div>
+<div>
+<p>Sprawdzamy rewizję modelu oraz to, które elementy mają wiarygodną geometrię i dane. Z IFC pobieramy ilości możliwe do zweryfikowania. Rzuty, przekroje i specyfikacje wykorzystujemy do kontroli oraz do pomiaru elementów opisanych poza modelem.</p>
+<p><strong>Przedmiar</strong> dotyczy robót planowanych. <strong>Obmiar</strong> dokumentuje rzeczywiście wykonany zakres na podstawie danych z pomiaru i dokumentacji budowy. Przy rozliczeniu uzgadniamy, jakie dane mają być podstawą pomiaru.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Model ścian i detale wykończenia</h2>
+<figure aria-hidden="true" class="folio-sketch art-skirting figure"></figure>
 </div>
-<div class="container">
-<section class="level2" id="przedmiar-czy-obmiar">
-<h2 class="anchored" data-anchor-id="przedmiar-czy-obmiar">Przedmiar czy obmiar</h2>
-<p>Przedmiar robót to ilości wyliczone z dokumentacji projektowej przed rozpoczęciem robót; obmiar to ilości robót już wykonanych, mierzone na budowie. Ta strona dotyczy przedmiaru.</p>
-</section>
-<section class="level2" id="dla-kogo">
-<h2 class="anchored" data-anchor-id="dla-kogo">Dla kogo</h2>
-<p>Wykonawcy i podwykonawcy przygotowujący ofertę, generalni wykonawcy sprawdzający przedmiar zamawiającego, zamawiający i inwestorzy, którzy mają projekt, a nie mają jeszcze ilości. Pracujemy zarówno na pełnym modelu BIM, jak i na komplecie rysunków w PDF — jedno i drugie da się zmierzyć rzetelnie, tylko innym nakładem pracy.</p>
-</section>
-<section class="level2" id="z-czego-mierzymy">
-<h2 class="anchored" data-anchor-id="z-czego-mierzymy">Z czego mierzymy</h2>
-<div class="feature-grid">
-<section class="level3 card-base" id="model-ifc">
-<h3 class="anchored" data-anchor-id="model-ifc">Model IFC</h3>
-<p>Pliki IFC wyeksportowane z Revita, ArchiCAD-a i Tekli. Z modelu pobieramy ilości elementów: powierzchnie ścian i stropów, kubatury, długości, liczby sztuk, wraz z przypisaniem do kondygnacji i typu.</p>
-</section>
-<section class="level3 card-base" id="pliki-dwg">
-<h3 class="anchored" data-anchor-id="pliki-dwg">Pliki DWG</h3>
-<p>Rzuty, przekroje i elewacje w DWG. Mierzymy z geometrii rysunku, a nie z podglądu, więc długości i powierzchnie wynikają z tego, co narysował projektant.</p>
-</section>
-<section class="level3 card-base" id="rysunki-pdf">
-<h3 class="anchored" data-anchor-id="rysunki-pdf">Rysunki PDF</h3>
-<p>Skalowana dokumentacja w PDF. Wolniej niż z modelu, ale w polskich postępowaniach najczęściej to właśnie jest cała dostępna dokumentacja.</p>
-</section>
+<div>
+<p>Model IFC pokazuje ściany trzonu, a rysunki architektoniczne podają układ okładzin oraz wysokość cokołu. Objętość ścian sprawdzamy z przekrojami. Okładziny i cokoły mierzymy z rysunków i przypisujemy do osobnych pozycji.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie do dokumentacji.</strong> Czy wymiary otworów w modelu odpowiadają najnowszemu zestawieniu stolarki? Wskazujemy obie rewizje i pozycje, które zmienią się po rozstrzygnięciu rozbieżności.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="co-model-daje-a-czego-nie-da">
-<h2 class="anchored" data-anchor-id="co-model-daje-a-czego-nie-da">Co model daje, a czego nie da</h2>
-<p>Model daje szybko i powtarzalnie to, co ktoś w nim wymodelował: powierzchnie i kubatury elementów konstrukcyjnych, ściany według typu, stropy, słupy, belki, liczby stolarki. Zestawienie z modelu można wygenerować w kilka godzin zamiast w kilka dni i przy zmianie projektu powtórzyć.</p>
-<p>Model nie daje wszystkiego, czego wymaga przedmiar do kosztorysu:</p>
-<ul>
-<li><strong>Otwory i ich krawędzie</strong> bywają odejmowane niekonsekwentnie albo wcale, zależnie od tego, jak ustawiono eksport</li>
-<li><strong>Wykończenia</strong> — posadzki, okładziny, malowanie, sufity podwieszane — często nie są osobnymi bryłami, tylko parametrem opisowym</li>
-<li><strong>Roboty tymczasowe</strong> — rusztowania, deskowania, zabezpieczenia, drogi technologiczne — z zasady nie istnieją w modelu i mierzy się je ręcznie</li>
-<li><strong>Roboty ziemne i zagospodarowanie terenu</strong> modelowane są rzadko i zwykle niekompletnie</li>
-<li><strong>Roboty z pogranicza branż</strong> nie należą w modelu do nikogo</li>
-</ul>
-<p>Dlatego ilości z modelu sprawdzamy ręcznie z rysunkami, a to, czego w modelu nie ma, mierzymy tak samo jak zawsze. Kosztorysowanie BIM 5D oznacza tylko tyle, że część ilości pobieramy z modelu — pozycje, podstawy nakładów i ceny powstają tak samo.</p>
-</section>
-<section class="level2" id="co-dostajesz">
-<h2 class="anchored" data-anchor-id="co-dostajesz">Co dostajesz</h2>
-<ul>
-<li><strong>Ilości według elementu, kondygnacji i budynku</strong>, w układzie, w którym da się je porównać z projektem</li>
-<li><strong>Pozycje z podstawą nakładów</strong> — KNR lub KNNR, z kalkulacją własną tam, gdzie katalog nie ma pozycji, opisaną osobno</li>
-<li><strong>Plik do programu kosztorysowego</strong> — Norma PRO, Zuzia, plik wymiany ATH — albo formularz w Excelu i wersja PDF</li>
-<li><strong>Wykaz założeń</strong> przy każdej pozycji, której dokumentacja nie rozstrzyga</li>
-<li><strong>Rejestr pytań do zamawiającego lub projektanta</strong>, zebrany w jedno pismo</li>
-</ul>
-<p>Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level2" id="wymóg-bim-w-zamówieniach-publicznych">
-<h2 class="anchored" data-anchor-id="wymóg-bim-w-zamówieniach-publicznych">Wymóg BIM w zamówieniach publicznych</h2>
-<p>Wymagania dotyczące stosowania metodyki BIM pojawiają się w polskich postępowaniach publicznych coraz częściej, na razie głównie przy większych inwestycjach kubaturowych i infrastrukturalnych, i zwykle jako element opisu przedmiotu zamówienia, a nie jako warunek udziału. Dla wykonawcy oznacza to w praktyce dwie rzeczy: model trzeba umieć odczytać, a wydany przedmiar musi dać się powiązać z elementami modelu. Obie robimy standardowo. Jeżeli dokumentacja postępowania stawia wymagania co do formatu wymiany albo poziomu szczegółowości modelu, prześlij ją razem z projektem — sprawdzimy je przed rozpoczęciem pomiaru.</p>
-</section>
-<section class="level2" id="co-nam-przesłać">
-<h2 class="anchored" data-anchor-id="co-nam-przesłać">Co nam przesłać</h2>
-<p>Model IFC, jeśli istnieje, albo rysunki w DWG lub PDF, specyfikację techniczną wykonania i odbioru robót, przedmiar zamawiającego, jeśli został wydany, oraz termin. Przy modelu przydaje się informacja, z jakiego programu i w jakiej wersji IFC został wyeksportowany.</p>
-</section>
-<section class="level2" id="jak-pracujemy">
-<h2 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="przesyłasz-dokumentację">
-<h4 class="anchored" data-anchor-id="przesyłasz-dokumentację">Przesyłasz dokumentację</h4>
-<p>Model lub rysunki, specyfikacja, przedmiar zamawiającego, jeśli jest, oraz termin.</p>
-</section>
-<section class="level4 process-step" id="odpowiadamy-w-ciągu-jednego-dnia-roboczego">
-<h4 class="anchored" data-anchor-id="odpowiadamy-w-ciągu-jednego-dnia-roboczego">Odpowiadamy w ciągu jednego dnia roboczego</h4>
-<p>Potwierdzamy zakres, stałą cenę i termin wydania, ustalony pod Twój termin.</p>
-</section>
-<section class="level4 process-step" id="otrzymujesz-przedmiar">
-<h4 class="anchored" data-anchor-id="otrzymujesz-przedmiar">Otrzymujesz przedmiar</h4>
-<p>Ilości według elementu i kondygnacji, pozycje z podstawą nakładów, plik w Twoim formacie i wykaz założeń.</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="co-dostajesz"></span>
+<span aria-hidden="true" id="co-nam-przesłać"></span>
+<span aria-hidden="true" id="jak-pracujemy"></span>
+<span aria-hidden="true" id="ile-to-kosztuje"></span>
+<h2>Edytowalny przedmiar z podstawą pomiaru</h2>
+</div>
+<div>
+<p>Przekazujemy zestawienie ilości, źródła pomiaru, oznaczone rysunki i wykaz założeń. Na potrzeby wyceny w Polsce możemy przypisać podstawy KNR lub KNNR i uzgodnić wydanie do Normy PRO, Zuzi, ATH, Excela lub PDF. Przy kolejnych rewizjach możemy przygotować zestawienie zmian.</p>
+<p>W zamówieniu z wymaganiami BIM sprawdzamy zakres modelu i format wymiany podany w SWZ lub załącznikach. Jeżeli dokumentacja obejmuje wyłącznie rysunki, pomiar nadal jest możliwy.</p>
+<nav aria-label="Powiązane usługi"><p><a class="folio-link no-external" href="automatyczny-przedmiar-obmiar.html">Przedmiar i obmiar robót</a> · <a class="folio-link no-external" href="../index.html">Przedmiary robót i kosztorysy dla wykonawców</a></p></nav>
 </div>
 </section>
-<section class="level2" id="ile-to-kosztuje">
-<h2 class="anchored" data-anchor-id="ile-to-kosztuje">Ile to kosztuje</h2>
-<p>Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy model jest potrzebny?</summary>
+<p>Pracujemy też z dokumentacją 2D. Model ułatwia pomiar i ponowne zestawienie ilości po zmianach.</p>
+</details>
+<details>
+<summary>Jakie pliki IFC można przesłać?</summary>
+<p>Możesz przesłać eksport z Revita, Archicada lub Tekli. Podaj program i wersję IFC, abyśmy mogli sprawdzić zakres danych.</p>
+</details>
+<details>
+<summary>Czy sprawdzacie ilości z modelu?</summary>
+<p>Tak. Porównujemy je z rysunkami i detalami, a źródło ilości wskazujemy w zestawieniu.</p>
+</details>
+<details>
+<summary>Czy przedmiar można wczytać do programu kosztorysowego?</summary>
+<p>Możemy uzgodnić wydanie do Normy PRO lub Zuzi albo plik wymiany ATH.</p>
+</details>
+<details>
+<summary>Co się dzieje po zmianie projektu?</summary>
+<p>Przeliczamy zmienione pozycje i możemy pokazać różnicę w stosunku do poprzedniej rewizji.</p>
+</details>
+</div>
 </section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej zadawane pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy model jest potrzebny?</strong></p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="prześlij-dokumentację-lub-model"></span>
+<h2>Prześlij IFC i odpowiednie rysunki</h2>
+<p>Prześlij IFC, odpowiadający mu zestaw rysunków, specyfikację i wymagany układ przedmiaru. Podaj rewizje oraz termin.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div class="faq-answer">
-<p>O: Nie. Większość dokumentacji, którą mierzymy, to rysunki 2D. Model przyspiesza pomiar elementów konstrukcyjnych i ułatwia powtórzenie przedmiaru po zmianie projektu, ale nie jest warunkiem.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jakie formaty modelu odczytujecie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: IFC wyeksportowany z Revita, ArchiCAD-a i Tekli. Napisz, z jakiego programu i w jakiej wersji IFC pochodzi plik — od tego zależy, ile danych da się z niego wyciągnąć.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy ilości z modelu sprawdzacie ręcznie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, z rysunkami. Zestawienie z modelu jest punktem wyjścia, nie wynikiem. Elementy, których w modelu nie ma — wykończenia, roboty tymczasowe, roboty z pogranicza branż — mierzymy osobno.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy przedmiar da się wczytać do programu kosztorysowego?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Wydajemy plik do Normy PRO i Zuzi oraz plik wymiany ATH, a obok Excel i PDF. Pozycje mają podstawę nakładów KNR lub KNNR, więc wchodzą do kosztorysu bez przepisywania.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co, jeśli projekt zmieni się w trakcie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Przeliczamy zmienione elementy i wydajemy zestawienie różnic wobec poprzedniej wersji, żeby było widać, co się zmieniło i o ile. Zakres i cenę takiej aktualizacji uzgadniamy przed rozpoczęciem pracy.</p>
-</div>
-</div>
-</div>
-<p>Zobacz też: <a href="../uslugi/automatyczny-przedmiar-obmiar.html">przedmiar i obmiar robót</a> oraz <a href="../index.html">przedmiary robót i kosztorysy dla wykonawców</a>.</p>
-</section>
-<section class="level2" id="prześlij-dokumentację-lub-model">
-<h2 class="anchored" data-anchor-id="prześlij-dokumentację-lub-model">Prześlij dokumentację lub model</h2>
-<div class="callout-box text-center">
-<p>Prześlij jedną kondygnację albo jeden typ lokalu i zobacz, co wraca. Jeśli termin wypada w ciągu 72 godzin, zadzwoń.</p>
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
@@ -660,13 +626,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1063,18 +1022,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

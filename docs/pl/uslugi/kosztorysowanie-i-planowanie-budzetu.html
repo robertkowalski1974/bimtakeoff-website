@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -210,42 +209,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Czego potrzebujecie, żeby sporządzić kosztorys?",
+      "name": "Czy wystarczą rysunki 2D?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Rysunków w PDF lub DWG i specyfikacji technicznej. Jeśli zamawiający wydał przedmiar, prześlij go razem z dokumentacją — sprawdzimy go z rysunkami. Model IFC z Revita, ArchiCAD-a lub Tekli przyspiesza pomiar, ale nie jest potrzebny."
+        "text": "Tak. Możemy też skorzystać z modelu IFC. Zakres i szczegółowość zależą od przekazanych danych."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak dokładne są ilości?",
+      "name": "Jak pokazujecie brakujące informacje?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać."
+        "text": "Wskazujemy pozycje z pomiaru, pozycje oparte na założeniach i pytania wymagające odpowiedzi."
       }
     },
     {
       "@type": "Question",
-      "name": "P: W jakich programach kosztorysowych pracujecie?",
+      "name": "Czy można zamówić kosztorys w układzie zamawiającego?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Wydajemy pliki do Normy PRO i Zuzi, plik wymiany ATH, formularz cenowy w Excelu oraz PDF. Powiedz, w czym pracuje Twój kosztorysant, a w tym wydamy."
+        "text": "Tak. Zachowujemy wymagane pozycje i oznaczamy rozbieżności z dokumentacją."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy wyceniacie roboty już rozpoczęte?",
+      "name": "Czy aktualizujecie budżet w trakcie robót?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Do rozliczenia robót wykonanych sporządzamy obmiar, czyli ilości zmierzone na budowie, a nie przedmiar z dokumentacji. Te dwa dokumenty prowadzimy osobno."
+        "text": "Możemy przejąć uzgodnioną wersję bazową i zestawić ją z zamówieniami, rozliczeniami oraz zmianami."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Ile to kosztuje?",
+      "name": "Jak ustalacie cenę usługi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy."
+        "text": "Podajemy cenę za uzgodniony zakres przed rozpoczęciem pracy."
       }
     }
   ]
@@ -413,7 +412,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -497,215 +502,112 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<link href="../../css/home.css" rel="stylesheet"/>
-<link href="../../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-<div>
+<div class="folio">
+<header class="folio-opening art-cost">
+<div class="folio-copy">
 <div class="micro slash">Kosztorysowanie</div>
 <h1>Kosztorys ofertowy i planowanie budżetu<span>.</span></h1>
-<p>Wycenimy roboty na podstawie przedmiaru, rysunków lub modelu BIM. Przed złożeniem oferty sprawdzimy kosztorys ze specyfikacją.</p>
-<a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<p>Kosztorys z ilościami, cenami i założeniami przypisanymi do zakresu robót. Od pierwszego budżetu do zestawienia na potrzeby oferty.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Zapytaj o wycenę robót <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div aria-hidden="true" class="study-image detail-cost"></div>
 </div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Kosztorys</strong> to przedmiar robót pomnożony przez ceny: pozycje z podstawą nakładów (najczęściej KNR lub KNNR), ilości, ceny jednostkowe, narzuty i zestawienie robocizny, materiałów i sprzętu. <strong>Przedmiar</strong> to same ilości, wyliczone z dokumentacji projektowej przed rozpoczęciem robót; <strong>obmiar</strong> to ilości robót już wykonanych, mierzone na budowie. Kosztorysowanie BIM 5D oznacza tylko tyle, że ilości do przedmiaru pobieramy z modelu, zamiast mierzyć je wyłącznie z rysunków — pozycje, ceny i narzuty powstają tak samo.</p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="gdzie-kosztorysy-przestają-się-zgadzać"></span>
+<span aria-hidden="true" id="problem"></span>
+<span aria-hidden="true" id="co-to-kosztuje"></span>
+<span aria-hidden="true" id="co-robimy"></span>
+<span aria-hidden="true" id="dokumentacja-i-zakres"></span>
+<span aria-hidden="true" id="przedmiar"></span>
+<span aria-hidden="true" id="wycena"></span>
+<span aria-hidden="true" id="sprawdzenie-i-wydanie"></span>
+<span aria-hidden="true" id="kosztorys-z-podstawą-nakładów"></span>
+<span aria-hidden="true" id="format-którego-wymaga-zamawiający"></span>
+<span aria-hidden="true" id="wykaz-założeń"></span>
+<span aria-hidden="true" id="rejestr-pytań"></span>
+<h2>Budżet, który można aktualizować</h2>
 </div>
-<section class="level2" id="gdzie-kosztorysy-przestają-się-zgadzać">
-<h2 class="anchored" data-anchor-id="gdzie-kosztorysy-przestają-się-zgadzać">Gdzie kosztorysy przestają się zgadzać</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="problem" style="">
-<h3 class="anchored" data-anchor-id="problem">Problem</h3>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Przedmiar zamawiającego nie zgadza się z rysunkami, a pytania trzeba złożyć w terminie
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Pozycje bez podstawy nakładów, których nie da się porównać z ofertą konkurencji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Roboty z pogranicza dwóch branż, których nie policzył nikt
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Zmiana projektu na dwa dni przed terminem składania ofert
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Założenia przyjęte w cenach, których nikt nie zapisał
-</p>
+<div>
+<p>Dla inwestora porządkujemy budżet według elementów lub pakietów. Na wczesnym etapie pokazujemy pozycje wynikające z założeń. Przy kolejnych wydaniach projektu zastępujemy je pozycjami z pomiaru i zestawiamy różnice względem poprzedniej wersji.</p>
+<p>W kosztorysie ofertowym sprawdzamy przedmiar zamawiającego z projektem i STWiORB. W wycenie wykorzystujemy uzgodnione stawki, oferty dostawców i narzuty wykonawcy. Możemy zachować układ formularza cenowego, którego wymaga zamawiający.</p>
 </div>
-<section class="level4 callout-box" id="co-to-kosztuje" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="co-to-kosztuje">Co to kosztuje</h4>
+</section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Przykład z kosztorysu rozbudowy</h2>
+<figure aria-hidden="true" class="folio-sketch art-junction figure"></figure>
+</div>
+<div>
+<p>Nowa część budynku wymaga rozebrania fragmentu elewacji i wykonania połączenia z istniejącą konstrukcją. Rozbiórkę, zabezpieczenie i odtworzenie warstw ujmujemy w oddzielnych pozycjach. Każdą przypisujemy do odpowiedniego pakietu.</p>
 <blockquote class="blockquote">
-<p>Pozycja pominięta w kosztorysie ofertowym nie znika. Wraca jako robota do wykonania za cenę, której nikt nie przewidział w ofercie.</p>
+<p><strong>Pytanie do zakresu.</strong> Kto ma wykonać zabezpieczenie budynku do czasu zamknięcia elewacji? W kosztorysie wskazujemy założony pakiet i warunki wyceny, które trzeba potwierdzić.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="co-robimy" style="">
-<h3 class="anchored" data-anchor-id="co-robimy">Co robimy</h3>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Przedmiar sprawdzony z rysunkami i specyfikacją, z wykazem założeń
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Kosztorys z podstawą nakładów, narzutami i zestawieniem RMS
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Rejestr pytań do zamawiającego, złożony przed upływem terminu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Wycena wpływu zmiany projektowej na ofertę
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Plik w formacie, w którym pracuje Twój dział ofertowy
-</p>
 </div>
 </section>
+<section class="folio-section" id="inwestorski">
+<div>
+<h2>Kosztorys inwestorski</h2>
+</div>
+<div>
+<p>Jeśli zamawiający potrzebuje ustalić wartość zamówienia na roboty, uzgadniamy zakres kosztorysu inwestorskiego, podstawy cenowe i dokumenty do akt postępowania. Więcej szczegółów podajemy na stronie <a href="kosztorys-inwestorski-i-ofertowy.html">kosztorys inwestorski i ofertowy</a>.</p>
 </div>
 </section>
-<section class="level2" id="jak-pracujemy">
-<h2 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="dokumentacja-i-zakres">
-<h4 class="anchored" data-anchor-id="dokumentacja-i-zakres">Dokumentacja i zakres</h4>
-<p><strong>Czas trwania:</strong> 1 dzień roboczy</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Czytamy projekt, specyfikację i przedmiar zamawiającego</li>
-<li>Ustalamy, co wchodzi w zakres, a co zostaje po stronie innych branż</li>
-<li>Wskazujemy braki w dokumentacji, które wpłyną na cenę</li>
-</ul>
-<p><strong>Cena:</strong> Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-</section>
-<section class="level4 process-step" id="przedmiar">
-<h4 class="anchored" data-anchor-id="przedmiar">Przedmiar</h4>
-<p><strong>Czas trwania:</strong> zależnie od wielkości pakietu</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Mierzymy ilości z rysunków 2D, plików DWG lub modelu IFC</li>
-<li>Sprawdzamy ilości z modelu ręcznie z rysunkami</li>
-<li>Zapisujemy założenia tam, gdzie dokumentacja jest niekompletna</li>
-</ul>
-<p><strong>Rezultat:</strong> Przedmiar robót z wykazem założeń</p>
-</section>
-<section class="level4 process-step" id="wycena">
-<h4 class="anchored" data-anchor-id="wycena">Wycena</h4>
-<p><strong>Czas trwania:</strong> zależnie od wielkości pakietu</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Dobieramy podstawy nakładów (KNR, KNNR lub kalkulacja własna)</li>
-<li>Wprowadzamy ceny — Twoje lub z bazy Sekocenbud</li>
-<li>Uzgadniamy narzuty: koszty pośrednie, zysk, koszty zakupu</li>
-</ul>
-<p><strong>Rezultat:</strong> Kosztorys ofertowy z zestawieniem RMS</p>
-</section>
-<section class="level4 process-step" id="sprawdzenie-i-wydanie">
-<h4 class="anchored" data-anchor-id="sprawdzenie-i-wydanie">Sprawdzenie i wydanie</h4>
-<p><strong>Czas trwania:</strong> 1 dzień roboczy</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Porównujemy kosztorys ze specyfikacją pozycja po pozycji</li>
-<li>Zestawiamy tabelę elementów scalonych</li>
-<li>Wydajemy plik w formacie, którego wymaga zamawiający, oraz w PDF</li>
-</ul>
-<p><strong>Rezultat:</strong> Kosztorys gotowy do złożenia wraz z wykazem założeń</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="jak-pracujemy"></span>
+<span aria-hidden="true" id="co-dostajesz"></span>
+<h2>Co zawiera wydanie</h2>
+</div>
+<div>
+<p>Edytowalny kosztorys ze źródłami ilości i cen, wykazem założeń oraz zestawieniem różnic wobec wcześniejszej wersji, jeśli jest dostępna. Możemy przygotować tabelę elementów scalonych, zestawienie RMS oraz pliki do Normy PRO, Zuzi, ATH, Excela lub PDF.</p>
 </div>
 </section>
-<section class="level2" id="co-dostajesz">
-<h2 class="anchored" data-anchor-id="co-dostajesz">Co dostajesz</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="kosztorys-z-podstawą-nakładów">
-<h3 class="anchored" data-anchor-id="kosztorys-z-podstawą-nakładów"><i aria-hidden="true" class="bi bi-list-ol" style="color: var(--bim-orange); margin-right: 12px;"></i>Kosztorys z podstawą nakładów</h3>
-<p>Pozycje z KNR lub KNNR, kalkulacje własne tam, gdzie katalog nie ma pozycji. Każda kalkulacja własna opisana.</p>
-</section>
-<section class="level3 feature-card" id="format-którego-wymaga-zamawiający">
-<h3 class="anchored" data-anchor-id="format-którego-wymaga-zamawiający"><i aria-hidden="true" class="bi bi-file-earmark-spreadsheet" style="color: var(--bim-orange); margin-right: 12px;"></i>Format, którego wymaga zamawiający</h3>
-<p>Norma PRO, Zuzia, plik ATH, formularz cenowy w Excelu albo układ Twojego działu ofertowego.</p>
-</section>
-<section class="level3 feature-card" id="wykaz-założeń">
-<h3 class="anchored" data-anchor-id="wykaz-założeń"><i aria-hidden="true" class="bi bi-clipboard-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Wykaz założeń</h3>
-<p>Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level3 feature-card" id="rejestr-pytań">
-<h3 class="anchored" data-anchor-id="rejestr-pytań"><i aria-hidden="true" class="bi bi-question-circle" style="color: var(--bim-orange); margin-right: 12px;"></i>Rejestr pytań</h3>
-<p>Rozbieżności między rysunkami, specyfikacją i przedmiarem zbieramy w jedno pismo do zamawiającego.</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy wystarczą rysunki 2D?</summary>
+<p>Tak. Możemy też skorzystać z modelu IFC. Zakres i szczegółowość zależą od przekazanych danych.</p>
+</details>
+<details>
+<summary>Jak pokazujecie brakujące informacje?</summary>
+<p>Wskazujemy pozycje z pomiaru, pozycje oparte na założeniach i pytania wymagające odpowiedzi.</p>
+</details>
+<details>
+<summary>Czy można zamówić kosztorys w układzie zamawiającego?</summary>
+<p>Tak. Zachowujemy wymagane pozycje i oznaczamy rozbieżności z dokumentacją.</p>
+</details>
+<details>
+<summary>Czy aktualizujecie budżet w trakcie robót?</summary>
+<p>Możemy przejąć uzgodnioną wersję bazową i zestawić ją z zamówieniami, rozliczeniami oraz zmianami.</p>
+</details>
+<details>
+<summary>Jak ustalacie cenę usługi?</summary>
+<p>Podajemy cenę za uzgodniony zakres przed rozpoczęciem pracy.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="inwestorski">
-<h2 class="anchored" data-anchor-id="inwestorski">Kosztorys inwestorski</h2>
-<p>Kosztorys inwestorski to dokument zamawiającego, nie wykonawcy. Służy do ustalenia szacunkowej wartości zamówienia przed wszczęciem postępowania i sporządza się go zgodnie z rozporządzeniem w sprawie określenia metod i podstaw sporządzania kosztorysu inwestorskiego. Sporządzamy go razem z przedmiarem, założeniami wyjściowymi, tabelą elementów scalonych i zestawieniem RMS.</p>
-<p>Jeśli pracujemy dla zamawiającego przy danym postępowaniu, mówimy o tym wykonawcy, który zgłosi się później, i odwrotnie.</p>
-<p>Pełny opis obu dokumentów, podstaw cenowych i formatów: <a href="../uslugi/kosztorys-inwestorski-i-ofertowy.html">kosztorys inwestorski i kosztorys ofertowy</a>.</p>
-</section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej zadawane pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czego potrzebujecie, żeby sporządzić kosztorys?</strong></p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="prześlij-dokumentację-do-najbliższego-przetargu"></span>
+<span aria-hidden="true" id="potrzebujesz-odpowiedzi-dzisiaj"></span>
+<h2>Prześlij dokumentację do wyceny</h2>
+<p>Prześlij aktualną dokumentację, STWiORB, przedmiar lub formularz cenowy oraz datę złożenia oferty lub zatwierdzenia budżetu.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div class="faq-answer">
-<p>O: Rysunków w PDF lub DWG i specyfikacji technicznej. Jeśli zamawiający wydał przedmiar, prześlij go razem z dokumentacją — sprawdzimy go z rysunkami. Model IFC z Revita, ArchiCAD-a lub Tekli przyspiesza pomiar, ale nie jest potrzebny.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak dokładne są ilości?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: W jakich programach kosztorysowych pracujecie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wydajemy pliki do Normy PRO i Zuzi, plik wymiany ATH, formularz cenowy w Excelu oraz PDF. Powiedz, w czym pracuje Twój kosztorysant, a w tym wydamy.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy wyceniacie roboty już rozpoczęte?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Do rozliczenia robót wykonanych sporządzamy obmiar, czyli ilości zmierzone na budowie, a nie przedmiar z dokumentacji. Te dwa dokumenty prowadzimy osobno.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Ile to kosztuje?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="prześlij-dokumentację-do-najbliższego-przetargu">
-<h2 class="anchored" data-anchor-id="prześlij-dokumentację-do-najbliższego-przetargu">Prześlij dokumentację do najbliższego przetargu</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Kosztorys w formacie, którego wymaga zamawiający
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Prześlij jeden pakiet i zobacz, co wraca. W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-odpowiedzi-dzisiaj" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-odpowiedzi-dzisiaj">Potrzebujesz odpowiedzi dzisiaj?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny pracy:</strong> poniedziałek–piątek, 9:00–19:00 czasu polskiego</p>
-</section>
 </section>
 </div>
 </main> <!-- /main -->
@@ -729,13 +631,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1132,18 +1027,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

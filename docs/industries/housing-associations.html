@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/industries/housing-associations.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Housing association cost estimation for social housing, refurbishments and thermal modernisation. 3-10 day turnaround, grant-funded projects." name="description"/>
+<meta content="Quantity takeoffs and cost estimates for housing association refurbishments, including window replacements, insulation and works in occupied homes." name="description"/>
 <title>BIM Takeoff - Housing Association Cost Estimation | Social Housing</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Housing Association Cost Estimation | Social Housing" name="twitter:title"/>
-<meta content="Housing association cost estimation for social housing, refurbishments and thermal modernisation. 3-10 day turnaround, grant-funded projects." name="twitter:description"/>
+<meta content="Quantity takeoffs and cost estimates for housing association refurbishments, including window replacements, insulation and works in occupied homes." name="twitter:description"/>
 <!-- Organization Structured Data (Global) -->
 <script type="application/ld+json">
 {
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -266,7 +266,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 }
 </script>
 <meta content="BIM Takeoff - Housing Association Cost Estimation | Social Housing" property="og:title"/>
-<meta content="Housing association cost estimation for social housing, refurbishments and thermal modernisation. 3-10 day turnaround, grant-funded projects." property="og:description"/>
+<meta content="Quantity takeoffs and cost estimates for housing association refurbishments, including window replacements, insulation and works in occupied homes." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
@@ -277,58 +277,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can you help with grant funding applications?",
+      "name": "How do you handle flats we cannot survey yet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we regularly prepare detailed cost documentation for grant funding applications including Social Housing Decarbonisation Fund, Affordable Homes Programme, and local authority grants. We provide the cost breakdowns and specifications required by funding bodies."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle properties with different conditions and sizes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We create property archetypes based on building type, size, and condition, then calculate costs for each archetype. This provides accurate per-unit costs while maintaining detailed breakdowns for the overall programme."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you provide materials for resident consultation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we prepare resident-friendly consultation materials including visual presentations, cost breakdown summaries, alternative option comparisons, and Q&A documentation suitable for member assemblies and individual consultations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What about estimating for occupied properties?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We specialise in occupied building works. Our estimates include phasing strategies, protection measures, decanting costs (where necessary), resident liaison time, and the cost premium for working around occupants (typically 10-15% additional)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How accurate are estimates for Decent Homes compliance?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Accuracy depends on the quality of the stock condition survey we are given. We include contingencies (5-10%) for properties where the survey reveals uncertainties, and we flag the assumption rather than absorb it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you approach value engineering for tight budgets?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We identify value engineering opportunities without compromising quality or compliance. This includes optimising specifications, exploring alternative materials, value-analysing phasing options, and maximising volume discounts through strategic procurement."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s your fee structure for housing association projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees scale with programme size and complexity. Contact us for a specific quote."
+        "text": "We identify which quantities come from surveyed flats and which rely on a representative type. We list the outstanding visits and the assumptions that could change the quantities."
       }
     }
   ]
@@ -481,7 +433,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -559,480 +517,80 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 <div>
 <div class="description">
-    Housing association cost estimation for social housing, refurbishments and thermal modernisation. 3-10 day turnaround, grant-funded projects.
+    Quantity takeoffs and cost estimates for housing association refurbishments, including window replacements, insulation and works in occupied homes.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-housing">
+<div class="folio-copy">
+<div class="micro slash">Housing associations</div>
+<h1 id="housing-association-cost-estimation">Costing works in occupied homes<span>.</span></h1>
+<p>We measure new-build and refurbishment packages for housing associations. For works in occupied homes, we record the scope and access allowances by property, block and phase.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="housing-association-cost-estimation">
-<h1>Housing Association Cost Estimation</h1>
-<section class="level3" id="expert-costing-for-social-housing-affordable-housing-projects">
-<h3 class="anchored" data-anchor-id="expert-costing-for-social-housing-affordable-housing-projects">Expert Costing for Social Housing &amp; Affordable Housing Projects</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="housing-associations-the-value-for-money-challenge">
+<div>
+<span id="housing-association-project-types"></span>
+<div class="micro slash">Illustrative example</div>
+<h2>Who makes good the window reveal?</h2>
+<p>A housing association is replacing windows and adding external wall insulation. The window package includes the frames. The tender documents must also allocate the extended sills, insulated reveals and internal making good.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-housing figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>From 50-unit refurbishments to 500+ unit new builds. Delivered in 3-10 days from data receipt.</p>
+<section class="folio-section" id="key-cost-drivers-in-housing-association-projects">
+<div>
+<span id="our-housing-association-estimation-process"></span>
+<div class="micro slash">Quantity takeoff</div>
+<h2>Measure the openings and the extras</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Social Housing Expertise</strong> - Decent Homes Standard compliance
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Grant Funding Support</strong> - Documentation for funding applications
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>International Experience</strong> - UK housing associations and ALMOs
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="housing-associations-the-value-for-money-challenge">
-<h2 class="anchored" data-anchor-id="housing-associations-the-value-for-money-challenge">Housing Associations: The Value-for-Money Challenge</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="industry-challenges" style="">
-<h3 class="anchored" data-anchor-id="industry-challenges">Industry Challenges</h3>
-<p>Housing associations and cooperatives face unique pressures with limited budgets:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Tight budgets</strong> - Every £100 per unit matters to viability
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Grant funding</strong> - Complex application requirements
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Resident consultation</strong> - Tenant engagement obligations
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Compliance standards</strong> - Decent Homes, EPC requirements
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Occupied works</strong> - Minimal disruption to residents
-</p>
-</div>
-<section class="level4 callout-box" id="the-risk" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-risk">The Risk</h4>
-<blockquote class="blockquote">
-<p>“A 5% cost overrun on a 200-unit refurbishment programme worth £4M represents £200,000+ in unbudgeted costs. With fixed grant funding and resident consultation requirements, accurate cost estimation is essential for project viability.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="our-housing-association-solution" style="">
-<h3 class="anchored" data-anchor-id="our-housing-association-solution">Our Housing Association Solution</h3>
-<p>Specialised 5D BIM for social housing and cooperative projects:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3-10 days</strong> for complete estimate (vs 6-8 weeks traditional)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Grant funding expertise</strong> - Documentation for applications
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Compliance knowledge</strong> - Decent Homes, EPC C by 2030
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Value engineering</strong> - Maximise impact per pound spent
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Resident-friendly</strong> - Phasing for occupied buildings
-</p>
-</div>
-<section class="level4 callout-box" id="proven-results" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="proven-results">Proven Results</h4>
+<div>
 <ul>
-<li><strong>Extensive social housing experience</strong> across UK housing associations and ALMOs</li>
-<li><strong>Large-scale refurbishment programmes</strong> - Multi-million pound projects</li>
-<li><strong>Average 7 days</strong> from design to detailed estimate</li>
+<li>Count windows by type, size and elevation. Record openings that differ from the standard detail.</li>
+<li>Measure insulation on the wall face and at reveals separately. Schedule sill extensions and trims against the window references.</li>
+<li>List access, protection and return visits by block or phase. Use the occupancy and access requirements in the brief.</li>
 </ul>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</section>
-</section>
+<h3>What you receive</h3>
+<p>A schedule by property or block, with separate lines for window replacement, insulation and making good. A scope note records the tender package for each item.</p>
 </div>
 </section>
-<section class="level2" id="housing-association-specific-services">
-<h2 class="anchored" data-anchor-id="housing-association-specific-services">Housing Association-Specific Services</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="fast-track-estimation">
-<h3 class="anchored" data-anchor-id="fast-track-estimation"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;"></i>Fast-Track Estimation</h3>
-<p><strong>3-10 Day Turnaround</strong></p>
-<p>Perfect for: - Grant funding applications - Resident consultation packs - Tender preparation - Feasibility studies</p>
-<p><a href="../services/fast-track-cost-control.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="compliance-costing">
-<h3 class="anchored" data-anchor-id="compliance-costing"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Compliance Costing</h3>
-<p><strong>Decent Homes &amp; EPC</strong></p>
-<p>Expert knowledge of: - Decent Homes Standard - EPC C by 2030 requirements - Building Safety Act (HRB) - Thermal performance upgrades</p>
-<p><a href="../services/trade-specific-specialist-services.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="grant-funding-support">
-<h3 class="anchored" data-anchor-id="grant-funding-support"><i aria-hidden="true" class="bi bi-cash-stack" style="color: var(--bim-orange); margin-right: 12px;"></i>Grant Funding Support</h3>
-<p><strong>Application Documentation</strong></p>
-<p>Full support for: - Social Housing Decarbonisation Fund - Affordable Homes Programme - Local authority grants - Regional development funds</p>
-<p><a href="../services/bid-writing-management.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="multi-scenario-analysis">
-<h3 class="anchored" data-anchor-id="multi-scenario-analysis"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Multi-Scenario Analysis</h3>
-<p><strong>Compare Upgrade Options</strong></p>
-<p>Analyse impact of: - Different insulation strategies - Heating system alternatives - Window replacement options - Solar PV configurations</p>
-<p><a href="../services/multi-scenario-analysis.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="resident-consultation">
-<h3 class="anchored" data-anchor-id="resident-consultation"><i aria-hidden="true" class="bi bi-people" style="color: var(--bim-orange); margin-right: 12px;"></i>Resident Consultation</h3>
-<p><strong>Engagement Support</strong></p>
-<p>Materials for: - Cost breakdown summaries - Visual presentations - Alternative option comparisons - Q&amp;A documentation</p>
-<p><a href="../services/comprehensive-reporting.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="phasing-programming">
-<h3 class="anchored" data-anchor-id="phasing-programming"><i aria-hidden="true" class="bi bi-calendar-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Phasing &amp; Programming</h3>
-<p><strong>Occupied Building Works</strong></p>
-<p>Critical for: - Minimize resident disruption - Decanting strategies - Access coordination - Seasonal work planning</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
+<section class="folio-section folio-muted" id="frequently-asked-questions">
+<div>
+<h2>Tender questions</h2>
 </div>
-</section>
-<section class="level2" id="housing-association-project-types">
-<h2 class="anchored" data-anchor-id="housing-association-project-types">Housing Association Project Types</h2>
-<section class="level3" id="understanding-social-housing-complexity" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="understanding-social-housing-complexity">Understanding Social Housing Complexity</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="new-build-social-housing" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="new-build-social-housing">New Build Social Housing</h4>
-<p><strong>Units:</strong> 50-200 dwellings<br/>
-<strong>Type:</strong> Affordable housing<br/>
-<strong>Complexity:</strong> Medium<br/>
-<strong>Timeline:</strong> 5-8 days<br/>
-<strong>Typical Cost:</strong> £1,600-2,200/sqm</p>
-<p><strong>Characteristics:</strong> - 2-3 storey construction - Standard specifications - Homes England grant funded - Mixed tenure (social rent, shared ownership) - Basic amenities - Cost-per-unit focus</p>
-</section>
-<section class="level4" id="stock-refurbishment" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="stock-refurbishment">Stock Refurbishment</h4>
-<p><strong>Units:</strong> 100-500+ properties<br/>
-<strong>Type:</strong> Planned maintenance<br/>
-<strong>Complexity:</strong> Medium-High<br/>
-<strong>Timeline:</strong> 6-9 days<br/>
-<strong>Typical Cost:</strong> £8,000-25,000/unit</p>
-<p><strong>Characteristics:</strong> - Kitchen &amp; bathroom replacement - Heating system upgrades - Window &amp; door replacement - External wall insulation - Roof replacement - Occupied properties - Decent Homes compliance</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="key-cost-drivers-in-housing-association-projects">
-<h2 class="anchored" data-anchor-id="key-cost-drivers-in-housing-association-projects">Key Cost Drivers in Housing Association Projects</h2>
-<section class="level3" id="typical-refurbishment-programme-breakdown-per-unit" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h3 class="anchored" data-anchor-id="typical-refurbishment-programme-breakdown-per-unit">Typical Refurbishment Programme Breakdown (per unit)</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 24px 0;">
-<section class="level4" id="internal-upgrades-40-50" style="">
-<h4 class="anchored" data-anchor-id="internal-upgrades-40-50">Internal Upgrades (40-50%)</h4>
+<div>
+<details>
+<summary>How do you handle flats we cannot survey yet?</summary>
+<p>We identify which quantities come from surveyed flats and which rely on a representative type. We list the outstanding visits and the assumptions that could change the quantities.</p>
+</details>
+<h3 id="housing-association-specific-services">Related services</h3>
+<span id="why-choose-bim-takeoff-for-housing-associations"></span>
 <ul>
-<li>Kitchen replacement: £3,000-5,000/unit</li>
-<li>Bathroom replacement: £2,500-4,000/unit</li>
-<li>Heating system: £2,000-3,500/unit</li>
-<li>Electrical rewiring: £1,500-2,500/unit</li>
-<li><strong>Subtotal:</strong> £9,000-15,000/unit</li>
-</ul>
-</section>
-<section class="level4" id="external-works-25-35" style="">
-<h4 class="anchored" data-anchor-id="external-works-25-35">External Works (25-35%)</h4>
-<ul>
-<li>External wall insulation: £4,000-7,000/unit</li>
-<li>Window replacement: £2,000-3,500/unit</li>
-<li>Roof works: £1,500-3,000/unit</li>
-<li>External doors: £800-1,200/unit</li>
-<li><strong>Subtotal:</strong> £8,300-14,700/unit</li>
-</ul>
-</section>
-<section class="level4" id="building-services-10-15" style="">
-<h4 class="anchored" data-anchor-id="building-services-10-15">Building Services (10-15%)</h4>
-<ul>
-<li>Communal heating upgrades: £1,000-2,000/unit</li>
-<li>Electrical distribution: £800-1,500/unit</li>
-<li>Ventilation systems: £500-1,000/unit</li>
-<li>Fire alarm upgrades: £400-800/unit</li>
-<li><strong>Subtotal:</strong> £2,700-5,300/unit</li>
-</ul>
-</section>
-<section class="level4" id="other-costs-10-15" style="">
-<h4 class="anchored" data-anchor-id="other-costs-10-15">Other Costs (10-15%)</h4>
-<ul>
-<li>Asbestos surveys/removal: £500-1,200/unit</li>
-<li>Decanting costs: £800-1,500/unit</li>
-<li>Professional fees (8-10%): £1,600-3,000/unit</li>
-<li>Contingency (5-8%): £1,000-2,000/unit</li>
-<li><strong>Subtotal:</strong> £3,900-7,700/unit</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); border-radius: 8px;">
-<h3 class="anchored" style="color: #FFFFFF; margin-top: 0;">
-Total Typical Range: £23,900-42,700 per unit
-</h3>
-<p style="color: #FFFFFF; font-style: italic;">
-(Comprehensive Decent Homes refurbishment programme)
-</p>
-<p style="color: #FFFFFF;">
-<strong>NOTE:</strong> Actual costs vary significantly based on:
-</p>
-<ul style="color: #FFFFFF; text-align: left; display: inline-block;">
-<li>
-Property age and condition
-</li>
-<li>
-Building type (low-rise vs high-rise)
-</li>
-<li>
-Occupied vs vacant possession
-</li>
-<li>
-Scope of works (full vs partial upgrade)
-</li>
-<li>
-EPC improvement targets (C, B, or A rating)
-</li>
-<li>
-Local labour and material rates
-</li>
+<li><a class="folio-link no-external" href="../services/fast-track-cost-control.html">Cost control</a></li>
+<li><a class="folio-link no-external" href="../services/trade-specific-specialist-services.html">Specialist trade takeoffs</a></li>
+<li><a class="folio-link no-external" href="../services/bid-writing-management.html">Tender support</a></li>
+<li><a class="folio-link no-external" href="../services/multi-scenario-analysis.html">Option comparisons</a></li>
+<li><a class="folio-link no-external" href="../services/comprehensive-reporting.html">Cost reporting</a></li>
+<li><a class="folio-link no-external" href="../services/construction-logistics.html">Construction logistics</a></li>
 </ul>
 </div>
 </section>
-</section>
-<section class="level2" id="our-housing-association-estimation-process">
-<h2 class="anchored" data-anchor-id="our-housing-association-estimation-process">Our Housing Association Estimation Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-assessment-data-review">
-<h4 class="anchored" data-anchor-id="initial-assessment-data-review">Initial Assessment &amp; Data Review</h4>
-<p><strong>Day 1 (4-6 hours)</strong></p>
-<p><strong>What We Do:</strong> - Review stock condition surveys - Examine property types and archetypes - Study compliance requirements - Assess grant funding criteria - Identify resident consultation needs</p>
-<p><strong>Client Provides:</strong> - Stock condition data - Property surveys - Current EPC ratings - Grant funding requirements - Resident engagement plans</p>
-<p><strong>Output:</strong> Project scope confirmation</p>
-</section>
-<section class="level4 process-step" id="scope-definition-quantification">
-<h4 class="anchored" data-anchor-id="scope-definition-quantification">Scope Definition &amp; Quantification</h4>
-<p><strong>Days 1-4</strong></p>
-<p><strong>What We Do:</strong> - Define upgrade specifications - Quantify per property archetype - Calculate volume discounts - Assess phasing requirements - Map resident impact</p>
-<p><strong>Technology:</strong> - BIM 5D extraction (if available) - Property archetype modelling - Volume quantity analysis</p>
-<p><strong>Output:</strong> Complete quantity take-off (BOQ)</p>
-</section>
-<section class="level4 process-step" id="cost-application-value-engineering">
-<h4 class="anchored" data-anchor-id="cost-application-value-engineering">Cost Application &amp; Value Engineering</h4>
-<p><strong>Days 4-7</strong></p>
-<p><strong>What We Do:</strong> - Apply social housing rates - Identify value engineering options - Calculate grant funding eligibility - Include occupied building premiums - Apply contingencies (5-10%) - Model alternative scenarios</p>
-<p><strong>Database Sources:</strong> - BCIS social housing data - Framework agreement rates - Recent tender results</p>
-<p><strong>Output:</strong> Detailed cost estimate with options</p>
-</section>
-<section class="level4 process-step" id="quality-review-reporting">
-<h4 class="anchored" data-anchor-id="quality-review-reporting">Quality Review &amp; Reporting</h4>
-<p><strong>Days 7-9</strong></p>
-<p><strong>What We Do:</strong> - Technical peer review - Check against benchmarks - Verify grant eligibility - Prepare resident consultation materials - Create board presentation - Schedule meeting</p>
-<p><strong>Deliverables:</strong> - Executive summary (2-3 pages) - Cost per unit breakdown - BOQ with quantities and rates - Grant funding application pack - Resident consultation materials</p>
-<p><strong>Format:</strong> PDF + Excel workbooks</p>
-</section>
-<section class="level4 process-step" id="presentation-consultation-support">
-<h4 class="anchored" data-anchor-id="presentation-consultation-support">Presentation &amp; Consultation Support</h4>
-<p><strong>Day 9-10</strong></p>
-<p><strong>What We Do:</strong> - Present to board/committee - Explain cost drivers - Review value engineering options - Support resident consultation - Answer member questions - Provide ongoing advice</p>
-<p><strong>Meeting Options:</strong> - In-person (UK/Poland) - Video conference - Member assembly presentations</p>
-<p><strong>Support:</strong> 30 days post-delivery included</p>
-</section>
+<section class="folio-end" id="ready-to-fast-track-your-housing-project">
+<div>
+<h2>Send the stock survey and the tender scope</h2>
+<p>Include the window schedule, typical details and the proposed sequence of works. Identify any flats or elevations that the survey could not cover.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Email us</a>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Typical Total Duration:</strong> 7-10 working days from data receipt to final report<br/>
-<strong>Express Service:</strong> Available for urgent grant deadlines (4-5 days) at a premium</p>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-housing-associations">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-housing-associations">Why Choose BIM Takeoff for Housing Associations?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="social-housing-expertise" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="social-housing-expertise">Social Housing Expertise</h3>
-<ul>
-<li><strong>UK housing associations</strong> experience</li>
-<li><strong>ALMOs and local authorities</strong> knowledge</li>
-<li><strong>Grant funding</strong> application support</li>
-<li><strong>Decent Homes Standard</strong> compliance</li>
-</ul>
-</section>
-<section class="level3" id="value-for-money" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="value-for-money">Value for Money</h3>
-<ul>
-<li><strong>Careful measurement</strong> - reduce the risk of overruns</li>
-<li><strong>Value engineering</strong> - stretch budgets</li>
-<li><strong>Volume discounts</strong> - optimise procurement</li>
-<li><strong>Cost-per-unit focus</strong> - board reporting</li>
-</ul>
-</section>
-<section class="level3" id="resident-focus" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="resident-focus">Resident Focus</h3>
-<ul>
-<li><strong>Clear communication</strong> - consultation materials</li>
-<li><strong>Minimal disruption</strong> - phasing strategies</li>
-<li><strong>Occupied works</strong> - decanting minimised</li>
-<li><strong>Alternative options</strong> - member choice</li>
-</ul>
-</section>
-<section class="level3" id="grant-funding-support-1" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="grant-funding-support-1">Grant Funding Support</h3>
-<ul>
-<li><strong>Application documentation</strong> - complete packs</li>
-<li><strong>Eligibility verification</strong> - compliance checks</li>
-<li><strong>Cost justification</strong> - detailed breakdowns</li>
-<li><strong>Multiple funding sources</strong> - national and regional</li>
-</ul>
-</section>
-<section class="level3" id="technology-advantage" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="technology-advantage">Technology Advantage</h3>
-<ul>
-<li><strong>5D BIM</strong> - rapid cost modelling</li>
-<li><strong>Scenario analysis</strong> - compare options</li>
-<li><strong>Real-time updates</strong> - cost changes</li>
-<li><strong>Digital delivery</strong> - board presentations</li>
-</ul>
-</section>
-<section class="level3" id="international-experience" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="international-experience">International Experience</h3>
-<ul>
-<li><strong>UK and Australia</strong> - markets</li>
-<li><strong>Cross-market insights</strong> - best practices</li>
-<li><strong>Professional standards</strong> - consistent quality</li>
-<li><strong>Proven track record</strong> - 20+ years experience</li>
-</ul>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help with grant funding applications?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we regularly prepare detailed cost documentation for grant funding applications including Social Housing Decarbonisation Fund, Affordable Homes Programme, and local authority grants. We provide the cost breakdowns and specifications required by funding bodies.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle properties with different conditions and sizes?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We create property archetypes based on building type, size, and condition, then calculate costs for each archetype. This provides accurate per-unit costs while maintaining detailed breakdowns for the overall programme.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you provide materials for resident consultation?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we prepare resident-friendly consultation materials including visual presentations, cost breakdown summaries, alternative option comparisons, and Q&amp;A documentation suitable for member assemblies and individual consultations.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What about estimating for occupied properties?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We specialise in occupied building works. Our estimates include phasing strategies, protection measures, decanting costs (where necessary), resident liaison time, and the cost premium for working around occupants (typically 10-15% additional).</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are estimates for Decent Homes compliance?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Accuracy depends on the quality of the stock condition survey we are given. We include contingencies (5-10%) for properties where the survey reveals uncertainties, and we flag the assumption rather than absorb it.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you approach value engineering for tight budgets?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We identify value engineering opportunities without compromising quality or compliance. This includes optimising specifications, exploring alternative materials, value-analysing phasing options, and maximising volume discounts through strategic procurement.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your fee structure for housing association projects?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees scale with programme size and complexity. Contact us for a specific quote.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-fast-track-your-housing-project">
-<h2 class="anchored" data-anchor-id="ready-to-fast-track-your-housing-project">Ready to Fast-Track Your Housing Project?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Maximise Value from Every Pound Spent
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Get accurate cost estimates for grant applications, resident consultation, and board approvals. Specialist social housing expertise across the UK.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Schedule Call
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your programme with housing specialists
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Get Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-We respond within one working day, Monday to Friday
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-check-fill"></i> Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See our measurement on one of your drawings before you commit
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../contact.html#sample" style="color: var(--bim-orange); text-decoration: underline;">Request Sample →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>UK Social Housing Specialists</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Grant Funding Application Support</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>3-10 Day Turnaround</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Value for Money</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -1057,13 +615,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

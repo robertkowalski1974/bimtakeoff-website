@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
 <link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -418,7 +418,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -502,248 +508,262 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="publications">
+<div class="bim-reading bim-reading-index">
+<section class="level1 bim-reading-masthead" id="publications">
 <h1>Publications</h1>
-<section class="level3" id="expert-insights-on-bim-construction-technology">
-<h3 class="anchored" data-anchor-id="expert-insights-on-bim-construction-technology">Expert Insights on BIM &amp; Construction Technology</h3>
+<p class="bim-reading-subtitle" id="expert-insights-on-bim-construction-technology">
+Expert Insights on BIM &amp; Construction Technology
+</p>
+<p class="bim-reading-deck">
+Research-based analysis from 20 years of UK, Australian, and Polish market experience
+</p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Research-based analysis from 20 years of UK, Australian, and Polish market experience</p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="latest-publications" style="margin: 48px 0; text-align: center;">
-<h2 class="anchored" data-anchor-id="latest-publications">Latest Publications</h2>
+<div class="bim-reading-listing">
+<section class="level2 bim-reading-listing-heading" id="latest-publications">
+<h2 data-anchor-id="latest-publications">Latest Publications</h2>
 <p>Our research and analysis help industry professionals navigate the digital transformation of construction.</p>
 </section>
-<div class="publications-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 32px; margin: 48px 0;">
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../images/construction-crisis-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row bim-reading-row--lead">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-civil">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Construction Industry</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Infrastructure</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Digital Transformation</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Construction Industry / Infrastructure / Digital Transformation
+</p>
 <section class="level3" id="the-40-trillion-construction-crisis-challenges-reshaping-a-global-industry">
-<h3 class="anchored" data-anchor-id="the-40-trillion-construction-crisis-challenges-reshaping-a-global-industry">The $40 Trillion Construction Crisis: Challenges Reshaping a Global Industry</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>December 14, 2025 | 25 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="the-40-trillion-construction-crisis-challenges-reshaping-a-global-industry"><a class="bim-reading-row-link" href="../../resources/publications/construction-industry-40-trillion-crisis.html">The $40 Trillion Construction Crisis: Challenges Reshaping a Global Industry</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-12-14">December 14, 2025</time> <span aria-hidden="true">/</span> 25 min read
+</p>
 <p>Comprehensive analysis of the construction industry’s existential challenges: a $40 trillion infrastructure gap by 2040, workforce collapse with 41% retiring by 2031, productivity stagnation, and the urgent need for digital transformation.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
 <ul>
 <li>Construction spending must grow from $13T to $22T annually by 2040</li>
 <li>92% of U.S. firms report difficulty filling positions</li>
 <li>41% of the pre-2020 workforce will retire by 2031</li>
 <li>Built environment accounts for 37% of global CO2 emissions</li>
 </ul>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/construction-industry-40-trillion-crisis.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="724" src="../../images/construction-failure-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-logistics">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Project Management</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Cost Overruns</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Research Analysis</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Project Management / Cost Overruns / Research Analysis
+</p>
 <section class="level3" id="the-endemic-failure-of-construction-project-delivery">
-<h3 class="anchored" data-anchor-id="the-endemic-failure-of-construction-project-delivery">The Endemic Failure of Construction Project Delivery</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>November 29, 2025 | 30 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="the-endemic-failure-of-construction-project-delivery"><a class="bim-reading-row-link" href="../../resources/publications/construction-project-delivery-failure.html">The Endemic Failure of Construction Project Delivery</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-29">November 29, 2025</time> <span aria-hidden="true">/</span> 30 min read
+</p>
 <p>Oxford University research reveals 91.5% of projects exceed budgets or schedules, with mean cost overruns of 62%. This analysis examines why the “iron law of megaprojects” remains unbroken after seventy years of documented evidence.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
 <ul>
 <li>91.5% of projects exceed budget, schedule, or both</li>
 <li>Cost overrun rates unchanged over 7 decades despite tech advances</li>
 <li>Optimism bias and strategic misrepresentation drive underestimation</li>
 <li>HS2 escalated from £30.9B to £80B+ for reduced scope</li>
 </ul>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/construction-project-delivery-failure.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="1024" src="../../images/AI-Estimating.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1024"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-data">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">AI &amp; Automation</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Quantity Takeoff</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Software Evaluation</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+AI &amp; Automation / Quantity Takeoff / Software Evaluation
+</p>
 <section class="level3" id="ai-quantity-takeoff-in-construction-the-gap-between-marketing-claims-and-reality">
-<h3 class="anchored" data-anchor-id="ai-quantity-takeoff-in-construction-the-gap-between-marketing-claims-and-reality">AI Quantity Takeoff in Construction: The Gap Between Marketing Claims and Reality</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>November 23, 2025 | 25 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="ai-quantity-takeoff-in-construction-the-gap-between-marketing-claims-and-reality"><a class="bim-reading-row-link" href="../../resources/publications/ai-quantity-takeoff-reality.html">AI Quantity Takeoff in Construction: The Gap Between Marketing Claims and Reality</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-23">November 23, 2025</time> <span aria-hidden="true">/</span> 25 min read
+</p>
 <p>Comprehensive analysis reveals AI takeoff software delivers 40-60% time savings versus marketed 80-90%, with all accuracy claims vendor self-reported and no independent validation. RICS now mandates professional oversight—the technology augments rather than replaces expertise.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong> - No independent third-party benchmark tests exist for AI takeoff tools - Actual time savings: 40-60% vs. marketed 80-90% - RICS mandates professional oversight of all AI outputs (March 2026) - 97-98% accuracy requires substantial manual correction and QA</p>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/ai-quantity-takeoff-reality.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
+<ul>
+<li>No independent third-party benchmark tests exist for AI takeoff tools</li>
+<li>Actual time savings: 40-60% vs. marketed 80-90%</li>
+<li>RICS mandates professional oversight of all AI outputs (March 2026)</li>
+<li>97-98% accuracy requires substantial manual correction and QA</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../images/70Percent.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-bid">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Tender Strategy</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Cost Estimation</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">BIM</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Tender Strategy / Cost Estimation / BIM
+</p>
 <section class="level3" id="the-70-price-myth-what-really-wins-construction-tenders">
-<h3 class="anchored" data-anchor-id="the-70-price-myth-what-really-wins-construction-tenders">The 70% Price Myth: What Really Wins Construction Tenders</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>November 22, 2025 | 20 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="the-70-price-myth-what-really-wins-construction-tenders"><a class="bim-reading-row-link" href="../../resources/publications/tender-winning-strategies.html">The 70% Price Myth: What Really Wins Construction Tenders</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-22">November 22, 2025</time> <span aria-hidden="true">/</span> 20 min read
+</p>
 <p>Data-driven analysis debunking the ‘70% price’ myth in construction procurement. Research reveals 40-50% of evaluation is non-price criteria where accurate cost estimation and BIM visualization deliver measurable win rate improvements of 5-25%.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong> - Poland legally caps price at 60%, UK best practice uses 40% price - Cost estimation accuracy is #1 factor—improves win rates from 20% to 35-50% - BIM strategy adds 5-9% to winning probability - Winners invest 25% more in bid preparation than losers</p>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/tender-winning-strategies.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
+<ul>
+<li>Poland legally caps price at 60%, UK best practice uses 40% price</li>
+<li>Cost estimation accuracy is #1 factor—improves win rates from 20% to 35-50%</li>
+<li>BIM strategy adds 5-9% to winning probability</li>
+<li>Winners invest 25% more in bid preparation than losers</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../images/modular-construction-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-residential">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Modular Construction</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Industry Analysis</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Market Trends</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Modular Construction / Industry Analysis / Market Trends
+</p>
 <section class="level3" id="the-century-old-innovation-that-keeps-failing-what-really-happened-to-modular-construction">
-<h3 class="anchored" data-anchor-id="the-century-old-innovation-that-keeps-failing-what-really-happened-to-modular-construction">The Century-Old Innovation That Keeps Failing: What Really Happened to Modular Construction</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>November 20, 2025 | 25 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="the-century-old-innovation-that-keeps-failing-what-really-happened-to-modular-construction"><a class="bim-reading-row-link" href="../../resources/publications/modular-construction-failure.html">The Century-Old Innovation That Keeps Failing: What Really Happened to Modular Construction</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-20">November 20, 2025</time> <span aria-hidden="true">/</span> 25 min read
+</p>
 <p>After 100 years of promises and £500 million in recent UK failures, why does modular construction still capture barely 5-8% of Western markets while Sweden quietly builds 84% of homes this way? A data-driven analysis of what works, what doesn’t, and why.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong> - £500 million evaporated in UK MMC sector collapse 2022-2024 - Every major Category 1 volumetric manufacturer failed - Sweden achieves 84% adoption vs UK’s 5-8% - what’s the difference? - Bathroom pods thrive while housing modules fail - the paradox explained</p>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/modular-construction-failure.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
+<ul>
+<li>£500 million evaporated in UK MMC sector collapse 2022-2024</li>
+<li>Every major Category 1 volumetric manufacturer failed</li>
+<li>Sweden achieves 84% adoption vs UK’s 5-8% - what’s the difference?</li>
+<li>Bathroom pods thrive while housing modules fail - the paradox explained</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="1024" src="../../images/ai-qs-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1024"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-plan">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">AI &amp; Automation</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Quantity Surveying</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Future of Work</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+AI &amp; Automation / Quantity Surveying / Future of Work
+</p>
 <section class="level3" id="will-ai-replace-quantity-surveyors-the-reality-behind-constructions-digital-revolution">
-<h3 class="anchored" data-anchor-id="will-ai-replace-quantity-surveyors-the-reality-behind-constructions-digital-revolution">Will AI Replace Quantity Surveyors? The Reality Behind Construction’s Digital Revolution</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>November 16, 2025 | 15 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="will-ai-replace-quantity-surveyors-the-reality-behind-constructions-digital-revolution"><a class="bim-reading-row-link" href="../../resources/publications/ai-replace-quantity-surveyors.html">Will AI Replace Quantity Surveyors? The Reality Behind Construction’s Digital Revolution</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-16">November 16, 2025</time> <span aria-hidden="true">/</span> 15 min read
+</p>
 <p>Data-driven analysis of AI’s impact on quantity surveying. Research shows AI will transform, not replace, the profession - but contractors face a £495,680 question about automation versus human expertise.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong> - £495,680 annual spend on tender analysis at risk of automation - 70% of construction firms struggle to find AI-skilled employees - 44% of QS work hours could be freed for higher-value tasks - Six critical barriers slowing AI adoption in construction</p>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/ai-replace-quantity-surveyors.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
+<ul>
+<li>£495,680 annual spend on tender analysis at risk of automation</li>
+<li>70% of construction firms struggle to find AI-skilled employees</li>
+<li>44% of QS work hours could be freed for higher-value tasks</li>
+<li>Six critical barriers slowing AI adoption in construction</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../images/bim-adoption-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-commercial">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">BIM Adoption</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Poland Market</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">UK Comparison</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+BIM Adoption / Poland Market / UK Comparison
+</p>
 <section class="level3" id="bim-adoption-at-tender-stages-why-contractors-resist-and-what-poland-can-learn-from-the-uk">
-<h3 class="anchored" data-anchor-id="bim-adoption-at-tender-stages-why-contractors-resist-and-what-poland-can-learn-from-the-uk">BIM Adoption at Tender Stages: Why Contractors Resist and What Poland Can Learn from the UK</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>October 5, 2025 | 20 min read</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="bim-adoption-at-tender-stages-why-contractors-resist-and-what-poland-can-learn-from-the-uk"><a class="bim-reading-row-link" href="../../resources/publications/bim-adoption-tender-stages.html">BIM Adoption at Tender Stages: Why Contractors Resist and What Poland Can Learn from the UK</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-10-05">October 5, 2025</time> <span aria-hidden="true">/</span> 20 min read
+</p>
 <p>Deep analysis of BIM adoption barriers during tendering, comparing UK success (73% adoption) with Poland’s challenges (8.9% contractor adoption). Comprehensive examination of economic, technical, organizational, and legal barriers, with actionable policy recommendations for Poland’s 2030 mandate.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Key Insights:</strong> - 64.1 percentage point adoption gap between UK and Polish contractors - $128,400-705,000 annual unrecovered BIM costs for active bidders - Only 33% of UK projects share BIM at tender stage despite mandate - Six priority action areas for Poland’s transformation</p>
-</div>
-<p><a class="cta-primary" href="../../resources/publications/bim-adoption-tender-stages.html" style="display: inline-block; margin-top: 16px;">Read Full Article</a></p>
+<details class="bim-reading-insights">
+<summary>
+Key insights
+</summary>
+<ul>
+<li>64.1 percentage point adoption gap between UK and Polish contractors</li>
+<li>$128,400-705,000 annual unrecovered BIM costs for active bidders</li>
+<li>Only 33% of UK projects share BIM at tender stage despite mandate</li>
+<li>Six priority action areas for Poland’s transformation</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
 </div>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-index-end">
+<section class="level2 bim-reading-next" id="bim-guides">
+<h2 data-anchor-id="bim-guides">BIM guides</h2>
+<p><a class="bim-reading-link" href="../../resources/what-is-bim-5d-cost-estimation.html">What is BIM 5D cost estimation?</a></p>
+</section>
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Stay Informed on Construction Technology
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Subscribe to receive our latest research, industry insights, and practical implementation guides.
+<p>
+Follow our latest research, industry insights and practical implementation guides in your feed reader.
 </p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../../contact.html">Contact Us</a> <a class="cta-secondary" href="../../services/cost-estimation-budget-planning.html">View Our Services</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../../feed.xml">Subscribe via Atom</a> <a class="bim-reading-action" href="../../contact.html">Contact Us</a> <a class="bim-reading-link" href="../../services/cost-estimation-budget-planning.html">View Our Services</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Research-Based Analysis</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>Research-Based Analysis</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
+<p>
+<strong>20 Years International Experience</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>UK, Australian &amp; Polish Markets</strong>
+<p>
+<strong>UK, Australian &amp; Polish Markets</strong>
 </p>
 </div>
 </div>
 </div>
-<section class="level2" id="about-our-publications" style="margin: 48px 0;">
-<h2 class="anchored" data-anchor-id="about-our-publications">About Our Publications</h2>
+<section class="level2 bim-reading-note" id="about-our-publications">
+<h2 data-anchor-id="about-our-publications">About Our Publications</h2>
 <p>BIM Takeoff’s publications draw on 20 years of international experience delivering BIM 5D cost estimation services across UK, Australian, and Polish markets. Our research combines:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="market-analysis" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="market-analysis"><i aria-hidden="true" class="bi bi-graph-up-arrow" style="color: var(--bim-orange);"></i> Market Analysis</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="market-analysis">
+<h3 data-anchor-id="market-analysis">Market Analysis</h3>
 <p>Adoption trends, barriers and success factors across the UK, Australian and Polish markets.</p>
 </section>
-<section class="level3" id="international-perspective" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="international-perspective"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange);"></i> International Perspective</h3>
+<section class="level3 bim-reading-note" id="international-perspective">
+<h3 data-anchor-id="international-perspective">International Perspective</h3>
 <p>Comparative analysis of UK, Australian, and Polish construction markets with lessons learned from each.</p>
 </section>
-<section class="level3" id="practical-implementation" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="practical-implementation"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange);"></i> Practical Implementation</h3>
+<section class="level3 bim-reading-note" id="practical-implementation">
+<h3 data-anchor-id="practical-implementation">Practical Implementation</h3>
 <p>Actionable recommendations based on hands-on experience, not just theoretical analysis.</p>
 </section>
 </div>
 </section>
-<section class="level2" id="topics-we-cover" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h2 class="anchored" data-anchor-id="topics-we-cover">Topics We Cover</h2>
+<section class="level2 bim-reading-note" id="topics-we-cover">
+<h2 data-anchor-id="topics-we-cover">Topics We Cover</h2>
 <p>Our publications address the most critical challenges facing the construction industry:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0;">
+<div class="bim-reading-columns">
 <ul>
 <li><strong>BIM Adoption &amp; Implementation</strong></li>
 <li><strong>AI &amp; Automation in Construction</strong></li>
@@ -758,28 +778,13 @@ Subscribe to receive our latest research, industry insights, and practical imple
 </ul>
 </div>
 </section>
-<section class="level3" id="have-a-research-question" style="margin: 48px 0; text-align: center;">
-<h3 class="anchored" data-anchor-id="have-a-research-question">Have a Research Question?</h3>
+<section class="level3 bim-reading-note" id="have-a-research-question">
+<h3 data-anchor-id="have-a-research-question">Have a Research Question?</h3>
 <p>We welcome collaboration on industry research and analysis.</p>
-<p><a class="cta-secondary" href="../../contact.html" style="display: inline-block;">Contact Us</a></p>
+<p><a class="bim-reading-link" href="../../contact.html">Contact Us</a></p>
 </section>
 </div>
-<style>
-.publication-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.publications-grid {
-  margin-top: 48px;
-}
-
-@media (max-width: 768px) {
-  .publications-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -801,13 +806,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/industries/warehouses-logistics.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Warehouse and logistics facility cost estimation for pre-engineered buildings, distribution centres and fulfilment hubs across the UK, EU and Australia." name="description"/>
+<meta content="Quantity takeoffs and estimates for warehouses and logistics facilities, including dock openings, cladding and repeated structural bays." name="description"/>
 <title>BIM Takeoff - Warehouse &amp; Logistics Cost Estimation | BIM 5D Services</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Warehouse &amp; Logistics Cost Estimation | BIM 5D Services" name="twitter:title"/>
-<meta content="Warehouse and logistics facility cost estimation for pre-engineered buildings, distribution centres and fulfilment hubs across the UK, EU and Australia." name="twitter:description"/>
+<meta content="Quantity takeoffs and estimates for warehouses and logistics facilities, including dock openings, cladding and repeated structural bays." name="twitter:description"/>
 <!-- Organization Structured Data (Global) -->
 <script type="application/ld+json">
 {
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -266,7 +266,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 }
 </script>
 <meta content="BIM Takeoff - Warehouse &amp; Logistics Cost Estimation | BIM 5D Services" property="og:title"/>
-<meta content="Warehouse and logistics facility cost estimation for pre-engineered buildings, distribution centres and fulfilment hubs across the UK, EU and Australia." property="og:description"/>
+<meta content="Quantity takeoffs and estimates for warehouses and logistics facilities, including dock openings, cladding and repeated structural bays." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
@@ -277,66 +277,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What’s the largest warehouse project you’ve estimated?",
+      "name": "Can the bill follow a phased handover?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We work with distribution centres and multi-unit parks of any scale, single-tenant or multi-unit. No project is too large for our 5D BIM workflow."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you handle pre-engineered building systems (Butler, Kirby, etc.)?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. We have extensive experience with all major pre-engineered building systems including Butler, Kirby, Astron, Rubb, and Frisomat. Our cost databases include standard configurations for these systems."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you provide a budget estimate for planning purposes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For a planning-stage budget estimate based on concept drawings, we can typically provide a cost range within 1-2 days. This uses benchmarks and parametric estimating rather than detailed take-offs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if the client changes the clear height requirement after your estimate?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Because we work with 5D BIM, we can quickly re-calculate the cost impact of height changes, typically within a few hours. This includes structural implications, cladding adjustments, and MEP modifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you include automated material handling systems in your estimates?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We can include allowances for automated storage and retrieval systems (ASRS), conveyor systems, and sortation equipment. For complex automation, we typically work with specialist suppliers to get accurate budgets."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you provide cost breakdowns by zone for phased construction?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we regularly prepare cost breakdowns by construction phase or tenant zone. This is particularly useful for speculative development where different units may be built or fitted out at different times."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle site-specific conditions like poor ground?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We rely on the client’s ground investigation reports to assess foundation requirements. For poor ground conditions, we include appropriate foundation solutions (piling, ground improvement, etc.) based on the geotechnical recommendations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s your fee structure for warehouse projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees depend on project size, complexity and timeline. Contact us for a specific quote."
+        "text": "We can allocate measured quantities to units or zones using the construction sequence. Shared access or enabling works can be shown at the phase where the brief allocates them."
       }
     }
   ]
@@ -489,7 +433,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -567,488 +517,80 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 <div>
 <div class="description">
-    Warehouse and logistics facility cost estimation for pre-engineered buildings, distribution centres and fulfilment hubs across the UK, EU and Australia.
+    Quantity takeoffs and estimates for warehouses and logistics facilities, including dock openings, cladding and repeated structural bays.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-warehouses">
+<div class="folio-copy">
+<div class="micro slash">Warehouses and logistics</div>
+<h1 id="warehouse-logistics-cost-estimation">Quantity takeoffs for warehouses and logistics<span>.</span></h1>
+<p>We measure warehouse packages by unit, bay and phase, including cladding, structural frames and slabs. We show where a dock or an end bay needs a different detail.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="warehouse-logistics-cost-estimation">
-<h1>Warehouse &amp; Logistics Cost Estimation</h1>
-<section class="level3" id="precision-engineering-for-high-bay-storage-distribution-centres">
-<h3 class="anchored" data-anchor-id="precision-engineering-for-high-bay-storage-distribution-centres">Precision Engineering for High-Bay Storage &amp; Distribution Centres</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="warehouse-logistics-the-high-stakes-reality">
+<div>
+<span id="warehouse-project-complexity-factors"></span>
+<div class="micro slash">Illustrative example</div>
+<h2>Which loading bays use the same cladding detail?</h2>
+<p>A distribution centre has a row of repeated dock doors. An end bay includes a personnel door and an extra panel return. Both changes affect the cladding takeoff and the associated trims.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-warehouses figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>From 5,000 sqm to 100,000+ sqm facilities. Delivered in 3-7 days.</p>
+<section class="folio-section" id="key-cost-drivers-in-warehouse-projects">
+<div>
+<span id="our-warehouse-estimation-process"></span>
+<div class="micro slash">Quantity takeoff</div>
+<h2>Group the bays, then measure the exceptions</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Fast-Track Expertise</strong> - Faster than traditional methods
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Repetitive Element Optimisation</strong> - Columns, beams, cladding
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Experience:</strong> Proven track record across UK, EU &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="warehouse-logistics-the-high-stakes-reality">
-<h2 class="anchored" data-anchor-id="warehouse-logistics-the-high-stakes-reality">Warehouse &amp; Logistics: The High-Stakes Reality</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="industry-challenges" style="">
-<h3 class="anchored" data-anchor-id="industry-challenges">Industry Challenges</h3>
-<p>Modern warehouses are time-critical, high-volume projects with zero margin for error:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Tight deadlines</strong> - Clients need facilities operational ASAP
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Large scale</strong> - 50,000+ sqm with thousands of repetitive elements
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Cost pressure</strong> - £500-1,500/sqm margins are thin
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Complex logistics</strong> - Material delivery timing is critical
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Design changes</strong> - Last-minute tenant requirements
-</p>
-</div>
-<section class="level4 callout-box" id="the-risk" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-risk">The Risk</h4>
-<blockquote class="blockquote">
-<p>“A 2-week delay on a 100,000 sqm distribution centre costs lost rental income and extended prelims. Traditional estimation methods taking 6-8 weeks are incompatible with modern logistics timelines.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="our-warehouse-solution" style="">
-<h3 class="anchored" data-anchor-id="our-warehouse-solution">Our Warehouse Solution</h3>
-<p>Specialized 5D BIM for logistics and distribution facilities:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3-7 days</strong> for complete estimate (vs 6-8 weeks traditional)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Repetitive element library</strong> - Columns, beams, cladding automated
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Pre-engineered building expertise</strong> - Butler, Kirby, Astron systems
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Logistics planning</strong> - Material staging and delivery schedules
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Change management</strong> - Real-time cost impact in hours
-</p>
-</div>
-<section class="level4 callout-box" id="our-approach" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="our-approach">Our Approach</h4>
+<div>
 <ul>
-<li><strong>Warehouse experience</strong> across UK, EU, and Australia</li>
-<li><strong>Large-scale projects</strong> handled efficiently with BIM 5D technology</li>
-<li><strong>Average 5 days</strong> from BIM model to detailed estimate</li>
+<li>Reconcile the bay count against the elevations and door schedule. Group locations that share the same dimensions and detail.</li>
+<li>Measure panel areas by system and elevation. Schedule opening trims, end returns and flashings separately using the package measurement rules.</li>
+<li>Match the accessories at each door to the scope. Record who provides secondary steel, seals and protection where the boundary requires confirmation.</li>
 </ul>
-</section>
-</section>
+<h3>What you receive</h3>
+<p>A bay-by-bay takeoff with a total by unit or phase. The bill shows the repeated runs, the exceptions and the questions that affect pricing.</p>
 </div>
 </section>
-<section class="level2" id="warehouse-specific-services">
-<h2 class="anchored" data-anchor-id="warehouse-specific-services">Warehouse-Specific Services</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="fast-track-estimation">
-<h3 class="anchored" data-anchor-id="fast-track-estimation"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;"></i>Fast-Track Estimation</h3>
-<p><strong>3-7 Day Turnaround</strong></p>
-<p>Perfect for: - Design &amp; Build tenders - Speculative development - Pre-lease negotiations - Value engineering studies</p>
-<p><a href="../services/fast-track-cost-control.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="repetitive-element-optimisation">
-<h3 class="anchored" data-anchor-id="repetitive-element-optimisation"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange); margin-right: 12px;"></i>Repetitive Element Optimisation</h3>
-<p><strong>Automated Extraction</strong></p>
-<p>Handles thousands of: - Steel columns &amp; beams - Roof purlins &amp; rails - Wall cladding panels - Dock levelers &amp; doors</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="construction-logistics">
-<h3 class="anchored" data-anchor-id="construction-logistics"><i aria-hidden="true" class="bi bi-truck" style="color: var(--bim-orange); margin-right: 12px;"></i>Construction Logistics</h3>
-<p><strong>Material Delivery Planning</strong></p>
-<p>Critical for: - Cladding panel sequences - Steel erection schedules - Concrete pour planning - Site access coordination</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="multi-scenario-analysis">
-<h3 class="anchored" data-anchor-id="multi-scenario-analysis"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Multi-Scenario Analysis</h3>
-<p><strong>Compare Design Options</strong></p>
-<p>Analyse impact of: - Height variations (10m vs 12m vs 15m) - Cladding material choices - Foundation types - Tenant fit-out levels</p>
-<p><a href="../services/multi-scenario-analysis.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="bid-writing-management">
-<h3 class="anchored" data-anchor-id="bid-writing-management"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange); margin-right: 12px;"></i>Bid Writing &amp; Management</h3>
-<p><strong>Competitive Tender Support</strong></p>
-<p>Full service including: - Quantity take-offs - Detailed pricing - Preliminaries breakdown - Tender document assembly</p>
-<p><a href="../services/bid-writing-management.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="traditional-takeoff">
-<h3 class="anchored" data-anchor-id="traditional-takeoff"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Traditional Takeoff</h3>
-<p><strong>2D Drawing Support</strong></p>
-<p>When BIM unavailable: - Legacy project estimates - Planning stage budgets - Rapid feasibility studies - Benchmarking exercises</p>
-<p><a href="../services/traditional-quantity-takeoff.html">Learn More →</a></p>
-</section>
+<section class="folio-section folio-muted" id="frequently-asked-questions">
+<div>
+<h2>Tender questions</h2>
 </div>
-</section>
-<section class="level2" id="warehouse-project-complexity-factors">
-<h2 class="anchored" data-anchor-id="warehouse-project-complexity-factors">Warehouse Project Complexity Factors</h2>
-<section class="level3" id="understanding-your-project-scale" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="understanding-your-project-scale">Understanding Your Project Scale</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="standard-single-unit-warehouse" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="standard-single-unit-warehouse">Standard Single-Unit Warehouse</h4>
-<p><strong>Size:</strong> 5,000 - 20,000 sqm<br/>
-<strong>Height:</strong> 10-12m clear<br/>
-<strong>Complexity:</strong> Low-Medium<br/>
-<strong>Timeline:</strong> 3-4 days<br/>
-<strong>Typical Cost:</strong> £600-900/sqm</p>
-<p><strong>Characteristics:</strong> - Single tenant - Standard steel frame - Basic cladding &amp; roofing - 5-10 loading docks - Minimal office space</p>
-</section>
-<section class="level4" id="multi-unit-distribution-centre" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="multi-unit-distribution-centre">Multi-Unit Distribution Centre</h4>
-<p><strong>Size:</strong> 20,000 - 50,000 sqm<br/>
-<strong>Height:</strong> 12-15m clear<br/>
-<strong>Complexity:</strong> Medium-High<br/>
-<strong>Timeline:</strong> 5-6 days<br/>
-<strong>Typical Cost:</strong> £700-1,100/sqm</p>
-<p><strong>Characteristics:</strong> - 2-4 tenant spaces - Automated racking systems - Enhanced fire protection - 15-25 loading docks - Mezzanine office areas</p>
-</section>
-<section class="level4" id="large-scale-fulfilment-hub" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="large-scale-fulfilment-hub">Large-Scale Fulfilment Hub</h4>
-<p><strong>Size:</strong> 50,000 - 100,000+ sqm<br/>
-<strong>Height:</strong> 15m+ clear<br/>
-<strong>Complexity:</strong> High<br/>
-<strong>Timeline:</strong> 6-7 days<br/>
-<strong>Typical Cost:</strong> £800-1,500/sqm</p>
-<p><strong>Characteristics:</strong> - Single mega-tenant - Automation infrastructure - Complex MEP systems - 50+ loading docks - Extensive office/amenity space</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="key-cost-drivers-in-warehouse-projects">
-<h2 class="anchored" data-anchor-id="key-cost-drivers-in-warehouse-projects">Key Cost Drivers in Warehouse Projects</h2>
-<section class="level3" id="typical-cost-breakdown-per-sqm" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h3 class="anchored" data-anchor-id="typical-cost-breakdown-per-sqm">Typical Cost Breakdown (per sqm)</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 24px 0;">
-<section class="level4" id="structural-elements-40-45" style="">
-<h4 class="anchored" data-anchor-id="structural-elements-40-45">Structural Elements (40-45%)</h4>
+<div>
+<details>
+<summary>Can the bill follow a phased handover?</summary>
+<p>We can allocate measured quantities to units or zones using the construction sequence. Shared access or enabling works can be shown at the phase where the brief allocates them.</p>
+</details>
+<h3 id="warehouse-specific-services">Related services</h3>
+<span id="why-choose-bim-takeoff-for-warehouses"></span>
 <ul>
-<li>Steel frame: £180-250/sqm</li>
-<li>Concrete floor slab: £80-120/sqm</li>
-<li>Foundations: £60-100/sqm</li>
-<li><strong>Subtotal:</strong> £320-470/sqm</li>
-</ul>
-</section>
-<section class="level4" id="envelope-20-25" style="">
-<h4 class="anchored" data-anchor-id="envelope-20-25">Envelope (20-25%)</h4>
-<ul>
-<li>Wall cladding: £60-90/sqm</li>
-<li>Roof covering: £50-80/sqm</li>
-<li>Loading dock equipment: £30-50/sqm</li>
-<li><strong>Subtotal:</strong> £140-220/sqm</li>
-</ul>
-</section>
-<section class="level4" id="mep-services-15-20" style="">
-<h4 class="anchored" data-anchor-id="mep-services-15-20">MEP Services (15-20%)</h4>
-<ul>
-<li>Electrical distribution: £40-60/sqm</li>
-<li>Lighting: £25-40/sqm</li>
-<li>Heating/ventilation: £30-50/sqm</li>
-<li>Fire protection: £20-35/sqm</li>
-<li><strong>Subtotal:</strong> £115-185/sqm</li>
-</ul>
-</section>
-<section class="level4" id="other-elements-15-20" style="">
-<h4 class="anchored" data-anchor-id="other-elements-15-20">Other Elements (15-20%)</h4>
-<ul>
-<li>External works: £50-80/sqm</li>
-<li>Preliminaries (12-15%): £85-150/sqm</li>
-<li>Contingency (5-10%): £40-80/sqm</li>
-<li><strong>Subtotal:</strong> £175-310/sqm</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); border-radius: 8px;">
-<h3 class="anchored" style="color: #FFFFFF; margin-top: 0;">
-Total Typical Range: £750-1,185/sqm
-</h3>
-<p style="color: #FFFFFF; font-style: italic;">
-(Excluding land, fees, and client fit-out)
-</p>
-<p style="color: #FFFFFF;">
-<strong>NOTE:</strong> Actual costs vary significantly based on:
-</p>
-<ul style="color: #FFFFFF; text-align: left; display: inline-block;">
-<li>
-Location and ground conditions
-</li>
-<li>
-Height and clear span requirements
-</li>
-<li>
-Automation and racking systems
-</li>
-<li>
-Fire protection standards
-</li>
-<li>
-Tenant specification level
-</li>
+<li><a class="folio-link no-external" href="../services/fast-track-cost-control.html">Cost control</a></li>
+<li><a class="folio-link no-external" href="../services/automated-quantity-takeoff.html">Model-based quantity takeoff</a></li>
+<li><a class="folio-link no-external" href="../services/construction-logistics.html">Construction logistics</a></li>
+<li><a class="folio-link no-external" href="../services/multi-scenario-analysis.html">Option comparisons</a></li>
+<li><a class="folio-link no-external" href="../services/bid-writing-management.html">Tender support</a></li>
+<li><a class="folio-link no-external" href="../services/traditional-quantity-takeoff.html">Drawing-based quantity takeoff</a></li>
 </ul>
 </div>
 </section>
-</section>
-<section class="level2" id="our-warehouse-estimation-process">
-<h2 class="anchored" data-anchor-id="our-warehouse-estimation-process">Our Warehouse Estimation Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-review-setup">
-<h4 class="anchored" data-anchor-id="initial-review-setup">Initial Review &amp; Setup</h4>
-<p><strong>Day 1 (4-6 hours)</strong></p>
-<p><strong>What We Do:</strong> - Review BIM model (IFC/Revit) or 2D drawings - Verify structural grid and bay sizes - Confirm clear height requirements - Identify tenant-specific requirements - Set up repetitive element libraries</p>
-<p><strong>Client Provides:</strong> - Architectural &amp; structural drawings/models - Specification documents - Site information - Any tenant fit-out requirements</p>
-<p><strong>Output:</strong> Project plan and timeline confirmation</p>
-</section>
-<section class="level4 process-step" id="automated-quantity-extraction">
-<h4 class="anchored" data-anchor-id="automated-quantity-extraction">Automated Quantity Extraction</h4>
-<p><strong>Days 1-2</strong></p>
-<p><strong>What We Do:</strong> - Extract all structural elements automatically - Quantify cladding and roofing systems - Calculate foundation volumes - Count loading docks and doors - Measure floor areas and wall lengths</p>
-<p><strong>Technology:</strong> - BIM 5D extraction tools - Repetitive element automation - Cross-checking with 2D documents</p>
-<p><strong>Output:</strong> Complete quantity take-off (BOQ)</p>
-</section>
-<section class="level4 process-step" id="cost-application-analysis">
-<h4 class="anchored" data-anchor-id="cost-application-analysis">Cost Application &amp; Analysis</h4>
-<p><strong>Days 2-4</strong></p>
-<p><strong>What We Do:</strong> - Apply current market rates - Factor in project location - Include logistics considerations - Calculate preliminaries (12-15%) - Add appropriate contingency (5-10%) - Run alternative scenarios if requested</p>
-<p><strong>Database Sources:</strong> - BCIS (UK) / Rawlinsons (Australia) - Live supplier quotes - Recent project benchmarks</p>
-<p><strong>Output:</strong> Detailed cost estimate with breakdown</p>
-</section>
-<section class="level4 process-step" id="quality-review-reporting">
-<h4 class="anchored" data-anchor-id="quality-review-reporting">Quality Review &amp; Reporting</h4>
-<p><strong>Days 4-5</strong></p>
-<p><strong>What We Do:</strong> - Technical peer review - Check against benchmarks - Verify calculations - Prepare visual cost breakdown - Create executive summary - Schedule presentation/meeting</p>
-<p><strong>Deliverables:</strong> - Executive summary (2-3 pages) - Detailed cost breakdown by element - BOQ with quantities and rates - Cost per sqm analysis - Alternative scenarios (if requested)</p>
-<p><strong>Format:</strong> PDF + Excel workbooks</p>
-</section>
-<section class="level4 process-step" id="presentation-handover">
-<h4 class="anchored" data-anchor-id="presentation-handover">Presentation &amp; Handover</h4>
-<p><strong>Day 5-7</strong></p>
-<p><strong>What We Do:</strong> - Present findings to project team - Explain key cost drivers - Review any value engineering options - Discuss any risks or assumptions - Answer questions - Provide ongoing support</p>
-<p><strong>Meeting Options:</strong> - In-person (UK only) - Video conference (all locations) - Written Q&amp;A via email</p>
-<p><strong>Support:</strong> 30 days post-delivery included</p>
-</section>
+<section class="folio-end" id="ready-to-fast-track-your-warehouse-project">
+<div>
+<h2>Send the elevations and dock schedules</h2>
+<p>Include the typical bay details, non-standard doors and any supplier drawings. Identify the units or phases you want priced.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Email us</a>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Typical Total Duration:</strong> 5-7 working days from BIM model receipt to final report<br/>
-<strong>Express Service:</strong> Available for urgent projects (3-4 days) at 25% premium</p>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-warehouses">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-warehouses">Why Choose BIM Takeoff for Warehouses?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="deep-industry-experience" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="deep-industry-experience">Deep Industry Experience</h3>
-<ul>
-<li><strong>Extensive warehouse portfolio</strong> delivered</li>
-<li><strong>Multiple large-scale projects</strong> across continents</li>
-<li><strong>3 markets</strong> (UK, EU, Australia)</li>
-<li><strong>All building systems</strong> (Butler, Kirby, Astron, etc.)</li>
-</ul>
-</section>
-<section class="level3" id="fast-turnaround" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="fast-turnaround">Fast Turnaround</h3>
-<ul>
-<li><strong>3-7 days</strong> typical turnaround</li>
-<li><strong>Same-day</strong> updates for design changes</li>
-<li><strong>3-4 days</strong> express service available</li>
-</ul>
-</section>
-<section class="level3" id="careful-measurement" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="careful-measurement">Careful Measurement</h3>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-<ul>
-<li><strong>Comprehensive</strong> - nothing missed</li>
-<li><strong>Priced to RICS methodology</strong></li>
-</ul>
-</section>
-<section class="level3" id="technology-advantage" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="technology-advantage">Technology Advantage</h3>
-<ul>
-<li><strong>5D BIM</strong> native workflows</li>
-<li><strong>Automated</strong> quantity extraction</li>
-<li><strong>Real-time</strong> cost updates</li>
-<li><strong>Cloud-based</strong> collaboration</li>
-</ul>
-</section>
-<section class="level3" id="logistics-expertise" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="logistics-expertise">Logistics Expertise</h3>
-<ul>
-<li><strong>Material staging</strong> planning</li>
-<li><strong>Delivery sequencing</strong> optimisation</li>
-<li><strong>Site access</strong> coordination</li>
-<li><strong>Just-in-time</strong> scheduling</li>
-</ul>
-</section>
-<section class="level3" id="international-standards" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="international-standards">International Standards</h3>
-<ul>
-<li><strong>ISO 19650</strong> BIM standards</li>
-<li><strong>RICS</strong> quantity surveying</li>
-<li><strong>UK, EU, Australian</strong> codes</li>
-<li><strong>Multi-currency</strong> reporting</li>
-</ul>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s the largest warehouse project you’ve estimated?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We work with distribution centres and multi-unit parks of any scale, single-tenant or multi-unit. No project is too large for our 5D BIM workflow.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you handle pre-engineered building systems (Butler, Kirby, etc.)?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. We have extensive experience with all major pre-engineered building systems including Butler, Kirby, Astron, Rubb, and Frisomat. Our cost databases include standard configurations for these systems.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you provide a budget estimate for planning purposes?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For a planning-stage budget estimate based on concept drawings, we can typically provide a cost range within 1-2 days. This uses benchmarks and parametric estimating rather than detailed take-offs.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if the client changes the clear height requirement after your estimate?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Because we work with 5D BIM, we can quickly re-calculate the cost impact of height changes, typically within a few hours. This includes structural implications, cladding adjustments, and MEP modifications.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you include automated material handling systems in your estimates?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We can include allowances for automated storage and retrieval systems (ASRS), conveyor systems, and sortation equipment. For complex automation, we typically work with specialist suppliers to get accurate budgets.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you provide cost breakdowns by zone for phased construction?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we regularly prepare cost breakdowns by construction phase or tenant zone. This is particularly useful for speculative development where different units may be built or fitted out at different times.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle site-specific conditions like poor ground?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We rely on the client’s ground investigation reports to assess foundation requirements. For poor ground conditions, we include appropriate foundation solutions (piling, ground improvement, etc.) based on the geotechnical recommendations.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your fee structure for warehouse projects?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees depend on project size, complexity and timeline. Contact us for a specific quote.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-fast-track-your-warehouse-project">
-<h2 class="anchored" data-anchor-id="ready-to-fast-track-your-warehouse-project">Ready to Fast-Track Your Warehouse Project?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Stop Waiting 6-8 Weeks for Cost Estimates
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Get the precision and speed your warehouse project demands. Proven expertise across UK, EU &amp; Australia.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Schedule Call
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your project directly with us
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Get Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-We respond within one working day, Monday to Friday, with a detailed proposal
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Send drawings for a free sample takeoff on part of your project
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../contact.html#sample" style="color: var(--bim-orange); text-decoration: underline;">Get Started →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Warehouse Portfolio Experience</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Large-Scale Projects Delivered</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>3-7 Day Turnaround</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Quantities Checked Against Drawings</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -1073,13 +615,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

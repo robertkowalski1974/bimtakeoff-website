@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/pl/branze/infrastruktura-i-roboty-inzynieryjne.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Kosztorysowanie infrastruktury: drogi, mosty, tunele, media, roboty ziemne. Przedmiary i kosztorysy w 7–12 dni." name="description"/>
+<meta content="Przedmiary i kosztorysy robót drogowych, ziemnych oraz sieci zewnętrznych. Ilości z podziałem na odcinki, głębokości i etapy." name="description"/>
 <title>BIM Takeoff - Infrastruktura i Roboty Inżynieryjne | Drogi, Mosty, Media</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -124,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Infrastruktura i Roboty Inżynieryjne | Drogi, Mosty, Media" name="twitter:title"/>
-<meta content="Kosztorysowanie infrastruktury: drogi, mosty, tunele, media, roboty ziemne. Przedmiary i kosztorysy w 7–12 dni." name="twitter:description"/>
+<meta content="Przedmiary i kosztorysy robót drogowych, ziemnych oraz sieci zewnętrznych. Ilości z podziałem na odcinki, głębokości i etapy." name="twitter:description"/>
 <!-- Organization Structured Data (Polish version) -->
 <script type="application/ld+json">
 {
@@ -199,7 +198,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Infrastruktura i Roboty Inżynieryjne | Drogi, Mosty, Media" property="og:title"/>
-<meta content="Kosztorysowanie infrastruktury: drogi, mosty, tunele, media, roboty ziemne. Przedmiary i kosztorysy w 7–12 dni." property="og:description"/>
+<meta content="Przedmiary i kosztorysy robót drogowych, ziemnych oraz sieci zewnętrznych. Ilości z podziałem na odcinki, głębokości i etapy." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -210,66 +209,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Dlaczego projekty infrastrukturalne mają większą niepewność niż budynki?",
+      "name": "Czy można wykorzystać model i przekroje 2D?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Projekty infrastrukturalne napotykają z natury niepewność wynikającą z warunków gruntowych (ujawnianych dopiero podczas budowy), kolizji mediów (ograniczenia inwentaryzacji), zmienności projektów liniowych (zmieniające się warunki na odległości) i ograniczeń środowiskowych (gatunki chronione, zanieczyszczenia). Rozwiązujemy to przez wyraźne, wykazane osobno rezerwy ryzyka dla tych czynników."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można optymalizować roboty ziemne dla bilansu wykopu/nasypu?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, używamy analizy bilansu mas do optymalizacji bilansu wykopu/nasypu, minimalizując koszty przywozu/wywozu i wpływ środowiskowy. Nasze workflow BIM obliczają kubatury robót ziemnych wzdłuż całej trasy i modelują różne scenariusze wyrównania pionowego, aby znaleźć optymalny bilans."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak obsługujecie koszty przełożeń mediów?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Systematycznie oceniamy przełożenia mediów na podstawie danych inwentaryzacyjnych, identyfikując kolizje i wymagania zabezpieczeń. Nasze kosztorysy obejmują roboty przełożeniowe, środki zabezpieczające, przełożenia tymczasowe i opłaty firm mediowych. Uwzględniamy rezerwy ryzyka na niespodziewane media, ponieważ inwentaryzacje rzadko są w 100% kompleksowe."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można kosztorysować konstrukcje mostowe i duże roboty lądowe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Absolutnie. Mamy obszerne doświadczenie w kosztorysowaniu konstrukcji mostowych (żelbetowych i stalowych), ścian oporowych, przepustów i przejść podziemnych. Dla złożonych konstrukcji powyżej 50m przęsła współpracujemy ze specjalistycznymi inżynierami konstrukcji, aby zapewnić dokładność. Nasze kosztorysy obejmują fundamenty, podbudowy, konstrukcje nośne, bariery i wykończenia."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak uwzględniacie ryzyka warunków gruntowych?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Przeglądamy raporty geotechniczne, aby zrozumieć ryzyka gruntowe i uwzględniamy odpowiednie rezerwy (zazwyczaj 10-15% dla ryzyk związanych z gruntem). Osobno identyfikujemy rezerwy na wykopy skalne, obróbkę zanieczyszczeń, poprawę gruntu i odwodnienie na podstawie ustaleń badań terenu. Możemy modelować różne scenariusze gruntowe, jeśli niepewność jest wysoka."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można modelować fazowaną budowę do utrzymania przepływu ruchu?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, regularnie przygotowujemy kosztorysy fazowanej realizacji, które utrzymują dostęp operacyjny. Modelujemy koszty zarządzania ruchem, premie za prace nocne/weekendowe, trasy objazdowe i wpływ produktywności pracy w ograniczonych warunkach. Jest to krytyczne dla projektów modernizacji autostrad i robót w obszarach miejskich."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak szybko można ocenić alternatywne korytarze tras?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Dla optymalizacji tras możemy zazwyczaj porównać 2-3 alternatywne korytarze w ciągu 5-7 dni. Nasze workflow BIM pozwalają na szybką kalkulację kubatur robót ziemnych, ilości nawierzchni i wymagań konstrukcyjnych dla każdej opcji. Jest to cenne podczas wczesnych etapów projektowania, gdy wybór trasy jest nadal finalizowany."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jaka jest wasza struktura opłat za projekty infrastrukturalne?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają: - Typ i długość projektu (drogi lokalne, główne, autostrady) - Konstrukcje mostowe i ich złożoność - Złożoność geotechniczna i robót ziemnych - Wymagania przełożeń mediów - Złożoność zarządzania ruchem - Termin realizacji (standardowy lub przyspieszony) Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego."
+        "text": "Tak. Wskazujemy, z którego modelu, pomiaru lub rysunku pochodzi dana ilość. Podajemy również odcinki, które wymagają potwierdzenia."
       }
     }
   ]
@@ -418,7 +361,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -496,427 +445,77 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div>
 <div class="description">
-    Kosztorysowanie infrastruktury: drogi, mosty, tunele, media, roboty ziemne. Przedmiary i kosztorysy w 7–12 dni.
+    Przedmiary i kosztorysy robót drogowych, ziemnych oraz sieci zewnętrznych. Ilości z podziałem na odcinki, głębokości i etapy.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-civil">
+<div class="folio-copy">
+<div class="micro slash">Infrastruktura i roboty inżynieryjne</div>
+<h1 id="infrastruktura-i-roboty-inżynieryjne">Przedmiary robót inżynieryjnych<span>.</span></h1>
+<p>Mierzymy odwodnienie, roboty ziemne i inne roboty inżynieryjne z planów, profili i przekrojów. Wskazujemy ilości zależne od podłoża lub przebiegu istniejących sieci.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="infrastruktura-i-roboty-inżynieryjne">
-<h1>Infrastruktura i Roboty Inżynieryjne</h1>
-<section class="level3" id="precyzyjne-kosztorysowanie-dużych-projektów-inżynierii-lądowej">
-<h3 class="anchored" data-anchor-id="precyzyjne-kosztorysowanie-dużych-projektów-inżynierii-lądowej">Precyzyjne Kosztorysowanie Dużych Projektów Inżynierii Lądowej</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="projekty-infrastrukturalne-złożona-inżynieria-lądowa">
+<div>
+<span id="typy-projektów-infrastrukturalnych"></span>
+<span id="dlaczego-wybrać-bim-takeoff-do-infrastruktury"></span>
+<div class="micro slash">Przykład poglądowy</div>
+<h2>Gdzie zaczyna się i kończy odtworzenie nawierzchni?</h2>
+<p>Nowy kanał deszczowy biegnie wzdłuż drogi i przecina skrzyżowanie. Przekrój wykopu zmienia się w miejscu przejścia. Przedmiar powinien wykazać rurociąg i zakres odtworzenia nawierzchni na każdym odcinku.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-civil figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Od Dróg i Mostów po Główne Media i Roboty Ziemne.<br/>
-Gotowe w ciągu 7–12 dni.</p>
+<section class="folio-section" id="nasz-proces-kosztorysowania-infrastruktury">
+<div>
+<div class="micro slash">Przedmiar</div>
+<h2>Zmierz według odcinka, głębokości i nawierzchni</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ekspertyza Inżynierii Lądowej</strong> - Drogi, mosty, media, roboty ziemne
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Koordynacja Multidyscyplinarna</strong> - Geotechnika, konstrukcje, media
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Międzynarodowe Doświadczenie</strong> - UK, UE &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="projekty-infrastrukturalne-złożona-inżynieria-lądowa">
-<h2 class="anchored" data-anchor-id="projekty-infrastrukturalne-złożona-inżynieria-lądowa">Projekty Infrastrukturalne: Złożona Inżynieria Lądowa</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="wyzwania-branżowe" style="">
-<h3 class="anchored" data-anchor-id="wyzwania-branżowe">Wyzwania Branżowe</h3>
-<p>Budownictwo infrastrukturalne napotyka unikatowe wyzwania skali i złożoności:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Warunki gruntowe</strong> - Niewiadome geotechniczne i badania terenu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Złożoność skali</strong> - Projekty liniowe ze zmiennymi warunkami
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Koordynacja multidyscyplinarna</strong> - Lądowa, konstrukcyjna, media, krajobraz
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Zarządzanie ruchem</strong> - Prace w środowiskach operacyjnych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Ograniczenia środowiskowe</strong> - Zatwierdzenia ustawowe i mitygacje
-</p>
-</div>
-<section class="level4 callout-box" id="ryzyko" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="ryzyko">Ryzyko</h4>
-<blockquote class="blockquote">
-<p>„Projekty infrastrukturalne są z natury niepewne ze względu na warunki gruntowe, kolizje z mediami i ograniczenia środowiskowe. Szacowanie ma trudności ze złożonością projektów liniowych, a różnica trafia do przekroczeń kosztów. Wczesne modelowanie kosztów jest krytyczne dla zabezpieczenia finansowania publicznego i utrzymania rentowności projektu.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-infrastrukturalne" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-infrastrukturalne">Nasze Rozwiązanie Infrastrukturalne</h3>
-<p>Specjalistyczne BIM 5D dla projektów inżynierii lądowej i infrastruktury:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>7–12 dni</strong> na kompletny kosztorys
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Optymalizacja robót ziemnych</strong> - Bilans wykopu/nasypu i analiza transportu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ekspertyza projektów liniowych</strong> - Drogi, media, sieci drenażowe
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kosztorysowanie mostów i konstrukcji</strong> - Szczegółowa analiza konstrukcji lądowych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Rezerwy na ryzyko</strong> - Warunki gruntowe, media, środowisko
-</p>
-</div>
-<section class="level4 callout-box" id="jak-pracujemy" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h4>
+<div>
 <ul>
-<li><strong>Mierzymy</strong> z projektów i specyfikacji, które otrzymujemy</li>
-<li><strong>Wydajemy przedmiar</strong> w układzie pozycji, gotowy do wyceny</li>
-<li><strong>Kosztorys z widocznymi</strong> ilościami, stawkami i założeniami</li>
-<li><strong>Rezerwy ryzyka</strong> wykazane osobno, nie ukryte w stawkach</li>
+<li>Mierzymy rurociąg według średnicy, materiału i kilometrażu. Liczymy studnie i włączenia oraz wskazujemy ich lokalizacje.</li>
+<li>Obliczamy kubaturę wykopu, podsypki i zasypki z przekrojów. Dzielimy odcinki według przedziałów głębokości z przedmiaru.</li>
+<li>Wykazujemy rodzaj i zakres odtworzenia nawierzchni. Oznaczamy przejścia i kolizje z sieciami w miejscach wymagających pomiarów lub detali.</li>
 </ul>
-</section>
-</section>
+<h3>Co otrzymasz</h3>
+<p>Przedmiar rurociągów, robót ziemnych i odtworzenia nawierzchni według kilometrażu. Zapisujemy założenia dotyczące gruntu, zagospodarowania urobku i istniejących sieci.</p>
 </div>
 </section>
-<section class="level2" id="usługi-dedykowane-infrastrukturze">
-<h2 class="anchored" data-anchor-id="usługi-dedykowane-infrastrukturze">Usługi Dedykowane Infrastrukturze</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="drogi-i-autostrady">
-<h3 class="anchored" data-anchor-id="drogi-i-autostrady"><i aria-hidden="true" class="bi bi-sign-turn-right" style="color: var(--bim-orange); margin-right: 12px;"></i>Drogi i Autostrady</h3>
-<p><strong>Kosztorysowanie Infrastruktury Liniowej</strong></p>
-<p>Szczegółowa analiza: - Robót ziemnych (wykop/nasyp/bilans) - Konstrukcji nawierzchni - Drenażu i wód powierzchniowych - Oświetlenia ulicznego i oznakowania - Zarządzania ruchem</p>
-<p><a href="../uslugi/automatyczny-przedmiar-obmiar.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="mosty-i-konstrukcje">
-<h3 class="anchored" data-anchor-id="mosty-i-konstrukcje"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Mosty i Konstrukcje</h3>
-<p><strong>Ekspertyza Konstrukcji Lądowych</strong></p>
-<p>Kompletne kosztorysowanie: - Konstrukcji mostowych żelbetowych i stalowych - Przyczółków i fundamentów - Pomostu mostowego i barier - Ścian oporowych i skrzydełek - Przepustów i przejść podziemnych</p>
-<p><a href="../uslugi/automatyczny-przedmiar-obmiar.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="media-i-usługi">
-<h3 class="anchored" data-anchor-id="media-i-usługi"><i aria-hidden="true" class="bi bi-droplet-half" style="color: var(--bim-orange); margin-right: 12px;"></i>Media i Usługi</h3>
-<p><strong>Infrastruktura Podziemna</strong></p>
-<p>Analiza: - Wodociągów i dystrybucji - Sieci kanalizacyjnych i drenażowych - Usług gazowych i elektrycznych - Kanalizacji telekomunikacyjnej - Przełożenia i zabezpieczenia mediów</p>
-<p><a href="../uslugi/analiza-wieloscenariuszowa.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="optymalizacja-robót-ziemnych">
-<h3 class="anchored" data-anchor-id="optymalizacja-robót-ziemnych"><i aria-hidden="true" class="bi bi-gear-wide-connected" style="color: var(--bim-orange); margin-right: 12px;"></i>Optymalizacja Robót Ziemnych</h3>
-<p><strong>Analiza Bilansu Mas</strong></p>
-<p>Strategiczne planowanie: - Kubatur robót ziemnych - Optymalizacji bilansu wykopu/nasypu - Planowania tras transportu - Wywożenia urobku i przywozu - Robót poprawy gruntu</p>
-<p><a href="../uslugi/szybka-kontrola-kosztow.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="systemy-drenażowe">
-<h3 class="anchored" data-anchor-id="systemy-drenażowe"><i aria-hidden="true" class="bi bi-water" style="color: var(--bim-orange); margin-right: 12px;"></i>Systemy Drenażowe</h3>
-<p><strong>Sieci Wód Opadowych i Ściekowych</strong></p>
-<p>Kompleksowe kosztorysowanie: - Gospodarki wód deszczowych - Kanalizacji sanitarnej - Retencji i oczyszczania - SuDS (zrównoważony drenaż) - Przepompowni</p>
-<p><a href="../uslugi/logistyka-budowlana.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="zarządzanie-ruchem">
-<h3 class="anchored" data-anchor-id="zarządzanie-ruchem"><i aria-hidden="true" class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 12px;"></i>Zarządzanie Ruchem</h3>
-<p><strong>Prace w Środowisku Operacyjnym</strong></p>
-<p>Planowanie i kosztorysowanie: - Tymczasowego zarządzania ruchem - Etapowych sekwencji budowy - Środków bezpieczeństwa publicznego - Tras objazdowych - Premii za prace nocne/weekendowe</p>
-<p><a href="../uslugi/logistyka-budowlana.html">Dowiedz się więcej →</a></p>
-</section>
+<section class="folio-section folio-muted" id="najczęściej-zadawane-pytania">
+<div>
+<h2>Pytania przed wyceną</h2>
 </div>
-</section>
-<section class="level2" id="typy-projektów-infrastrukturalnych">
-<h2 class="anchored" data-anchor-id="typy-projektów-infrastrukturalnych">Typy Projektów Infrastrukturalnych</h2>
-<section class="level3" id="zrozumienie-złożoności-projektów-inżynierii-lądowej" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="zrozumienie-złożoności-projektów-inżynierii-lądowej">Zrozumienie Złożoności Projektów Inżynierii Lądowej</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="drogi-lokalne-i-dojazdy" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="drogi-lokalne-i-dojazdy">Drogi Lokalne i Dojazdy</h4>
-<p><strong>Długość:</strong> 500m - 2km<br/>
-<strong>Typ:</strong> Jezdnia jednokierunkowa<br/>
-<strong>Złożoność:</strong> Średnia<br/>
-<strong>Czas realizacji:</strong> 7-8 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Drogi osiedlowe i dojazdowe - Standardowa głębokość konstrukcji - Podstawowe systemy drenażowe - Oświetlenie i meble uliczne - Ograniczone roboty ziemne - Standardowe przełożenia mediów</p>
-</section>
-<section class="level4" id="główne-drogi-i-węzły" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="główne-drogi-i-węzły">Główne Drogi i Węzły</h4>
-<p><strong>Długość:</strong> 2-10km<br/>
-<strong>Typ:</strong> Dwujezdniowa/główne węzły<br/>
-<strong>Złożoność:</strong> Wysoka<br/>
-<strong>Czas realizacji:</strong> 9-11 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Odcinki dwujezdniowe - Złożone roboty węzłowe - Znaczne roboty ziemne - Duże sieci drenażowe - Mosty/konstrukcje (do 50m przęsła) - Szeroka koordynacja mediów - Złożoność zarządzania ruchem</p>
-</section>
-<section class="level4" id="główna-infrastruktura" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="główna-infrastruktura">Główna Infrastruktura</h4>
-<p><strong>Długość:</strong> 10km+ lub złożone konstrukcje<br/>
-<strong>Typ:</strong> Autostrady/duże mosty<br/>
-<strong>Złożoność:</strong> Bardzo wysoka<br/>
-<strong>Czas realizacji:</strong> 11-12 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Budowa autostrad/dróg głównych - Duże konstrukcje mostowe (50m+ przęsła) - Tunele i przejścia podziemne - Złożone roboty geotechniczne - Mitygacje środowiskowe - Duże przełożenia mediów - Obszerne zarządzanie ruchem - Realizacja wieloetapowa</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="nasz-proces-kosztorysowania-infrastruktury">
-<h2 class="anchored" data-anchor-id="nasz-proces-kosztorysowania-infrastruktury">Nasz Proces Kosztorysowania Infrastruktury</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="wstępny-przegląd-i-analiza-terenu">
-<h4 class="anchored" data-anchor-id="wstępny-przegląd-i-analiza-terenu">Wstępny Przegląd i Analiza Terenu</h4>
-<p><strong>Dni 1-2 (8-10 godzin)</strong></p>
-<p><strong>Co robimy:</strong> - Przegląd projektów inżynierii lądowej - Analiza raportów geotechnicznych - Ocena ograniczeń terenu - Przegląd inwentaryzacji mediów - Identyfikacja ograniczeń środowiskowych</p>
-<p><strong>Klient dostarcza:</strong> - Rysunki/BIM inżynierii lądowej - Raporty badań geotechnicznych - Dane inwentaryzacyjne mediów - Oceny oddziaływania środowiskowego - Wymagania zarządzania ruchem</p>
-<p><strong>Rezultat:</strong> Plan projektu z rejestrem ryzyka</p>
-</section>
-<section class="level4 process-step" id="analiza-robót-ziemnych-i-gruntu">
-<h4 class="anchored" data-anchor-id="analiza-robót-ziemnych-i-gruntu">Analiza Robót Ziemnych i Gruntu</h4>
-<p><strong>Dni 2-5</strong></p>
-<p><strong>Co robimy:</strong> - Kalkulacja kubatur robót ziemnych - Analiza bilansu wykopu/nasypu - Ocena wymagań transportu - Ocena potrzeb poprawy gruntu - Modelowanie optymalizacji bilansu mas</p>
-<p><strong>Technologia:</strong> - Ekstrakcja kubatur BIM 5D - Oprogramowanie optymalizacji wykopu/nasypu - Modelowanie tras transportu - Analiza obróbki gruntu</p>
-<p><strong>Rezultat:</strong> Przedmiar robót ziemnych z optymalizacją</p>
-</section>
-<section class="level4 process-step" id="kwantyfikacja-infrastruktury-liniowej">
-<h4 class="anchored" data-anchor-id="kwantyfikacja-infrastruktury-liniowej">Kwantyfikacja Infrastruktury Liniowej</h4>
-<p><strong>Dni 3-7</strong></p>
-<p><strong>Co robimy:</strong> - Obliczenie warstw nawierzchni drogowej - Pomiar sieci drenażowych - Kalkulacja wymagań konstrukcyjnych - Liczenie elementów mebli ulicznych - Ocena przełożeń mediów</p>
-<p><strong>Zakres:</strong> - Jezdnie i utwardzenia - Ciągi piesze i rowerowe - Systemy drenażowe - Roboty krajobrazowe i środowiskowe - Strefy zarządzania ruchem</p>
-<p><strong>Rezultat:</strong> Kompletny przedmiar infrastruktury liniowej</p>
-</section>
-<section class="level4 process-step" id="analiza-konstrukcji-i-mediów">
-<h4 class="anchored" data-anchor-id="analiza-konstrukcji-i-mediów">Analiza Konstrukcji i Mediów</h4>
-<p><strong>Dni 5-8</strong></p>
-<p><strong>Co robimy:</strong> - Kosztorysowanie konstrukcji mostowych - Kalkulacja ścian oporowych - Obliczenie przełożeń mediów - Ocena mitygacji środowiskowych - Pomiar zakresu zarządzania ruchem</p>
-<p><strong>Integracja:</strong> - Koordynacja multidyscyplinarna - Rozwiązywanie kolizji mediów - Zgodność środowiskowa - Optymalizacja fazowania ruchu</p>
-<p><strong>Rezultat:</strong> Rozbicie kosztów konstrukcji i mediów</p>
-</section>
-<section class="level4 process-step" id="zastosowanie-kosztów-i-modelowanie-ryzyka">
-<h4 class="anchored" data-anchor-id="zastosowanie-kosztów-i-modelowanie-ryzyka">Zastosowanie Kosztów i Modelowanie Ryzyka</h4>
-<p><strong>Dni 8-10</strong></p>
-<p><strong>Co robimy:</strong> - Zastosowanie stawek inżynierii lądowej - Uwzględnienie rezerw ryzyka gruntowego - Kalkulacja kosztów zarządzania ruchem - Uwzględnienie środków środowiskowych - Modelowanie scenariuszy alternatywnych - Dodanie rezerwy ryzyka (10-15%)</p>
-<p><strong>Źródła baz danych:</strong> - Benchmarki inżynierii lądowej (UK/AU) - Stawki budowy drogowej - Oferty specjalistyczne podwykonawców - Ostatnie projekty infrastrukturalne</p>
-<p><strong>Rezultat:</strong> Szczegółowy kosztorys z analizą ryzyka</p>
-</section>
-<section class="level4 process-step" id="przegląd-jakości-i-prezentacja">
-<h4 class="anchored" data-anchor-id="przegląd-jakości-i-prezentacja">Przegląd Jakości i Prezentacja</h4>
-<p><strong>Dni 10-12</strong></p>
-<p><strong>Co robimy:</strong> - Weryfikacja techniczna rozwiązań inżynierii lądowej - Ocena ryzyka geotechnicznego - Weryfikacja koordynacji mediów - Porównanie z benchmarkami - Warsztat ryzyka (opcjonalny)</p>
-<p><strong>Materiały do dostarczenia:</strong> - Streszczenie wykonawcze (4-6 stron) - Rozbicie kosztów według elementów - Diagram bilansu mas robót ziemnych - Rejestr ryzyka z rezerwami - Scenariusze alternatywne - Analiza kosztów fazowania</p>
-<p><strong>Format:</strong> PDF + skoroszyty Excel</p>
-<p><strong>Wsparcie:</strong> 90 dni wsparcia po wdrożeniu wliczone w cenę</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Standardowy czas realizacji:</strong> 9–12 dni roboczych od otrzymania projektu do raportu końcowego<br/>
-<strong>Tryb przyspieszony:</strong> Ograniczona dostępność dla pilnych projektów (7–8 dni)</p>
-</div>
-</section>
-<section class="level2" id="dlaczego-wybrać-bim-takeoff-do-infrastruktury">
-<h2 class="anchored" data-anchor-id="dlaczego-wybrać-bim-takeoff-do-infrastruktury">Dlaczego Wybrać BIM Takeoff do Infrastruktury?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="ekspertyza-inżynierii-lądowej" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="ekspertyza-inżynierii-lądowej">Ekspertyza inżynierii lądowej</h3>
+<div>
+<details>
+<summary>Czy można wykorzystać model i przekroje 2D?</summary>
+<p>Tak. Wskazujemy, z którego modelu, pomiaru lub rysunku pochodzi dana ilość. Podajemy również odcinki, które wymagają potwierdzenia.</p>
+</details>
+<h3 id="usługi-dedykowane-infrastrukturze">Powiązane usługi</h3>
 <ul>
-<li><strong>Doświadczenie infrastrukturalne</strong></li>
-<li><strong>Projekty liniowe</strong> i obiekty inżynierskie</li>
-<li><strong>Koordynacja branż</strong> w jednym przedmiarze</li>
-<li><strong>3 rynki</strong> (UK, UE, Australia)</li>
+<li><a class="folio-link no-external" href="../uslugi/automatyczny-przedmiar-obmiar.html">Przedmiar z modelu BIM</a></li>
+<li><a class="folio-link no-external" href="../uslugi/analiza-wieloscenariuszowa.html">Porównanie wariantów</a></li>
+<li><a class="folio-link no-external" href="../uslugi/szybka-kontrola-kosztow.html">Kontrola kosztów</a></li>
+<li><a class="folio-link no-external" href="../uslugi/logistyka-budowlana.html">Logistyka budowy</a></li>
 </ul>
-</section>
-<section class="level3" id="optymalizacja-robót-ziemnych-1" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="optymalizacja-robót-ziemnych-1">Optymalizacja Robót Ziemnych</h3>
-<ul>
-<li><strong>Analiza bilansu</strong> wykopu/nasypu</li>
-<li><strong>Optymalizacja</strong> bilansu mas</li>
-<li><strong>Planowanie tras</strong> transportu</li>
-<li><strong>Ekspertyza obróbki</strong> gruntu</li>
-</ul>
-</section>
-<section class="level3" id="podstawa-ilości" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="podstawa-ilości">Podstawa ilości</h3>
-<p>Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-<ul>
-<li><strong>Rezerwy warunków</strong> gruntowych</li>
-<li><strong>Rezerwy kolizji</strong> mediów</li>
-<li><strong>Modelowanie ryzyka</strong> środowiskowego</li>
-</ul>
-</section>
-<section class="level3" id="termin" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="termin">Termin</h3>
-<ul>
-<li><strong>9–12 dni</strong> typowa realizacja</li>
-<li><strong>7–8 dni</strong> tryb przyspieszony (ograniczony)</li>
-<li><strong>2–3 dni</strong> analiza zmian</li>
-</ul>
-</section>
-<section class="level3" id="multidyscyplinarna" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="multidyscyplinarna">Multidyscyplinarna</h3>
-<ul>
-<li><strong>Lądowa, konstrukcyjna, media</strong> zintegrowane</li>
-<li><strong>Planowanie zarządzania</strong> ruchem</li>
-<li><strong>Zgodność środowiskowa</strong></li>
-<li><strong>Koordynacja geotechniczna</strong></li>
-</ul>
-</section>
-<section class="level3" id="zapewnienie-jakości" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="zapewnienie-jakości">Zapewnienie jakości</h3>
-<ul>
-<li><strong>Weryfikacja techniczna</strong> wliczona</li>
-<li><strong>Warsztat oceny</strong> ryzyka</li>
-<li><strong>Walidacja benchmarkowa</strong></li>
-<li><strong>Okres wsparcia</strong> 90 dni</li>
-</ul>
-</section>
 </div>
 </section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Dlaczego projekty infrastrukturalne mają większą niepewność niż budynki?</strong></p>
+<section class="folio-end" id="gotowy-na-kosztorysowanie-projektu-infrastrukturalnego">
+<div>
+<h2>Prześlij plany odwodnienia, profile i przekroje</h2>
+<p>Dołącz zestawienie studni, wyniki pomiarów, specyfikację i detale przejść. Wskaż granice robót oraz etapy odtworzenia nawierzchni.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Napisz do nas</a>
 </div>
-<div class="faq-answer">
-<p>O: Projekty infrastrukturalne napotykają z natury niepewność wynikającą z warunków gruntowych (ujawnianych dopiero podczas budowy), kolizji mediów (ograniczenia inwentaryzacji), zmienności projektów liniowych (zmieniające się warunki na odległości) i ograniczeń środowiskowych (gatunki chronione, zanieczyszczenia). Rozwiązujemy to przez wyraźne, wykazane osobno rezerwy ryzyka dla tych czynników.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można optymalizować roboty ziemne dla bilansu wykopu/nasypu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, używamy analizy bilansu mas do optymalizacji bilansu wykopu/nasypu, minimalizując koszty przywozu/wywozu i wpływ środowiskowy. Nasze workflow BIM obliczają kubatury robót ziemnych wzdłuż całej trasy i modelują różne scenariusze wyrównania pionowego, aby znaleźć optymalny bilans.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie koszty przełożeń mediów?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Systematycznie oceniamy przełożenia mediów na podstawie danych inwentaryzacyjnych, identyfikując kolizje i wymagania zabezpieczeń. Nasze kosztorysy obejmują roboty przełożeniowe, środki zabezpieczające, przełożenia tymczasowe i opłaty firm mediowych. Uwzględniamy rezerwy ryzyka na niespodziewane media, ponieważ inwentaryzacje rzadko są w 100% kompleksowe.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można kosztorysować konstrukcje mostowe i duże roboty lądowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Absolutnie. Mamy obszerne doświadczenie w kosztorysowaniu konstrukcji mostowych (żelbetowych i stalowych), ścian oporowych, przepustów i przejść podziemnych. Dla złożonych konstrukcji powyżej 50m przęsła współpracujemy ze specjalistycznymi inżynierami konstrukcji, aby zapewnić dokładność. Nasze kosztorysy obejmują fundamenty, podbudowy, konstrukcje nośne, bariery i wykończenia.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak uwzględniacie ryzyka warunków gruntowych?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Przeglądamy raporty geotechniczne, aby zrozumieć ryzyka gruntowe i uwzględniamy odpowiednie rezerwy (zazwyczaj 10-15% dla ryzyk związanych z gruntem). Osobno identyfikujemy rezerwy na wykopy skalne, obróbkę zanieczyszczeń, poprawę gruntu i odwodnienie na podstawie ustaleń badań terenu. Możemy modelować różne scenariusze gruntowe, jeśli niepewność jest wysoka.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można modelować fazowaną budowę do utrzymania przepływu ruchu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, regularnie przygotowujemy kosztorysy fazowanej realizacji, które utrzymują dostęp operacyjny. Modelujemy koszty zarządzania ruchem, premie za prace nocne/weekendowe, trasy objazdowe i wpływ produktywności pracy w ograniczonych warunkach. Jest to krytyczne dla projektów modernizacji autostrad i robót w obszarach miejskich.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak szybko można ocenić alternatywne korytarze tras?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Dla optymalizacji tras możemy zazwyczaj porównać 2-3 alternatywne korytarze w ciągu 5-7 dni. Nasze workflow BIM pozwalają na szybką kalkulację kubatur robót ziemnych, ilości nawierzchni i wymagań konstrukcyjnych dla każdej opcji. Jest to cenne podczas wczesnych etapów projektowania, gdy wybór trasy jest nadal finalizowany.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaka jest wasza struktura opłat za projekty infrastrukturalne?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają: - Typ i długość projektu (drogi lokalne, główne, autostrady) - Konstrukcje mostowe i ich złożoność - Złożoność geotechniczna i robót ziemnych - Wymagania przełożeń mediów - Złożoność zarządzania ruchem - Termin realizacji (standardowy lub przyspieszony)</p>
-<p>Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowy-na-kosztorysowanie-projektu-infrastrukturalnego">
-<h2 class="anchored" data-anchor-id="gotowy-na-kosztorysowanie-projektu-infrastrukturalnego">Gotowy na Kosztorysowanie Projektu Infrastrukturalnego?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Przestań Niedoceniać Złożoności Inżynierii Lądowej
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Mierzone przedmiary i wycenione kosztorysy dla dróg, mostów, mediów i robót ziemnych, z rezerwami ryzyka wykazanymi osobno.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Zaplanuj Rozmowę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Omów wymagania projektu bezpośrednio z Robertem Kowalskim
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Otrzymaj wycenę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Odpowiedź w ciągu jednego dnia roboczego
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Prześlij fragment dokumentacji, zmierzymy go bez opłaty
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../kontakt.html#probny" style="color: var(--bim-orange); text-decoration: underline;">Prześlij fragment →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Drogi, mosty, media i roboty ziemne</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Bilans mas i optymalizacja wykopu/nasypu</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Realizacja 9–12 dni</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Rezerwy ryzyka wykazane osobno</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
@@ -941,13 +540,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1344,18 +936,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

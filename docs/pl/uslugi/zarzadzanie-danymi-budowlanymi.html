@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -66,23 +65,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -198,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Zarządzanie Danymi Budowlanymi | ISO 19650" property="og:title"/>
-<meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -209,74 +207,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Czy naprawdę potrzebujemy zgodności z ISO 19650 dla naszego projektu?",
+      "name": "Czy potrzebujemy ISO 19650?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: W Polsce nie ma jeszcze obowiązku stosowania ISO 19650 tak jak w brytyjskim sektorze publicznym, ale standard ten staje się wymagany w coraz większej liczbie projektów deweloperskich i inwestycji publicznych. Korzyści obejmują: zmniejszone ryzyko informacyjne, lepszą jakość przekazania, ochronę prawną i lepsze wyniki projektu. Dla dużych inwestycji zgodność z ISO 19650 to już wymóg rynkowy."
+        "text": "Podstawą są wymagania zamawiającego i umowy. Sprawdzamy, które zasady mają zastosowanie do danego projektu."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jaka jest różnica między CDE a zwykłym korzystaniem z SharePoint lub Dropbox?",
+      "name": "Czym CDE różni się od folderu współdzielonego?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Właściwe CDE obejmuje: ustrukturyzowane przepływy pracy (WIP → Współdzielone → Opublikowane → Zarchiwizowane), kontrolę wersji, ścieżki audytu, zarządzanie uprawnieniami, narzędzia współpracy i integrację z oprogramowaniem projektowym. SharePoint można skonfigurować jako CDE, ale wymaga znacznej personalizacji. Ogólne udostępnianie plików (Dropbox, Google Drive) brakuje kontroli potrzebnych do zgodnego zarządzania informacją."
+        "text": "Obejmuje uzgodniony proces sprawdzania, zatwierdzania i publikowania informacji oraz historię rewizji i uprawnienia."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Kiedy powinniśmy rozpocząć zarządzanie informacją w projekcie?",
+      "name": "Czy możecie pracować na istniejącym CDE?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Najlepiej na etapie przetargu lub rozpoczęcia projektu. Wczesne zaangażowanie pozwala nam kształtować EIR, ustanowić właściwe podstawy i przeszkolić zespoły przed pojawieniem się problemów. Ratowanie projektu w połowie jest możliwe, ale trudniejsze i droższe. Złota zasada: rozpocznij zarządzanie informacją zanim zespoły projektowe zaczną produkować informacje."
+        "text": "Tak. Sprawdzamy obecny obieg i proponujemy zmiany w konkretnych miejscach."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie pomóc w zgodności z najwyższymi standardami i Golden Thread?",
+      "name": "Czy można uporządkować dokumentację w trakcie robót?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak! Specjalizujemy się we wdrażaniu Golden Thread dla budynków wysokiego ryzyka. Obejmuje to: dokumentację case study bezpieczeństwa, procedury kontroli zmian, prowadzenie dokumentacji cyfrowej, informacje dla mieszkańców i wsparcie w przygotowaniu zgłoszeń. Pracowaliśmy nad wieloma zgłoszeniami według najwyższych standardów międzynarodowych."
+        "text": "Tak. Ustalamy obowiązujące wersje i sposób przejścia na nowy obieg z zespołem."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Mamy już wdrożone CDE. Czy nadal potrzebujemy waszej pomocy?",
+      "name": "Czy przygotowujecie dane do eksploatacji i szkolenie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Nadal możemy dodać wartość poprzez: opracowanie EIR, koordynację informacji w zespołach zadaniowych, zapewnienie jakości, federację modeli, wykrywanie kolizji, przygotowanie przekazania i zapewnienie zgodności z ISO 19650. Wiele projektów ma wiele CDE (projektant, wykonawca, klient) wymagających koordynacji - my zarządzamy tymi interfejsami."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Ile kosztuje zarządzanie informacją?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Zależy od wielkości projektu i zakresu usług: inaczej wycenia się samą konfigurację (EIR, BEP, uruchomienie CDE), a inaczej bieżące prowadzenie informacji przez cały cykl życia projektu. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie przejąć zarządzanie informacją w połowie projektu, jeśli sprawy nie idą dobrze?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, regularnie ratujemy projekty. Ocenimy aktualną sytuację, zidentyfikujemy luki, wdrożymy działania naprawcze, ustanowimy właściwe procesy i przywrócimy projekt do stanu zgodności. Większość problemów w połowie projektu wynika ze słabej początkowej konfiguracji lub niewystarczających zasobów. Czas na ratowanie: 4-8 tygodni w zależności od poziomu zaniedbania."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Co dzieje się z danymi po przekazaniu projektu?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Przygotowujemy kompletny Model Informacji o Zasobach (AIM) zawierający wszystkie informacje as-built, instrukcje eksploatacji i konserwacji, gwarancje i dane zasobów. Jest to przekazywane do systemu zarządzania obiektami klienta (CAFM) lub utrzymywane w dedykowanym operacyjnym CDE. Możemy zapewnić bieżące wsparcie dla aktualizacji danych FM, zapewniając kontynuację Golden Thread podczas eksploatacji budynku."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy zapewniacie szkolenie dla naszego wewnętrznego zespołu?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak! Szkolenie jest niezbędne dla pomyślnego wdrożenia. Zapewniamy: szkolenie użytkowników CDE (podstawowe i zaawansowane), warsztaty dla Menedżerów Informacji, sesje informacyjne o ISO 19650, szkolenie z opracowywania BEP i niestandardowe sesje dla konkretnych ról (projektanci, wykonawcy, zespoły FM). Szkolenie może odbywać się na miejscu lub wirtualnie, z materiałami i bieżącym wsparciem w pakiecie."
+        "text": "Możemy uzgodnić oba zakresy. Do przekazania danych potrzebujemy wymagań systemu, który ma je przyjąć."
       }
     }
   ]
@@ -444,7 +410,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -523,546 +495,124 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="zarządzanie-danymi-budowlanymi-i-zgodność-z-iso-19650">
-<h1>Zarządzanie Danymi Budowlanymi i Zgodność z ISO 19650</h1>
-<section class="level3" id="przekształć-chaos-informacyjny-w-strategiczny-zasób">
-<h3 class="anchored" data-anchor-id="przekształć-chaos-informacyjny-w-strategiczny-zasób">Przekształć Chaos Informacyjny w Strategiczny Zasób</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Zarządzanie informacją zgodne z ISO 19650.<br/>
-Od przetargu przez przekazanie i dalej.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zgodność z ISO 19650</strong> - Przestrzeganie UK BIM Framework
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Konfiguracja i Zarządzanie CDE</strong> - Ustrukturyzowane środowiska danych
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Golden Thread</strong> - Kompleksowe zarządzanie informacją w cyklu życia
-</p>
+<div class="folio">
+<header class="folio-opening art-data">
+<div class="folio-copy">
+<span aria-hidden="true" id="zarządzanie-danymi-budowlanymi-i-zgodność-z-iso-19650"></span>
+<div class="micro slash">Modele i dokumentacja</div>
+<h1>Zarządzanie informacją w projekcie budowlanym<span>.</span></h1>
+<p>Ustalamy zasady wymiany modeli i dokumentów, statusy rewizji i sposób przekazania danych. Stosujemy wymagania ISO 19650, gdy wynikają z umowy.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów obieg informacji <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="przekształć-chaos-informacyjny-w-strategiczny-zasób"></span>
+<span aria-hidden="true" id="dlaczego-zarządzanie-danymi-ma-teraz-większe-znaczenie-niż-kiedykolwiek"></span>
+<span aria-hidden="true" id="koszty-niepowodzeń-informacyjnych"></span>
+<span aria-hidden="true" id="wymóg-rynkowy"></span>
+<span aria-hidden="true" id="nasze-rozwiązanie-zarządzania-informacją"></span>
+<span aria-hidden="true" id="nasze-kompleksowe-usługi-zarządzania-danymi"></span>
+<span aria-hidden="true" id="kompleksowe-zarządzanie-informacją"></span>
+<span aria-hidden="true" id="strategia-bim-i-eir"></span>
+<span aria-hidden="true" id="wdrożenie-cde"></span>
+<span aria-hidden="true" id="koordynacja-danych"></span>
+<span aria-hidden="true" id="zapewnienie-jakości"></span>
+<span aria-hidden="true" id="cyfrowe-przekazanie"></span>
+<span aria-hidden="true" id="golden-thread"></span>
+<span aria-hidden="true" id="nasz-sprawdzony-6-etapowy-proces-zarządzania-danymi"></span>
+<span aria-hidden="true" id="etap-1-definiowanie-wymagań-informacyjnych"></span>
+<span aria-hidden="true" id="etap-2-planowanie-realizacji-bim"></span>
+<span aria-hidden="true" id="etap-3-konfiguracja-i-uruchomienie-cde"></span>
+<span aria-hidden="true" id="etap-4-bieżące-zarządzanie-informacją"></span>
+<span aria-hidden="true" id="etap-6-wsparcie-po-oddaniu"></span>
+<span aria-hidden="true" id="zgodność-z-iso-19650-i-uk-bim-framework"></span>
+<span aria-hidden="true" id="standardy-które-wdrażamy"></span>
+<span aria-hidden="true" id="formaty-wymiany-danych"></span>
+<span aria-hidden="true" id="platformy-cde-które-obsługujemy"></span>
+<span aria-hidden="true" id="platformy-autodesk"></span>
+<span aria-hidden="true" id="liderzy-rynku-uk"></span>
+<span aria-hidden="true" id="rozwiązania-międzynarodowe"></span>
+<span aria-hidden="true" id="opcje-open-source"></span>
+<span aria-hidden="true" id="co-jest-zawarte-w-naszych-usługach-zarządzania-danymi"></span>
+<span aria-hidden="true" id="podstawowe-rezultaty"></span>
+<span aria-hidden="true" id="opcjonalne-rozszerzenia"></span>
+<h2>Ustalmy, co ma trafić do wspólnego środowiska danych</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="dlaczego-zarządzanie-danymi-ma-teraz-większe-znaczenie-niż-kiedykolwiek">
-<h2 class="anchored" data-anchor-id="dlaczego-zarządzanie-danymi-ma-teraz-większe-znaczenie-niż-kiedykolwiek">Dlaczego Zarządzanie Danymi Ma Teraz Większe Znaczenie Niż Kiedykolwiek</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="koszty-niepowodzeń-informacyjnych" style="">
-<h3 class="anchored" data-anchor-id="koszty-niepowodzeń-informacyjnych">Koszty Niepowodzeń Informacyjnych</h3>
-<p>Słabe zarządzanie danymi tworzy kosztowne problemy:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Czas zespołu tracony na szukanie aktualnej wersji dokumentu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Przeróbki z powodu użycia niewłaściwych wersji dokumentów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Niepowodzenia w zakresie zgodności z przepisami
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Niekompletne informacje przy przekazaniu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Instrukcje eksploatacji i konserwacji z brakującymi danymi
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Narażenie prawne z powodu złych zapisów
-</p>
-</div>
-<section class="level4 callout-box" id="wymóg-rynkowy" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="wymóg-rynkowy">Wymóg rynkowy</h4>
-<p>W Polsce nie obowiązują jeszcze przepisy tak rygorystyczne jak brytyjski Building Safety Act 2022, ale uporządkowane zarządzanie informacją staje się standardem w dużych inwestycjach deweloperskich i publicznych. Coraz częściej jest to warunek udziału, a nie kwestia wygody.</p>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-zarządzania-informacją" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-zarządzania-informacją">Nasze Rozwiązanie Zarządzania Informacją</h3>
-<p>Zarządzanie danymi zgodne z ISO 19650, skupione na całym cyklu życia:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zgodność z ISO 19650</strong> - Przestrzeganie UK BIM Framework
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ustrukturyzowane CDE</strong> - Wszyscy natychmiast znajdują informacje
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kontrola wersji</strong> - Koniec z błędami niewłaściwych rysunków
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Gotowość Golden Thread</strong> - Zgodność z najwyższymi standardami
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cyfrowe przekazanie</strong> - Kompletne, ustrukturyzowane dane eksploatacyjne
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ścieżka audytu</strong> - Pełna dokumentacja cyklu życia
-</p>
+<div>
+<p>Przeglądamy wymagania wymiany informacji (EIR), plan wykonania BIM (BEP) i istniejące środowisko CDE. Uzgadniamy nazewnictwo, statusy, zasady przeglądu, uprawnienia i osoby odpowiedzialne za publikację.</p>
+<p>Możemy przygotować harmonogram dostarczania informacji, zasady kontroli kompletności i instrukcję dla uczestników projektu. Jeśli CDE już działa, pracujemy na istniejących zasadach i uzgadniamy potrzebne zmiany z jego administratorem.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Nowa rewizja przed wydaniem dokumentacji do przetargu</h2>
+<figure aria-hidden="true" class="folio-sketch art-data figure"></figure>
+</div>
+<div>
+<p>Branża konstrukcyjna udostępnia model do koordynacji. Do wyceny przekazano wcześniej inną rewizję. Odnotowujemy status nowego modelu i pakiet rysunków, którego może dotyczyć zmiana. Zespół widzi, na której wersji opiera się aktualna wycena.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie o status.</strong> Czy nowy model został zatwierdzony do wykorzystania w przetargu? W rejestrze wskazujemy wymagane zatwierdzenie i obowiązujące wydanie.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="nasze-kompleksowe-usługi-zarządzania-danymi">
-<h2 class="anchored" data-anchor-id="nasze-kompleksowe-usługi-zarządzania-danymi">Nasze Kompleksowe Usługi Zarządzania Danymi</h2>
-<section class="level3" id="kompleksowe-zarządzanie-informacją" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="kompleksowe-zarządzanie-informacją">Kompleksowe Zarządzanie Informacją</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="strategia-bim-i-eir" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="strategia-bim-i-eir"><i aria-hidden="true" class="bi bi-file-earmark-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Strategia BIM i EIR</h4>
-<p><strong>Wymagania Informacyjne</strong></p>
-<ul>
-<li>Wymagania Informacyjne Zamawiającego (EIR)</li>
-<li>Przygotowanie Planu Realizacji BIM (BEP)</li>
-<li>Harmonogramy dostarczania informacji</li>
-<li>Definicje Poziomu Potrzeby Informacyjnej</li>
-<li>Specyfikacje przesyłania danych</li>
-<li>Plany mobilizacji zespołów zadaniowych</li>
-</ul>
-<p><strong>Rezultat:</strong> Pakiet dokumentacji zgodny z ISO 19650</p>
-</section>
-<section class="level4" id="wdrożenie-cde" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="wdrożenie-cde"><i aria-hidden="true" class="bi bi-hdd-stack" style="color: var(--bim-orange); margin-right: 12px;"></i>Wdrożenie CDE</h4>
-<p><strong>Wspólne Środowisko Danych</strong></p>
-<ul>
-<li>Wybór platformy (BIM 360, Asite, 4Projects)</li>
-<li>Struktura folderów i konwencje nazewnictwa</li>
-<li>Konfiguracja przepływów pracy</li>
-<li>Uprawnienia i kontrola dostępu</li>
-<li>Integracja z istniejącymi systemami</li>
-<li>Szkolenie użytkowników i wdrożenie</li>
-</ul>
-<p><strong>Rezultat:</strong> W pełni operacyjne CDE z przeszkolonymi użytkownikami</p>
-</section>
-<section class="level4" id="koordynacja-danych" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="koordynacja-danych"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Koordynacja Danych</h4>
-<p><strong>Zarządzanie Informacją</strong></p>
-<ul>
-<li>Koordynacja modeli (wykrywanie kolizji)</li>
-<li>Prowadzenie rejestru rysunków</li>
-<li>Zarządzanie kontrolą wersji</li>
-<li>Śledzenie rozwoju projektu</li>
-<li>Zarządzanie RFI i zapytaniami</li>
-<li>Dokumentacja zamówień zmian</li>
-</ul>
-<p><strong>Rezultat:</strong> Skoordynowane informacje bez kolizji</p>
-</section>
-<section class="level4" id="zapewnienie-jakości" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="zapewnienie-jakości"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Zapewnienie Jakości</h4>
-<p><strong>Walidacja Informacji</strong></p>
-<ul>
-<li>Kontrole jakości modelu (weryfikacja LOD)</li>
-<li>Walidacja kompletności danych</li>
-<li>Zgodność z konwencjami nazewnictwa</li>
-<li>Weryfikacja metadanych</li>
-<li>Wykrywanie i rozwiązywanie kolizji</li>
-<li>Przeglądy kontenerów informacji</li>
-</ul>
-<p><strong>Rezultat:</strong> Kontenery informacji z zapewnieniem jakości</p>
-</section>
-<section class="level4" id="cyfrowe-przekazanie" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="cyfrowe-przekazanie"><i aria-hidden="true" class="bi bi-box-arrow-up" style="color: var(--bim-orange); margin-right: 12px;"></i>Cyfrowe Przekazanie</h4>
-<p><strong>Model Informacji o Zasobach</strong></p>
-<ul>
-<li>Walidacja modelu as-built</li>
-<li>Kompilacja instrukcji eksploatacji i konserwacji</li>
-<li>Utworzenie rejestru zasobów</li>
-<li>Dostarczanie danych COBie</li>
-<li>Uzupełnianie systemu CAFM</li>
-<li>Zbieranie gwarancji i certyfikatów</li>
-</ul>
-<p><strong>Rezultat:</strong> Kompletny cyfrowy Model Informacji o Zasobach (AIM)</p>
-</section>
-<section class="level4" id="golden-thread" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="golden-thread"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Golden Thread</h4>
-<p><strong>Zgodność z Najwyższymi Standardami</strong></p>
-<ul>
-<li>Informacje o budynkach wysokiego ryzyka</li>
-<li>Dokumentacja case study bezpieczeństwa</li>
-<li>Procedury kontroli zmian</li>
-<li>Informacje dla mieszkańców</li>
-<li>Dokumentacja dla nadzoru budowlanego</li>
-<li>Wsparcie w przygotowaniu zgłoszeń</li>
-</ul>
-<p><strong>Rezultat:</strong> Zgodna Golden Thread informacji</p>
-</section>
+<section class="folio-section">
+<div>
+<h2>Co zostaje w projekcie</h2>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Skalowalne usługi: Wybierz pojedyncze elementy lub kompleksowe zarządzanie informacją w cyklu życia.</strong></p>
+<div>
+<p>Opisany obieg dokumentów i modeli, harmonogram przekazań, zasady kontroli oraz rejestry rewizji i uzgodnień. Jeżeli umowa obejmuje przekazanie danych do eksploatacji, ustalamy pola danych o urządzeniach, format dokumentacji powykonawczej i sposób sprawdzenia kompletu.</p>
 </div>
 </section>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
 </div>
-<section class="level2" id="nasz-sprawdzony-6-etapowy-proces-zarządzania-danymi">
-<h2 class="anchored" data-anchor-id="nasz-sprawdzony-6-etapowy-proces-zarządzania-danymi">Nasz Sprawdzony 6-Etapowy Proces Zarządzania Danymi</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="etap-1-definiowanie-wymagań-informacyjnych">
-<h4 class="anchored" data-anchor-id="etap-1-definiowanie-wymagań-informacyjnych">Etap 1: Definiowanie Wymagań Informacyjnych</h4>
-<p><strong>Czas trwania:</strong> 1-2 tygodnie</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Przegląd zakresu projektu i celów klienta</li>
-<li>Definiowanie Wymagań Informacyjnych Zamawiającego (EIR)</li>
-<li>Ustalanie Poziomu Potrzeby Informacyjnej</li>
-<li>Tworzenie harmonogramu dostarczania informacji</li>
-<li>Definiowanie wymagań dot. przesyłania danych</li>
-<li>Przygotowanie dokumentów zlecenia</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Kompleksowy EIR i protokoły informacyjne</p>
-</section>
-<section class="level4 process-step" id="etap-2-planowanie-realizacji-bim">
-<h4 class="anchored" data-anchor-id="etap-2-planowanie-realizacji-bim">Etap 2: Planowanie Realizacji BIM</h4>
-<p><strong>Czas trwania:</strong> 2-3 tygodnie</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Mobilizacja odpowiedzi Zespołu Zadaniowego na EIR</li>
-<li>Opracowanie wstępnego BEP</li>
-<li>Koordynacja Planów Dostarczania Informacji Zadaniowych (TIDP)</li>
-<li>Ustalenie metod produkcji informacji</li>
-<li>Definiowanie procedur zapewnienia jakości</li>
-<li>Finalizacja ostatecznego BEP</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Uzgodniony Plan Realizacji BIM (BEP)</p>
-</section>
-<section class="level4 process-step" id="etap-3-konfiguracja-i-uruchomienie-cde">
-<h4 class="anchored" data-anchor-id="etap-3-konfiguracja-i-uruchomienie-cde">Etap 3: Konfiguracja i Uruchomienie CDE</h4>
-<p><strong>Czas trwania:</strong> 2-4 tygodnie</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Wybór i zakup platformy CDE</li>
-<li>Konfiguracja struktur folderów i przepływów pracy</li>
-<li>Wdrożenie konwencji nazewnictwa</li>
-<li>Ustawienie uprawnień dostępu i zabezpieczeń</li>
-<li>Integracja z systemami projektowymi</li>
-<li>Przeprowadzenie sesji szkoleniowych</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Operacyjne Wspólne Środowisko Danych</p>
-</section>
-<section class="level4 process-step" id="etap-4-bieżące-zarządzanie-informacją">
-<h4 class="anchored" data-anchor-id="etap-4-bieżące-zarządzanie-informacją">Etap 4: Bieżące Zarządzanie Informacją</h4>
-<p><strong>Czas trwania:</strong> Przez cały cykl życia projektu</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Prowadzenie rejestrów i dzienników dokumentów</li>
-<li>Koordynacja wymiany informacji</li>
-<li>Przeprowadzanie kontroli jakości zgłoszeń</li>
-<li>Zarządzanie koordynacją modeli i wykrywaniem kolizji</li>
-<li>Wsparcie w przygotowaniu przesyłania danych</li>
-<li>Ułatwianie przeglądów informacji</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Ciągłe wsparcie w zarządzaniu informacją</p>
-</section>
-<section class="level4 process-step" id="etap-5-przygotowanie-cyfrowego-przekazania">
-<h4 class="anchored" data-anchor-id="etap-5-przygotowanie-cyfrowego-przekazania">Etap 5: Przygotowanie Cyfrowego Przekazania</h4>
-<p><strong>Czas trwania:</strong> 6-12 tygodni przed oddaniem do użytku</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Kompilacja informacji as-built</li>
-<li>Walidacja dokładności modelu (vs as-built)</li>
-<li>Przygotowanie instrukcji eksploatacji i konserwacji</li>
-<li>Utworzenie rejestrów zasobów i danych COBie</li>
-<li>Zbieranie gwarancji i certyfikatów</li>
-<li>Przygotowanie Modelu Informacji o Zasobach (AIM)</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Kompletny pakiet cyfrowego przekazania</p>
-</section>
-<section class="level4 process-step" id="etap-6-wsparcie-po-oddaniu">
-<h4 class="anchored" data-anchor-id="etap-6-wsparcie-po-oddaniu">Etap 6: Wsparcie Po Oddaniu</h4>
-<p><strong>Czas trwania:</strong> Bieżące (opcjonalnie)</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Przekazanie AIM do zarządzania obiektami</li>
-<li>Wsparcie systemu CAFM</li>
-<li>Aktualizacja informacji o zmianach</li>
-<li>Utrzymanie dokumentacji Golden Thread</li>
-<li>Wsparcie zgodności z bezpieczeństwem budynku</li>
-<li>Umożliwienie zarządzania cyklem życia zasobów</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Utrzymanie wartości informacji podczas eksploatacji</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Cykl Życia Projektu:</strong> Przetarg → Projektowanie → Budowa → Przekazanie → Eksploatacja</p>
+<div>
+<details>
+<summary>Czy potrzebujemy ISO 19650?</summary>
+<p>Podstawą są wymagania zamawiającego i umowy. Sprawdzamy, które zasady mają zastosowanie do danego projektu.</p>
+</details>
+<details>
+<summary>Czym CDE różni się od folderu współdzielonego?</summary>
+<p>Obejmuje uzgodniony proces sprawdzania, zatwierdzania i publikowania informacji oraz historię rewizji i uprawnienia.</p>
+</details>
+<details>
+<summary>Czy możecie pracować na istniejącym CDE?</summary>
+<p>Tak. Sprawdzamy obecny obieg i proponujemy zmiany w konkretnych miejscach.</p>
+</details>
+<details>
+<summary>Czy można uporządkować dokumentację w trakcie robót?</summary>
+<p>Tak. Ustalamy obowiązujące wersje i sposób przejścia na nowy obieg z zespołem.</p>
+</details>
+<details>
+<summary>Czy przygotowujecie dane do eksploatacji i szkolenie?</summary>
+<p>Możemy uzgodnić oba zakresy. Do przekazania danych potrzebujemy wymagań systemu, który ma je przyjąć.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="zgodność-z-iso-19650-i-uk-bim-framework">
-<h2 class="anchored" data-anchor-id="zgodność-z-iso-19650-i-uk-bim-framework">Zgodność z ISO 19650 i UK BIM Framework</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="standardy-które-wdrażamy" style="">
-<h3 class="anchored" data-anchor-id="standardy-które-wdrażamy">Standardy, Które Wdrażamy</h3>
-<p>Pełna zgodność z normami brytyjskimi i międzynarodowymi:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>ISO 19650-1</strong> - Koncepcje i zasady
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>ISO 19650-2</strong> - Faza realizacji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>ISO 19650-3</strong> - Faza operacyjna
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>ISO 19650-5</strong> - Podejście zorientowane na bezpieczeństwo
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BS EN 17412-1</strong> - Poziom Potrzeby Informacyjnej
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>UK BIM Framework</strong> - Wytyczne v3
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Building Safety Act 2022</strong> - Golden Thread
-</p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="etap-5-przygotowanie-cyfrowego-przekazania"></span>
+<span aria-hidden="true" id="gotowy-na-profesjonalne-zarządzanie-informacją"></span>
+<span aria-hidden="true" id="potrzebujesz-pomocy-teraz"></span>
+<h2>Prześlij przykład obiegu dokumentacji</h2>
+<p>Prześlij wymagania informacyjne, przykładowy rejestr dokumentów oraz opis obecnego CDE. Wskaż wymianę lub odbiór, który trzeba przygotować.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-</section>
-<section class="level3" id="formaty-wymiany-danych" style="">
-<h3 class="anchored" data-anchor-id="formaty-wymiany-danych">Formaty Wymiany Danych</h3>
-<p>Pracujemy ze wszystkimi głównymi formatami branżowymi:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>IFC</strong> - Otwarty standard BIM (IFC2x3, IFC4)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BCF</strong> - Format Współpracy BIM (śledzenie problemów)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>COBie</strong> - Wymiana informacji o operacjach budowlanych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Formaty natywne</strong> - Revit, ArchiCAD, Tekla, Navisworks
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>PDF/A</strong> - Formaty archiwizacji długoterminowej
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Excel/CSV</strong> - Harmonogramy danych i rejestry
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="platformy-cde-które-obsługujemy">
-<h2 class="anchored" data-anchor-id="platformy-cde-które-obsługujemy">Platformy CDE, Które Obsługujemy</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="platformy-autodesk">
-<h3 class="anchored" data-anchor-id="platformy-autodesk"><i aria-hidden="true" class="bi bi-cloud-upload" style="color: var(--bim-orange); margin-right: 12px;"></i>Platformy Autodesk</h3>
-<p>BIM 360, Autodesk Construction Cloud (ACC), Collaboration for Revit</p>
-</section>
-<section class="level3 feature-card" id="liderzy-rynku-uk">
-<h3 class="anchored" data-anchor-id="liderzy-rynku-uk"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Liderzy Rynku UK</h3>
-<p>Asite, 4Projects, Viewpoint, Causeway, BIW Technologies</p>
-</section>
-<section class="level3 feature-card" id="rozwiązania-międzynarodowe">
-<h3 class="anchored" data-anchor-id="rozwiązania-międzynarodowe"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange); margin-right: 12px;"></i>Rozwiązania Międzynarodowe</h3>
-<p>Trimble Connect, Bentley ProjectWise, Oracle Aconex, Procore</p>
-</section>
-<section class="level3 feature-card" id="opcje-open-source">
-<h3 class="anchored" data-anchor-id="opcje-open-source"><i aria-hidden="true" class="bi bi-box" style="color: var(--bim-orange); margin-right: 12px;"></i>Opcje Open-Source</h3>
-<p>SharePoint z niestandardowymi przepływami pracy, Alfresco, rozwiązania self-hosted</p>
-</section>
-</div>
-</section>
-<section class="level2" id="co-jest-zawarte-w-naszych-usługach-zarządzania-danymi">
-<h2 class="anchored" data-anchor-id="co-jest-zawarte-w-naszych-usługach-zarządzania-danymi">Co Jest Zawarte w Naszych Usługach Zarządzania Danymi</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="podstawowe-rezultaty" style="">
-<h3 class="anchored" data-anchor-id="podstawowe-rezultaty">Podstawowe Rezultaty</h3>
-<p>Każde zlecenie zarządzania danymi obejmuje:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Wymagania Informacyjne</strong> (EIR, BEP, TIDP)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Konfiguracja CDE</strong> (struktura, przepływy pracy, uprawnienia)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Konwencje Nazewnictwa</strong> (BS 1192, Uniclass 2015)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zapewnienie Jakości</strong> (kontrole modeli, walidacja danych)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Szkolenie Użytkowników</strong> (wdrożenie i wsparcie zespołu)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dokumentacja</strong> (procedury, standardy, szablony)
-</p>
-</div>
-</section>
-<section class="level3" id="opcjonalne-rozszerzenia" style="">
-<h3 class="anchored" data-anchor-id="opcjonalne-rozszerzenia">Opcjonalne Rozszerzenia</h3>
-<p>Rozszerz swoje zarządzanie informacją:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dedykowany Menedżer Informacji</strong> - Zasób pełnoetatowy
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Usługi Koordynacji Modeli</strong> - Tygodniowe wykrywanie kolizji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zgodność Golden Thread</strong> - Wsparcie według najwyższych standardów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Integracja CAFM</strong> - Połączenie z systemami FM (Maximo, Archibus)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Migracja Danych</strong> - Transfery z systemów starszej generacji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Usługi Audytowe</strong> - Audyty zgodności z ISO 19650
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Wsparcie Po Oddaniu</strong> - Bieżące zarządzanie danymi FM
-</p>
-</div>
-</section>
-</div>
-</section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy naprawdę potrzebujemy zgodności z ISO 19650 dla naszego projektu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: W Polsce nie ma jeszcze obowiązku stosowania ISO 19650 tak jak w brytyjskim sektorze publicznym, ale standard ten staje się wymagany w coraz większej liczbie projektów deweloperskich i inwestycji publicznych. Korzyści obejmują: zmniejszone ryzyko informacyjne, lepszą jakość przekazania, ochronę prawną i lepsze wyniki projektu. Dla dużych inwestycji zgodność z ISO 19650 to już wymóg rynkowy.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaka jest różnica między CDE a zwykłym korzystaniem z SharePoint lub Dropbox?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Właściwe CDE obejmuje: ustrukturyzowane przepływy pracy (WIP → Współdzielone → Opublikowane → Zarchiwizowane), kontrolę wersji, ścieżki audytu, zarządzanie uprawnieniami, narzędzia współpracy i integrację z oprogramowaniem projektowym. SharePoint można skonfigurować jako CDE, ale wymaga znacznej personalizacji. Ogólne udostępnianie plików (Dropbox, Google Drive) brakuje kontroli potrzebnych do zgodnego zarządzania informacją.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Kiedy powinniśmy rozpocząć zarządzanie informacją w projekcie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Najlepiej na etapie przetargu lub rozpoczęcia projektu. Wczesne zaangażowanie pozwala nam kształtować EIR, ustanowić właściwe podstawy i przeszkolić zespoły przed pojawieniem się problemów. Ratowanie projektu w połowie jest możliwe, ale trudniejsze i droższe. Złota zasada: rozpocznij zarządzanie informacją zanim zespoły projektowe zaczną produkować informacje.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pomóc w zgodności z najwyższymi standardami i Golden Thread?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak! Specjalizujemy się we wdrażaniu Golden Thread dla budynków wysokiego ryzyka. Obejmuje to: dokumentację case study bezpieczeństwa, procedury kontroli zmian, prowadzenie dokumentacji cyfrowej, informacje dla mieszkańców i wsparcie w przygotowaniu zgłoszeń. Pracowaliśmy nad wieloma zgłoszeniami według najwyższych standardów międzynarodowych.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Mamy już wdrożone CDE. Czy nadal potrzebujemy waszej pomocy?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Nadal możemy dodać wartość poprzez: opracowanie EIR, koordynację informacji w zespołach zadaniowych, zapewnienie jakości, federację modeli, wykrywanie kolizji, przygotowanie przekazania i zapewnienie zgodności z ISO 19650. Wiele projektów ma wiele CDE (projektant, wykonawca, klient) wymagających koordynacji - my zarządzamy tymi interfejsami.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Ile kosztuje zarządzanie informacją?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Zależy od wielkości projektu i zakresu usług: inaczej wycenia się samą konfigurację (EIR, BEP, uruchomienie CDE), a inaczej bieżące prowadzenie informacji przez cały cykl życia projektu. Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie przejąć zarządzanie informacją w połowie projektu, jeśli sprawy nie idą dobrze?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, regularnie ratujemy projekty. Ocenimy aktualną sytuację, zidentyfikujemy luki, wdrożymy działania naprawcze, ustanowimy właściwe procesy i przywrócimy projekt do stanu zgodności. Większość problemów w połowie projektu wynika ze słabej początkowej konfiguracji lub niewystarczających zasobów. Czas na ratowanie: 4-8 tygodni w zależności od poziomu zaniedbania.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co dzieje się z danymi po przekazaniu projektu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Przygotowujemy kompletny Model Informacji o Zasobach (AIM) zawierający wszystkie informacje as-built, instrukcje eksploatacji i konserwacji, gwarancje i dane zasobów. Jest to przekazywane do systemu zarządzania obiektami klienta (CAFM) lub utrzymywane w dedykowanym operacyjnym CDE. Możemy zapewnić bieżące wsparcie dla aktualizacji danych FM, zapewniając kontynuację Golden Thread podczas eksploatacji budynku.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy zapewniacie szkolenie dla naszego wewnętrznego zespołu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak! Szkolenie jest niezbędne dla pomyślnego wdrożenia. Zapewniamy: szkolenie użytkowników CDE (podstawowe i zaawansowane), warsztaty dla Menedżerów Informacji, sesje informacyjne o ISO 19650, szkolenie z opracowywania BEP i niestandardowe sesje dla konkretnych ról (projektanci, wykonawcy, zespoły FM). Szkolenie może odbywać się na miejscu lub wirtualnie, z materiałami i bieżącym wsparciem w pakiecie.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowy-na-profesjonalne-zarządzanie-informacją">
-<h2 class="anchored" data-anchor-id="gotowy-na-profesjonalne-zarządzanie-informacją">Gotowy na Profesjonalne Zarządzanie Informacją?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Przekształć Chaos Danych w Strategiczną Przewagę
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Zarządzanie informacją zgodne z ISO 19650 od ekspertów rozumiejących budownictwo.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Zakres projektu, wymagania informacyjne i obecne CDE. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden element z Waszej dokumentacji, żeby pokazać format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Praca zgodna z ISO 19650</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Golden Thread prowadzony od przetargu do eksploatacji</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Niezależność od platformy CDE</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat doświadczenia międzynarodowego</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz Pomocy Teraz?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1084,13 +634,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1487,18 +1030,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

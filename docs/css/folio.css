@@ -1,0 +1,236 @@
+/* Trade and sector pages share the homepage grid, type and navigation. */
+#quarto-document-content:has(.folio) {
+  grid-column: screen-start / screen-end;
+  padding: 0;
+  margin-bottom: 0;
+}
+#quarto-content.page-rows-contents:has(.folio) {
+  grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom];
+}
+.folio {
+  --paper: #f5f3ed;
+  --charcoal: #222423;
+  --line: #c9c9c3;
+  --gutter: clamp(42px, 6.5vw, 130px);
+  font: 400 clamp(16px,1.22vw,21px)/1.58 var(--home-type);
+  letter-spacing: -.012em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.folio [id] { scroll-margin-top: calc(var(--bar-height) + 22px); }
+.folio :is(a,summary,button):focus-visible { outline: 3px solid #e68a00; outline-offset: 4px; }
+.folio :is(.folio-copy,.folio-section,.folio-end) :is(h1,h2,h3,p,ul,ol,figure,blockquote) {
+  margin: 0;
+  color: inherit;
+  font-family: inherit;
+  border: none;
+  padding: 0;
+  text-wrap: pretty;
+}
+.folio :is(.folio-copy,.folio-section,.folio-end) :is(h1,h2,h3) {
+  letter-spacing: -.051em;
+  line-height: 1.055;
+  font-weight: 550;
+  text-wrap: balance;
+  hyphens: auto;
+}
+.folio .micro {
+  font: 500 12px/1.45 Monaco,Consolas,monospace;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  margin-bottom: clamp(16px,1.8vw,30px);
+}
+.folio :is(.folio-opening,.folio-end,.folio-dark) { background: var(--charcoal); color: #fff; --line: #585a58; }
+.folio-opening {
+  display: grid;
+  grid-template-columns: minmax(0,1.06fr) minmax(0,1fr);
+  align-items: center;
+}
+.folio-copy { padding: clamp(48px,5.25vw,100px) var(--pad); }
+.folio .folio-copy h1 { font-size: clamp(42px,4.95vw,110px); line-height: 1.00; letter-spacing: -.06em; }
+.folio h1 span { color: var(--orange); }
+.folio .folio-copy p {
+  margin-top: 1.35em;
+  max-width: 43ch;
+  font-size: clamp(17px,1.36vw,25px);
+  line-height: 1.5;
+  color: #e2e2de;
+  letter-spacing: -.021em;
+}
+.folio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 2.2vw; }
+.folio-copy .folio-actions { margin-top: clamp(26px,2.6vw,48px); }
+.folio-actions i { font: normal 1.3em/1 Arial,sans-serif; }
+.folio-actions a { display: inline-flex; gap: 20px; align-items: center; min-height: 44px; font: 550 clamp(15px,1.04vw,20px)/1.4 var(--home-type); }
+.folio-actions .cta-primary {
+  width: auto;
+  padding: 15px 20px;
+  background: var(--orange);
+  color: #202221;
+  text-align: left;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  text-decoration: none;
+}
+.folio-actions .cta-primary:not(:has(i))::after { content: "↗" / ""; font: 1.3em/1 Arial,sans-serif; }
+.folio-actions .cta-primary[href$="#wall-example"]::after { content: "↓" / ""; }
+.folio-actions .cta-primary:is(:hover,:focus-visible) { background: #ffad30; }
+#quarto-content .folio a:not(.cta-primary) {
+  color: inherit !important;
+  text-decoration: underline var(--orange);
+  text-underline-offset: .26em !important;
+}
+#quarto-content .folio a:not(.cta-primary):hover { text-decoration-thickness: 2px; }
+
+/* Each study is a quadrant of a square plate. Keep a square crop as the header changes shape. */
+.folio-art {
+  position: relative;
+  min-height: min(45vw, 1000px);
+  align-self: stretch;
+  overflow: hidden;
+  isolation: isolate;
+}
+.folio-art::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, var(--crop,100%));
+  min-height: 100%;
+  aspect-ratio: 1;
+  transform: translate(-50%,-50%);
+  background: var(--plate) var(--part,center) / var(--scale,201% 201%) no-repeat;
+}
+@supports (width: 1cqh) {
+  .folio-art { container-type: size; }
+  .folio-art::before { --crop: 100cqh; }
+}
+.art-wall, .art-logistics, .art-services, .art-green { --plate: url(../images/study-works.webp); }
+.art-residential, .art-housing, .art-warehouses, .art-commercial { --plate: url(../images/study-building.webp); }
+.art-datacentre, .art-healthcare, .art-industrial, .art-civil { --plate: url(../images/study-infrastructure.webp); }
+.art-plan, .art-data, .art-investor, .art-bid { --plate: url(../images/study-desk.webp); }
+.art-dry, .art-frame, .art-fire, .art-cost { --plate: url(../images/trade-studies.webp); }
+.art-wall, .art-residential, .art-datacentre, .art-plan, .art-dry { --part: left top; }
+.art-logistics, .art-housing, .art-healthcare, .art-data, .art-frame { --part: right top; }
+.art-services, .art-warehouses, .art-industrial, .art-investor, .art-fire { --part: left bottom; }
+.art-green, .art-commercial, .art-civil, .art-bid, .art-cost { --part: right bottom; }
+.art-facade { --plate: url(../images/facade-fins.webp); --scale: cover; --part: right center; }
+.art-remediation { --plate: url(../images/facade-cutaway.webp); --scale: cover; --part: 75% center; }
+.art-tender { --plate: url(../images/facade-dusk.webp); --scale: cover; --part: 78% center; }
+.art-speed { --plate: url(../images/study-building.webp); --part: left bottom; --scale: 245%; }
+.art-reports { --plate: url(../images/study-works.webp); --part: left bottom; --scale: 240%; }
+.art-options { --plate: url(../images/study-building.webp); --part: left top; --scale: 235%; }
+
+.folio-section, .folio-end {
+  display: grid;
+  grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr);
+  gap: var(--gutter);
+  padding: var(--gutter) var(--pad);
+}
+.folio-muted { background-color: var(--paper); }
+.folio-section + .folio-section { border-top: 1px solid var(--line); }
+.folio :is(.folio-section,.folio-end) h2 { font-size: clamp(34px,3.8vw,84px); max-width: 21ch; }
+.folio .folio-section h3 { font-size: clamp(22px,1.8vw,38px); line-height: 1.16; letter-spacing: -.035em; }
+.folio :is(.folio-section,.folio-end) p { max-width: 65ch; }
+.folio :is(.folio-section,.folio-end) :is(p,ul,ol,blockquote,table,details) + h3 { margin-top: 1.65em; }
+.folio :is(.folio-section,.folio-end) :is(p,ul,ol,h2,h3,blockquote,table,details,figure) + :is(p,ul,ol,a,table,figure) { margin-top: 1em; }
+.folio .folio-section :is(ul,ol) { padding-left: 1.15em; }
+.folio-section li { padding-left: .35em; }
+.folio-section li + li { margin-top: .65em; }
+.folio-section li::marker { color: #b95d00; }
+.folio .folio-section blockquote { margin-top: 1.5em; border-left: 3px solid var(--orange); padding-left: 1.3em; }
+.folio-section table { width: 100%; font-size: .94em; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.folio-section :is(td,th) { text-align: left; vertical-align: top; border-block: 1px solid var(--line); padding: .8em .65em .8em 0; }
+.folio-section th { font-weight: 600; }
+.folio-section details { border-bottom: 1px solid var(--line); }
+.folio-section details:first-of-type { border-top: 1px solid var(--line); }
+.folio-section summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 550;
+  font-size: 1.1em;
+  letter-spacing: -.025em;
+  gap: 1em;
+  padding: 1.16em 0;
+  line-height: 1.36;
+  cursor: pointer;
+  list-style: none;
+}
+.folio-section summary::-webkit-details-marker { display: none; }
+.folio-section summary::after { content: "+" / ""; font: 1.4em/1 Arial,sans-serif; }
+.folio-section details[open] summary::after { content: "−" / ""; }
+.folio-section details[open] { padding-bottom: 1.4em; }
+.folio-section summary:hover { text-decoration: underline var(--orange); text-underline-offset: 5px; }
+.folio-end { align-items: center; }
+.folio .folio-end p { color: #d3d4d0; max-width: 48ch; }
+.folio-end .folio-actions { justify-content: flex-end; }
+.folio .folio-end p+a { display: inline-block; }
+.folio-section:has(.folio-sketch) { align-items: center; }
+.folio .folio-section h2 + .folio-sketch { margin-top: 1.7em; }
+.folio-sketch {
+  align-self: center;
+  width: 100%;
+  aspect-ratio: 720/460;
+  background: var(--drawing) center / contain no-repeat;
+}
+
+@media (max-width: 1100px) {
+  .folio-copy { padding-right: 4vw; }
+  .folio-actions { gap: 8px 22px; }
+  .folio-end .folio-actions { justify-content: start; }
+}
+@media (max-width: 800px) {
+  .folio { --gutter: clamp(46px,8vw,72px); }
+  .folio-opening, .folio-section, .folio-end { grid-template-columns: minmax(0,1fr); }
+  .folio-section, .folio-end { gap: 28px; }
+  .folio-copy { padding: 46px var(--pad) 36px; }
+  .folio .folio-copy h1 { font-size: clamp(37px,9.3vw,64px); max-width: 17ch; }
+  .folio .folio-copy p { margin-top: 1.1em; max-width: 50ch; }
+  .folio-art { min-height: auto; aspect-ratio: 1.75; }
+  .art-wall .folio-art::before { top: 100%; transform: translate(-50%,-100%); }
+  .folio .micro { font-size: 11px; }
+  .folio-actions .cta-primary { padding: 13px 15px; gap: 12px; }
+  .folio :is(.folio-section,.folio-end) h2 { font-size: clamp(31px,7vw,47px); }
+  .folio .folio-section table { font-size: .9em; }
+}
+@media (max-width: 400px) {
+  .folio-actions { gap: 4px 16px; }
+  .folio-actions a { font-size: 14px; }
+  .folio-actions .cta-primary { padding: 13px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .folio-actions a { transition: none; }
+}
+
+
+/* Measured details */
+.folio-sketch.art-bid { --drawing: url(../images/details/bid.svg); }
+.folio-sketch.art-civil { --drawing: url(../images/details/civil.svg); }
+.folio-sketch.art-commercial { --drawing: url(../images/details/commercial.svg); }
+.folio-sketch.art-cost { --drawing: url(../images/details/cost.svg); }
+.folio-sketch.art-data { --drawing: url(../images/details/data.svg); }
+.folio-sketch.art-datacentre { --drawing: url(../images/details/datacentre.svg); }
+.folio-sketch.art-dry { --drawing: url(../images/details/dry.svg); }
+.folio-sketch.art-facade { --drawing: url(../images/details/facade.svg); }
+.folio-sketch.art-fire { --drawing: url(../images/details/fire.svg); }
+.folio-sketch.art-frame { --drawing: url(../images/details/frame.svg); }
+.folio-sketch.art-green { --drawing: url(../images/details/green.svg); }
+.folio-sketch.art-healthcare { --drawing: url(../images/details/healthcare.svg); }
+.folio-sketch.art-housing { --drawing: url(../images/details/housing.svg); }
+.folio-sketch.art-industrial { --drawing: url(../images/details/industrial.svg); }
+.folio-sketch.art-investor { --drawing: url(../images/details/investor.svg); }
+.folio-sketch.art-junction { --drawing: url(../images/details/junction.svg); }
+.folio-sketch.art-logistics { --drawing: url(../images/details/logistics.svg); }
+.folio-sketch.art-options { --drawing: url(../images/details/options.svg); }
+.folio-sketch.art-plan { --drawing: url(../images/details/plan.svg); }
+.folio-sketch.art-remediation { --drawing: url(../images/details/remediation.svg); }
+.folio-sketch.art-reports { --drawing: url(../images/details/reports.svg); }
+.folio-sketch.art-residential { --drawing: url(../images/details/residential.svg); }
+.folio-sketch.art-services { --drawing: url(../images/details/services.svg); }
+.folio-sketch.art-skirting { --drawing: url(../images/details/skirting.svg); }
+.folio-sketch.art-slab { --drawing: url(../images/details/slab.svg); }
+.folio-sketch.art-speed { --drawing: url(../images/details/speed.svg); }
+.folio-sketch.art-tender { --drawing: url(../images/details/tender.svg); }
+.folio-sketch.art-warehouses { --drawing: url(../images/details/warehouses.svg); }

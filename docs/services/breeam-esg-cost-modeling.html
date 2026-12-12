@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,66 +277,50 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What’s the typical cost premium for BREEAM Excellent vs Good?",
+      "name": "How much more does a higher BREEAM target cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The premium varies significantly by building type, scale, and baseline specification. We model project-specific figures with a credit-by-credit breakdown, helping you target the most cost-effective rating level."
+        "text": "It depends on the existing design and the credits the assessor identifies. We price the moves from the agreed baseline."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you calculate embodied carbon costs?",
+      "name": "Can you compare embodied carbon and cost together?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We use comprehensive carbon databases (ICE, EPDs) to calculate kgCO2e per material/element. This is converted to cost using current and projected carbon pricing (£50-£150/tonne scenarios). We assess both upfront embodied carbon (materials, construction) and whole-life carbon (maintenance, replacement, end-of-life) to provide complete picture."
+        "text": "Yes. We link measured quantities to suitable environmental product declarations or published factors and state the boundaries used."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you model ROI for net zero investments?",
+      "name": "Can you compare net zero investments over time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, our 30-year life cycle cost models include: energy cost savings, carbon taxation avoidance, maintenance differentials, enhanced asset value, regulatory compliance costs, and grant/incentive capture. We provide NPV, IRR, and payback period analysis suitable for board-level decision making."
+        "text": "Yes. We agree the study period, energy assumptions and maintenance or replacement costs before comparing options."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with projects targeting multiple certifications?",
+      "name": "Can you account for overlapping certifications?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. Many projects pursue BREEAM + WELL, or LEED + Net Zero Carbon. We identify credit overlaps to minimise cost duplication, prioritise certifications based on market value, and optimise the overall sustainability strategy for maximum certification achievement at lowest cost."
+        "text": "Yes. We can map shared measures or evidence to both trackers so the cost is counted once."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you handle uncertainty in future carbon pricing?",
+      "name": "Can you price biodiversity or ESG reporting measures?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We model multiple scenarios (conservative £50/tonne, medium £100/tonne, aggressive £150/tonne) based on UK ETS trends and policy forecasts. This provides risk range rather than single-point estimate, allowing informed decision-making under uncertainty. We update scenarios as policy evolves."
+        "text": "We can cost identified works, maintenance, monitoring, data collection and third-party verification where the brief defines the scope."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you cost biodiversity net gain requirements?",
+      "name": "Who confirms the effect on certification?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we cost on-site ecological enhancements, off-site habitat creation, biodiversity offsetting payments, ongoing management commitments, and monitoring requirements. We use Defra biodiversity metrics and habitat banking rates to provide accurate 30-year cost projections."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if we need to value engineer without losing certification?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our value engineering approach prioritises cost reductions that don’t impact certification. We re-target credits (e.g., drop expensive credits, pursue cheaper ones), optimise system specifications, phase implementation, and leverage innovation credits. Our goal: achieve certification at lowest cost."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you price ESG reporting compliance?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ESG reporting costs include: data collection systems, monitoring equipment, third-party verification, annual reporting preparation, and certification maintenance. We model these as operational costs (£5K-£50K annually depending on framework) and include in whole-life cost analysis."
+        "text": "The project assessor confirms the credit position. We provide the cost and scope comparison for that decision."
       }
     }
   ]
@@ -508,7 +492,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -592,464 +582,117 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-green">
+<div class="folio-copy">
+<span aria-hidden="true" id="breeam-esg-cost-modelling"></span>
+<div class="micro slash">Sustainability</div>
+<h1>BREEAM and ESG cost modelling<span>.</span></h1>
+<p>Compare the cost of sustainability options against a defined baseline, including evidence, commissioning and operating costs where they matter to the decision.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss sustainability options <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="breeam-esg-cost-modelling">
-<h1>BREEAM &amp; ESG Cost Modelling</h1>
-<section class="level3" id="make-sustainability-profitable-not-just-compliant">
-<h3 class="anchored" data-anchor-id="make-sustainability-profitable-not-just-compliant">Make Sustainability Profitable, Not Just Compliant</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="make-sustainability-profitable-not-just-compliant"></span>
+<span aria-hidden="true" id="the-green-building-cost-challenge"></span>
+<span aria-hidden="true" id="the-problem-with-traditional-approaches"></span>
+<span aria-hidden="true" id="the-real-cost"></span>
+<span aria-hidden="true" id="our-evidence-based-solution"></span>
+<span aria-hidden="true" id="what-we-cost-model"></span>
+<span aria-hidden="true" id="breeam-certification"></span>
+<span aria-hidden="true" id="carbon-energy"></span>
+<span aria-hidden="true" id="esg-reporting"></span>
+<span aria-hidden="true" id="resource-efficiency"></span>
+<span aria-hidden="true" id="health-wellbeing"></span>
+<span aria-hidden="true" id="circular-economy"></span>
+<span aria-hidden="true" id="our-sustainability-cost-modelling-process"></span>
+<span aria-hidden="true" id="sustainability-strategy-review"></span>
+<span aria-hidden="true" id="baseline-carbon-energy-assessment"></span>
+<span aria-hidden="true" id="credit-by-credit-cost-analysis"></span>
+<span aria-hidden="true" id="whole-life-cost-modelling"></span>
+<span aria-hidden="true" id="optimisation-value-engineering"></span>
+<span aria-hidden="true" id="certification-standards-we-support"></span>
+<span aria-hidden="true" id="global-sustainability-frameworks"></span>
+<h2>Price measures the design team can select</h2>
+</div>
+<div>
+<p>We use the assessor’s credit tracker or the client’s ESG brief to identify measures and evidence requirements. Each entry can carry its capital cost, ongoing cost and stage of commitment. Typical scope includes energy and water measures, low-carbon materials, biodiversity actions and reporting requirements.</p>
+</div>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Cost modelling for green building certifications. Optimise sustainability investments with clear cost data.</p>
+<section class="folio-section folio-muted">
+<div>
+<span aria-hidden="true" id="business-case-development"></span>
+<div class="micro slash">Worked example</div>
+<h2>A lower-carbon concrete option</h2>
+<figure aria-hidden="true" class="folio-sketch art-green figure"></figure>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BREEAM Excellent/Outstanding</strong> - Cost planning for all credit categories
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>ESG Compliance</strong> - Environmental, Social, Governance cost modelling
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Whole Life Carbon Assessment</strong> - Embodied &amp; operational carbon costing
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>BREEAM and ESG cost modelling</strong> quantifies the financial impact of sustainability measures in construction projects, helping teams optimise the balance between environmental targets and budget constraints. This includes modelling the cost of achieving specific BREEAM ratings (Pass through Outstanding), embodied carbon reduction strategies, energy efficiency measures, and ESG compliance requirements. BIM Takeoff integrates sustainability cost data directly into BIM 5D models, enabling side-by-side comparison of standard versus sustainable specification options.</p>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</div>
-<section class="level2" id="the-green-building-cost-challenge">
-<h2 class="anchored" data-anchor-id="the-green-building-cost-challenge">The Green Building Cost Challenge</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="the-problem-with-traditional-approaches" style="">
-<h3 class="anchored" data-anchor-id="the-problem-with-traditional-approaches">The Problem with Traditional Approaches</h3>
-<p>Sustainability features are often seen as cost premiums without clear ROI:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Generic “10-15% sustainability premium” assumptions
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> No differentiation between credit categories
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Operational savings ignored in business case
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Carbon costs treated as regulatory burden
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Life cycle costs not properly evaluated
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Value engineering removes sustainability features first
-</p>
-</div>
-<section class="level4 callout-box" id="the-real-cost" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-real-cost">The Real Cost</h4>
+<div>
+<p>We keep the measured concrete volume and the structural performance requirements fixed. The cost comparison shows changes in supply price and the construction sequence. The carbon comparison uses product declarations with equivalent boundaries where available.</p>
 <blockquote class="blockquote">
-<p>“Without accurate sustainability cost modelling, projects either over-budget for basic compliance or under-deliver on ESG commitments. Both scenarios damage investor confidence and market competitiveness.”</p>
+<p><strong>Evidence question.</strong> Does the proposed mix meet the programme’s strength gain and striking requirements? We record the confirmation needed from the structural engineer and supplier beside the cost and carbon comparison.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-evidence-based-solution" style="">
-<h3 class="anchored" data-anchor-id="our-evidence-based-solution">Our Evidence-Based Solution</h3>
-<p>Detailed cost modelling that proves sustainability’s ROI:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Credit-by-credit costing</strong> for BREEAM/LEED/WELL
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>30-year life cycle analysis</strong> including operational savings
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Embodied carbon costing</strong> per tonne CO2e
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Carbon pricing scenarios (£50-£150/tonne)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> ESG reporting-ready cost breakdowns
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Value engineering that preserves sustainability targets
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<h2>What the assessor and commercial team receive</h2>
+</div>
+<div>
+<p>A priced credit or measure register, a cost summary by option and a record of what is shared across certification targets. We can add whole-life costs for measures with material operating, maintenance or replacement differences. For any carbon price sensitivity, we state the scenarios and source of the assumptions.</p>
 </div>
 </section>
-<section class="level2" id="what-we-cost-model">
-<h2 class="anchored" data-anchor-id="what-we-cost-model">What We Cost Model</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="breeam-certification">
-<h3 class="anchored" data-anchor-id="breeam-certification"><i aria-hidden="true" class="bi bi-award-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>BREEAM Certification</h3>
-<p><strong>All Rating Levels Supported</strong></p>
-<ul>
-<li>BREEAM Pass to Outstanding</li>
-<li>Credit category analysis</li>
-<li>Innovation credits</li>
-<li>Material selection impacts</li>
-<li>Energy strategy costs</li>
-<li>Water efficiency measures</li>
-<li>Post-construction credits</li>
-</ul>
-<p><strong>Typical Premium:</strong> Varies by target rating and baseline specification</p>
-</section>
-<section class="level3 feature-card" id="carbon-energy">
-<h3 class="anchored" data-anchor-id="carbon-energy"><i aria-hidden="true" class="bi bi-globe-europe-africa" style="color: var(--bim-orange); margin-right: 12px;"></i>Carbon &amp; Energy</h3>
-<p><strong>Net Zero Ready Buildings</strong></p>
-<ul>
-<li>Embodied carbon (upfront)</li>
-<li>Operational carbon (30 years)</li>
-<li>Renewable energy systems</li>
-<li>Energy efficiency measures</li>
-<li>Carbon offsetting costs</li>
-<li>Future carbon taxation</li>
-<li>Grid decarbonisation scenarios</li>
-</ul>
-<p><strong>ROI Analysis:</strong> Payback periods 5-15 years</p>
-</section>
-<section class="level3 feature-card" id="esg-reporting">
-<h3 class="anchored" data-anchor-id="esg-reporting"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>ESG Reporting</h3>
-<p><strong>Investor-Grade Analysis</strong></p>
-<ul>
-<li>UN SDG alignment costs</li>
-<li>GRESB reporting metrics</li>
-<li>TCFD climate risk costs</li>
-<li>Social value creation</li>
-<li>Circular economy principles</li>
-<li>Biodiversity net gain</li>
-<li>Community engagement</li>
-</ul>
-<p><strong>Stakeholder Ready:</strong> Board-level business cases</p>
-</section>
-<section class="level3 feature-card" id="resource-efficiency">
-<h3 class="anchored" data-anchor-id="resource-efficiency"><i aria-hidden="true" class="bi bi-droplet-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Resource Efficiency</h3>
-<p><strong>Sustainable Materials &amp; Systems</strong></p>
-<ul>
-<li>Sustainable material premiums</li>
-<li>Water harvesting/recycling</li>
-<li>Waste management systems</li>
-<li>Sustainable drainage (SuDS)</li>
-<li>Low carbon concrete</li>
-<li>Recycled content targets</li>
-<li>Responsible sourcing</li>
-</ul>
-<p><strong>Cost vs Benefit:</strong> Full payback analysis</p>
-</section>
-<section class="level3 feature-card" id="health-wellbeing">
-<h3 class="anchored" data-anchor-id="health-wellbeing"><i aria-hidden="true" class="bi bi-heart-pulse-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Health &amp; Wellbeing</h3>
-<p><strong>Occupant-Centric Design</strong></p>
-<ul>
-<li>WELL Building Standard</li>
-<li>Indoor air quality systems</li>
-<li>Natural lighting optimisation</li>
-<li>Acoustic performance</li>
-<li>Biophilic design elements</li>
-<li>Active design features</li>
-<li>Occupant comfort systems</li>
-</ul>
-<p><strong>Productivity Gains:</strong> Quantified business benefits</p>
-</section>
-<section class="level3 feature-card" id="circular-economy">
-<h3 class="anchored" data-anchor-id="circular-economy"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange); margin-right: 12px;"></i>Circular Economy</h3>
-<p><strong>Future-Proofed Assets</strong></p>
-<ul>
-<li>Design for disassembly</li>
-<li>Material passports</li>
-<li>Reuse/refurbishment potential</li>
-<li>Adaptability premiums</li>
-<li>Modular construction</li>
-<li>End-of-life planning</li>
-<li>Asset value retention</li>
-</ul>
-<p><strong>Long-term Value:</strong> 50+ year perspective</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>How much more does a higher BREEAM target cost?</summary>
+<p>It depends on the existing design and the credits the assessor identifies. We price the moves from the agreed baseline.</p>
+</details>
+<details>
+<summary>Can you compare embodied carbon and cost together?</summary>
+<p>Yes. We link measured quantities to suitable environmental product declarations or published factors and state the boundaries used.</p>
+</details>
+<details>
+<summary>Can you compare net zero investments over time?</summary>
+<p>Yes. We agree the study period, energy assumptions and maintenance or replacement costs before comparing options.</p>
+</details>
+<details>
+<summary>Can you account for overlapping certifications?</summary>
+<p>Yes. We can map shared measures or evidence to both trackers so the cost is counted once.</p>
+</details>
+<details>
+<summary>Can you price biodiversity or ESG reporting measures?</summary>
+<p>We can cost identified works, maintenance, monitoring, data collection and third-party verification where the brief defines the scope.</p>
+</details>
+<details>
+<summary>Who confirms the effect on certification?</summary>
+<p>The project assessor confirms the credit position. We provide the cost and scope comparison for that decision.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="our-sustainability-cost-modelling-process">
-<h2 class="anchored" data-anchor-id="our-sustainability-cost-modelling-process">Our Sustainability Cost Modelling Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="sustainability-strategy-review">
-<h4 class="anchored" data-anchor-id="sustainability-strategy-review">Sustainability Strategy Review</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Review sustainability targets (BREEAM, LEED, Net Zero, etc.)</li>
-<li>Understand ESG commitments and investor requirements</li>
-<li>Assess regulatory compliance needs</li>
-<li>Identify applicable incentives and grants</li>
-<li>Review material and energy strategies</li>
-<li>Define success metrics</li>
-</ul>
-<p><strong>Deliverable:</strong> Sustainability costing scope and approach</p>
-</section>
-<section class="level4 process-step" id="baseline-carbon-energy-assessment">
-<h4 class="anchored" data-anchor-id="baseline-carbon-energy-assessment">Baseline Carbon &amp; Energy Assessment</h4>
-<p><strong>Duration:</strong> 3-4 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Calculate embodied carbon (materials, construction)</li>
-<li>Model operational energy consumption (30 years)</li>
-<li>Assess renewable energy potential</li>
-<li>Benchmark against Part L/RIBA 2030</li>
-<li>Identify carbon hotspots</li>
-<li>Develop decarbonisation pathways</li>
-</ul>
-<p><strong>Deliverable:</strong> Carbon assessment report with cost implications</p>
-</section>
-<section class="level4 process-step" id="credit-by-credit-cost-analysis">
-<h4 class="anchored" data-anchor-id="credit-by-credit-cost-analysis">Credit-by-Credit Cost Analysis</h4>
-<p><strong>Duration:</strong> 4-5 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Cost each BREEAM/LEED credit individually</li>
-<li>Assess cost-effectiveness of credit pursuit</li>
-<li>Identify “low-hanging fruit” credits</li>
-<li>Model premium materials and systems</li>
-<li>Calculate sustainable M&amp;E costs</li>
-<li>Evaluate water and waste systems</li>
-</ul>
-<p><strong>Deliverable:</strong> Detailed sustainability cost breakdown</p>
-</section>
-<section class="level4 process-step" id="whole-life-cost-modelling">
-<h4 class="anchored" data-anchor-id="whole-life-cost-modelling">Whole Life Cost Modelling</h4>
-<p><strong>Duration:</strong> 3-4 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>30-year operational cost projection</li>
-<li>Maintenance cost differentials</li>
-<li>Energy cost savings analysis</li>
-<li>Carbon taxation scenarios</li>
-<li>Replacement cycle planning</li>
-<li>Residual value assessment</li>
-</ul>
-<p><strong>Deliverable:</strong> 30-year cost model with NPV analysis</p>
-</section>
-<section class="level4 process-step" id="business-case-development">
-<h4 class="anchored" data-anchor-id="business-case-development">Business Case Development</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>ROI calculations for sustainability investments</li>
-<li>Payback period analysis</li>
-<li>ESG reporting frameworks</li>
-<li>Investor presentation materials</li>
-<li>Risk and opportunity assessment</li>
-<li>Value engineering recommendations</li>
-</ul>
-<p><strong>Deliverable:</strong> Executive business case for sustainability</p>
-</section>
-<section class="level4 process-step" id="optimisation-value-engineering">
-<h4 class="anchored" data-anchor-id="optimisation-value-engineering">Optimisation &amp; Value Engineering</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Identify cost reduction opportunities</li>
-<li>Preserve sustainability performance</li>
-<li>Re-target credit achievement</li>
-<li>Alternative material analysis</li>
-<li>Phasing strategies</li>
-<li>Innovation credit opportunities</li>
-</ul>
-<p><strong>Deliverable:</strong> Optimised sustainability strategy</p>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-to-build-sustainable-profitable"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send your sustainability brief</h2>
+<p>Send the sustainability targets, assessor’s tracker, design baseline and the options you need to compare.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Timeline:</strong> 16-22 working days<br/>
-<strong>Total Project Duration:</strong> 4-5 weeks from start to business case</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
-<section class="level2" id="certification-standards-we-support">
-<h2 class="anchored" data-anchor-id="certification-standards-we-support">Certification &amp; Standards We Support</h2>
-<section class="level3" id="global-sustainability-frameworks" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="global-sustainability-frameworks">Global Sustainability Frameworks</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;">
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>Green Building Certifications</strong></p>
-<ul>
-<li>BREEAM (UK, International)</li>
-<li>LEED (US, Global)</li>
-<li>WELL Building Standard</li>
-<li>DGNB (Germany)</li>
-<li>HQE (France)</li>
-<li>Green Star (Australia)</li>
-<li>NABERS (Australia)</li>
-</ul>
 </div>
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>Carbon &amp; Energy Standards</strong></p>
-<ul>
-<li>RIBA 2030 Climate Challenge</li>
-<li>LETI Design Targets</li>
-<li>UK Building Regulations Part L</li>
-<li>Net Zero Carbon Buildings</li>
-<li>PAS 2080 Carbon Management</li>
-<li>ISO 14064 Carbon Accounting</li>
-<li>Science Based Targets (SBTi)</li>
-</ul>
-</div>
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>ESG Reporting Frameworks</strong></p>
-<ul>
-<li>GRESB Real Estate</li>
-<li>TCFD Climate Reporting</li>
-<li>UN Sustainable Development Goals</li>
-<li>GRI Sustainability Standards</li>
-<li>EU Taxonomy Compliance</li>
-<li>SFDR (Sustainable Finance)</li>
-<li>CDP Carbon Disclosure</li>
-</ul>
-</div>
-</div>
-<div style="text-align: center; margin-top: 24px; padding: 20px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;">
-<p><strong>Don’t see your standard?</strong> We work with emerging frameworks globally. Contact us to discuss your specific requirements.</p>
-</div>
-</section>
-</section>
-</div>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s the typical cost premium for BREEAM Excellent vs Good?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: The premium varies significantly by building type, scale, and baseline specification. We model project-specific figures with a credit-by-credit breakdown, helping you target the most cost-effective rating level.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you calculate embodied carbon costs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We use comprehensive carbon databases (ICE, EPDs) to calculate kgCO2e per material/element. This is converted to cost using current and projected carbon pricing (£50-£150/tonne scenarios). We assess both upfront embodied carbon (materials, construction) and whole-life carbon (maintenance, replacement, end-of-life) to provide complete picture.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you model ROI for net zero investments?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, our 30-year life cycle cost models include: energy cost savings, carbon taxation avoidance, maintenance differentials, enhanced asset value, regulatory compliance costs, and grant/incentive capture. We provide NPV, IRR, and payback period analysis suitable for board-level decision making.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work with projects targeting multiple certifications?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. Many projects pursue BREEAM + WELL, or LEED + Net Zero Carbon. We identify credit overlaps to minimise cost duplication, prioritise certifications based on market value, and optimise the overall sustainability strategy for maximum certification achievement at lowest cost.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle uncertainty in future carbon pricing?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We model multiple scenarios (conservative £50/tonne, medium £100/tonne, aggressive £150/tonne) based on UK ETS trends and policy forecasts. This provides risk range rather than single-point estimate, allowing informed decision-making under uncertainty. We update scenarios as policy evolves.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you cost biodiversity net gain requirements?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we cost on-site ecological enhancements, off-site habitat creation, biodiversity offsetting payments, ongoing management commitments, and monitoring requirements. We use Defra biodiversity metrics and habitat banking rates to provide accurate 30-year cost projections.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if we need to value engineer without losing certification?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Our value engineering approach prioritises cost reductions that don’t impact certification. We re-target credits (e.g., drop expensive credits, pursue cheaper ones), optimise system specifications, phase implementation, and leverage innovation credits. Our goal: achieve certification at lowest cost.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you price ESG reporting compliance?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: ESG reporting costs include: data collection systems, monitoring equipment, third-party verification, annual reporting preparation, and certification maintenance. We model these as operational costs (£5K-£50K annually depending on framework) and include in whole-life cost analysis.</p>
-</div>
-</div>
-</div>
-<p>:::</p>
-</section>
-<section class="level2" id="ready-to-build-sustainable-profitable">
-<h2 class="anchored" data-anchor-id="ready-to-build-sustainable-profitable">Ready to Build Sustainable &amp; Profitable?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Let Sustainability Be a Guessing Game
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Get evidence-based cost modelling that proves sustainability’s ROI to investors and stakeholders.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sustainability Assessment
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Share your green building goals and we’ll assess the cost impact
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Sample BREEAM Cost Model
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See credit-by-credit analysis example
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Get Custom Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Priced per package, quoted before we start
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Credit-by-Credit Cost Analysis</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>30-Year Life Cycle Analysis</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Investor-Ready Business Cases</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1071,13 +714,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

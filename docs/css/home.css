@@ -17,6 +17,8 @@
   --orange: #f90;
   --pad: 5vw;
   --home-type: "Inter Home", Inter, Arial, sans-serif;
+  --font-heading: var(--home-type);
+  --font-body: var(--home-type);
   --bar-height: 88px;
 }
 #quarto-document-content:has(.cutaway) {

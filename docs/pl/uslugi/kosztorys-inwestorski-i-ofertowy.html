@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -210,42 +209,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Czy kosztorys inwestorski może posłużyć wykonawcy jako oferta?",
+      "name": "Kiedy stosujecie metodę szczegółową?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Nie. To dokument zamawiającego, sporządzony inną metodą i na innych cenach. Wykonawca składa własny kosztorys ofertowy, na swoich cenach i narzutach."
+        "text": "Gdy trzeba pokazać nakłady robocizny, materiałów i sprzętu. Kalkulację uproszczoną opieramy na ilościach i cenach jednostkowych. Metodę ustalamy według wymagań dokumentacji."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Metoda szczegółowa czy uproszczona?",
+      "name": "Czy możecie wycenić przedmiar zamawiającego?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Zależy od tego, czym dysponujesz i czego wymaga dokumentacja. Metoda szczegółowa wymaga pełnej dokumentacji projektowej i daje rozbicie na robociznę, materiały i sprzęt. Metoda uproszczona opiera się na cenach jednostkowych pozycji przedmiaru. Podpowiadamy, która jest właściwa, po przeczytaniu dokumentacji."
+        "text": "Tak. Sprawdzamy go z dokumentacją, a zauważone rozbieżności wpisujemy do wykazu."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Co, jeśli przedmiar zamawiającego nie zgadza się z rysunkami?",
+      "name": "Czy możecie użyć stawek naszej firmy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Wyceniamy przedmiar zamawiającego, bo to on jest podstawą oferty, a rozbieżności zbieramy w jedno pismo z odwołaniem do rysunku i punktu specyfikacji. Pytania składamy przed upływem terminu, a nie po otwarciu ofert."
+        "text": "Tak. Przy kosztorysie ofertowym możemy wykorzystać przekazane stawki, narzuty i ceny dostawców."
       }
     },
     {
       "@type": "Question",
-      "name": "P: W jakich programach kosztorysowych wydajecie pliki?",
+      "name": "Czy sam model IFC wystarczy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Norma PRO, Zuzia, plik wymiany ATH, Excel i PDF. Jeżeli zamawiający wskazał format w dokumentacji, wydajemy dokładnie w nim."
+        "text": "Do potwierdzenia zakresu potrzebujemy także specyfikacji i detali, których w modelu może brakować."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak dokładne są ilości?",
+      "name": "Czy kosztorys będzie dostępny w ATH?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać."
+        "text": "Tak, jeśli uzgodnimy ten format przy zamówieniu. Możemy też wydać formularz w Excelu i dokument w PDF."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak wyceniacie usługę?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cenę za dany pakiet uzgadniamy przed rozpoczęciem pracy."
       }
     }
   ]
@@ -413,7 +420,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -497,147 +510,127 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<link href="../../css/home.css" rel="stylesheet"/>
-<link href="../../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
+<div class="folio">
+<header class="folio-opening art-investor">
+<div class="folio-copy">
+<div class="micro slash">Zamówienia publiczne i prywatne</div>
+<h1>Kosztorys inwestorski i kosztorys ofertowy<span>.</span></h1>
+<p>Ustalamy podstawę kosztorysu z zamawiającym lub wykonawcą i przygotowujemy dokument w wymaganym układzie.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów rodzaj kosztorysu <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+</div>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
 <div>
-<div class="micro slash">Kosztorysowanie</div>
-<h1>Kosztorys inwestorski i ofertowy<span>.</span></h1>
-<p>Kosztorys inwestorski służy zamawiającemu do ustalenia wartości zamówienia. Kosztorys ofertowy określa cenę, którą wykonawca podaje w ofercie.</p>
-<a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+<span aria-hidden="true" id="na-czym-polega-różnica"></span>
+<span aria-hidden="true" id="dla-kogo-pracujemy"></span>
+<span aria-hidden="true" id="zamawiający-publiczni"></span>
+<span aria-hidden="true" id="wykonawcy-i-podwykonawcy"></span>
+<span aria-hidden="true" id="inwestorzy-prywatni-i-zarządcy"></span>
+<span aria-hidden="true" id="podstawy-cenowe"></span>
+<span aria-hidden="true" id="formaty"></span>
+<span aria-hidden="true" id="przesyłasz-dokumentację"></span>
+<span aria-hidden="true" id="odpowiadamy-w-ciągu-jednego-dnia-roboczego"></span>
+<span aria-hidden="true" id="otrzymujesz-kosztorys"></span>
+<h2>Dwa cele, dwie podstawy cenowe</h2>
 </div>
-<div aria-hidden="true" class="study-image detail-cost"></div>
-</div>
-<div class="container">
-<section class="level2" id="na-czym-polega-różnica">
-<h2 class="anchored" data-anchor-id="na-czym-polega-różnica">Na czym polega różnica</h2>
-<p><strong>Kosztorys inwestorski</strong> sporządza zamawiający, zanim ogłosi postępowanie. Służy do ustalenia szacunkowej wartości zamówienia na roboty budowlane w trybie ustawy Prawo zamówień publicznych i powstaje zgodnie z rozporządzeniem w sprawie określenia metod i podstaw sporządzania kosztorysu inwestorskiego. Nie jest ofertą i nie zawiera zysku wykonawcy — jest udokumentowaną odpowiedzią na pytanie, ile te roboty powinny kosztować.</p>
-<p><strong>Kosztorys ofertowy</strong> sporządza wykonawca i składa razem z ofertą. Powstaje na przedmiarze zamawiającego albo na własnym przedmiarze, z cenami, którymi wykonawca faktycznie dysponuje, i z narzutami, które uzgodnił u siebie. To dokument handlowy, nie dokument postępowania.</p>
-<p>Ten sam projekt można więc wycenić dwa razy i otrzymać dwie różne kwoty, obie poprawne. Robimy jedno albo drugie. Jeśli pracujemy dla zamawiającego przy danym postępowaniu, mówimy o tym wykonawcy, który zgłosi się później, i odwrotnie.</p>
-</section>
-<section class="level2" id="dla-kogo-pracujemy">
-<h2 class="anchored" data-anchor-id="dla-kogo-pracujemy">Dla kogo pracujemy</h2>
-<div class="feature-grid">
-<section class="level3 card-base" id="zamawiający-publiczni">
-<h3 class="anchored" data-anchor-id="zamawiający-publiczni">Zamawiający publiczni</h3>
-<p>Jednostki samorządu, ich spółki i inne podmioty, które muszą udokumentować wartość szacunkową zamówienia przed wszczęciem postępowania.</p>
-</section>
-<section class="level3 card-base" id="wykonawcy-i-podwykonawcy">
-<h3 class="anchored" data-anchor-id="wykonawcy-i-podwykonawcy">Wykonawcy i podwykonawcy</h3>
-<p>Firmy składające ofertę w postępowaniu publicznym lub prywatnym, którym potrzebny jest kosztorys ofertowy w formacie wskazanym w dokumentacji.</p>
-</section>
-<section class="level3 card-base" id="inwestorzy-prywatni-i-zarządcy">
-<h3 class="anchored" data-anchor-id="inwestorzy-prywatni-i-zarządcy">Inwestorzy prywatni i zarządcy</h3>
-<p>Inwestorzy rozliczający dofinansowanie lub kredyt oraz zarządcy, którzy chcą sprawdzić, czy otrzymane oferty mieszczą się w rozsądnym przedziale.</p>
-</section>
-</div>
-</section>
-<section class="level2" id="co-dostajesz">
-<h2 class="anchored" data-anchor-id="co-dostajesz">Co dostajesz</h2>
-<p><strong>W kosztorysie inwestorskim:</strong></p>
-<ul>
-<li>Przedmiar robót sporządzony z dokumentacji projektowej i specyfikacji technicznej wykonania i odbioru robót budowlanych</li>
-<li>Kosztorys metodą szczegółową lub uproszczoną, zależnie od tego, czym dysponujesz</li>
-<li>Założenia wyjściowe do kosztorysowania, opisane, a nie domyślne</li>
-<li>Tabela elementów scalonych i zestawienie robocizny, materiałów i sprzętu</li>
-<li>Wersja do akt postępowania w PDF oraz plik roboczy do dalszej pracy</li>
-</ul>
-<p><strong>W kosztorysie ofertowym:</strong></p>
-<ul>
-<li>Przedmiar zamawiającego sprawdzony z rysunkami, z wykazem rozbieżności</li>
-<li>Kosztorys szczegółowy lub uproszczony, w układzie wymaganym w dokumentacji</li>
-<li>Narzuty uzgodnione z Tobą: koszty pośrednie, zysk, koszty zakupu</li>
-<li>Tabela elementów scalonych i zestawienie RMS</li>
-<li>Rejestr pytań do zamawiającego, złożony przed upływem terminu</li>
-</ul>
-</section>
-<section class="level2" id="podstawy-cenowe">
-<h2 class="anchored" data-anchor-id="podstawy-cenowe">Podstawy cenowe</h2>
-<p>W kosztorysie inwestorskim ceny bierzemy z powszechnie stosowanych publikowanych baz, najczęściej Sekocenbud, a tam gdzie katalog nie ma pozycji — z kalkulacji własnej, opisanej i możliwej do sprawdzenia. W kosztorysie ofertowym pracujemy na cenach wykonawcy: Twoich stawkach robocizny, Twoich cenach materiałów i ofertach dostawców, które już masz. Podstawy nakładów to KNR i KNNR, a kalkulacje własne oznaczamy osobno.</p>
-</section>
-<section class="level2" id="formaty">
-<h2 class="anchored" data-anchor-id="formaty">Formaty</h2>
-<p>Norma PRO, Zuzia, plik wymiany ATH, formularz cenowy w Excelu oraz PDF. Powiedz, czego wymaga dokumentacja albo w czym pracuje Twój kosztorysant, a w tym wydamy.</p>
-</section>
-<section class="level2" id="co-nam-przesłać">
-<h2 class="anchored" data-anchor-id="co-nam-przesłać">Co nam przesłać</h2>
-<p>Projekt budowlany lub wykonawczy w PDF albo DWG, specyfikację techniczną wykonania i odbioru robót (STWiORB), przedmiar zamawiającego, jeśli został wydany, oraz termin składania ofert. Przy postępowaniu publicznym przydaje się także SWZ wraz z załącznikami — wynika z niej wymagany format kosztorysu, a także wysokość wadium i sposób jego wniesienia, jeśli zamawiający je przewidział. Model IFC z Revita, ArchiCAD-a lub Tekli przyspiesza pomiar, ale nie jest wymagany.</p>
-</section>
-<section class="level2" id="jak-pracujemy">
-<h2 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="przesyłasz-dokumentację">
-<h4 class="anchored" data-anchor-id="przesyłasz-dokumentację">Przesyłasz dokumentację</h4>
-<p>Projekt, STWiORB, przedmiar zamawiającego, jeśli jest, oraz termin.</p>
-</section>
-<section class="level4 process-step" id="odpowiadamy-w-ciągu-jednego-dnia-roboczego">
-<h4 class="anchored" data-anchor-id="odpowiadamy-w-ciągu-jednego-dnia-roboczego">Odpowiadamy w ciągu jednego dnia roboczego</h4>
-<p>Potwierdzamy zakres, stałą cenę i termin wydania, ustalony pod Twój termin składania ofert.</p>
-</section>
-<section class="level4 process-step" id="otrzymujesz-kosztorys">
-<h4 class="anchored" data-anchor-id="otrzymujesz-kosztorys">Otrzymujesz kosztorys</h4>
-<p>W wymaganym formacie, z tabelą elementów scalonych, zestawieniem RMS i wykazem założeń.</p>
-</section>
+<div>
+<table class="table" data-quarto-postprocess="true">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Dokument</th>
+<th data-quarto-table-cell-role="th">Do czego służy</th>
+<th data-quarto-table-cell-role="th">Na czym opieramy wycenę</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kosztorys inwestorski</td>
+<td>Ustalenie szacunkowej wartości zamówienia przed wszczęciem postępowania</td>
+<td>Projekt, STWiORB, zasady kosztorysowania i udokumentowane podstawy cenowe, np. Sekocenbud lub opisana kalkulacja własna</td>
+</tr>
+<tr class="even">
+<td>Kosztorys ofertowy</td>
+<td>Ustalenie ceny podawanej przez wykonawcę w ofercie</td>
+<td>Przedmiar, stawki wykonawcy, oferty dostawców i uzgodnione narzuty</td>
+</tr>
+</tbody>
+</table>
+<p>Pracujemy dla jednej strony danego postępowania. Wyceniamy też zakresy dla inwestorów prywatnych i zarządców, którzy potrzebują podstawy budżetu lub sprawdzenia ofert.</p>
 </div>
 </section>
-<section class="level2" id="ile-to-kosztuje">
-<h2 class="anchored" data-anchor-id="ile-to-kosztuje">Ile to kosztuje</h2>
-<p>Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Projekt i przedmiar podają różne grubości</h2>
+<figure aria-hidden="true" class="folio-sketch art-investor figure"></figure>
+</div>
+<div>
+<p>W opisie robót ujęto cieńszą warstwę izolacji niż w aktualnym detalu. W kosztorysie inwestorskim odnotowujemy przyjętą podstawę i wskazujemy potrzebę ujednolicenia dokumentacji. W kosztorysie ofertowym wpisujemy rozbieżność do rejestru pytań i zachowujemy pozycję formularza zamawiającego.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie do dokumentacji.</strong> Która grubość obowiązuje przy wycenie? Podajemy numery dokumentów, pozycję przedmiaru i ilość, której dotyczy odpowiedź.</p>
+</blockquote>
+</div>
 </section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej zadawane pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy kosztorys inwestorski może posłużyć wykonawcy jako oferta?</strong></p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="co-dostajesz"></span>
+<span aria-hidden="true" id="co-nam-przesłać"></span>
+<span aria-hidden="true" id="jak-pracujemy"></span>
+<span aria-hidden="true" id="ile-to-kosztuje"></span>
+<h2>Dokument do akt lub formularz do oferty</h2>
 </div>
-<div class="faq-answer">
-<p>O: Nie. To dokument zamawiającego, sporządzony inną metodą i na innych cenach. Wykonawca składa własny kosztorys ofertowy, na swoich cenach i narzutach.</p>
+<div>
+<p>Przygotowujemy przedmiar, kosztorys szczegółowy lub uproszczony, tabelę elementów scalonych i zestawienie robocizny, materiałów i sprzętu (RMS), zależnie od wymaganego wydania. Podstawy nakładów KNR/KNNR i kalkulacje własne są oznaczone osobno. Pliki możemy przekazać do Normy PRO, Zuzi, w formacie ATH, Excel lub PDF.</p>
+<nav aria-label="Powiązane usługi"><p><a class="folio-link no-external" href="kosztorysowanie-i-planowanie-budzetu.html#inwestorski">Kosztorysowanie i planowanie budżetu</a> · <a class="folio-link no-external" href="../index.html">Przedmiary robót i kosztorysy dla wykonawców</a></p></nav>
 </div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Metoda szczegółowa czy uproszczona?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Zależy od tego, czym dysponujesz i czego wymaga dokumentacja. Metoda szczegółowa wymaga pełnej dokumentacji projektowej i daje rozbicie na robociznę, materiały i sprzęt. Metoda uproszczona opiera się na cenach jednostkowych pozycji przedmiaru. Podpowiadamy, która jest właściwa, po przeczytaniu dokumentacji.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co, jeśli przedmiar zamawiającego nie zgadza się z rysunkami?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wyceniamy przedmiar zamawiającego, bo to on jest podstawą oferty, a rozbieżności zbieramy w jedno pismo z odwołaniem do rysunku i punktu specyfikacji. Pytania składamy przed upływem terminu, a nie po otwarciu ofert.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: W jakich programach kosztorysowych wydajecie pliki?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Norma PRO, Zuzia, plik wymiany ATH, Excel i PDF. Jeżeli zamawiający wskazał format w dokumentacji, wydajemy dokładnie w nim.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak dokładne są ilości?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</div>
-</div>
-</div>
-<p>Zobacz też: <a href="../uslugi/kosztorysowanie-i-planowanie-budzetu.html#inwestorski">kosztorys ofertowy i planowanie budżetu</a> oraz <a href="../index.html">przedmiary robót i kosztorysy dla wykonawców</a>.</p>
 </section>
-<section class="level2" id="prześlij-dokumentację-do-najbliższego-postępowania">
-<h2 class="anchored" data-anchor-id="prześlij-dokumentację-do-najbliższego-postępowania">Prześlij dokumentację do najbliższego postępowania</h2>
-<div class="callout-box text-center">
-<p>Prześlij jeden pakiet i zobacz, co wraca. Jeśli termin składania ofert wypada w ciągu 72 godzin, zadzwoń.</p>
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Kiedy stosujecie metodę szczegółową?</summary>
+<p>Gdy trzeba pokazać nakłady robocizny, materiałów i sprzętu. Kalkulację uproszczoną opieramy na ilościach i cenach jednostkowych. Metodę ustalamy według wymagań dokumentacji.</p>
+</details>
+<details>
+<summary>Czy możecie wycenić przedmiar zamawiającego?</summary>
+<p>Tak. Sprawdzamy go z dokumentacją, a zauważone rozbieżności wpisujemy do wykazu.</p>
+</details>
+<details>
+<summary>Czy możecie użyć stawek naszej firmy?</summary>
+<p>Tak. Przy kosztorysie ofertowym możemy wykorzystać przekazane stawki, narzuty i ceny dostawców.</p>
+</details>
+<details>
+<summary>Czy sam model IFC wystarczy?</summary>
+<p>Do potwierdzenia zakresu potrzebujemy także specyfikacji i detali, których w modelu może brakować.</p>
+</details>
+<details>
+<summary>Czy kosztorys będzie dostępny w ATH?</summary>
+<p>Tak, jeśli uzgodnimy ten format przy zamówieniu. Możemy też wydać formularz w Excelu i dokument w PDF.</p>
+</details>
+<details>
+<summary>Jak wyceniacie usługę?</summary>
+<p>Cenę za dany pakiet uzgadniamy przed rozpoczęciem pracy.</p>
+</details>
+</div>
+</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="prześlij-dokumentację-do-najbliższego-postępowania"></span>
+<h2>Prześlij dokumentację do kosztorysu</h2>
+<p>Prześlij projekt, STWiORB, przedmiar i wymagania dotyczące formatu. Jeżeli sprawa dotyczy przetargu, dołącz SWZ, formularz cenowy oraz terminy pytań i składania ofert.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
@@ -662,13 +655,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1065,18 +1051,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

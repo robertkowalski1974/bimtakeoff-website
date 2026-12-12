@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -271,6 +271,54 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/services/automated-quantity-takeoff.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/uslugi/automatyczny-przedmiar-obmiar.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/services/automated-quantity-takeoff.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a BIM model?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Dimensioned PDFs or DWG drawings are sufficient for a 2D takeoff."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you use our bill format?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Include the blank bill so we can match your descriptions, item references and units."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the drawings are incomplete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We tell you what we can measure, what needs an assumption and which items must wait for more information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you update the bill after a revision?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send the revision register and changed drawings. We confirm the affected scope, fee and delivery date before updating the bill."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I try a sample first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send one floor, one elevation or one unit type. We’ll return a free sample in your bill format within two working days."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -436,7 +484,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -520,108 +574,117 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<link href="../css/home.css" rel="stylesheet"/>
-<link href="../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-<div>
-<div class="micro slash">Quantity surveying</div>
+<link href="../css/wall-example.css" rel="stylesheet"/>
+<script defer="" src="../js/wall-example.js"></script>
+<div class="folio">
+<header class="folio-opening art-wall">
+<div class="folio-copy">
+<div class="micro slash">Bills of quantities</div>
 <h1>Quantity takeoffs from PDF, DWG and IFC<span>.</span></h1>
-<p>Send the drawings and specification. You get measured quantities in your bill format, with the assumptions listed. A BIM model is optional.</p>
-<a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
-</div>
-<div aria-hidden="true" class="study-image detail-cost"></div>
-</div>
-<div class="container">
-<section class="level2" id="what-you-get">
-<h2 class="anchored" data-anchor-id="what-you-get">What you get</h2>
-<p>Quantities by element, floor and block, arranged for your estimator or the main contractor’s bill. We agree the measurement basis and output format before we start.</p>
-<ul>
-<li>A measured bill in Excel, your tender template or CITE/eBQ for import.</li>
-<li>Item descriptions and units matched to the agreed scope.</li>
-<li>A list of assumptions, exclusions and tender queries.</li>
-<li>References to the drawings and revisions used for measurement.</li>
-</ul>
-<p>Need rates as well? Our <a href="../services/cost-estimation-budget-planning.html">tender pricing service</a> adds pricing, preliminaries and qualifications to the agreed package.</p>
-</section>
-<section class="level2" id="drawings-or-models-we-work-with-the-pack-you-have">
-<h2 class="anchored" data-anchor-id="drawings-or-models-we-work-with-the-pack-you-have">Drawings or models: we work with the pack you have</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="pdf-drawings">
-<h3 class="anchored" data-anchor-id="pdf-drawings">PDF drawings</h3>
-<p>We check the scale and revisions, then measure the package against the drawings and specification. Missing details go into the query register.</p>
-</section>
-<section class="level3 feature-card" id="dwg-files">
-<h3 class="anchored" data-anchor-id="dwg-files">DWG files</h3>
-<p>We measure the drawing geometry and check dimensions, units and scope. Quantities follow the bill structure you need.</p>
-</section>
-<section class="level3 feature-card" id="ifc-models">
-<h3 class="anchored" data-anchor-id="ifc-models">IFC models</h3>
-<p>We check model coverage before extracting quantities. We compare the output with the drawings and measure omitted items separately.</p>
-</section>
-</div>
-<p>If you work in Revit, ArchiCAD or Tekla, send an IFC export with the drawing set. We confirm whether the model contains the information needed for your package.</p>
-</section>
-<section class="level2" id="packages-we-measure">
-<h2 class="anchored" data-anchor-id="packages-we-measure">Packages we measure</h2>
-<p>Drylining and screed, facades and cladding, firestopping, structural concrete, masonry and tiling. We also prepare multi-trade bills for main contractors.</p>
-<p>We flag boundaries between trades so you can see which items need agreement before tender return.</p>
-</section>
-<section class="level2" id="how-it-works">
-<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
-<div class="process-steps">
-<section class="level3 process-step" id="send-the-pack">
-<h3 class="anchored" data-anchor-id="send-the-pack">Send the pack</h3>
-<p>Drawings, specification, tender bill if available, and your return date. Include the output format your estimator uses.</p>
-</section>
-<section class="level3 process-step" id="agree-the-scope-and-fee">
-<h3 class="anchored" data-anchor-id="agree-the-scope-and-fee">Agree the scope and fee</h3>
-<p>We reply within one working day with the scope, a fixed fee and a delivery date. Timing depends on the package and the information supplied.</p>
-</section>
-<section class="level3 process-step" id="receive-the-checked-bill">
-<h3 class="anchored" data-anchor-id="receive-the-checked-bill">Receive the checked bill</h3>
-<p>We check quantities against the drawings and specification before issue. You receive the bill with assumptions and queries listed.</p>
-</section>
-</div>
-</section>
-<section class="level2" id="see-the-output">
-<h2 class="anchored" data-anchor-id="see-the-output">See the output</h2>
-<div class="deliverable-figure">
-<p><a href="../images/deliverable-bill.webp"><img alt="Drylining bill extract showing item references, descriptions and measured quantities" height="1397" src="../images/deliverable-bill.webp" width="967"/></a></p>
-<div class="deliverable-caption">
-<p>A drylining trade bill in the contractor’s report format. Select the image to view the detail.</p>
+<p>See how a door opening changes a bill quantity. We measure your drawings, record each deduction and flag the details that need a decision before you price.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="#wall-example">Measure the wall</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section aria-labelledby="wall-example-title" class="wall-example" data-door-height="2100" data-door-width="900" data-wall-height="3000" data-wall-width="6000" id="wall-example" lang="en" tabindex="-1">
+<header class="wall-intro">
+<p class="wall-kicker">Worked takeoff</p>
+<h2 id="wall-example-title">One wall, one bill item<span>.</span></h2>
+</header>
+<div class="wall-layout">
+<figure class="wall-sheet figure">
+<figcaption class="wall-sheet-caption">Wall elevation <span>Dimensions in metres</span></figcaption>
+<div class="wall-plate">
+<svg aria-label="Elevation of a 6.00 by 3.00 metre wall. The door opening is 0.90 metres wide by 2.10 metres high." class="wall-elevation" focusable="false" role="img" viewbox="0 0 720 425" xmlns="http://www.w3.org/2000/svg">
+<path class="wall-face" d="M66 40H666V340H523V130H433V340H66Z"></path>
+<path class="wall-opening" d="M433 130H523V340H433Z"></path>
+<path class="wall-hatch" d="M433 160L463 130M433 190L493 130M433 220L523 130M433 250L523 160M433 280L523 190M433 310L523 220M433 340L523 250M463 340L523 280M493 340L523 310"></path>
+<path class="wall-fine" d="M50 340H682M50 350H682M439 340V136H517V340"></path>
+<path class="wall-witness" d="M66 33H21M66 340H21M66 355V413M666 355V413M433 345V376M523 345V376M523 130H601M552 340H601"></path>
+<path class="wall-dimension" d="M29 40V340M66 403H666M433 368H523M592 130V340M24 45L34 35M24 345L34 335M61 408L71 398M661 408L671 398M428 373L438 363M518 373L528 363M587 135L597 125M587 345L597 335"></path>
+<g class="wall-dimension-text" dominant-baseline="central" text-anchor="middle">
+<text transform="rotate(-90 29 190)" x="29" y="190">3.00</text>
+<text x="366" y="403">6.00</text>
+<text x="478" y="368">0.90</text>
+<text transform="rotate(-90 592 235)" x="592" y="235">2.10</text>
+</g>
+</svg>
+<button aria-describedby="wall-door-help" aria-label="Deduct the door opening" aria-pressed="true" class="wall-door" hidden="" type="button"><span aria-hidden="true"></span></button>
+</div>
+<p class="wall-help" hidden="" id="wall-door-help"><strong>Deduct opening</strong> · Select the door to include or remove the deduction.</p>
+</figure>
+<div class="wall-bill">
+<div class="wall-bill-head">
+<p class="wall-kicker">Illustrative bill item</p>
+<h3>Wall lining, one face</h3>
+</div>
+<div aria-atomic="true" class="wall-result" role="status">
+<p class="wall-state" data-wall-gross="Gross area" data-wall-net="Net area">Net area</p>
+<p class="wall-amount"><strong>16.11</strong> <span>m²</span></p>
+<p class="wall-equation">18.00 <span>− 1.89</span> = 16.11 m²</p>
+</div>
+<div class="wall-method">
+<p class="wall-kicker">Measurement rule</p>
+<p>For this example, deduct the full door opening (0.90 × 2.10 m) from the area of one wall face.</p>
+</div>
+</div>
+</div>
+<div aria-label="Tender query" class="wall-query" role="note">
+<p class="wall-kicker">Tender query</p>
+<p>Does the lining extend to the door reveals and head? If included, measure those surfaces separately.</p>
+</div>
 </section>
-<section class="level2" id="common-questions">
-<h2 class="anchored" data-anchor-id="common-questions">Common questions</h2>
-<section class="level3" id="do-i-need-a-bim-model">
-<h3 class="anchored" data-anchor-id="do-i-need-a-bim-model">Do I need a BIM model?</h3>
-<p>No. We measure from PDF drawings and DWG files. An IFC model is another input, where available.</p>
+<section class="folio-section" id="what-you-get">
+<div>
+<div class="micro slash">The deliverable</div>
+<h2 id="see-the-output">A bill you can check against the drawings.</h2>
+</div>
+<div>
+<p>Each item has a description, unit, quantity and drawing reference. We group items by element, floor and block to match your tender bill.</p>
+<p>You receive an Excel workbook, a completed tender template or a CITE/eBQ file for import. Assumptions, exclusions and open queries go in a separate schedule.</p>
+<h3 id="packages-we-measure">Trade packages</h3>
+<p>We measure drylining, screed, façades, cladding, firestopping, concrete, masonry and tiling. For multi-trade bills, we check where one package ends and the next begins.</p>
+<p>Need rates as well? See our <a href="cost-estimation-budget-planning.html">tender pricing service</a>.</p>
+</div>
 </section>
-<section class="level3" id="can-you-use-our-bill-format">
-<h3 class="anchored" data-anchor-id="can-you-use-our-bill-format">Can you use our bill format?</h3>
-<p>Yes. Send the template with the drawings. We confirm the format as part of the quote.</p>
+<section class="folio-section folio-muted" id="drawings-or-models-we-work-with-the-pack-you-have">
+<div>
+<div class="micro slash">Source information</div>
+<h2>Start with the drawings you have.</h2>
+</div>
+<div>
+<h3 id="pdf-drawings">PDF drawings</h3>
+<p>We check the scale against a known dimension, confirm revisions and measure the work against the specification.</p>
+<h3 id="dwg-files">DWG files</h3>
+<p>We verify the units and dimensions before taking lengths and areas from the drawing geometry.</p>
+<h3 id="ifc-models">IFC models</h3>
+<p>Send an IFC export from Revit, Archicad or Tekla with the drawings. We compare model quantities with the sections and details, then measure missing items separately.</p>
+</div>
 </section>
-<section class="level3" id="what-if-the-drawings-are-incomplete">
-<h3 class="anchored" data-anchor-id="what-if-the-drawings-are-incomplete">What if the drawings are incomplete?</h3>
-<p>We identify the gaps and list the assumptions. If a missing drawing prevents measurement, we flag it before committing to that scope.</p>
+<section class="folio-section" id="how-it-works">
+<div>
+<div class="micro slash">Before you send a package</div>
+<h2 id="common-questions">Common questions.</h2>
+</div>
+<div>
+<details id="do-i-need-a-bim-model"><summary>Do I need a BIM model?</summary><p>No. Dimensioned PDFs or DWG drawings are sufficient for a 2D takeoff.</p></details>
+<details id="can-you-use-our-bill-format"><summary>Can you use our bill format?</summary><p id="receive-the-checked-bill">Yes. Include the blank bill so we can match your descriptions, item references and units.</p></details>
+<details id="what-if-the-drawings-are-incomplete"><summary>What if the drawings are incomplete?</summary><p>We tell you what we can measure, what needs an assumption and which items must wait for more information.</p></details>
+<details id="can-you-update-the-bill-after-a-revision"><summary>Can you update the bill after a revision?</summary><p>Yes. Send the revision register and changed drawings. We confirm the affected scope, fee and delivery date before updating the bill.</p></details>
+<details id="can-i-try-a-sample-first"><summary>Can I try a sample first?</summary><p>Send one floor, one elevation or one unit type. We’ll return a free sample in your bill format within two working days.</p></details>
+</div>
 </section>
-<section class="level3" id="can-you-update-the-bill-after-a-revision">
-<h3 class="anchored" data-anchor-id="can-you-update-the-bill-after-a-revision">Can you update the bill after a revision?</h3>
-<p>Yes. Send the revised information and we confirm the affected scope, fee and delivery date before the update.</p>
-</section>
-<section class="level3" id="can-i-try-a-sample-first">
-<h3 class="anchored" data-anchor-id="can-i-try-a-sample-first">Can I try a sample first?</h3>
-<p>Send one floor, one elevation or one unit type. We return a free sample within two working days, in your bill format.</p>
-</section>
-</section>
-<section class="level2 cta-banner" id="send-the-drawings-for-your-next-tender">
-<h2 class="anchored" data-anchor-id="send-the-drawings-for-your-next-tender">Send the drawings for your next tender</h2>
-<p>Attach a file up to 20 MB or use the Document download link field. If your return date is inside 72 hours, ring instead.</p>
-<div class="hero-actions">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
+<section class="folio-end" id="send-the-drawings-for-your-next-tender">
+<div>
+<h2 id="send-the-pack">Send your drawings and tender date.</h2>
+<p id="agree-the-scope-and-fee">Include the specification and your bill template if available. We’ll confirm the scope, fixed fee and delivery date within one working day.</p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -646,13 +709,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

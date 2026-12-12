@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -70,16 +69,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -87,6 +80,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -147,7 +146,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -220,9 +219,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -278,82 +278,42 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What makes specialist trade estimating different from general estimating?",
+      "name": "Can you work to a named system?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Specialist estimators have hands-on installation experience and understand the nuances that affect costs: fire-rated systems require specific installation sequences, facade work is weather-dependent, and structural connections have hidden complexity. We account for factors that generic estimators often miss."
+        "text": "Yes. We measure and price the specified build-up or agreed alternative using the relevant system information."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with specific material systems only?",
+      "name": "Can you price supply-only or installation-only?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We have experience with all major systems (Knauf, Gyproc, Siniat, Kingspan, Trespa, Hilti, etc.) and can estimate any manufacturer’s products. Our expertise is in understanding the installation and performance characteristics, not brand loyalty. We often provide value engineering alternatives using different systems."
+        "text": "Yes. We record who provides the materials, fixings, access and equipment so the scope can be checked."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you estimate supply-only packages?",
+      "name": "Can you include compliance costs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We provide estimates for supply-only, install-only, or complete supply & install packages. Each requires different considerations for waste factors, logistics, and risk allocation. Supply-only and install packages carry different waste allowances depending on complexity."
+        "text": "We can identify the testing, inspections and certification called for by the project information and show the costs in the estimate."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you handle compliance requirements?",
+      "name": "Can you compare specialist systems?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We budget for all testing, certification, and approval costs from the start. This includes fire ratings (AS 1530.4, BS 476, EN 13501), structural load testing, facade performance testing, and authority approvals. These costs are frequently missed in generic estimates."
+        "text": "Yes. We record the differences in materials, method, access and interfaces, with design acceptance for the project team to confirm."
       }
     },
     {
       "@type": "Question",
-      "name": "What information do you need to provide an estimate?",
+      "name": "Can you work to requirements outside the UK?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ideally: architectural drawings, specifications, material preferences, and any performance requirements (fire ratings, acoustic performance, wind loads). For complex projects, we may request structural drawings and coordination plans. We can work with preliminary information and refine as details become available."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you provide value engineering alternatives?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. Every specialist estimate includes value engineering recommendations: alternative material systems, installation methods, and performance-equivalent substitutions that can reduce costs without compromising quality."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What project sizes do you handle?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We work on projects from small fit-outs (500 sqm) to large-scale developments (50,000+ sqm). Specialist trade complexity matters more than overall project size—a high-rise facade is more complex than a large warehouse drylining package. A minimum fee applies to smaller projects. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you support tendering processes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We provide full tender support: quantity take-off, detailed cost breakdown, risk analysis, bid document preparation, and contractor evaluation. Our estimates give you confidence in your tender submissions. We can also attend tender interviews and negotiations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you provide an estimate?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Standard timeline is 2-3 weeks for comprehensive specialist estimates. For urgent requirements, we offer a fast-track service (5-7 working days) for an agreed surcharge. Initial budget estimates can be provided within 48 hours for feasibility studies."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work internationally?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. While based in Poland, we have extensive experience with EU, UK, and Australian standards. We’ve completed projects across Europe, Asia-Pacific, and the Middle East. Our estimates include location factors for labour and material costs."
+        "text": "Yes. We agree the project’s local measurement, specification and bill requirements at the start."
       }
     }
   ]
@@ -525,7 +485,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -615,492 +581,131 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 </div>
 </header>
-<link href="../css/home.css" rel="stylesheet"/>
-<link href="../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
-<div>
+<div class="folio">
+<header class="folio-opening art-frame">
+<div class="folio-copy">
 <div class="micro slash">Trade packages</div>
 <h1>Specialist trade estimating<span>.</span></h1>
-<p>We measure and price drylining, fire protection, façades and structural works. Each bill follows your trade’s scope and the tender drawings.</p>
-<a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+<p>Tender bills and measured costs for drylining, fire protection, façades and structural works, with the responsibilities at package interfaces clearly recorded.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss a specialist package <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div aria-hidden="true" class="study-image detail-frame"></div>
 </div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Trade-specific quantity surveying</strong> provides specialist cost estimation for individual construction trades rather than generic whole-building estimates. Applying hands-on trade knowledge – drylining systems, structural concrete and steelwork, facade cladding, fire protection, and MEP infrastructure – trade-specific estimation catches the specialist items, allowances, and waste factors that generalist QS approaches routinely miss. BIM Takeoff prices these trades directly, checking quantities against the drawings and specification by hand.</p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section" id="specialist-areas">
+<div>
+<span aria-hidden="true" id="why-specialist-trades-need-specialist-estimators"></span>
+<span aria-hidden="true" id="the-problem"></span>
+<span aria-hidden="true" id="hidden-costs-add-up"></span>
+<span aria-hidden="true" id="our-solution"></span>
+<span aria-hidden="true" id="specialist-areas-of-expertise"></span>
+<span aria-hidden="true" id="our-proven-specialist-estimating-process"></span>
+<span aria-hidden="true" id="step-1-trade-specific-scope-definition"></span>
+<span aria-hidden="true" id="step-2-specialist-material-takeoff"></span>
+<span aria-hidden="true" id="step-3-installation-labour-analysis"></span>
+<span aria-hidden="true" id="step-4-compliance-testing-budget"></span>
+<span aria-hidden="true" id="step-5-risk-assessment-contingency"></span>
+<span aria-hidden="true" id="key-benefits-of-specialist-estimating"></span>
+<span aria-hidden="true" id="accuracy-that-matters"></span>
+<span aria-hidden="true" id="hidden-costs-revealed"></span>
+<span aria-hidden="true" id="compliance-built-in"></span>
+<span aria-hidden="true" id="installation-reality"></span>
+<span aria-hidden="true" id="material-knowledge"></span>
+<span aria-hidden="true" id="risk-management"></span>
+<span aria-hidden="true" id="our-specialist-credentials"></span>
+<h2>Four packages, measured to suit the trade</h2>
 </div>
-<section class="level2" id="why-specialist-trades-need-specialist-estimators">
-<h2 class="anchored" data-anchor-id="why-specialist-trades-need-specialist-estimators">Why Specialist Trades Need Specialist Estimators</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="the-problem" style="">
-<h3 class="anchored" data-anchor-id="the-problem">The Problem</h3>
-<p>Generic estimators miss the complexity that specialist trades demand:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Drylining:</strong> Missing acoustic/fire rating multipliers, incorrect stud sizing
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Fire Protection:</strong> Failing to account for certification costs, testing requirements
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Facades:</strong> Overlooking installation sequences, weatherproofing complexity
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Structural:</strong> Underestimating reinforcement, connection details, tolerances
-</p>
+<div>
+<h3 id="drylining-partitions">Drylining and partitions</h3>
+<p><span aria-hidden="true" id="what-we-cover"></span></p>
+<p><span aria-hidden="true" id="our-experience"></span></p>
+<p><span aria-hidden="true" id="typical-package-scope"></span></p>
+<p><span aria-hidden="true" id="critical-knowledge"></span></p>
+<p>Wall types, board layers, studs, acoustic insulation, ceiling systems and access panels. We record heights, openings and deflection heads. For a detailed scope by wall type, see <a href="drylining-takeoff-tender-pricing.html">drylining takeoff and tender pricing</a>.</p>
+<h3 id="fire-protection-systems">Fire protection systems</h3>
+<p><span aria-hidden="true" id="what-we-cover-1"></span></p>
+<p><span aria-hidden="true" id="our-experience-1"></span></p>
+<p><span aria-hidden="true" id="typical-package-scope-1"></span></p>
+<p><span aria-hidden="true" id="critical-knowledge-1"></span></p>
+<p>Penetration seals, cavity barriers, compartment lines and structural fire protection measured by the specified system and location. We show testing, inspection and certification requirements in the agreed scope.</p>
+<h3 id="facades-cladding">Façades and cladding</h3>
+<p><span aria-hidden="true" id="what-we-cover-2"></span></p>
+<p><span aria-hidden="true" id="our-experience-2"></span></p>
+<p><span aria-hidden="true" id="typical-package-scope-2"></span></p>
+<p><span aria-hidden="true" id="critical-knowledge-2"></span></p>
+<p>Panels, support systems, insulation, cavity barriers and trims measured by elevation. We pick out window, parapet and balcony interfaces so associated access, backing and fire stopping can be checked against adjacent trades.</p>
+<h3 id="structural-works">Structural works</h3>
+<p><span aria-hidden="true" id="what-we-cover-3"></span></p>
+<p><span aria-hidden="true" id="our-experience-3"></span></p>
+<p><span aria-hidden="true" id="typical-package-scope-3"></span></p>
+<p><span aria-hidden="true" id="critical-knowledge-3"></span></p>
+<p>Reinforced concrete, reinforcement, formwork, steelwork and connections. We record the basis of connection and reinforcement allowances where design information is still developing.</p>
 </div>
-<section class="level4 callout-box" id="hidden-costs-add-up" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="hidden-costs-add-up">Hidden Costs Add Up</h4>
+</section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>A service opening crosses three packages</h2>
+<figure aria-hidden="true" class="folio-sketch art-frame figure"></figure>
+</div>
+<div>
+<p>A service penetration passes through a fire-rated drylining wall. The opening, local framing and tested seal appear in different tender documents. We mark the penetration detail and list each activity against the trade expected to price it.</p>
 <blockquote class="blockquote">
-<p>“In specialist trades, what you don’t see in the estimate costs you during construction. Fire testing alone can add meaningfully to total package value.”</p>
+<p><strong>Scope question.</strong> Who supplies the opening frame, sleeve and penetration seal? We raise the interface as one query with the affected bill references for all three trades.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-solution" style="">
-<h3 class="anchored" data-anchor-id="our-solution">Our Solution</h3>
-<p>Specialists who’ve worked IN the trades, not just estimated FOR them:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Hands-on experience</strong> installing drylining, fire systems, facades
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Specialist packages</strong> estimated across EU, UK &amp; Australia
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Know the hidden costs: labour inefficiencies, material waste, rework risks
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Understand compliance: fire ratings, structural calculations, wind load testing
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Real-world estimating: not just BOQ—actual buildable costs
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<h2>What goes into the tender</h2>
+</div>
+<div>
+<p>You receive an editable bill, marked-up drawings and a schedule of queries and assumptions. We can prepare a supply-only, labour-only or supply-and-install estimate using the scope you agree. Pricing can identify access, sequencing, testing and temporary works separately where they affect the trade.</p>
 </div>
 </section>
-<section class="level2" id="specialist-areas-of-expertise">
-<h2 class="anchored" data-anchor-id="specialist-areas-of-expertise">4 Specialist Areas of Expertise</h2>
-<div class="specialist-areas" style="margin: 48px 0;">
-<section class="level3 specialist-card" id="drylining-partitions">
-<h3 class="anchored" data-anchor-id="drylining-partitions"><i aria-hidden="true" class="bi bi-grid-3x3-gap-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Drylining &amp; Partitions</h3>
-<div aria-hidden="true" class="study-image detail-dry">
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
 </div>
-<section class="level4" id="what-we-cover">
-<h4 class="anchored" data-anchor-id="what-we-cover">What We Cover</h4>
-<ul>
-<li>Metal stud framing systems (Knauf, Gyproc, Siniat)</li>
-<li>Plasterboard installation (standard, fire-rated, acoustic, moisture-resistant)</li>
-<li>Suspended ceilings (exposed grid, concealed, acoustic panels)</li>
-<li>Acoustic treatments and STC/Rw ratings</li>
-<li>Fire-rated partitions and compartmentation</li>
-</ul>
-</section>
-<section class="level4" id="our-experience">
-<h4 class="anchored" data-anchor-id="our-experience">Our Experience</h4>
-<ul>
-<li>Drylining projects estimated across offices, warehouses, and residential developments</li>
-<li>Worked with Knauf, British Gypsum, CSR Gyprock specifications</li>
-<li>Understand labour rates: crew sizing, productivity factors, site access constraints</li>
-<li>Know material waste factors vary with ceiling heights and cutting requirements</li>
-</ul>
-</section>
-<section class="level4" id="typical-package-scope">
-<h4 class="anchored" data-anchor-id="typical-package-scope">Typical Package Scope</h4>
-<ul>
-<li>Full BOQ with material specifications</li>
-<li>Labour hours by system type, with allowance for fire-rated specifications</li>
-<li>Equipment/scaffolding requirements</li>
-<li>Testing and certification costs (fire ratings, acoustic performance)</li>
-<li>Warranty and defects liability</li>
-</ul>
-</section>
-<section class="level4" id="critical-knowledge">
-<h4 class="anchored" data-anchor-id="critical-knowledge">Critical Knowledge</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Acoustic sealant is often missed from the material cost</li>
-<li>Fire-rated systems slow installation</li>
-<li>Height work reduces productivity</li>
-<li>Curved walls increase material waste</li>
-</ul>
-</div>
-<p><strong>Deliverable:</strong> Detailed estimate with installation sequence, material schedule, labour allocation</p>
-<p>For how this package is measured by wall type and priced into the main contractor’s bill, see <a href="../services/drylining-takeoff-tender-pricing.html">drylining takeoff and tender pricing for subcontractors</a>.</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="fire-protection-systems">
-<h3 class="anchored" data-anchor-id="fire-protection-systems"><i aria-hidden="true" class="bi bi-fire" style="color: var(--bim-orange); margin-right: 12px;"></i>Fire Protection Systems</h3>
-<div aria-hidden="true" class="study-image detail-fire">
-</div>
-<section class="level4" id="what-we-cover-1">
-<h4 class="anchored" data-anchor-id="what-we-cover-1">What We Cover</h4>
-<ul>
-<li>Passive fire protection (compartmentation, fire stopping, intumescent coatings)</li>
-<li>Active fire systems (sprinklers, detection, suppression)</li>
-<li>Fire-rated doors, windows, and penetrations</li>
-<li>Fire curtains and smoke control systems</li>
-<li>Structural fire protection (steel/concrete coatings)</li>
-</ul>
-</section>
-<section class="level4" id="our-experience-1">
-<h4 class="anchored" data-anchor-id="our-experience-1">Our Experience</h4>
-<ul>
-<li>Fire protection packages estimated across warehouses, data centres, and high-rise</li>
-<li>Compliance with AS 1530.4, BS 476, EN 13501, Polish regulations</li>
-<li>Worked with Trafalgar, Hilti, Nullifire, FireMaster, Rockwool, Titan systems</li>
-<li>Understand certification requirements: 3rd party testing, BCA/NCC compliance</li>
-<li>Know labour complexity: confined spaces, sequential installation, coordination</li>
-</ul>
-</section>
-<section class="level4" id="typical-package-scope-1">
-<h4 class="anchored" data-anchor-id="typical-package-scope-1">Typical Package Scope</h4>
-<ul>
-<li>Fire strategy review and compartmentation schedule</li>
-<li>Material specifications with fire ratings (FRL 60/60/60, 90/90/90, etc.)</li>
-<li>Installation labour with access/coordination factors</li>
-<li>Testing and commissioning (smoke tests, pressure tests)</li>
-<li>Authority approvals and certification documentation</li>
-</ul>
-</section>
-<section class="level4" id="critical-knowledge-1">
-<h4 class="anchored" data-anchor-id="critical-knowledge-1">Critical Knowledge</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Fire ratings ≠ installation costs</li>
-<li>Penetration sealing is priced per penetration, not per square metre</li>
-<li>Intumescent coatings: surface preparation is a significant share of total cost</li>
-<li>Testing and certification can add meaningfully to package value</li>
-<li>Coordination with other trades is critical for sequencing</li>
-</ul>
-</div>
-<p><strong>Deliverable:</strong> Fire protection cost estimate with compliance roadmap</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="facades-cladding">
-<h3 class="anchored" data-anchor-id="facades-cladding"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Facades &amp; Cladding</h3>
-<div aria-hidden="true" class="study-image detail-facade">
-</div>
-<section class="level4" id="what-we-cover-2">
-<h4 class="anchored" data-anchor-id="what-we-cover-2">What We Cover</h4>
-<ul>
-<li>Rainscreen cladding systems (terracotta, fiber cement, metal panels)</li>
-<li>Curtain wall systems (unitized, stick-built)</li>
-<li>Insulated panels (PIR, mineral wool, sandwich panels)</li>
-<li>Facade access systems (BMU, gantries, cradles)</li>
-<li>Weatherproofing and sealant systems</li>
-</ul>
-</section>
-<section class="level4" id="our-experience-2">
-<h4 class="anchored" data-anchor-id="our-experience-2">Our Experience</h4>
-<ul>
-<li>Facade projects estimated across warehouses, offices, and high-rise residential</li>
-<li>Material systems: Kingspan, Trespa, Equitone, Alucobond, Cemintel</li>
-<li>Understanding wind loading calculations and structural integration</li>
-<li>Complex installation sequences: scaffolding, craneage, weather delays</li>
-<li>Know that metal panel pricing carries real market volatility risk</li>
-</ul>
-</section>
-<section class="level4" id="typical-package-scope-2">
-<h4 class="anchored" data-anchor-id="typical-package-scope-2">Typical Package Scope</h4>
-<ul>
-<li>Facade BOQ by elevation and system type</li>
-<li>Substructure (rails, brackets, fixings) fully detailed</li>
-<li>Labour by height zone</li>
-<li>Access equipment (scaffolding, BMU hire, safety systems)</li>
-<li>Testing (water penetration, air tightness, thermal performance)</li>
-</ul>
-</section>
-<section class="level4" id="critical-knowledge-2">
-<h4 class="anchored" data-anchor-id="critical-knowledge-2">Critical Knowledge</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Facades carry a disproportionate share of tender risk relative to their cost</li>
-<li>Installation speed depends heavily on system complexity</li>
-<li>Weather delays need a realistic contingency allowance</li>
-<li>Sealant replacement should be budgeted for future remedial works</li>
-<li>Access equipment is a meaningful part of installation cost</li>
-</ul>
-</div>
-<p><strong>Deliverable:</strong> Facade cost estimate with installation methodology</p>
-</section>
-</section>
-<section class="level3 specialist-card" id="structural-works">
-<h3 class="anchored" data-anchor-id="structural-works"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Structural Works</h3>
-<div aria-hidden="true" class="study-image detail-frame">
-</div>
-<section class="level4" id="what-we-cover-3">
-<h4 class="anchored" data-anchor-id="what-we-cover-3">What We Cover</h4>
-<ul>
-<li>Structural steel (frames, trusses, bracing)</li>
-<li>Reinforced concrete (suspended slabs, columns, cores)</li>
-<li>Post-tensioned slabs and beams</li>
-<li>FRP (fiber-reinforced polymer) strengthening</li>
-<li>Structural connections and tolerances</li>
-</ul>
-</section>
-<section class="level4" id="our-experience-3">
-<h4 class="anchored" data-anchor-id="our-experience-3">Our Experience</h4>
-<ul>
-<li>Structural packages estimated across warehouses, bridges, high-rise, and houses</li>
-<li>Steel: fabrication + erection + painting + fire protection</li>
-<li>Concrete: formwork + reinforcement + pour + cure + finish</li>
-<li>Complex calculations: load paths, connection detailing, construction sequences</li>
-<li>Material pricing: rebar = commodity risk, structural steel = fabrication lead times</li>
-</ul>
-</section>
-<section class="level4" id="typical-package-scope-3">
-<h4 class="anchored" data-anchor-id="typical-package-scope-3">Typical Package Scope</h4>
-<ul>
-<li>Structural steel schedule (tonnage, connection types, erection sequence)</li>
-<li>Concrete schedule (volumes, reinforcement density, formwork complexity)</li>
-<li>Testing requirements (NDT, load testing, concrete strength)</li>
-<li>Temporary works (propping, scaffolding, safety systems)</li>
-<li>Coordination with MEP and architectural trades</li>
-</ul>
-</section>
-<section class="level4" id="critical-knowledge-3">
-<h4 class="anchored" data-anchor-id="critical-knowledge-3">Critical Knowledge</h4>
-<div style="padding: 16px; background: #f8f9fa; border-left: 4px solid var(--bim-orange); margin: 16px 0;">
-<ul>
-<li>Structural steel cost splits across fabrication, erection, and painting/fire protection</li>
-<li>Post-tensioned slabs cost more in material but build faster</li>
-<li>Connection complexity drives price: a simple connection costs far less than a moment connection</li>
-<li>Concrete pump hire is a day-rate cost including operator</li>
-<li>Reinforcement fixing labour is priced per tonne</li>
-</ul>
-</div>
-<p><strong>Deliverable:</strong> Structural cost estimate with construction methodology</p>
-</section>
-</section>
+<div>
+<details>
+<summary>Can you work to a named system?</summary>
+<p>Yes. We measure and price the specified build-up or agreed alternative using the relevant system information.</p>
+</details>
+<details>
+<summary>Can you price supply-only or installation-only?</summary>
+<p>Yes. We record who provides the materials, fixings, access and equipment so the scope can be checked.</p>
+</details>
+<details>
+<summary>Can you include compliance costs?</summary>
+<p>We can identify the testing, inspections and certification called for by the project information and show the costs in the estimate.</p>
+</details>
+<details>
+<summary>Can you compare specialist systems?</summary>
+<p>Yes. We record the differences in materials, method, access and interfaces, with design acceptance for the project team to confirm.</p>
+</details>
+<details>
+<summary>Can you work to requirements outside the UK?</summary>
+<p>Yes. We agree the project’s local measurement, specification and bill requirements at the start.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="our-proven-specialist-estimating-process">
-<h2 class="anchored" data-anchor-id="our-proven-specialist-estimating-process">Our Proven Specialist Estimating Process</h2>
-<div class="process-timeline" style="margin: 48px 0; padding: 40px; background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); border-radius: 12px;">
-<section class="level4 process-step" id="step-1-trade-specific-scope-definition" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="step-1-trade-specific-scope-definition">Step 1: Trade-Specific Scope Definition</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong> - Deep-dive review of drawings and specifications - Identify trade-specific complexities (fire ratings, acoustic requirements, wind loads) - Assess installation constraints (access, sequencing, coordination) - Define exact scope boundaries and interfaces with other trades</p>
-<p><strong>Free sample takeoff:</strong> send one floor, one elevation or one unit type and we measure it at no charge.</p>
-<p><strong>Key Output:</strong> Scope clarification document with identified complexities</p>
-</section>
-<section class="level4 process-step" id="step-2-specialist-material-takeoff" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="step-2-specialist-material-takeoff">Step 2: Specialist Material Takeoff</h4>
-<p><strong>Duration:</strong> 2-4 days</p>
-<p><strong>What We Do:</strong> - Measure quantities with trade-specific care - Include waste factors appropriate to the system type - Identify long-lead items and procurement risks - Verify material compatibility and approval requirements</p>
-<p><strong>Deliverable:</strong> Detailed BOQ with manufacturer specifications</p>
-</section>
-<section class="level4 process-step" id="step-3-installation-labour-analysis" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="step-3-installation-labour-analysis">Step 3: Installation Labour Analysis</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong> - Calculate crew sizes and productivity rates - Factor in complexity multipliers for fire-rated systems and height access - Include access equipment and temporary works - Account for weather delays and site constraints</p>
-<p><strong>Deliverable:</strong> Labour schedule with resource allocation</p>
-</section>
-<section class="level4 process-step" id="step-4-compliance-testing-budget" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="step-4-compliance-testing-budget">Step 4: Compliance &amp; Testing Budget</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong> - Identify testing requirements (fire ratings, structural load tests, facade testing) - Budget for certifications and authority approvals - Include quality control and commissioning - Factor in warranty and defects liability periods</p>
-<p><strong>Deliverable:</strong> Compliance cost schedule</p>
-<p><strong>Often Missed:</strong> testing and certification costs, budgeted from the start</p>
-</section>
-<section class="level4 process-step" id="step-5-risk-assessment-contingency" style="margin-bottom: 32px; padding-left: 32px; border-left: 3px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="step-5-risk-assessment-contingency">Step 5: Risk Assessment &amp; Contingency</h4>
-<p><strong>Duration:</strong> 1 day</p>
-<p><strong>What We Do:</strong> - Identify material price volatility risks - Assess installation risks (weather, access, coordination) - Calculate appropriate contingency depending on package complexity - Provide value engineering alternatives</p>
-<p><strong>Deliverable:</strong> Complete specialist estimate with risk register</p>
-</section>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); color: var(--bim-white); border-radius: 8px;">
-<p><strong>Total Timeline:</strong> 8-13 working days | <strong>Project Duration:</strong> 2-3 weeks from start to finish</p>
-<p><strong>Fast-Track Available:</strong> Urgent estimates in 5-7 working days, for an agreed surcharge</p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-for-specialist-level-accuracy"></span>
+<span aria-hidden="true" id="need-immediate-help"></span>
+<h2>Send your trade package</h2>
+<p>Send the drawings and specification for your trade, the package scope, issued bill and return date.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-</section>
-<section class="level2" id="key-benefits-of-specialist-estimating">
-<h2 class="anchored" data-anchor-id="key-benefits-of-specialist-estimating">6 Key Benefits of Specialist Estimating</h2>
-<div class="benefits-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3 benefit-card" id="accuracy-that-matters" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="accuracy-that-matters"><i aria-hidden="true" class="bi bi-bullseye" style="color: var(--bim-orange);"></i> 1. Accuracy That Matters</h3>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</section>
-<section class="level3 benefit-card" id="hidden-costs-revealed" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="hidden-costs-revealed"><i aria-hidden="true" class="bi bi-eye-slash" style="color: var(--bim-orange);"></i> 2. Hidden Costs Revealed</h3>
-<p>We know what others miss: - Acoustic sealant requirements - Fire testing and certification - Facade access equipment costs - Structural temporary works - Coordination allowances - Weather contingencies</p>
-</section>
-<section class="level3 benefit-card" id="compliance-built-in" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="compliance-built-in"><i aria-hidden="true" class="bi bi-check-circle" style="color: var(--bim-orange);"></i> 3. Compliance Built-In</h3>
-<p>From day one, not discovered during construction: - Fire ratings (AS, BS, EN standards) - Structural calculations - Wind load testing - Acoustic performance tests - Authority approvals - Third-party certification</p>
-</section>
-<section class="level3 benefit-card" id="installation-reality" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="installation-reality"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange);"></i> 4. Installation Reality</h3>
-<p>Labour rates based on: - Actual crew productivity - Site access constraints - Weather impact factors - Coordination requirements - <strong>We’ve done the work</strong> - not theoretical textbook numbers</p>
-</section>
-<section class="level3 benefit-card" id="material-knowledge" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="material-knowledge"><i aria-hidden="true" class="bi bi-box-seam" style="color: var(--bim-orange);"></i> 5. Material Knowledge</h3>
-<p>Deep manufacturer expertise: - Know which systems work together - Understand lead times (4-16 weeks) - Track price volatility risks - Identify equivalent alternatives - Kingspan ≠ Metecno ≠ Ruukki in installed cost</p>
-</section>
-<section class="level3 benefit-card" id="risk-management" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<h3 class="anchored" data-anchor-id="risk-management"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange);"></i> 6. Risk Management</h3>
-<p>Every package includes: - Comprehensive risk register - Probability assessments - Impact analysis - Mitigation strategies - Contingency recommendations - Value engineering options</p>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What makes specialist trade estimating different from general estimating?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Specialist estimators have hands-on installation experience and understand the nuances that affect costs: fire-rated systems require specific installation sequences, facade work is weather-dependent, and structural connections have hidden complexity. We account for factors that generic estimators often miss.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work with specific material systems only?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: No. We have experience with all major systems (Knauf, Gyproc, Siniat, Kingspan, Trespa, Hilti, etc.) and can estimate any manufacturer’s products. Our expertise is in understanding the installation and performance characteristics, not brand loyalty. We often provide value engineering alternatives using different systems.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you estimate supply-only packages?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. We provide estimates for supply-only, install-only, or complete supply &amp; install packages. Each requires different considerations for waste factors, logistics, and risk allocation. Supply-only and install packages carry different waste allowances depending on complexity.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle compliance requirements?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We budget for all testing, certification, and approval costs from the start. This includes fire ratings (AS 1530.4, BS 476, EN 13501), structural load testing, facade performance testing, and authority approvals. These costs are frequently missed in generic estimates.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What information do you need to provide an estimate?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Ideally: architectural drawings, specifications, material preferences, and any performance requirements (fire ratings, acoustic performance, wind loads). For complex projects, we may request structural drawings and coordination plans. We can work with preliminary information and refine as details become available.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you provide value engineering alternatives?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. Every specialist estimate includes value engineering recommendations: alternative material systems, installation methods, and performance-equivalent substitutions that can reduce costs without compromising quality.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What project sizes do you handle?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We work on projects from small fit-outs (500 sqm) to large-scale developments (50,000+ sqm). Specialist trade complexity matters more than overall project size—a high-rise facade is more complex than a large warehouse drylining package. A minimum fee applies to smaller projects. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you support tendering processes?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. We provide full tender support: quantity take-off, detailed cost breakdown, risk analysis, bid document preparation, and contractor evaluation. Our estimates give you confidence in your tender submissions. We can also attend tender interviews and negotiations.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you provide an estimate?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Standard timeline is 2-3 weeks for comprehensive specialist estimates. For urgent requirements, we offer a fast-track service (5-7 working days) for an agreed surcharge. Initial budget estimates can be provided within 48 hours for feasibility studies.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work internationally?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. While based in Poland, we have extensive experience with EU, UK, and Australian standards. We’ve completed projects across Europe, Asia-Pacific, and the Middle East. Our estimates include location factors for labour and material costs.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-for-specialist-level-accuracy">
-<h2 class="anchored" data-anchor-id="ready-for-specialist-level-accuracy">Ready for Specialist-Level Accuracy?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Let Hidden Complexity Blow Your Budget
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Get estimates from specialists who’ve actually done the work.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-<i aria-hidden="true" class="bi bi-clipboard-check"></i> Send Us Your Drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Send drawings and specification for a complexity assessment
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-<i aria-hidden="true" class="bi bi-calculator"></i> Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See how we measure and present a specialist trade package
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Specialist Trade Experience</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years EU/UK/AU Experience</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Checked Against Drawings by Hand</strong>
-</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="our-specialist-credentials">
-<h2 class="anchored" data-anchor-id="our-specialist-credentials">Our Specialist Credentials</h2>
-<div class="credentials-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin: 48px 0; text-align: center;">
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-award-fill" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>Experienced Surveyor</strong><br/>
-Quantity Surveyor</p>
-</div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-building" style="font-size: 48px; color: var(--bim-orange);"></i><br/>
-<strong>20 Years</strong><br/>
-Field Experience</p>
-</div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-<p><i aria-hidden="true" class="bi bi-globe" style="font-size: 48px; color: var(--bim-orange);"></i> <strong>EU, UK &amp; Australia</strong> International Projects</p>
-</div>
-</div>
-<section class="level3" id="need-immediate-help" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-immediate-help">Need Immediate Help?</h3>
-<p><strong>Call:</strong> <a href="tel:+442032399967">+44 (0) 20 3239 9967</a> | <strong>Email:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-<p>If your return date is inside 72 hours, ring instead.</p>
-</section>
 </section>
 </div>
 </main> <!-- /main -->
@@ -1124,13 +729,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,74 +277,42 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How accurate is traditional measurement compared to BIM takeoff?",
+      "name": "Can you work from incomplete or scanned drawings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. Traditional measurement generally carries a wider margin than BIM takeoff, since it works from 2D representations rather than a coordinated model. For larger, more complex projects where precision is critical, BIM takeoff is recommended. However, traditional measurement remains more cost-effective for smaller jobs."
+        "text": "Yes, if we can establish a reliable scale or dimension. We mark any assumed dimensions and quantities that need a later check."
       }
     },
     {
       "@type": "Question",
-      "name": "What if our drawings are incomplete or at early design stage?",
+      "name": "Can you work from site surveys?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We work with concept and sketch designs regularly. We’ll make reasonable assumptions based on similar projects, document everything clearly, and provide a range rather than false precision. We can also highlight information needed to improve accuracy as design develops."
+        "text": "Yes. Send dimensioned sketches, survey records or photos that include a reliable reference measurement."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you measure from site photos or survey data?",
+      "name": "Can you measure only one package?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For renovation/refurbishment projects, yes! We can prepare BOQs from measured surveys, photographic surveys, or site visit notes. This is common for projects where as-built drawings don’t exist. Accuracy depends on survey quality, and we flag where it falls short of what a full measured survey would give."
+        "text": "Yes. We agree the boundaries and the measurement rules at the start, whether the work is a small fit-out or one trade on a larger project."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you only measure buildings, or also civil works?",
+      "name": "How can I check a disputed quantity?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We measure both! We cover roads, drainage, earthworks, retaining structures, and utilities. We follow CESMM4 for civil engineering projects. Common projects include road construction, car parks, external works packages, and infrastructure projects."
+        "text": "Each bill item can be traced back to the marked-up drawing and the calculation on the dimension sheet."
       }
     },
     {
       "@type": "Question",
-      "name": "What’s your minimum project size for traditional measurement?",
+      "name": "Can you update the bill after a revision?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We work on projects from £50K upwards. For very small projects (£50K-150K), we offer streamlined takeoffs at reduced rates. For projects £150K+, we provide full detailed measurement. No job is too small if you need professional measurement."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you measure specific trades or packages only?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely! Many clients need measurement for one trade only - perhaps structural steelwork, facades, MEP, or groundworks. We provide specialist trade measurement services. Common requests include steelwork (weight calculations from sections), blockwork (net area calculations), and MEP (linear meter of pipework/cables)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What format should we send drawings in?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "PDF with embedded scale is ideal. Second choice is native CAD files (DWG, DGN). We can work with scanned PDFs or photographs of paper drawings if necessary, though this reduces accuracy. Send drawings via email (<50MB), file sharing (Dropbox, WeTransfer), or physical post for large format originals."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you provide remeasurement after design changes?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, and at discounted rates. If we’ve already measured your project, remeasurement for design changes costs less than the original measurement, since we work from your existing files rather than starting again. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Clients often engage us for multiple design iterations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What happens if your measurements are disputed later?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We provide complete audit trail - dimensional sheets showing every calculation. Disputes are rare because methodology is transparent. If quantities are questioned during tender or construction, we provide technical support at no charge for the first 2 hours. Professional indemnity insurance covers any errors (though claims are extremely rare given our QA processes)."
+        "text": "Yes. We use the previous issue as the comparison baseline and remeasure the elements affected by the new drawings."
       }
     }
   ]
@@ -516,7 +484,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -600,496 +574,121 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-plan">
+<div class="folio-copy">
+<span aria-hidden="true" id="traditional-quantity-takeoff-from-2d-drawings"></span>
+<div class="micro slash">Measurement</div>
+<h1>Quantity takeoff from 2D drawings<span>.</span></h1>
+<p>Measured bills from PDF, CAD and survey drawings, with marked-up plans and dimension sheets that show how each item was built up.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Ask about a 2D takeoff <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="traditional-quantity-takeoff-from-2d-drawings">
-<h1>Traditional Quantity Takeoff from 2D Drawings</h1>
-<section class="level3" id="professional-measurement-when-bim-isnt-available">
-<h3 class="anchored" data-anchor-id="professional-measurement-when-bim-isnt-available">Professional Measurement When BIM Isn’t Available</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="professional-measurement-when-bim-isnt-available"></span>
+<span aria-hidden="true" id="when-traditional-measurement-is-the-right-choice"></span>
+<span aria-hidden="true" id="not-every-project-has-bim"></span>
+<span aria-hidden="true" id="when-manual-beats-automated"></span>
+<span aria-hidden="true" id="our-traditional-takeoff-expertise"></span>
+<span aria-hidden="true" id="our-traditional-measurement-methods"></span>
+<span aria-hidden="true" id="professional-tools-for-accurate-measurement"></span>
+<span aria-hidden="true" id="pdf-on-screen-takeoff"></span>
+<span aria-hidden="true" id="caddwg-measurement"></span>
+<span aria-hidden="true" id="scale-rule-measurement"></span>
+<span aria-hidden="true" id="specification-analysis"></span>
+<span aria-hidden="true" id="our-proven-5-step-traditional-measurement-process"></span>
+<span aria-hidden="true" id="step-1-drawing-review-planning"></span>
+<span aria-hidden="true" id="step-2-preliminary-measurements"></span>
+<span aria-hidden="true" id="step-3-calculation-verification"></span>
+<span aria-hidden="true" id="step-4-documentation-commentary"></span>
+<span aria-hidden="true" id="step-5-client-review-adjustments"></span>
+<span aria-hidden="true" id="drawing-formats-we-work-with"></span>
+<span aria-hidden="true" id="digital-formats-preferred"></span>
+<span aria-hidden="true" id="physical-formats"></span>
+<span aria-hidden="true" id="measurement-standards-we-follow"></span>
+<span aria-hidden="true" id="uk-standards"></span>
+<span aria-hidden="true" id="australian-standards"></span>
+<span aria-hidden="true" id="polish-standards"></span>
+<span aria-hidden="true" id="international"></span>
+<span aria-hidden="true" id="standard-deliverables"></span>
+<span aria-hidden="true" id="optional-add-ons"></span>
+<h2>Start with the drawing set</h2>
+</div>
+<div>
+<p>We confirm the drawing revisions, scale and measurement rules before we take dimensions. We measure lengths, areas, volumes and counts across plans, sections and details. A check against a known dimension is particularly important for scans and drawings issued at mixed scales.</p>
+<p>For building work, we can follow NRM2, SMM7 or the rules in the issued bill. For civil engineering work, we agree the relevant CESMM or project-specific rules first. The same record can cover a single trade or several work packages.</p>
+</div>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Hand-measured quantities with 20 years’ experience.<br/>
-PDF, DWG, or paper drawings - we measure them all.</p>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>An example from a refurbishment</h2>
+<figure aria-hidden="true" class="folio-sketch art-plan figure"></figure>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>2D Drawing Measurement</strong> - PDF, DWG, or paper formats
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Measured By Hand</strong> - Checked against the drawings and specification
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>5-15 Working Days</strong> - Faster than typical QS firms
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Traditional quantity takeoff</strong> is the process of manually measuring and listing construction material quantities from 2D drawings (PDFs, DWGs, or paper plans) using industry-standard measurement rules such as NRM2. While BIM-based automated takeoff is faster, traditional methods remain essential for projects without BIM models, refurbishment works, or when only 2D information is available. BIM Takeoff applies the same quality standards to traditional takeoffs, measuring to NRM2 or project-specific rules.</p>
-</div>
-<section class="level2" id="when-traditional-measurement-is-the-right-choice">
-<h2 class="anchored" data-anchor-id="when-traditional-measurement-is-the-right-choice">When Traditional Measurement Is The Right Choice</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="not-every-project-has-bim" style="">
-<h3 class="anchored" data-anchor-id="not-every-project-has-bim">Not Every Project Has BIM</h3>
-<p>Many valuable projects still rely on 2D drawings:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Refurbishment and renovation projects
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Smaller residential and commercial developments
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Infrastructure and civil engineering projects
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Historic building works and conservation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Early-stage concept designs (RIBA Stage 2)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Projects where BIM modelling is uneconomical
-</p>
-</div>
-<section class="level4 callout-box" id="when-manual-beats-automated" style="background: linear-gradient(135deg, #e8f4ff 0%, #d4e9ff 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="when-manual-beats-automated">When Manual Beats Automated</h4>
+<div>
+<p>A floor plan shows the new finish running wall to wall. A section shows a retained raised platform. We cross-reference the section, record the platform deduction on the marked-up plan and show the net floor finish area in the bill.</p>
 <blockquote class="blockquote">
-<p>“For projects under £500K or early-stage concepts, creating a BIM model just for quantity extraction is often uneconomical. Traditional measurement by experienced QS delivers accurate results faster and cheaper.”</p>
+<p><strong>Scope question.</strong> Is the retained platform to receive a separate finish? We identify that area on the drawing and leave the treatment as a query for the tender team.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-traditional-takeoff-expertise" style="">
-<h3 class="anchored" data-anchor-id="our-traditional-takeoff-expertise">Our Traditional Takeoff Expertise</h3>
-<p>20 years of hands-on measurement across every building type:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Experienced Quantity Surveyor</strong> - 20+ years professional experience
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Consistent methodology</strong> - the same measurement standards every time
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Digital or scale measurement</strong> - PDF or CAD drawings
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>International standards</strong> - NRM, SMM7, POMI, local codes
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>5-15 day turnaround</strong> - faster than local firms
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Complete audit trail</strong> - showing all calculations
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="whats-included-in-your-traditional-takeoff"></span>
+<h2>A bill you can check</h2>
+</div>
+<div>
+<p>You receive an editable bill, dimension sheets, marked-up drawings and a schedule of assumptions. If revised drawings arrive later, the first issue remains a comparison baseline. We can remeasure the affected items and report additions and deductions by revision.</p>
 </div>
 </section>
-<section class="level2" id="our-traditional-measurement-methods">
-<h2 class="anchored" data-anchor-id="our-traditional-measurement-methods">Our Traditional Measurement Methods</h2>
-<section class="level3" id="professional-tools-for-accurate-measurement" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="professional-tools-for-accurate-measurement">Professional Tools for Accurate Measurement</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="pdf-on-screen-takeoff" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="pdf-on-screen-takeoff"><i aria-hidden="true" class="bi bi-file-earmark-pdf" style="color: var(--bim-orange); margin-right: 12px;"></i>PDF On-Screen Takeoff</h4>
-<p><strong>For:</strong> Digital PDF drawings with scale/dimensions</p>
-<p><strong>Process:</strong></p>
-<ul>
-<li>Import PDFs into specialist software (Bluebeam, CostX)</li>
-<li>Calibrate scale or use embedded dimensions</li>
-<li>Digitally measure lengths, areas, and counts</li>
-<li>Automatic calculation of quantities</li>
-<li>Color-coded markup for verification</li>
-<li>Export to Excel Bill of Quantities</li>
-</ul>
-<p><strong>Fastest Method</strong></p>
-</section>
-<section class="level4" id="caddwg-measurement" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="caddwg-measurement"><i aria-hidden="true" class="bi bi-bounding-box" style="color: var(--bim-orange); margin-right: 12px;"></i>CAD/DWG Measurement</h4>
-<p><strong>For:</strong> AutoCAD, ArchiCAD, Vectorworks files</p>
-<p><strong>Process:</strong></p>
-<ul>
-<li>Open native CAD files</li>
-<li>Use CAD query tools for precise dimensions</li>
-<li>Extract object properties and counts</li>
-<li>Create detailed measurement schedules</li>
-<li>Layer-by-layer quantity extraction</li>
-<li>Cross-check with specifications</li>
-</ul>
-<p><strong>Most Accurate for 2D</strong></p>
-</section>
-<section class="level4" id="scale-rule-measurement" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="scale-rule-measurement"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Scale Rule Measurement</h4>
-<p><strong>For:</strong> Paper drawings or unscaled PDFs</p>
-<p><strong>Process:</strong></p>
-<ul>
-<li>Verify drawing scale bars</li>
-<li>Use digital or physical scale rulers</li>
-<li>Manual measurement and recording</li>
-<li>Dimensional takeoff sheets</li>
-<li>Arithmetic verification</li>
-<li>Conservative allowances for uncertainty</li>
-</ul>
-<p><strong>Lower cost option</strong></p>
-</section>
-<section class="level4" id="specification-analysis" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="specification-analysis"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Specification Analysis</h4>
-<p><strong>For:</strong> Incomplete drawings + full specifications</p>
-<p><strong>Process:</strong></p>
-<ul>
-<li>Cross-reference specifications with drawings</li>
-<li>Apply standard assumptions (wall/floor types)</li>
-<li>Calculate based on industry norms</li>
-<li>Document all assumptions clearly</li>
-<li>Risk-weighted allowances</li>
-<li>Client review of assumptions</li>
-</ul>
-<p><strong>For early-stage estimates</strong></p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>We select the appropriate method based on your drawing quality, required accuracy, and budget.</strong></p>
+<div>
+<details>
+<summary>Can you work from incomplete or scanned drawings?</summary>
+<p>Yes, if we can establish a reliable scale or dimension. We mark any assumed dimensions and quantities that need a later check.</p>
+</details>
+<details>
+<summary>Can you work from site surveys?</summary>
+<p>Yes. Send dimensioned sketches, survey records or photos that include a reliable reference measurement.</p>
+</details>
+<details>
+<summary>Can you measure only one package?</summary>
+<p>Yes. We agree the boundaries and the measurement rules at the start, whether the work is a small fit-out or one trade on a larger project.</p>
+</details>
+<details>
+<summary>How can I check a disputed quantity?</summary>
+<p>Each bill item can be traced back to the marked-up drawing and the calculation on the dimension sheet.</p>
+</details>
+<details>
+<summary>Can you update the bill after a revision?</summary>
+<p>Yes. We use the previous issue as the comparison baseline and remeasure the elements affected by the new drawings.</p>
+</details>
 </div>
 </section>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-for-professional-traditional-measurement"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send your drawing set</h2>
+<p>Send the drawing register, PDFs or CAD files, the specification and the bill format you need. Include the tender or valuation date.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<section class="level2" id="our-proven-5-step-traditional-measurement-process">
-<h2 class="anchored" data-anchor-id="our-proven-5-step-traditional-measurement-process">Our Proven 5-Step Traditional Measurement Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="step-1-drawing-review-planning">
-<h4 class="anchored" data-anchor-id="step-1-drawing-review-planning">Step 1: Drawing Review &amp; Planning</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Review all drawings for completeness</li>
-<li>Identify missing information or ambiguities</li>
-<li>Prepare clarification questions for design team</li>
-<li>Select appropriate measurement methodology</li>
-<li>Create measurement task plan</li>
-<li>Establish timescale for delivery</li>
-</ul>
-<p><strong>What You Receive:</strong> Drawing review report with clarifications needed</p>
-</section>
-<section class="level4 process-step" id="step-2-preliminary-measurements">
-<h4 class="anchored" data-anchor-id="step-2-preliminary-measurements">Step 2: Preliminary Measurements</h4>
-<p><strong>Duration:</strong> 3-7 days (varies by size)</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Measure all elements systematically</li>
-<li>Work trade-by-trade or element-by-element</li>
-<li>Record measurements in dimensional sheets</li>
-<li>Apply standard measurement rules (NRM, SMM7)</li>
-<li>Note all assumptions made</li>
-<li>Flag areas requiring clarification</li>
-</ul>
-<p><strong>What You Receive:</strong> Preliminary quantity schedules for review</p>
-</section>
-<section class="level4 process-step" id="step-3-calculation-verification">
-<h4 class="anchored" data-anchor-id="step-3-calculation-verification">Step 3: Calculation &amp; Verification</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Calculate quantities from dimensions</li>
-<li>Apply waste factors and laps</li>
-<li>Cross-check totals against gross measurements</li>
-<li>Verify arithmetic calculations</li>
-<li>Compare to typical project benchmarks</li>
-<li>Independent checker review</li>
-</ul>
-<p><strong>What You Receive:</strong> Calculated Bill of Quantities with verification</p>
-</section>
-<section class="level4 process-step" id="step-4-documentation-commentary">
-<h4 class="anchored" data-anchor-id="step-4-documentation-commentary">Step 4: Documentation &amp; Commentary</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Format BOQ to client requirements</li>
-<li>Prepare measurement commentary</li>
-<li>Document all assumptions and exclusions</li>
-<li>Create marked-up drawings showing what was measured</li>
-<li>Prepare assumption log</li>
-<li>Include risk and opportunity register</li>
-</ul>
-<p><strong>What You Receive:</strong> Complete BOQ package with supporting documentation</p>
-</section>
-<section class="level4 process-step" id="step-5-client-review-adjustments">
-<h4 class="anchored" data-anchor-id="step-5-client-review-adjustments">Step 5: Client Review &amp; Adjustments</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Present BOQ to client with walkthrough</li>
-<li>Explain significant assumptions</li>
-<li>Address client queries and concerns</li>
-<li>Make agreed adjustments</li>
-<li>Provide final formatted delivery</li>
-<li>Offer post-delivery support period</li>
-</ul>
-<p><strong>What You Receive:</strong> Final signed-off Bill of Quantities ready for use</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Timeline:</strong> 7-15 working days for typical projects (£500K-£5M value)</p>
-</div>
-</section>
-<section class="level2" id="drawing-formats-we-work-with">
-<h2 class="anchored" data-anchor-id="drawing-formats-we-work-with">Drawing Formats We Work With</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="digital-formats-preferred" style="">
-<h3 class="anchored" data-anchor-id="digital-formats-preferred">Digital Formats (Preferred)</h3>
-<p>Higher accuracy and faster turnaround:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>PDF</strong> - With embedded scale or dimensions (ideal)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>DWG/DXF</strong> - AutoCAD native files (most accurate)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>DGN</strong> - MicroStation drawings
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Scanned PDFs</strong> - From paper originals (if legible)
-</p>
-</div>
-<p><strong>Best For:</strong> Projects £250K+ where precision matters</p>
-</section>
-<section class="level3" id="physical-formats" style="">
-<h3 class="anchored" data-anchor-id="physical-formats">Physical Formats</h3>
-<p>We can also work from:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Paper Drawings</strong> - Sent by courier/post
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Reproductions</strong> - Heliographic prints, plotted copies
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Archive Drawings</strong> - Historic plans (we can digitize)
-</p>
-</div>
-<p><strong>Note:</strong> Physical drawings require scanning and carry lower accuracy than digital originals</p>
-</section>
-</div>
-</section>
-<section class="level2" id="measurement-standards-we-follow">
-<h2 class="anchored" data-anchor-id="measurement-standards-we-follow">Measurement Standards We Follow</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="uk-standards">
-<h3 class="anchored" data-anchor-id="uk-standards"><i aria-hidden="true" class="bi bi-globe-europe-africa" style="color: var(--bim-orange); margin-right: 12px;"></i>UK Standards</h3>
-<p>RICS New Rules of Measurement (NRM1, NRM2, NRM3), Standard Method of Measurement (SMM7), CESMM4 (civil works)</p>
-</section>
-<section class="level3 feature-card" id="australian-standards">
-<h3 class="anchored" data-anchor-id="australian-standards"><i aria-hidden="true" class="bi bi-globe-asia-australia" style="color: var(--bim-orange); margin-right: 12px;"></i>Australian Standards</h3>
-<p>Australian Institute of Quantity Surveyors (AIQS) Practice Manual, AS 4000 contract standards</p>
-</section>
-<section class="level3 feature-card" id="polish-standards">
-<h3 class="anchored" data-anchor-id="polish-standards"><i aria-hidden="true" class="bi bi-flag" style="color: var(--bim-orange); margin-right: 12px;"></i>Polish Standards</h3>
-<p>KNR 2-02 (roboty budowlane), przedmiar robót, kosztorysowanie inwestorskie (optional)</p>
-</section>
-<section class="level3 feature-card" id="international">
-<h3 class="anchored" data-anchor-id="international"><i aria-hidden="true" class="bi bi-buildings" style="color: var(--bim-orange); margin-right: 12px;"></i>International</h3>
-<p>POMI (Principles of Measurement International), FIDIC measurement principles, local standards as required</p>
-</section>
-</div>
-</section>
-<section class="level2" id="whats-included-in-your-traditional-takeoff">
-<h2 class="anchored" data-anchor-id="whats-included-in-your-traditional-takeoff">What’s Included in Your Traditional Takeoff</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="standard-deliverables" style="">
-<h3 class="anchored" data-anchor-id="standard-deliverables">Standard Deliverables</h3>
-<p>Every traditional measurement includes:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Detailed Bill of Quantities</strong> (Excel format)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dimensional Worksheets</strong> (showing all calculations)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Marked-Up Drawings</strong> (PDF with measurement areas highlighted)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Measurement Commentary</strong> (explaining methodology)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Assumption Log</strong> (documenting decisions made)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Risk &amp; Opportunity Register</strong> (items needing clarification)
-</p>
-</div>
-</section>
-<section class="level3" id="optional-add-ons" style="">
-<h3 class="anchored" data-anchor-id="optional-add-ons">Optional Add-ons</h3>
-<p>Enhance your takeoff with:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cost Estimation</strong> - Apply rates to quantities
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Elemental Cost Plan</strong> - RIBA/OGC format
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Benchmarking</strong> - Compare to similar projects
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Value Engineering</strong> - Cost reduction opportunities
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Design Review</strong> - Constructability feedback
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Tender Documentation</strong> - Prepare for bidding
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>On-site Verification</strong> - Physical measurement visits
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate is traditional measurement compared to BIM takeoff?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. Traditional measurement generally carries a wider margin than BIM takeoff, since it works from 2D representations rather than a coordinated model. For larger, more complex projects where precision is critical, BIM takeoff is recommended. However, traditional measurement remains more cost-effective for smaller jobs.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if our drawings are incomplete or at early design stage?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We work with concept and sketch designs regularly. We’ll make reasonable assumptions based on similar projects, document everything clearly, and provide a range rather than false precision. We can also highlight information needed to improve accuracy as design develops.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you measure from site photos or survey data?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For renovation/refurbishment projects, yes! We can prepare BOQs from measured surveys, photographic surveys, or site visit notes. This is common for projects where as-built drawings don’t exist. Accuracy depends on survey quality, and we flag where it falls short of what a full measured survey would give.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you only measure buildings, or also civil works?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We measure both! We cover roads, drainage, earthworks, retaining structures, and utilities. We follow CESMM4 for civil engineering projects. Common projects include road construction, car parks, external works packages, and infrastructure projects.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your minimum project size for traditional measurement?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We work on projects from £50K upwards. For very small projects (£50K-150K), we offer streamlined takeoffs at reduced rates. For projects £150K+, we provide full detailed measurement. No job is too small if you need professional measurement.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you measure specific trades or packages only?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely! Many clients need measurement for one trade only - perhaps structural steelwork, facades, MEP, or groundworks. We provide specialist trade measurement services. Common requests include steelwork (weight calculations from sections), blockwork (net area calculations), and MEP (linear meter of pipework/cables).</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What format should we send drawings in?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: PDF with embedded scale is ideal. Second choice is native CAD files (DWG, DGN). We can work with scanned PDFs or photographs of paper drawings if necessary, though this reduces accuracy. Send drawings via email (&lt;50MB), file sharing (Dropbox, WeTransfer), or physical post for large format originals.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you provide remeasurement after design changes?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, and at discounted rates. If we’ve already measured your project, remeasurement for design changes costs less than the original measurement, since we work from your existing files rather than starting again. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Clients often engage us for multiple design iterations.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What happens if your measurements are disputed later?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We provide complete audit trail - dimensional sheets showing every calculation. Disputes are rare because methodology is transparent. If quantities are questioned during tender or construction, we provide technical support at no charge for the first 2 hours. Professional indemnity insurance covers any errors (though claims are extremely rare given our QA processes).</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-for-professional-traditional-measurement">
-<h2 class="anchored" data-anchor-id="ready-for-professional-traditional-measurement">Ready for Professional Traditional Measurement?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-BIM Not Available? No Problem.
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Let an experienced Quantity Surveyor deliver the measurement you need from 2D drawings.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send Us Your Drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Email or upload drawings for review
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See examples of our BOQs
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Measured to the Drawings You Send</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Experienced Professional Surveyor</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>5-15 Day Turnaround</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1111,13 +710,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

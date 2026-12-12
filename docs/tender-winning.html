@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="./images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="./css/styles.css?v=20260906" rel="preload"/>
 <link href="./css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="./css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="./css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="./css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="./css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="./css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="./js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,42 +277,18 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How is this different from traditional bid writing services?",
+      "name": "Can you review one trade package?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most bid writers focus on documents. We provide a complete system: strategic bid selection, BIM-integrated cost accuracy, methodology development, contract protection, and variation recovery. We’re not just helping you submit - we’re helping you win and profit."
+        "text": "Yes. We can check a prepared estimate or work from the complete package documents."
       }
     },
     {
       "@type": "Question",
-      "name": "What win rate improvement can I realistically expect?",
+      "name": "How much does support cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We do not publish a win rate. The outcome of a tender turns on your price, your programme and your relationship with the client, not on who typed the bill. What we can tell you is what leaves here: a bill priced against the specification, with the qualifications and the tender queries written down rather than buried."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work with smaller contractors and SMEs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. Many small/medium contractors lack in-house bid teams but need professional submissions to compete. We scale our services to match needs and budget. We’re experienced at making smaller firms appear as professional as major contractors."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you turn around a tender?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ideally 3-4 weeks for comprehensive tender. For urgent opportunities, we handle 10-14 day deadlines. For extremely tight deadlines (7 days or less), we provide targeted support on specific elements. See our full bid process →"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What markets do you cover?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The UK, Australia and Poland. We measure to NRM2 or SMM7 in the UK, AS 4000 and AS 3700 in Australia, and KNR/KNNR for a Polish kosztorys. Tell us which your bill is written to."
+        "text": "We quote by package after reviewing the drawings, return format and submission deadline."
       }
     },
     {
@@ -320,7 +296,31 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
       "name": "Can you help with framework applications?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes - frameworks require different approaches, demonstrating consistent capability and capacity rather than project-specific solutions. We’ve successfully supported applications to major frameworks. See framework services →"
+        "text": "Yes. See the framework application service for evidence and written responses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which markets do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The UK, Australia and Poland. We agree the measurement and pricing basis required for the specific return."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you guarantee the tender result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The client evaluates the submitted price and quality against the competition. Our work gives your team a return it can check and explain."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help with a short deadline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send the deadline and current status. We confirm the scope we can complete in the time available."
       }
     }
   ]
@@ -467,7 +467,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="./resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="./industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -551,414 +557,122 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="images/header-background.jpg" preload="none"> <source data-src="images/hero-video.webm" type="video/webm"/> <source data-src="images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="tender-pricing-and-bid-support">
-<h1>Tender pricing and bid support</h1>
-<section class="level3" id="from-the-drawing-pack-to-the-submitted-bill">
-<h3 class="anchored" data-anchor-id="from-the-drawing-pack-to-the-submitted-bill">From the drawing pack to the submitted bill</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>A priced bill, the preliminaries, the qualifications and the query register.<br/>
-Checked against the specification before it goes out.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Priced to your bill</strong> - your rates or ours, in your own format
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Twenty years pricing tenders</strong> - UK, Australia and Poland
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Assumptions listed, not buried</strong> - every qualification written down
-</p>
+<div class="folio">
+<header class="folio-opening art-tender">
+<div class="folio-copy">
+<span aria-hidden="true" id="tender-pricing-and-bid-support"></span>
+<div class="micro slash">Construction tenders</div>
+<h1>Tender pricing and bid support<span>.</span></h1>
+<p>A priced bill, scope qualifications and a tender query register for construction contractors and trade subcontractors.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="contact.html">Discuss a tender return <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="./contact.html">Send us your drawings</a> <a class="cta-secondary" href="./contact.html#sample">Free sample takeoff</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section" id="our-approach">
+<div>
+<span aria-hidden="true" id="from-the-drawing-pack-to-the-submitted-bill"></span>
+<span aria-hidden="true" id="where-subcontract-tenders-come-unstuck"></span>
+<span aria-hidden="true" id="before-anyone-looks-at-your-price"></span>
+<span aria-hidden="true" id="price-is-not-the-only-thing-being-scored"></span>
+<span aria-hidden="true" id="what-that-means-for-the-return"></span>
+<span aria-hidden="true" id="intelligence"></span>
+<span aria-hidden="true" id="documentation"></span>
+<span aria-hidden="true" id="protection"></span>
+<span aria-hidden="true" id="recovery"></span>
+<span aria-hidden="true" id="working-from-the-model-where-there-is-one"></span>
+<span aria-hidden="true" id="what-we-bring-to-your-tenders"></span>
+<span aria-hidden="true" id="why-this-matters"></span>
+<span aria-hidden="true" id="methodology-carries-marks"></span>
+<span aria-hidden="true" id="who-we-work-with"></span>
+<span aria-hidden="true" id="mid-tier-contractors"></span>
+<span aria-hidden="true" id="specialist-trade-contractors"></span>
+<span aria-hidden="true" id="international-contractors"></span>
+<span aria-hidden="true" id="growth-focused-firms"></span>
+<span aria-hidden="true" id="framework-aspirants"></span>
+<span aria-hidden="true" id="private-sector-specialists"></span>
+<span aria-hidden="true" id="david-vs-goliath-specialists"></span>
+<span aria-hidden="true" id="service-packages"></span>
+<span aria-hidden="true" id="tender-rescue"></span>
+<span aria-hidden="true" id="complete-tender-service"></span>
+<span aria-hidden="true" id="success-partnership"></span>
+<span aria-hidden="true" id="need-bid-writing-support-now"></span>
+<h2>Bring the drawings and the bill together</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="where-subcontract-tenders-come-unstuck">
-<h2 class="anchored" data-anchor-id="where-subcontract-tenders-come-unstuck">Where subcontract tenders come unstuck</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="before-anyone-looks-at-your-price" style="">
-<h3 class="anchored" data-anchor-id="before-anyone-looks-at-your-price">Before anyone looks at your price</h3>
-<p>A return can be set aside before the price is opened at all. The usual causes are the dull ones: a missing form, a qualification that reads as a departure from the specification, a rate against an item the bill did not ask for, or a quantity that does not tie back to the drawing revision the main contractor issued.</p>
-<p>None of that is about how sharp your rates are. It is about whether the return is complete and internally consistent on the day it lands.</p>
-<p>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</section>
-<section class="level3" id="price-is-not-the-only-thing-being-scored" style="">
-<h3 class="anchored" data-anchor-id="price-is-not-the-only-thing-being-scored">Price is not the only thing being scored</h3>
-<p>Public frameworks and most main contractor selection panels weight quality alongside price - methodology, programme, resource and risk all carry marks. The exact split is set out in the tender documents for every job, and it is worth reading before you decide where to spend your effort.</p>
-<section class="level4 callout-box" id="what-that-means-for-the-return">
-<h4 class="anchored" data-anchor-id="what-that-means-for-the-return">What that means for the return</h4>
-<p>The parts of a bid that are easiest to skip - the method statement, the programme, the schedule of qualifications - are often the parts carrying marks. A bill that is priced but unqualified leaves those marks on the table, and leaves you carrying scope you never agreed.</p>
-</section>
-</section>
+<div>
+<p>We check the issued bill against the drawings and specification, then measure the work to your package scope. When a model is available, we check extracted quantities against the drawings and measure unmodelled work from the details. We carry the main contractor’s references into your return so the estimate can be reconciled with the tender pack.</p>
+<p>We can review a nearly complete tender, prepare a priced package from the drawings, or provide ongoing support across opportunities. The submission scope and fee are agreed before starting.</p>
 </div>
 </section>
-<section class="level2" id="our-approach">
-<h2 class="anchored" data-anchor-id="our-approach">What tender pricing covers</h2>
-<p>Unlike ad-hoc bid support, we provide a systematic approach that addresses every factor affecting your win rate - from opportunity selection through to final account recovery.</p>
-<div style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin: 32px 0;">
-<section class="level3" id="intelligence" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="intelligence"><i aria-hidden="true" class="bi bi-search" style="color: var(--bim-orange); margin-right: 8px;"></i>Intelligence</h3>
-<p><strong>Pre-Bid Strategy</strong></p>
-<p>Stop wasting time on unwinnable jobs. Our Go/No-Go framework helps you focus resources on the 5 tenders you can win, not the 20 you’ll lose.</p>
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Includes:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>
-Opportunity analysis
-</li>
-<li>
-Competitor assessment
-</li>
-<li>
-Win probability scoring
-</li>
-<li>
-Strategic bid selection
-</li>
-</ul>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>A late addendum changes the scope</h2>
+<figure aria-hidden="true" class="folio-sketch art-tender figure"></figure>
+</div>
+<div>
+<p>A tender addendum introduces a fire-rated soffit detail while the price schedule is unchanged. We record the new detail and quantity, price the affected work and identify the position in the return where the difference is stated.</p>
+<blockquote class="blockquote">
+<p><strong>Tender query.</strong> Will the issuer update the price schedule or accept this as a separately identified tender item? The query notes the addendum and affected drawing, with the commercial qualification visible until the response is received.</p>
+</blockquote>
 </div>
 </section>
-<section class="level3" id="documentation" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="documentation"><i aria-hidden="true" class="bi bi-file-earmark-check" style="color: var(--bim-orange); margin-right: 8px;"></i>Documentation</h3>
-<p><strong>Winning Submissions</strong></p>
-<p>Professional tender packages that stand out from generic submissions. We bring UK/Australian standards to every bid - methodology, risk management, and compelling narratives.</p>
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Includes:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>
-Accurate cost estimation
-</li>
-<li>
-Technical methodology
-</li>
-<li>
-4D/5D BIM visualizations
-</li>
-<li>
-Compliance management
-</li>
-</ul>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="what-it-costs"></span>
+<h2>Keep the commercial and quality returns aligned</h2>
 </div>
-<p><a href="./services/bid-writing-management.html" style="display: inline-block; margin-top: 12px; font-size: 14px; color: var(--bim-orange);">Full Bid Services →</a></p>
-</section>
-<section class="level3" id="protection" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="protection"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 8px;"></i>Protection</h3>
-<p><strong>Contract Safeguards</strong></p>
-<p>Don’t sign away your profit. We identify onerous clauses, protect variation rights, and ensure your contract terms support margin retention.</p>
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Includes:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>
-Contract review
-</li>
-<li>
-Risk clause identification
-</li>
-<li>
-Negotiation support
-</li>
-<li>
-Terms optimisation
-</li>
-</ul>
+<div>
+<p>Your priced bill comes with the quantity basis, assumptions and exclusions. For a scored quality submission, we can develop the method statement or logistics narrative against the same construction sequence and agreed scope. If post-tender clarification is included, we keep track of the revised prices and qualifications.</p>
+<nav aria-label="Related services"><p><a class="folio-link no-external" href="services/bid-writing-management.html">Bid writing and management</a> · <a class="folio-link no-external" href="services/bid-writing-management.html#framework-applications">Framework applications</a></p></nav>
 </div>
 </section>
-<section class="level3" id="recovery" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="recovery"><i aria-hidden="true" class="bi bi-graph-up-arrow" style="color: var(--bim-orange); margin-right: 8px;"></i>Recovery</h3>
-<p><strong>Project Value</strong></p>
-<p>Get paid for all your work. Systematic variation documentation and final account management typically recovers 20-30% additional revenue.</p>
-<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #eee;">
-<strong>Includes:</strong>
-<ul style="margin: 8px 0; padding-left: 20px; color: #666; font-size: 14px;">
-<li>
-Variation management
-</li>
-<li>
-Claims preparation
-</li>
-<li>
-Final account support
-</li>
-<li>
-Dispute resolution
-</li>
-</ul>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>Can you review one trade package?</summary>
+<p>Yes. We can check a prepared estimate or work from the complete package documents.</p>
+</details>
+<details>
+<summary>How much does support cost?</summary>
+<p>We quote by package after reviewing the drawings, return format and submission deadline.</p>
+</details>
+<details>
+<summary>Can you help with framework applications?</summary>
+<p>Yes. See the <a href="services/bid-writing-management.html#framework-applications">framework application service</a> for evidence and written responses.</p>
+</details>
+<details>
+<summary>Which markets do you cover?</summary>
+<p>The UK, Australia and Poland. We agree the measurement and pricing basis required for the specific return.</p>
+</details>
+<details>
+<summary>Can you guarantee the tender result?</summary>
+<p>The client evaluates the submitted price and quality against the competition. Our work gives your team a return it can check and explain.</p>
+</details>
+<details>
+<summary>Can you help with a short deadline?</summary>
+<p>Send the deadline and current status. We confirm the scope we can complete in the time available.</p>
+</details>
 </div>
 </section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="send-us-the-drawings-for-your-next-tender"></span>
+<h2>Send your next tender pack</h2>
+<p>Send the drawing pack, tender instructions, issued bill and return deadline. Include any addenda and the queries already raised.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;">
-<p><strong>Complete end-to-end support from opportunity identification through final payment.</strong></p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="contact.html#sample">Free sample takeoff</a>
 </div>
-</div>
-</section>
-<section class="level2" id="working-from-the-model-where-there-is-one">
-<h2 class="anchored" data-anchor-id="working-from-the-model-where-there-is-one">Working from the model where there is one</h2>
-<p>Where the job comes with a federated model, we take quantities from it and check them against the drawings. Where it does not - which is still most subcontract packages - we measure from the 2D set. Either way the bill you get back is in your format and the assumptions are listed.</p>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0;">
-<section class="level3" id="what-we-bring-to-your-tenders" style="">
-<h3 class="anchored" data-anchor-id="what-we-bring-to-your-tenders">What We Bring to Your Tenders</h3>
-<p>Depending on what the job needs and what information the main contractor has issued, a submission can include:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-box" style="color: var(--bim-orange); margin-right: 12px;"></i> <strong>5D cost models</strong> - measured quantities linked to the rates you price at
-</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-play-circle" style="color: var(--bim-orange); margin-right: 12px;"></i> <strong>4D construction sequences</strong> - the method statement shown against the programme
-</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 12px;"></i> <strong>Clash detection reports</strong> - coordination problems raised as tender queries, not absorbed
-</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-file-earmark-code" style="color: var(--bim-orange); margin-right: 12px;"></i> <strong>BIM execution plans</strong> - deliverables structured to ISO 19650
-</p>
-<p style="color: var(--bim-charcoal); margin: 16px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-leaf" style="color: var(--bim-orange); margin-right: 12px;"></i> <strong>BREEAM and ESG cost lines</strong> - where the specification calls for them
-</p>
-</div>
-</section>
-<section class="level3" id="why-this-matters" style="">
-<h3 class="anchored" data-anchor-id="why-this-matters">Why this matters</h3>
-<p>Most subcontract packages still go out as a 2D set with a written specification. If you can show a main contractor how you intend to sequence and coordinate the work, and price it against quantities that tie back to their drawing revision, you are answering a question the other returns often leave open.</p>
-<section class="level4 callout-box" id="methodology-carries-marks" style="background: linear-gradient(135deg, #f0f7f0 0%, #e8f4e8 100%); border-left: 4px solid #28a745;">
-<h4 class="anchored" data-anchor-id="methodology-carries-marks">Methodology carries marks</h4>
-<p>The weighting given to technical methodology is set out in the tender documents for each job, and it is rarely nothing. A drawn sequence says more about how you will run the work than a paragraph does - how you phase it, how you get materials in, and where you need the preceding trade finished.</p>
-</section>
-</section>
-</div>
-</section>
-<section class="level2" id="who-we-work-with">
-<h2 class="anchored" data-anchor-id="who-we-work-with">Who We Work With</h2>
-<p>We price tenders for contractors and subcontractors in the UK, Australia and Poland.</p>
-<div class="feature-grid">
-<section class="level3 feature-card" id="mid-tier-contractors">
-<h3 class="anchored" data-anchor-id="mid-tier-contractors"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Mid-Tier Contractors</h3>
-<p>£5M-£100M turnover seeking to compete with major contractors on technical merit rather than just price.</p>
-</section>
-<section class="level3 feature-card" id="specialist-trade-contractors">
-<h3 class="anchored" data-anchor-id="specialist-trade-contractors"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;"></i>Specialist Trade Contractors</h3>
-<p>Drylining, facades, fire protection, steelwork, MEP - trades where methodology and specialist knowledge matter.</p>
-</section>
-<section class="level3 feature-card" id="international-contractors">
-<h3 class="anchored" data-anchor-id="international-contractors"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange); margin-right: 12px;"></i>International Contractors</h3>
-<p>Entering UK, EU, or Australian markets and needing local expertise, standards compliance, and market understanding.</p>
-</section>
-<section class="level3 feature-card" id="growth-focused-firms">
-<h3 class="anchored" data-anchor-id="growth-focused-firms"><i aria-hidden="true" class="bi bi-bar-chart-line" style="color: var(--bim-orange); margin-right: 12px;"></i>Growth-Focused Firms</h3>
-<p>Currently winning less than 20% of bids and seeking to improve to 30-40%+ through systematic improvement.</p>
-</section>
-<section class="level3 feature-card" id="framework-aspirants">
-<h3 class="anchored" data-anchor-id="framework-aspirants"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Framework Aspirants</h3>
-<p>Seeking first entry to major frameworks where professional applications are essential for success.</p>
-</section>
-<section class="level3 feature-card" id="private-sector-specialists">
-<h3 class="anchored" data-anchor-id="private-sector-specialists"><i aria-hidden="true" class="bi bi-briefcase" style="color: var(--bim-orange); margin-right: 12px;"></i>Private Sector Specialists</h3>
-<p>Targeting logistics developers, data center operators, and blue-chip clients requiring BREEAM credentials.</p>
-</section>
-<section class="level3 feature-card" id="david-vs-goliath-specialists" style="background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); color: white;">
-<h3 class="anchored" data-anchor-id="david-vs-goliath-specialists"><i aria-hidden="true" class="bi bi-trophy" style="color: var(--bim-orange); margin-right: 12px;"></i>David vs Goliath Specialists</h3>
-<p><span style="color: rgba(255,255,255,0.9);">Helping smaller contractors beat Tier 1 competitors through superior tender strategy, not lower prices.</span></p>
-</section>
-</div>
-</section>
-<section class="level2" id="service-packages">
-<h2 class="anchored" data-anchor-id="service-packages">Service Packages</h2>
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 48px 0;">
-<section class="level3" id="tender-rescue" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); border-top: 4px solid #aaa;">
-<h3 class="anchored" data-anchor-id="tender-rescue">Tender Rescue</h3>
-<p><strong>For Critical Submissions</strong></p>
-<p>When you have a must-win tender that needs professional review and improvement before deadline.</p>
-<div style="margin: 24px 0; padding: 16px; background: #f8f9fa; border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> 48-hour compliance audit
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Pricing verification
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Methodology improvement
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Evidence strengthening
-</p>
-</div>
-<p><strong>Turnaround:</strong> 5-7 days</p>
-<p><a class="cta-secondary" href="./contact.html" style="width: 100%; text-align: center;">Send us your drawings</a></p>
-</section>
-<section class="level3" id="complete-tender-service" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); border-top: 4px solid var(--bim-orange); transform: scale(1.02);">
-<h3 class="anchored" data-anchor-id="complete-tender-service">Complete Tender Service</h3>
-<p><strong>Full Tender Management</strong></p>
-<p>End-to-end support from tender receipt to submission - our most popular service for major opportunities.</p>
-<div style="margin: 24px 0; padding: 16px; background: rgba(255, 153, 0, 0.1); border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Intelligence &amp; strategy
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Full documentation
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> BIM-integrated pricing
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> 4D methodology visuals
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Negotiation support
-</p>
-</div>
-<p><strong>Fee:</strong> priced per package, quoted before we start</p>
-<p><a class="cta-primary" href="./contact.html" style="width: 100%; text-align: center;">Send us your drawings</a></p>
-</section>
-<section class="level3" id="success-partnership" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); border-top: 4px solid #aaa;">
-<h3 class="anchored" data-anchor-id="success-partnership">Success Partnership</h3>
-<p><strong>Ongoing Support</strong></p>
-<p>For contractors seeking consistent tender support across multiple opportunities throughout the year.</p>
-<div style="margin: 24px 0; padding: 16px; background: #f8f9fa; border-radius: 6px;">
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> 5 tenders/month capacity
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Priority response
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Team training included
-</p>
-<p style="margin: 8px 0; font-size: 14px;">
-<i aria-hidden="true" class="bi bi-check" style="color: var(--bim-orange);"></i> Strategic planning support
-</p>
-</div>
-<p><strong>Fee:</strong> agreed per package, quoted before we start</p>
-<p><a class="cta-secondary" href="./contact.html#sample" style="width: 100%; text-align: center;">Free sample takeoff</a></p>
-</section>
-</div>
-</section>
-<section class="level2" id="what-it-costs">
-<h2 class="anchored" data-anchor-id="what-it-costs">What it costs</h2>
-<p>Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-<p>The fee depends on the size of the drawing set, the number of trade bills, and how much of the pricing you want us to carry. We read the pack first and quote a fixed figure before any work starts, so you know the cost against the value of the tender before you commit.</p>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How is this different from traditional bid writing services?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Most bid writers focus on documents. We provide a complete system: strategic bid selection, BIM-integrated cost accuracy, methodology development, contract protection, and variation recovery. We’re not just helping you submit - we’re helping you win and profit.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What win rate improvement can I realistically expect?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We do not publish a win rate. The outcome of a tender turns on your price, your programme and your relationship with the client, not on who typed the bill. What we can tell you is what leaves here: a bill priced against the specification, with the qualifications and the tender queries written down rather than buried.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work with smaller contractors and SMEs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. Many small/medium contractors lack in-house bid teams but need professional submissions to compete. We scale our services to match needs and budget. We’re experienced at making smaller firms appear as professional as major contractors.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you turn around a tender?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Ideally 3-4 weeks for comprehensive tender. For urgent opportunities, we handle 10-14 day deadlines. For extremely tight deadlines (7 days or less), we provide targeted support on specific elements. <a href="./services/bid-writing-management.html">See our full bid process →</a></p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What markets do you cover?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: The UK, Australia and Poland. We measure to NRM2 or SMM7 in the UK, AS 4000 and AS 3700 in Australia, and KNR/KNNR for a Polish kosztorys. Tell us which your bill is written to.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help with framework applications?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes - frameworks require different approaches, demonstrating consistent capability and capacity rather than project-specific solutions. We’ve successfully supported applications to major frameworks. <a href="./services/bid-writing-management.html#framework-applications">See framework services →</a></p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="send-us-the-drawings-for-your-next-tender">
-<h2 class="anchored" data-anchor-id="send-us-the-drawings-for-your-next-tender">Send us the drawings for your next tender</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Send us the drawings for your next tender
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Send the pack and your return date. We come back within one working day with the scope we would measure, a fixed fee and a delivery date.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send the pack
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Drawings, specification, tender bill and your return date
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Scope, fee and date
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Back within one working day, fixed before we start
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Priced bill in your format
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-With the qualifications and tender queries listed
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="./contact.html">Send us your drawings</a> <a class="cta-secondary" href="./contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Priced to your bill format, not ours</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Qualifications and tender queries written down</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years International Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-bid-writing-support-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-bid-writing-support-now">Need Bid Writing Support Now?</h3>
-<p>For immediate tender support, see our complete <a href="./services/bid-writing-management.html">Bid Writing &amp; Management Services</a>.</p>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-</section>
 </section>
 </div>
 </main> <!-- /main -->
@@ -982,13 +696,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

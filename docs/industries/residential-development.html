@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/industries/residential-development.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Residential development cost estimation from townhouses to high-rise apartments, with 3-10 day turnaround for multi-unit and mixed-use schemes." name="description"/>
+<meta content="Quantity takeoffs and tender pricing for residential developments, including drylining quantities by flat type, core and floor." name="description"/>
 <title>BIM Takeoff - Residential Development Cost Estimation | Multi-Unit Housing</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Residential Development Cost Estimation | Multi-Unit Housing" name="twitter:title"/>
-<meta content="Residential development cost estimation from townhouses to high-rise apartments, with 3-10 day turnaround for multi-unit and mixed-use schemes." name="twitter:description"/>
+<meta content="Quantity takeoffs and tender pricing for residential developments, including drylining quantities by flat type, core and floor." name="twitter:description"/>
 <!-- Organization Structured Data (Global) -->
 <script type="application/ld+json">
 {
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -266,7 +266,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 }
 </script>
 <meta content="BIM Takeoff - Residential Development Cost Estimation | Multi-Unit Housing" property="og:title"/>
-<meta content="Residential development cost estimation from townhouses to high-rise apartments, with 3-10 day turnaround for multi-unit and mixed-use schemes." property="og:description"/>
+<meta content="Quantity takeoffs and tender pricing for residential developments, including drylining quantities by flat type, core and floor." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
@@ -277,66 +277,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What’s the largest residential project you’ve estimated?",
+      "name": "What if the apartment mix changes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We’ve worked on developments ranging from 10-unit townhouse complexes to 200+ apartment towers, including mixed-use developments with retail and commercial elements. Our 5D BIM workflow scales effectively for any project size."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you handle mixed-use developments with retail/commercial elements?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. We regularly estimate mixed-use projects combining residential, retail, office, and parking elements. We provide separate cost breakdowns for each use category and handle the interface complexities between different uses."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you provide a feasibility estimate for planning applications?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For planning-stage feasibility estimates based on concept drawings, we can typically provide a cost range within 2-3 days. This uses benchmarks and parametric estimating appropriate for early-stage decision making."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if the developer wants to change the unit mix after your estimate?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Because we work with 5D BIM and unit type libraries, we can quickly recalculate costs for different unit mixes within hours. This includes adjusting the balance between 1-bed, 2-bed, and 3-bed apartments."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you include affordable housing requirements in your estimates?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we can provide separate cost breakdowns for market-rate and affordable housing units, accounting for specification differences and any grant funding implications. We understand Section 106 requirements and help optimise the affordable housing mix."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you provide cost breakdowns by construction phase?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we regularly prepare cost breakdowns by construction phase, building block, or release phase. This is particularly useful for staged developments where different blocks are built at different times or for phased funding requirements."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle varying ground conditions across a site?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We rely on the client’s ground investigation reports to assess foundation requirements. For sites with varying conditions, we zone the development and apply appropriate foundation solutions (piled, raft, strip footings) based on the geotechnical recommendations for each zone."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s your fee structure for residential projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees scale with project size and complexity, and express service (4-5 days) carries a premium. Contact us for a quote for your project."
+        "text": "We can update the flat type counts and remeasure the affected levels. The revised issue records which drawings and quantities changed."
       }
     }
   ]
@@ -489,7 +433,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -567,491 +517,80 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 <div>
 <div class="description">
-    Residential development cost estimation from townhouses to high-rise apartments, with 3-10 day turnaround for multi-unit and mixed-use schemes.
+    Quantity takeoffs and tender pricing for residential developments, including drylining quantities by flat type, core and floor.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-residential">
+<div class="folio-copy">
+<div class="micro slash">Residential development</div>
+<h1 id="residential-development-cost-estimation">Measure the repeat floors and the exceptions<span>.</span></h1>
+<p>We take off trade packages for homes and apartment blocks. The quantities follow the flat types, cores and non-typical floors in the tender information.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="residential-development-cost-estimation">
-<h1>Residential Development Cost Estimation</h1>
-<section class="level3" id="precision-planning-for-multi-unit-housing-apartment-buildings">
-<h3 class="anchored" data-anchor-id="precision-planning-for-multi-unit-housing-apartment-buildings">Precision Planning for Multi-Unit Housing &amp; Apartment Buildings</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="residential-development-the-complexity-challenge">
+<div>
+<span id="residential-project-complexity-factors"></span>
+<div class="micro slash">Illustrative example</div>
+<h2>Does the flat entrance change the drylining quantity?</h2>
+<p>Most floors share a flat layout, but the entrance detail changes next to a riser. One wall has a different lining and the opening needs a different head and jamb detail.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-residential figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>From 10-unit townhouses to 200+ apartment towers.<br/>
-Delivered in 3-10 days.</p>
+<section class="folio-section" id="key-cost-drivers-in-residential-projects">
+<div>
+<span id="our-residential-estimation-process"></span>
+<div class="micro slash">Quantity takeoff</div>
+<h2>Build the drylining takeoff from flat types</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Fast-Track Expertise</strong> - measured in days, not weeks
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Repetitive Unit Optimisation</strong> - Standardised layouts automated
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Experience:</strong> Proven track record across UK, EU &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="residential-development-the-complexity-challenge">
-<h2 class="anchored" data-anchor-id="residential-development-the-complexity-challenge">Residential Development: The Complexity Challenge</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="industry-challenges" style="">
-<h3 class="anchored" data-anchor-id="industry-challenges">Industry Challenges</h3>
-<p>Modern residential developments face multiple pressures with tight margins:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Planning constraints</strong> - Height limits, density, parking requirements
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Complex regulations</strong> - Building codes, fire safety, accessibility
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Tight margins</strong> - £2,000-3,500/unit profit requires precision
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Multiple unit types</strong> - 1-bed, 2-bed, 3-bed variations
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Design iterations</strong> - Value engineering vs quality balance
-</p>
-</div>
-<section class="level4 callout-box" id="the-risk" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-risk">The Risk</h4>
-<blockquote class="blockquote">
-<p>“A cost overrun on a large apartment building can wipe out the development’s profit margin entirely. Traditional estimation methods taking 6-8 weeks delay decision-making when market conditions and planning approvals demand speed.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="our-residential-solution" style="">
-<h3 class="anchored" data-anchor-id="our-residential-solution">Our Residential Solution</h3>
-<p>Specialised 5D BIM for multi-unit housing developments:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3-10 days</strong> for complete estimate (vs 6-8 weeks traditional)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Unit type libraries</strong> - Automate repetitive apartment layouts
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Compliance expertise</strong> - Building regulations, fire safety standards
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Value engineering</strong> - Cost optimisation without compromising quality
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Change management</strong> - Real-time cost impact in hours
-</p>
-</div>
-<section class="level4 callout-box" id="proven-results" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="proven-results">Proven Results</h4>
+<div>
 <ul>
-<li><strong>Extensive residential portfolio</strong> across UK, EU, and Australia</li>
-<li><strong>Multi-unit projects</strong> from small townhouse schemes to large apartment towers</li>
-<li><strong>Average 7 days</strong> from BIM model to detailed estimate</li>
-<li>Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</li>
+<li>Measure partitions and linings separately by wall type, height and position. Distinguish the flat-side lining from the corridor finish.</li>
+<li>Schedule flat entrance openings and heads and jambs to the drawings. Record changes at risers, cores and transfer levels.</li>
+<li>Check the number of each flat type against the floor plans. Measure atypical flats and ground-floor communal spaces separately.</li>
 </ul>
-</section>
-</section>
+<h3>What you receive</h3>
+<p>A takeoff and bill by block, level and wall type. The marked plans identify repeated quantities and locations where a different detail applies.</p>
 </div>
 </section>
-<section class="level2" id="residential-specific-services">
-<h2 class="anchored" data-anchor-id="residential-specific-services">Residential-Specific Services</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="fast-track-estimation">
-<h3 class="anchored" data-anchor-id="fast-track-estimation"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;"></i>Fast-Track Estimation</h3>
-<p><strong>3-10 Day Turnaround</strong></p>
-<p>Perfect for: - Development feasibility studies - Planning application budgets - Design &amp; Build tenders - Value engineering studies</p>
-<p><a href="../services/fast-track-cost-control.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="unit-type-optimisation">
-<h3 class="anchored" data-anchor-id="unit-type-optimisation"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange); margin-right: 12px;"></i>Unit Type Optimisation</h3>
-<p><strong>Automated Extraction</strong></p>
-<p>Handles multiple: - Studio apartments - 1, 2, 3-bedroom units - Penthouses &amp; duplexes - Common areas &amp; amenities</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="compliance-regulations">
-<h3 class="anchored" data-anchor-id="compliance-regulations"><i aria-hidden="true" class="bi bi-shield-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Compliance &amp; Regulations</h3>
-<p><strong>Building Standards</strong></p>
-<p>Expert knowledge of: - Fire safety requirements - Part L thermal performance - Accessibility standards - Acoustics &amp; sound insulation</p>
-<p><a href="../services/trade-specific-specialist-services.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="multi-scenario-analysis">
-<h3 class="anchored" data-anchor-id="multi-scenario-analysis"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Multi-Scenario Analysis</h3>
-<p><strong>Compare Design Options</strong></p>
-<p>Analyse impact of: - Facade material choices - MEP system alternatives - Foundation type options - Finish specification levels</p>
-<p><a href="../services/multi-scenario-analysis.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="bid-writing-management">
-<h3 class="anchored" data-anchor-id="bid-writing-management"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange); margin-right: 12px;"></i>Bid Writing &amp; Management</h3>
-<p><strong>Competitive Tender Support</strong></p>
-<p>Full service including: - Quantity take-offs - Detailed pricing - Preliminaries breakdown - Tender document assembly</p>
-<p><a href="../services/bid-writing-management.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="traditional-takeoff">
-<h3 class="anchored" data-anchor-id="traditional-takeoff"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Traditional Takeoff</h3>
-<p><strong>2D Drawing Support</strong></p>
-<p>When BIM unavailable: - Legacy project estimates - Early concept budgets - Planning stage feasibility - Benchmarking exercises</p>
-<p><a href="../services/traditional-quantity-takeoff.html">Learn More →</a></p>
-</section>
+<section class="folio-section folio-muted" id="frequently-asked-questions">
+<div>
+<h2>Tender questions</h2>
 </div>
-</section>
-<section class="level2" id="residential-project-complexity-factors">
-<h2 class="anchored" data-anchor-id="residential-project-complexity-factors">Residential Project Complexity Factors</h2>
-<section class="level3" id="understanding-your-project-scale" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="understanding-your-project-scale">Understanding Your Project Scale</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="small-scale-development" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="small-scale-development">Small-Scale Development</h4>
-<p><strong>Units:</strong> 10-30 dwellings<br/>
-<strong>Type:</strong> Townhouses/low-rise<br/>
-<strong>Complexity:</strong> Low-Medium<br/>
-<strong>Timeline:</strong> 3-5 days<br/>
-<strong>Typical Cost:</strong> £1,800-2,500/sqm</p>
-<p><strong>Characteristics:</strong> - 2-3 storey construction - Standard construction methods - Limited common areas - Surface parking - Basic amenities</p>
-</section>
-<section class="level4" id="medium-scale-development" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="medium-scale-development">Medium-Scale Development</h4>
-<p><strong>Units:</strong> 30-80 apartments<br/>
-<strong>Type:</strong> 4-8 storey blocks<br/>
-<strong>Complexity:</strong> Medium-High<br/>
-<strong>Timeline:</strong> 5-8 days<br/>
-<strong>Typical Cost:</strong> £2,000-2,800/sqm</p>
-<p><strong>Characteristics:</strong> - RC frame or masonry - Lift access required - Shared amenity spaces - Basement/podium parking - Enhanced specifications</p>
-</section>
-<section class="level4" id="large-scale-development" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="large-scale-development">Large-Scale Development</h4>
-<p><strong>Units:</strong> 80-200+ apartments<br/>
-<strong>Type:</strong> High-rise towers<br/>
-<strong>Complexity:</strong> High<br/>
-<strong>Timeline:</strong> 8-10 days<br/>
-<strong>Typical Cost:</strong> £2,200-3,200/sqm</p>
-<p><strong>Characteristics:</strong> - RC frame construction - Multiple core/lift banks - Extensive amenities - Multi-level parking - Premium specifications</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="key-cost-drivers-in-residential-projects">
-<h2 class="anchored" data-anchor-id="key-cost-drivers-in-residential-projects">Key Cost Drivers in Residential Projects</h2>
-<section class="level3" id="typical-cost-breakdown-per-sqm" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h3 class="anchored" data-anchor-id="typical-cost-breakdown-per-sqm">Typical Cost Breakdown (per sqm)</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 24px 0;">
-<section class="level4" id="structure-envelope-45-50" style="">
-<h4 class="anchored" data-anchor-id="structure-envelope-45-50">Structure &amp; Envelope (45-50%)</h4>
+<div>
+<details>
+<summary>What if the apartment mix changes?</summary>
+<p>We can update the flat type counts and remeasure the affected levels. The revised issue records which drawings and quantities changed.</p>
+</details>
+<h3 id="residential-specific-services">Related services</h3>
+<span id="why-choose-bim-takeoff-for-residential"></span>
 <ul>
-<li>Foundations &amp; substructure: £180-280/sqm</li>
-<li>RC frame or masonry: £280-420/sqm</li>
-<li>External envelope &amp; windows: £200-350/sqm</li>
-<li>Roofing: £80-140/sqm</li>
-<li><strong>Subtotal:</strong> £740-1,190/sqm</li>
-</ul>
-</section>
-<section class="level4" id="internal-fit-out-25-30" style="">
-<h4 class="anchored" data-anchor-id="internal-fit-out-25-30">Internal Fit-Out (25-30%)</h4>
-<ul>
-<li>Partitions &amp; doors: £120-180/sqm</li>
-<li>Kitchen &amp; bathroom pods: £200-300/sqm</li>
-<li>Floor finishes: £60-100/sqm</li>
-<li>Decorations: £40-70/sqm</li>
-<li><strong>Subtotal:</strong> £420-650/sqm</li>
-</ul>
-</section>
-<section class="level4" id="mep-services-15-20" style="">
-<h4 class="anchored" data-anchor-id="mep-services-15-20">MEP Services (15-20%)</h4>
-<ul>
-<li>Heating &amp; hot water: £80-120/sqm</li>
-<li>Electrical &amp; lighting: £70-110/sqm</li>
-<li>Ventilation systems: £50-80/sqm</li>
-<li>Fire protection: £40-70/sqm</li>
-<li><strong>Subtotal:</strong> £240-380/sqm</li>
-</ul>
-</section>
-<section class="level4" id="other-elements-10-15" style="">
-<h4 class="anchored" data-anchor-id="other-elements-10-15">Other Elements (10-15%)</h4>
-<ul>
-<li>Common areas &amp; amenities: £100-180/sqm</li>
-<li>External works: £80-140/sqm</li>
-<li>Preliminaries (10-12%): £200-320/sqm</li>
-<li>Contingency (5-8%): £120-200/sqm</li>
-<li><strong>Subtotal:</strong> £500-840/sqm</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); border-radius: 8px;">
-<h3 class="anchored" style="color: #FFFFFF; margin-top: 0;">
-Total Typical Range: £1,900-3,060/sqm
-</h3>
-<p style="color: #FFFFFF; font-style: italic;">
-(Excluding land, fees, and marketing costs)
-</p>
-<p style="color: #FFFFFF;">
-<strong>NOTE:</strong> Actual costs vary significantly based on:
-</p>
-<ul style="color: #FFFFFF; text-align: left; display: inline-block;">
-<li>
-Location and ground conditions
-</li>
-<li>
-Height and structural system
-</li>
-<li>
-Specification level and finishes
-</li>
-<li>
-Parking requirements (surface vs basement)
-</li>
-<li>
-Amenity provision and communal areas
-</li>
+<li><a class="folio-link no-external" href="../services/fast-track-cost-control.html">Cost control</a></li>
+<li><a class="folio-link no-external" href="../services/automated-quantity-takeoff.html">Model-based quantity takeoff</a></li>
+<li><a class="folio-link no-external" href="../services/trade-specific-specialist-services.html">Specialist trade takeoffs</a></li>
+<li><a class="folio-link no-external" href="../services/multi-scenario-analysis.html">Option comparisons</a></li>
+<li><a class="folio-link no-external" href="../services/bid-writing-management.html">Tender support</a></li>
+<li><a class="folio-link no-external" href="../services/traditional-quantity-takeoff.html">Drawing-based quantity takeoff</a></li>
 </ul>
 </div>
 </section>
-</section>
-<section class="level2" id="our-residential-estimation-process">
-<h2 class="anchored" data-anchor-id="our-residential-estimation-process">Our Residential Estimation Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-review-setup">
-<h4 class="anchored" data-anchor-id="initial-review-setup">Initial Review &amp; Setup</h4>
-<p><strong>Day 1 (4-6 hours)</strong></p>
-<p><strong>What We Do:</strong> - Review BIM model (IFC/Revit) or 2D drawings - Identify unit types and variations - Verify planning compliance requirements - Assess common areas and amenities - Set up unit type libraries</p>
-<p><strong>Client Provides:</strong> - Architectural drawings/models - Specification documents - Planning permissions/requirements - Site information - Any specific tender requirements</p>
-<p><strong>Output:</strong> Project plan and timeline confirmation</p>
-</section>
-<section class="level4 process-step" id="automated-quantity-extraction">
-<h4 class="anchored" data-anchor-id="automated-quantity-extraction">Automated Quantity Extraction</h4>
-<p><strong>Days 1-3</strong></p>
-<p><strong>What We Do:</strong> - Extract all structural elements - Quantify each unit type - Calculate common areas separately - Measure external works - Count MEP fixtures and fittings</p>
-<p><strong>Technology:</strong> - BIM 5D extraction tools - Repetitive unit automation - Cross-checking with 2D documents</p>
-<p><strong>Output:</strong> Complete quantity take-off (BOQ)</p>
-</section>
-<section class="level4 process-step" id="cost-application-analysis">
-<h4 class="anchored" data-anchor-id="cost-application-analysis">Cost Application &amp; Analysis</h4>
-<p><strong>Days 3-6</strong></p>
-<p><strong>What We Do:</strong> - Apply current market rates - Factor in project location - Calculate unit-specific costs - Include preliminaries (10-12%) - Add appropriate contingency (5-8%) - Run alternative scenarios if requested</p>
-<p><strong>Database Sources:</strong> - BCIS (UK) / Rawlinsons (Australia) - Live supplier quotes - Recent project benchmarks</p>
-<p><strong>Output:</strong> Detailed cost estimate with breakdown</p>
-</section>
-<section class="level4 process-step" id="quality-review-reporting">
-<h4 class="anchored" data-anchor-id="quality-review-reporting">Quality Review &amp; Reporting</h4>
-<p><strong>Days 6-8</strong></p>
-<p><strong>What We Do:</strong> - Technical peer review - Check against benchmarks - Verify calculations - Prepare visual cost breakdown - Create executive summary - Schedule presentation/meeting</p>
-<p><strong>Deliverables:</strong> - Executive summary (2-3 pages) - Cost per unit type breakdown - BOQ with quantities and rates - Cost per sqm analysis - Alternative scenarios (if requested)</p>
-<p><strong>Format:</strong> PDF + Excel workbooks</p>
-</section>
-<section class="level4 process-step" id="presentation-handover">
-<h4 class="anchored" data-anchor-id="presentation-handover">Presentation &amp; Handover</h4>
-<p><strong>Day 8-10</strong></p>
-<p><strong>What We Do:</strong> - Present findings to development team - Explain key cost drivers - Review value engineering options - Discuss any risks or assumptions - Answer questions - Provide ongoing support</p>
-<p><strong>Meeting Options:</strong> - In-person (UK only) - Video conference (all locations) - Written Q&amp;A via email</p>
-<p><strong>Support:</strong> 30 days post-delivery included</p>
-</section>
+<section class="folio-end" id="ready-to-fast-track-your-residential-development">
+<div>
+<h2>Send the floor plans and partition types</h2>
+<p>Include the fire and acoustic schedules used for the package, plus any tender addenda that change the flat mix or shared areas.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Email us</a>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Typical Total Duration:</strong> 7-10 working days from BIM model receipt to final report<br/>
-<strong>Express Service:</strong> Available for urgent projects (4-5 days) at a premium</p>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-residential">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-residential">Why Choose BIM Takeoff for Residential?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="deep-industry-experience" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="deep-industry-experience">Deep Industry Experience</h3>
-<ul>
-<li><strong>Extensive residential portfolio</strong> delivered</li>
-<li><strong>Multiple large-scale projects</strong> across continents</li>
-<li><strong>3 markets</strong> (UK, EU, Australia)</li>
-<li><strong>All building types</strong> (townhouses to high-rise)</li>
-</ul>
-</section>
-<section class="level3" id="proven-speed" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="proven-speed">Proven Speed</h3>
-<ul>
-<li><strong>3-10 days</strong> typical turnaround</li>
-<li><strong>Same-day</strong> updates for design changes</li>
-<li><strong>4-5 days</strong> express service available</li>
-<li>Days, not weeks, from model to estimate</li>
-</ul>
-</section>
-<section class="level3" id="careful-measurement" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="careful-measurement">Careful Measurement</h3>
-<ul>
-<li>Checked against the drawings and specification you send</li>
-<li><strong>Comprehensive</strong> - nothing missed</li>
-<li>Assumptions listed, not absorbed</li>
-</ul>
-</section>
-<section class="level3" id="technology-advantage" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="technology-advantage">Technology Advantage</h3>
-<ul>
-<li><strong>5D BIM</strong> native workflows</li>
-<li><strong>Automated</strong> quantity extraction</li>
-<li><strong>Real-time</strong> cost updates</li>
-<li><strong>Cloud-based</strong> collaboration</li>
-</ul>
-</section>
-<section class="level3" id="compliance-expertise" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="compliance-expertise">Compliance Expertise</h3>
-<ul>
-<li><strong>Building regulations</strong> compliance</li>
-<li><strong>Fire safety</strong> standards</li>
-<li><strong>Accessibility</strong> requirements</li>
-<li><strong>Planning</strong> guidance</li>
-</ul>
-</section>
-<section class="level3" id="international-standards" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="international-standards">International Standards</h3>
-<ul>
-<li><strong>ISO 19650</strong> BIM standards</li>
-<li><strong>Professional</strong> quantity surveying</li>
-<li><strong>UK, EU, Australian</strong> codes</li>
-<li><strong>Multi-currency</strong> reporting</li>
-</ul>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s the largest residential project you’ve estimated?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We’ve worked on developments ranging from 10-unit townhouse complexes to 200+ apartment towers, including mixed-use developments with retail and commercial elements. Our 5D BIM workflow scales effectively for any project size.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you handle mixed-use developments with retail/commercial elements?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. We regularly estimate mixed-use projects combining residential, retail, office, and parking elements. We provide separate cost breakdowns for each use category and handle the interface complexities between different uses.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you provide a feasibility estimate for planning applications?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For planning-stage feasibility estimates based on concept drawings, we can typically provide a cost range within 2-3 days. This uses benchmarks and parametric estimating appropriate for early-stage decision making.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if the developer wants to change the unit mix after your estimate?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Because we work with 5D BIM and unit type libraries, we can quickly recalculate costs for different unit mixes within hours. This includes adjusting the balance between 1-bed, 2-bed, and 3-bed apartments.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you include affordable housing requirements in your estimates?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we can provide separate cost breakdowns for market-rate and affordable housing units, accounting for specification differences and any grant funding implications. We understand Section 106 requirements and help optimise the affordable housing mix.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you provide cost breakdowns by construction phase?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we regularly prepare cost breakdowns by construction phase, building block, or release phase. This is particularly useful for staged developments where different blocks are built at different times or for phased funding requirements.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle varying ground conditions across a site?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We rely on the client’s ground investigation reports to assess foundation requirements. For sites with varying conditions, we zone the development and apply appropriate foundation solutions (piled, raft, strip footings) based on the geotechnical recommendations for each zone.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your fee structure for residential projects?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees scale with project size and complexity, and express service (4-5 days) carries a premium. Contact us for a quote for your project.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-fast-track-your-residential-development">
-<h2 class="anchored" data-anchor-id="ready-to-fast-track-your-residential-development">Ready to Fast-Track Your Residential Development?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Stop Waiting 6-8 Weeks for Cost Estimates
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Get the precision and speed your residential project demands. Proven expertise across UK, EU &amp; Australia.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Schedule Call
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your project with us
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Get Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-We respond within one working day, Monday to Friday, with a detailed proposal
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Send drawings for a sample measurement
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../contact.html#sample" style="color: var(--bim-orange); text-decoration: underline;">Get Started →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Residential Development Experience</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Townhouses to Apartment Towers</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>3-10 Day Turnaround</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -1076,13 +615,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

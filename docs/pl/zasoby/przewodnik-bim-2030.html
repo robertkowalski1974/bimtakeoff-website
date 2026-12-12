@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -68,23 +67,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -201,7 +200,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <meta content="BIM Takeoff - Przewodnik BIM 2030 dla Polski: Wymagania Prawne i Praktyczne Wdrożenie" property="og:title"/>
 <meta content="Kompleksowy przewodnik po wymaganiach BIM 2030 i ISO 19650 dla firm budowlanych w Polsce. Jak przygotować organizację na nadchodzące zmiany." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/pl/images/bim-2030-guide.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/pl/images/bim-adoption-cover.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/pl/zasoby/przewodnik-bim-2030.html" hreflang="pl" rel="alternate"/><script type="application/ld+json">
@@ -347,7 +346,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -417,32 +422,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-container page-columns page-rows-contents page-layout-full page-navbar" id="quarto-content">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-<div class="sidebar margin-sidebar" id="quarto-margin-sidebar">
-<nav class="toc-active" id="TOC" role="doc-toc">
-<h2 id="toc-title">Na tej stronie</h2>
-<ul>
-<li><a class="nav-link active" data-scroll-target="#potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030" href="#potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030" id="toc-potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030">Potrzebujesz Pomocy w Przygotowaniu do BIM 2030?</a></li>
-</ul>
-</nav>
+<div class="sidebar margin-sidebar zindex-bottom" id="quarto-margin-sidebar">
 </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 <header class="quarto-title-block default" id="title-block-header">
 <div class="quarto-title">
 <h1 class="title">Przewodnik BIM 2030 dla Polski: Wymagania Prawne i Praktyczne Wdrożenie</h1>
-<div class="quarto-categories">
-<div class="quarto-category">BIM</div>
-<div class="quarto-category">ISO 19650</div>
-<div class="quarto-category">Wdrożenie</div>
-<div class="quarto-category">Zamówienia Publiczne</div>
-</div>
 </div>
 <div>
 <div class="description">
     Kompleksowy przewodnik po wymaganiach BIM 2030 i ISO 19650 dla firm budowlanych w Polsce. Jak przygotować organizację na nadchodzące zmiany.
   </div>
 </div>
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 <div>
 <div class="quarto-title-meta-heading">Autor</div>
 <div class="quarto-title-meta-contents">
@@ -463,29 +456,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<div class="hero-title">
-<p><br/></p>
-<section class="level3" id="przewodnik-bim-2030-dla-polski">
-<h3 class="anchored" data-anchor-id="przewodnik-bim-2030-dla-polski">Przewodnik BIM 2030 dla Polski</h3>
-</section>
+<div class="bim-reading bim-reading-article bim-reading-guide">
+<div class="bim-reading-masthead">
+<p><a class="bim-reading-kicker" href="../zasoby/publikacje/index.html">Przewodnik</a></p>
+<p class="bim-reading-guide-name" id="przewodnik-bim-2030-dla-polski">
+Przewodnik BIM 2030 dla Polski
+</p>
 <section class="level1" id="wymagania-prawne-i-praktyczne-wdrożenie">
 <h1>Wymagania Prawne i Praktyczne Wdrożenie</h1>
+<p class="bim-reading-deck">
+Kompleksowy przewodnik po wymaganiach BIM 2030, standardach ISO 19650 i praktycznym wdrożeniu dla firm budowlanych w Polsce. Przygotuj swoją organizację na nieuchronną transformację cyfrową budownictwa.
+</p>
+<p class="bim-reading-byline">
+BIM Takeoff <span aria-hidden="true">/</span> <time datetime="2025-11-18">18 listopada 2025</time>
+</p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="#wprowadzenie-między-polityką-a-rzeczywistością">Czytaj przewodnik</a> <a class="bim-reading-link" href="../kontakt.html">Umów konsultację</a></p>
+</div>
 </section>
 </div>
-<div class="hero-subtitle">
-<p>Kompleksowy przewodnik po wymaganiach BIM 2030, standardach ISO 19650 i praktycznym wdrożeniu dla firm budowlanych w Polsce. Przygotuj swoją organizację na nieuchronną transformację cyfrową budownictwa.</p>
+<div aria-hidden="true" class="bim-reading-cover reading-study art-commercial">
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="#wprowadzenie-między-polityką-a-rzeczywistością">POBIERZ PRZEWODNIK</a> <a class="cta-secondary" href="../kontakt.html">UMÓW KONSULTACJĘ</a></p>
-</div>
-</div>
-</div>
-<div class="container">
+<div class="bim-reading-prose">
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -501,16 +493,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 <section class="level2" id="wprowadzenie-między-polityką-a-rzeczywistością">
-<h2 class="anchored" data-anchor-id="wprowadzenie-między-polityką-a-rzeczywistością">Wprowadzenie: Między Polityką a Rzeczywistością</h2>
+<h2 data-anchor-id="wprowadzenie-między-polityką-a-rzeczywistością">Wprowadzenie: Między Polityką a Rzeczywistością</h2>
 <p>Polska dąży do obowiązkowego wdrożenia Building Information Modeling (BIM) do 2030 roku, jednak stan faktyczny na listopad 2025 roku wskazuje na znaczące opóźnienia. Choć rządowa mapa drogowa z lipca 2020 roku zakładała stopniowe wprowadzanie obowiązku BIM—począwszy od projektów przekraczających 10 milionów euro w 2025 roku, a kończąc na wszystkich zamówieniach publicznych w 2030 roku—<strong>nie istnieje jak dotąd wiążące ustawodawstwo egzekwujące te terminy.</strong></p>
 <p>Obecny wskaźnik adopcji BIM w Polsce waha się między 12% a 43% w zależności od metodologii pomiaru i sektora, co wskazuje na znaczącą lukę kompetencyjną przed uniwersalnym wdrożeniem. Eksperci branżowi sugerują, że <strong>realistyczny termin pełnego wdrożenia to raczej 2035 rok</strong> niż pierwotnie zakładany 2030.</p>
 <p>Dla firm budowlanych, deweloperów, projektantów i wszystkich uczestników procesu budowlanego oznacza to jedno: <strong>czas przygotowań jest teraz.</strong> Wdrożenie BIM w organizacji to proces 12-24 miesięczny, a firmy, które rozpoczną przygotowania już dziś, zdobędą przewagę konkurencyjną, gdy wymogi staną się obowiązkowe.</p>
 <p>Ten przewodnik przedstawia kompleksową analizę obecnego stanu prawnego, wymagań technicznych, gotowości rynku oraz praktycznych kroków przygotowania organizacji do BIM 2030. Opieramy się na najnowszych danych, badaniach akademickich i ekspertyzach międzynarodowych, łącząc 20 lat doświadczenia z rynków UK i Australii ze znajomością specyfiki polskiego budownictwa.</p>
 </section>
 <section class="level2" id="stan-prawny-i-regulacyjny-ramy-bez-egzekucji">
-<h2 class="anchored" data-anchor-id="stan-prawny-i-regulacyjny-ramy-bez-egzekucji">Stan Prawny i Regulacyjny: Ramy Bez Egzekucji</h2>
+<h2 data-anchor-id="stan-prawny-i-regulacyjny-ramy-bez-egzekucji">Stan Prawny i Regulacyjny: Ramy Bez Egzekucji</h2>
 <section class="level3" id="obecne-ramy-prawne">
-<h3 class="anchored" data-anchor-id="obecne-ramy-prawne">Obecne Ramy Prawne</h3>
+<h3 data-anchor-id="obecne-ramy-prawne">Obecne Ramy Prawne</h3>
 <p>Polska architektura prawna dotycząca BIM składa się z przepisów umożliwiających, ale nie nakazujących jego stosowanie. <strong>Ustawa Prawo zamówień publicznych z dnia 11 września 2019 roku</strong>, która weszła w życie 1 stycznia 2021 roku, transponowała dyrektywy UE 2014/24/UE i 2014/25/UE do polskiego prawa. Kluczowy <strong>Artykuł 69 używa języka fakultatywnego</strong>—zamawiający “mogą wymagać” narzędzi modelowania informacji o budynku—zamiast języka obligatoryjnego.</p>
 <p>To krytyczne rozróżnienie oznacza, że BIM pozostaje decyzją uznaniową dla zamawiających publicznych. Podstawa konstytucyjna wynika z Dyrektywy Unii Europejskiej 2014/24/UE, Artykuł 22, który dotyczy “elektronicznych narzędzi modelowania informacji o budynku lub podobnych.” Dyrektywa wyraźnie stwierdza, że państwa członkowskie “mogą wymagać” tych narzędzi, zapewniając władzę umożliwiającą, ale nie nakazującą wdrożenia.</p>
 <p>Polska przyjęła serię norm ISO 19650 jako normy krajowe PN-EN ISO 19650 między styczniem a lutym 2019 roku za pośrednictwem Polskiego Komitetu Normalizacyjnego. Normy te obejmują:</p>
@@ -524,7 +516,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Jednakże przyjęcie jako normy krajowe nie tworzy mandatów prawnych—pozostają one dobrowolne, chyba że umowy konkretnie wymagają zgodności.</p>
 </section>
 <section class="level3" id="ambitne-harmonogramy-a-opóźnienia-wdrożenia">
-<h3 class="anchored" data-anchor-id="ambitne-harmonogramy-a-opóźnienia-wdrożenia">Ambitne Harmonogramy a Opóźnienia Wdrożenia</h3>
+<h3 data-anchor-id="ambitne-harmonogramy-a-opóźnienia-wdrożenia">Ambitne Harmonogramy a Opóźnienia Wdrożenia</h3>
 <p>Kluczowy dokument polityki, <strong>“Cyfryzacja procesu budowlanego w Polsce: Mapa drogowa wdrożenia metodyki BIM w zamówieniach publicznych”</strong>, został opublikowany w lipcu 2020 roku przez Ministerstwo Rozwoju z wsparciem PwC i Komisji Europejskiej. Mapa drogowa ustanowiła jasne kamienie milowe:</p>
 <ul>
 <li><strong>2021</strong>: Przyjęcie strategii BIM</li>
@@ -536,7 +528,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Liczne źródła akademickie charakteryzują te terminy jako “nie do utrzymania,” z badaniami opublikowanymi w 2024 roku sugerującymi, że <strong>2035 rok stanowi realistyczny termin, jeśli decyzje zostaną podjęte niezwłocznie.</strong></p>
 </section>
 <section class="level3" id="progi-projektowe-i-zakres-sektorowy">
-<h3 class="anchored" data-anchor-id="progi-projektowe-i-zakres-sektorowy">Progi Projektowe i Zakres Sektorowy</h3>
+<h3 data-anchor-id="progi-projektowe-i-zakres-sektorowy">Progi Projektowe i Zakres Sektorowy</h3>
 <p>Obecne wartości progowe UE dla polskich zamówień publicznych wynoszą:</p>
 <ul>
 <li><strong>5.538.000 EUR</strong> dla robót budowlanych</li>
@@ -553,15 +545,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Pozostają one wyjątkami, a nie standardową praktyką.</p>
 </section>
 <section class="level3" id="mechanizmy-egzekucji-pozostają-niezdefiniowane">
-<h3 class="anchored" data-anchor-id="mechanizmy-egzekucji-pozostają-niezdefiniowane">Mechanizmy Egzekucji Pozostają Niezdefiniowane</h3>
+<h3 data-anchor-id="mechanizmy-egzekucji-pozostają-niezdefiniowane">Mechanizmy Egzekucji Pozostają Niezdefiniowane</h3>
 <p><strong>Obecnie nie istnieją konkretne kary za niezgodność z BIM w Polsce, ponieważ BIM nie jest jeszcze obowiązkowy.</strong> Stanowi to najznaczniejszą lukę w ramach prawnych. Gdy BIM stanie się obowiązkowy, naruszenia podlegałyby ogólnej egzekucji prawa zamówień publicznych administrowanej przez Krajową Izbę Odwoławczą, która może unieważnić umowy o zamówienia publiczne i nałożyć kary finansowe do 10% wynagrodzenia wykonawcy.</p>
 <p>Ramy polskich kar administracyjnych finansowych pozwalają na maksymalne kary sięgające 1 miliona PLN (około 215.000 EUR) z pięcioletnim okresem przedawnienia od daty naruszenia. Zgodnie z Ustawą o odpowiedzialności podmiotów zbiorowych, przedsiębiorstwa mogą spotkać się z grzywnami pieniężnymi między 1.000 a 5 milionami PLN, nie przekraczającymi 3% przychodu spółki w roku popełnienia przestępstwa.</p>
 </section>
 </section>
 <section class="level2" id="wymagania-techniczne-iso-19650-arkusz-drogowy-implementacji">
-<h2 class="anchored" data-anchor-id="wymagania-techniczne-iso-19650-arkusz-drogowy-implementacji">Wymagania Techniczne ISO 19650: Arkusz Drogowy Implementacji</h2>
+<h2 data-anchor-id="wymagania-techniczne-iso-19650-arkusz-drogowy-implementacji">Wymagania Techniczne ISO 19650: Arkusz Drogowy Implementacji</h2>
 <section class="level3" id="polska-adaptacja-międzynarodowych-standardów">
-<h3 class="anchored" data-anchor-id="polska-adaptacja-międzynarodowych-standardów">Polska Adaptacja Międzynarodowych Standardów</h3>
+<h3 data-anchor-id="polska-adaptacja-międzynarodowych-standardów">Polska Adaptacja Międzynarodowych Standardów</h3>
 <p>Techniczna implementacja Polski koncentruje się na międzynarodowych normach ISO 19650 zaadaptowanych przez inicjatywę <strong>“BIM Standard PL”</strong>. Opracowywany od 2018 roku przez konsorcjum obejmujące Polskie Zrzeszenie Inżynierów i Techników Budownictwa, Polskie Zrzeszenie Pracodawców Budowlanych, Stowarzyszenie Architektów Polskich i głównych wykonawców, BIM Standard PL zapewnia kompleksowy podręcznik dla specjalistów inwestycyjnych i budowlanych.</p>
 <p>Inicjatywa utworzyła 12 szablonów dokumentów, w tym:</p>
 <ul>
@@ -581,7 +573,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level3" id="format-ifc-jako-podstawowy-standard-wymiany">
-<h3 class="anchored" data-anchor-id="format-ifc-jako-podstawowy-standard-wymiany">Format IFC jako Podstawowy Standard Wymiany</h3>
+<h3 data-anchor-id="format-ifc-jako-podstawowy-standard-wymiany">Format IFC jako Podstawowy Standard Wymiany</h3>
 <p>Industry Foundation Classes służy jako podstawowy otwarty standard wymiany danych w polskiej implementacji BIM. Obecnie obsługiwane wersje obejmują:</p>
 <ul>
 <li><strong>IFC 2x3</strong>: Dla projektów starszej generacji</li>
@@ -598,7 +590,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Kluczowa kwestia</strong>: Polska nie posiada ujednoliconego krajowego systemu klasyfikacji budowlanej kompatybilnego z BIM, co stanowi znaczącą barierę wdrożeniową. Trwają prace nad polskim standardem klasyfikacji budowlanej zwanym <strong>CCI-PL</strong> (Construction Classification for Poland), istotnym dla skutecznej komunikacji w procesach BIM.</p>
 </section>
 <section class="level3" id="common-data-environment-centralny-hub-współpracy">
-<h3 class="anchored" data-anchor-id="common-data-environment-centralny-hub-współpracy">Common Data Environment: Centralny Hub Współpracy</h3>
+<h3 data-anchor-id="common-data-environment-centralny-hub-współpracy">Common Data Environment: Centralny Hub Współpracy</h3>
 <p>Common Data Environment stanowi obowiązkowy komponent dla zgodności z ISO 19650, służąc jako uzgodnione źródło informacji do zbierania, zarządzania i rozpowszechniania kontenerów informacyjnych. Mapa drogowa Polski wymaga wdrożenia CDE jako pojedynczego źródła prawdy dla wszystkich informacji projektowych dostępnych na różnych urządzeniach i lokalizacjach.</p>
 <p>Przepływ pracy CDE stosuje się do czterostanowego modelu ISO 19650:</p>
 <ol type="1">
@@ -635,7 +627,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level3" id="dokumentacja-i-hierarchia-informacji">
-<h3 class="anchored" data-anchor-id="dokumentacja-i-hierarchia-informacji">Dokumentacja i Hierarchia Informacji</h3>
+<h3 data-anchor-id="dokumentacja-i-hierarchia-informacji">Dokumentacja i Hierarchia Informacji</h3>
 <p>Wymagania informacyjne kaskadują przez wiele poziomów zgodnie ze strukturą ISO 19650:</p>
 <p><strong>Organizational Information Requirements (OIR)</strong> - Wymagania Informacji Organizacyjnej: Definiowane przez właścicieli aktywów, odnoszą się do potrzeb strategicznych, w tym zarządzania ryzykiem, planowania portfela, zgodności z przepisami i wymagań operacyjnych.</p>
 <p><strong>Asset Information Requirements (AIR)</strong> - Wymagania Informacji o Aktywach: Pochodzą z OIR dla fazy zarządzania aktywami, obejmując aspekty administracyjne, ekonomiczne i techniczne istotne dla zarządzania obiektami, konserwacji i zarządzania nieruchomościami.</p>
@@ -647,9 +639,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="gotowość-rynku-niepokojące-luki-kompetencyjne">
-<h2 class="anchored" data-anchor-id="gotowość-rynku-niepokojące-luki-kompetencyjne">Gotowość Rynku: Niepokojące Luki Kompetencyjne</h2>
+<h2 data-anchor-id="gotowość-rynku-niepokojące-luki-kompetencyjne">Gotowość Rynku: Niepokojące Luki Kompetencyjne</h2>
 <section class="level3" id="obecny-stan-adopcji-bim-w-polsce">
-<h3 class="anchored" data-anchor-id="obecny-stan-adopcji-bim-w-polsce">Obecny Stan Adopcji BIM w Polsce</h3>
+<h3 data-anchor-id="obecny-stan-adopcji-bim-w-polsce">Obecny Stan Adopcji BIM w Polsce</h3>
 <p>Statystyki obecnej adopcji BIM przedstawiają niespójny obraz:</p>
 <ul>
 <li><strong>2015</strong>: 25% uczestników badania zgłosiło używanie BIM w projektach (Millward Brown i Autodesk)</li>
@@ -669,10 +661,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Do końca 2019 roku ponad 70 projektów BIM zostało ukończonych w Polsce, wszystkie publiczne lub państwowe, w tym projekty drogowe i infrastrukturalne. Godne uwagi przykłady to Dom Malta w Poznaniu jako pierwszy budynek w Polsce całkowicie wykorzystujący BIM oraz Centralny Port Komunikacyjny reprezentujący największe zobowiązanie BIM Polski o wartości 25 miliardów euro do 2032 roku.</p>
 </section>
 <section class="level3" id="dwadzieścia-trzy-bariery-wdrożenia">
-<h3 class="anchored" data-anchor-id="dwadzieścia-trzy-bariery-wdrożenia">Dwadzieścia Trzy Bariery Wdrożenia</h3>
+<h3 data-anchor-id="dwadzieścia-trzy-bariery-wdrożenia">Dwadzieścia Trzy Bariery Wdrożenia</h3>
 <p>Kompleksowa ważona analiza Ishikawy przeprowadzona w 2021 roku zidentyfikowała 23 bariery w pięciu kategoriach:</p>
 <section class="level4" id="kategoria-ludzie-35-wagi---najwyższa">
-<h4 class="anchored" data-anchor-id="kategoria-ludzie-35-wagi---najwyższa">Kategoria Ludzie (35% wagi) - NAJWYŻSZA</h4>
+<h4 data-anchor-id="kategoria-ludzie-35-wagi---najwyższa">Kategoria Ludzie (35% wagi) - NAJWYŻSZA</h4>
 <ol type="1">
 <li><strong>Niski poziom wiedzy o technologii BIM</strong> - identyfikowana jako pojedyncza najwyższa bariera</li>
 <li>Niski poziom świadomości korzyści z używania BIM</li>
@@ -683,7 +675,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ol>
 </section>
 <section class="level4" id="kategoria-finanse-30-wagi">
-<h4 class="anchored" data-anchor-id="kategoria-finanse-30-wagi">Kategoria Finanse (30% wagi)</h4>
+<h4 data-anchor-id="kategoria-finanse-30-wagi">Kategoria Finanse (30% wagi)</h4>
 <ol type="1">
 <li><strong>Niskie ceny dokumentacji budowlanej</strong>, gdzie opłaty projektowe i kosztorysy nie pokrywają kosztów BIM</li>
 <li>Wysokie koszty oprogramowania</li>
@@ -693,7 +685,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Te bariery finansowe nieproporcjonalnie dotykają małe i średnie przedsiębiorstwa, które dominują w strukturze polskiego przemysłu budowlanego.</p>
 </section>
 <section class="level4" id="kategoria-metoda-15-wagi">
-<h4 class="anchored" data-anchor-id="kategoria-metoda-15-wagi">Kategoria Metoda (15% wagi)</h4>
+<h4 data-anchor-id="kategoria-metoda-15-wagi">Kategoria Metoda (15% wagi)</h4>
 <ol type="1">
 <li>Brak wspólnych procedur i standardów operacyjnych</li>
 <li>Brak przepisów prawnych faworyzujących BIM</li>
@@ -703,7 +695,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ol>
 </section>
 <section class="level4" id="kategoria-zarządzanie-15-wagi">
-<h4 class="anchored" data-anchor-id="kategoria-zarządzanie-15-wagi">Kategoria Zarządzanie (15% wagi)</h4>
+<h4 data-anchor-id="kategoria-zarządzanie-15-wagi">Kategoria Zarządzanie (15% wagi)</h4>
 <ol type="1">
 <li>Brak specjalistów technologii BIM</li>
 <li>Słaba współpraca między różnymi podmiotami i uczestnikami rynku</li>
@@ -714,7 +706,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Niedobór specjalistów tworzy błędne koło, gdzie brak wyszkolonych profesjonalistów ogranicza adopcję, podczas gdy ograniczona adopcja zapewnia niewystarczającą zachętę do inwestycji w szkolenia.</p>
 </section>
 <section class="level4" id="kategoria-maszyny-i-technologia-5-wagi">
-<h4 class="anchored" data-anchor-id="kategoria-maszyny-i-technologia-5-wagi">Kategoria Maszyny i Technologia (5% wagi)</h4>
+<h4 data-anchor-id="kategoria-maszyny-i-technologia-5-wagi">Kategoria Maszyny i Technologia (5% wagi)</h4>
 <ol type="1">
 <li>Przestarzała infrastruktura w przedsiębiorstwach</li>
 <li>Brak uniwersalnej platformy oprogramowania</li>
@@ -723,7 +715,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level3" id="znaczące-luki-oddzielają-obecny-stan-od-wymagań-2030">
-<h3 class="anchored" data-anchor-id="znaczące-luki-oddzielają-obecny-stan-od-wymagań-2030">Znaczące Luki Oddzielają Obecny Stan od Wymagań 2030</h3>
+<h3 data-anchor-id="znaczące-luki-oddzielają-obecny-stan-od-wymagań-2030">Znaczące Luki Oddzielają Obecny Stan od Wymagań 2030</h3>
 <p><strong>Obecny stan (2024-2025)</strong>: - 12% codziennego użycia BIM w firmach budowlanych - Poziom dojrzałości BIM 1 z podstawowym 3D i ograniczoną współpracą - Opcjonalny BIM w zamówieniach publicznych - Brak obowiązkowych standardów lub ujednoliconych protokołów - Projekty pilotażowe często wstrzymywane lub nieudane - Sektor prywatny napędza adopcję niezależnie</p>
 <p><strong>Wymagania 2030 zgodnie z mapą drogową z lipca 2020</strong>: - 100% obowiązkowy BIM dla wszystkich zamówień publicznych bez progu budżetowego - Pełne wspólne BIM na Poziomie 2+ - Zintegrowane przepływy pracy przez cykl życia projektu - Standaryzowane protokoły w tym EIR, BEP i Protokół BIM - Implementacja MacroBIM dla programowania inwestycyjnego - Cyfrowe bliźniaki z integracją zarządzania obiektami</p>
 <p><strong>Luka czasowa</strong>: Podczas gdy daty mapy drogowej celują w 2025 dla projektów przekraczających 10 milionów euro i 2030 dla wszystkich projektów, ocena ekspertów sugeruje <strong>2035 jako realistyczny przy obecnym harmonogramie niewykonalnym</strong>.</p>
@@ -733,17 +725,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="praktyczny-plan-wdrożenia-od-decyzji-do-kompetencji">
-<h2 class="anchored" data-anchor-id="praktyczny-plan-wdrożenia-od-decyzji-do-kompetencji">Praktyczny Plan Wdrożenia: Od Decyzji do Kompetencji</h2>
+<h2 data-anchor-id="praktyczny-plan-wdrożenia-od-decyzji-do-kompetencji">Praktyczny Plan Wdrożenia: Od Decyzji do Kompetencji</h2>
 <section class="level3" id="mapa-drogowa-18-24-miesięcy-dla-małych-firm">
-<h3 class="anchored" data-anchor-id="mapa-drogowa-18-24-miesięcy-dla-małych-firm">Mapa Drogowa 18-24 Miesięcy dla Małych Firm</h3>
+<h3 data-anchor-id="mapa-drogowa-18-24-miesięcy-dla-małych-firm">Mapa Drogowa 18-24 Miesięcy dla Małych Firm</h3>
 <p>Ustrukturyzowana mapa drogowa implementacji rozciągająca się na 18-24 miesiące dla małych firm i 12-18 miesięcy dla firm średnich zapewnia realistyczny harmonogram przygotowań.</p>
 <section class="level4" id="faza-1-ocena-i-strategia-miesiące-1-3">
-<h4 class="anchored" data-anchor-id="faza-1-ocena-i-strategia-miesiące-1-3">Faza 1: Ocena i Strategia (Miesiące 1-3)</h4>
+<h4 data-anchor-id="faza-1-ocena-i-strategia-miesiące-1-3">Faza 1: Ocena i Strategia (Miesiące 1-3)</h4>
 <p><strong>Kluczowe działania</strong>: - Ocena obecnych możliwości, w tym istniejącego oprogramowania, sprzętu, umiejętności personelu i przepływów pracy projektowych - Zdefiniowanie celów BIM zgodnych z celami biznesowymi, takimi jak redukcja kosztów, minimalizacja błędów i przewaga konkurencyjna - Identyfikacja 2-3 zmotywowanych członków personelu jako champions BIM - Studiowanie BIM Standard PL poprzez pobranie szablonów i dokumentacji ze strony Ministerstwa Rozwoju - Dołączenie do organizacji branżowych, takich jak BIM Klaster, buildingSMART Polska lub PZITB</p>
 <p><strong>Rezultaty</strong>: - Raport oceny gotowości BIM - Dokument strategii BIM 3-5 stron - Identyfikacja liderów BIM - Członkostwo w organizacjach branżowych</p>
 </section>
 <section class="level4" id="faza-2-projekt-pilotażowy-i-budowa-zespołu-miesiące-4-9">
-<h4 class="anchored" data-anchor-id="faza-2-projekt-pilotażowy-i-budowa-zespołu-miesiące-4-9">Faza 2: Projekt Pilotażowy i Budowa Zespołu (Miesiące 4-9)</h4>
+<h4 data-anchor-id="faza-2-projekt-pilotażowy-i-budowa-zespołu-miesiące-4-9">Faza 2: Projekt Pilotażowy i Budowa Zespołu (Miesiące 4-9)</h4>
 <p><strong>Kluczowe działania</strong>: - Wybór projektu średniej złożoności (nie największego ani najbardziej krytycznego) - Ustanowienie ról BIM: - <strong>BIM Manager</strong>: Nadzór nad ogólną strategią - <strong>BIM Coordinators</strong>: Koordynatorzy dla modeli specyficznych dla dyscyplin - <strong>BIM Modelers</strong>: Tworzenie i utrzymywanie modeli 3D - <strong>Information Manager</strong>: Administracja CDE</p>
 <ul>
 <li>Rozwój dokumentów specyficznych dla projektu:
@@ -760,7 +752,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Rezultaty</strong>: - Ukończony projekt pilotażowy BIM - Zespół z praktycznym doświadczeniem - Szablony dokumentów do ponownego użycia - Rejestr lekcji wyciągniętych</p>
 </section>
 <section class="level4" id="faza-3-skalowanie-i-optymalizacja-miesiące-10-18">
-<h4 class="anchored" data-anchor-id="faza-3-skalowanie-i-optymalizacja-miesiące-10-18">Faza 3: Skalowanie i Optymalizacja (Miesiące 10-18)</h4>
+<h4 data-anchor-id="faza-3-skalowanie-i-optymalizacja-miesiące-10-18">Faza 3: Skalowanie i Optymalizacja (Miesiące 10-18)</h4>
 <p><strong>Kluczowe działania</strong>: - Zastosowanie nauki z pilotu do 2-3 dodatkowych projektów - Rozwój firmowych standardów BIM: - Tworzenie szablonów - Konwencje nazewnictwa - Przepływy pracy</p>
 <ul>
 <li>Implementacja kontroli jakości:
@@ -783,7 +775,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Rezultaty</strong>: - 3-5 ukończonych projektów BIM - Udokumentowane standardy firmowe - Rozszerzony i wyszkolony zespół - Zmierzone korzyści (oszczędności czasu, redukcja błędów)</p>
 </section>
 <section class="level4" id="faza-4-pełna-implementacja-i-ciągłe-doskonalenie-miesiąc-19">
-<h4 class="anchored" data-anchor-id="faza-4-pełna-implementacja-i-ciągłe-doskonalenie-miesiąc-19">Faza 4: Pełna Implementacja i Ciągłe Doskonalenie (Miesiąc 19+)</h4>
+<h4 data-anchor-id="faza-4-pełna-implementacja-i-ciągłe-doskonalenie-miesiąc-19">Faza 4: Pełna Implementacja i Ciągłe Doskonalenie (Miesiąc 19+)</h4>
 <p><strong>Kluczowe działania</strong>: - Uczynienie BIM standardową praktyką dla wszystkich odpowiednich projektów - Implementacja zaawansowanych zastosowań BIM: - <strong>4D</strong>: Harmonogramowanie - <strong>5D</strong>: Kosztorysowanie - <strong>Zarządzanie obiektami</strong>: Poprzez COBie</p>
 <ul>
 <li>Eksploracja MacroBIM dla projektów powyżej 10 milionów euro</li>
@@ -801,9 +793,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level3" id="inwestycje-technologiczne-budowa-możliwości">
-<h3 class="anchored" data-anchor-id="inwestycje-technologiczne-budowa-możliwości">Inwestycje Technologiczne: Budowa Możliwości</h3>
+<h3 data-anchor-id="inwestycje-technologiczne-budowa-możliwości">Inwestycje Technologiczne: Budowa Możliwości</h3>
 <section class="level4" id="oprogramowanie-niezbędne-rok-1">
-<h4 class="anchored" data-anchor-id="oprogramowanie-niezbędne-rok-1">Oprogramowanie Niezbędne Rok 1</h4>
+<h4 data-anchor-id="oprogramowanie-niezbędne-rok-1">Oprogramowanie Niezbędne Rok 1</h4>
 <p><strong>Narzędzia autorskie BIM</strong> (według dyscypliny):</p>
 <p><em>Architektura</em>: - Autodesk Revit: ~10.000 PLN za licencję - Graphisoft ArchiCAD: Alternatywa z fokusem openBIM</p>
 <p><em>Konstrukcje</em>: - Autodesk Revit Structure - Allplan Engineering - Tekla Structures: Dla inżynierii konstrukcyjnej i detali</p>
@@ -815,28 +807,28 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Szacowane koszty oprogramowania Rok 1</strong>: - Oprogramowanie projektowe: ~10.000 PLN za licencję - Narzędzia kosztorysowe: ~2.190 PLN za licencję - <strong>Razem dla zespołu 3-osobowego</strong>: ~16.570 PLN</p>
 </section>
 <section class="level4" id="wymagania-sprzętowe">
-<h4 class="anchored" data-anchor-id="wymagania-sprzętowe">Wymagania Sprzętowe</h4>
+<h4 data-anchor-id="wymagania-sprzętowe">Wymagania Sprzętowe</h4>
 <p><strong>Minimalna specyfikacja na stację roboczą</strong>: - <strong>CPU</strong>: Intel i7 lub AMD Ryzen 7 z 8+ rdzeniami - <strong>RAM</strong>: 32GB (64GB zalecane dla dużych modeli) - <strong>GPU</strong>: NVIDIA RTX 3060 lub lepsze z 6GB+ VRAM - <strong>Dysk</strong>: 1TB NVMe SSD + 2TB HDD dla archiwów - <strong>Monitor</strong>: Dwa wyświetlacze 27” przy 1920×1080 minimum - <strong>Sieć</strong>: Gigabit Ethernet dla dostępu do CDE</p>
 <p><strong>Szacowane koszty sprzętu</strong>: - Wysokowydajna stacja robocza: 8.000-12.000 PLN za sztukę - <strong>Razem dla zespołu 3-osobowego</strong>: ~30.000 PLN</p>
 </section>
 <section class="level4" id="infrastruktura">
-<h4 class="anchored" data-anchor-id="infrastruktura">Infrastruktura</h4>
+<h4 data-anchor-id="infrastruktura">Infrastruktura</h4>
 <p><strong>Wymagania sieciowe</strong>: - Internet o wysokiej prędkości: 100+ Mbps dla CDE w chmurze - Pamięć sieciowa lub serwer: 20.000-50.000 PLN jeśli używa się lokalnego CDE - Rozwiązanie backupu: Chmura lub lokalne NAS</p>
 <p><strong>Łączna inwestycja technologiczna Rok 1</strong>: - <strong>Mały zespół (3 osoby)</strong>: 50.000-60.000 PLN - <strong>Średnia firma (10 osób)</strong>: 150.000-200.000 PLN</p>
 <p>Te koszty okazują się stosunkowo skromne dla dużych i średnich firm w porównaniu z potencjalnym zwrotem z inwestycji.</p>
 </section>
 </section>
 <section class="level3" id="szkolenia-fundament-udanego-wdrożenia">
-<h3 class="anchored" data-anchor-id="szkolenia-fundament-udanego-wdrożenia">Szkolenia: Fundament Udanego Wdrożenia</h3>
+<h3 data-anchor-id="szkolenia-fundament-udanego-wdrożenia">Szkolenia: Fundament Udanego Wdrożenia</h3>
 <section class="level4" id="niezbędne-umiejętności-bim">
-<h4 class="anchored" data-anchor-id="niezbędne-umiejętności-bim">Niezbędne Umiejętności BIM</h4>
+<h4 data-anchor-id="niezbędne-umiejętności-bim">Niezbędne Umiejętności BIM</h4>
 <p><strong>Umiejętności techniczne</strong>: - Autorstwo BIM w Revit, ArchiCAD lub Civil 3D - Koordynacja modeli przy użyciu Navisworks lub Solibri - Zarządzanie CDE dla przepływów pracy współpracy - Zrozumienie formatu IFC dla open BIM i wymiany danych - Wykrywanie i rozwiązywanie kolizji - Zgodność ze standardami ISO 19650 i BIM Standard PL</p>
 <p><strong>Umiejętności zarządcze</strong>: - Planowanie wykonania BIM i rozwój BEP - Wymagania informacyjne: EIR, OIR, AIR, PIR - Metodologie koordynacji projektów - Zarządzanie ryzykiem w kontekście BIM - Wiedza umowna obejmująca protokoły BIM i zasady Integrated Project Delivery</p>
 <p><strong>Umiejętności miękkie</strong>: - Mentalność współpracy (BIM wymaga współpracy międzydyscyplinarnej) - Zarządzanie zmianą (prowadzenie transformacji organizacyjnej) - Umiejętności komunikacji (wyjaśnianie BIM klientom i tradycyjnym praktykom)</p>
 <p>Wymiar ludzki konsekwentnie pojawia się jako podstawowa kategoria barier w polskich badaniach.</p>
 </section>
 <section class="level4" id="dostawcy-szkoleń-w-polsce">
-<h4 class="anchored" data-anchor-id="dostawcy-szkoleń-w-polsce">Dostawcy Szkoleń w Polsce</h4>
+<h4 data-anchor-id="dostawcy-szkoleń-w-polsce">Dostawcy Szkoleń w Polsce</h4>
 <p><strong>Studia podyplomowe</strong>: - <strong>Politechnika Rzeszowska</strong>: “Technologia BIM w inwestycjach projektowych i budowlanych” - <strong>Politechnika Warszawska</strong>: “Implementacja BIM w projektowaniu konstrukcyjnym” i “BIM w cyfrowym budownictwie” - <strong>Politechnika Krakowska</strong>: Kursy skoncentrowane na BIM - <strong>Uniwersytety WSB Merito</strong>: “Międzynarodowy BIM Manager” - zaawansowane, wielonarodowe programy</p>
 <p><strong>Krótkoterminowe szkolenia profesjonalne</strong>:</p>
 <p><strong>BIM.EDU.PL</strong>: - Certyfikowane szkolenia z Revit Architecture Poziom 1 i 2 - Revit MEP - Navisworks - Dynamo - BIM 360/Autodesk Construction Cloud - Formaty: Na miejscu i online</p>
@@ -845,7 +837,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Instytut PWN</strong>: - “BIM dla Menedżerów” - 2-dniowe szkolenie online - Skierowane do decydentów - Zarządzanie inwestycjami, analiza ryzyka, Lean construction</p>
 </section>
 <section class="level4" id="koszty-i-harmonogram-szkoleń">
-<h4 class="anchored" data-anchor-id="koszty-i-harmonogram-szkoleń">Koszty i Harmonogram Szkoleń</h4>
+<h4 data-anchor-id="koszty-i-harmonogram-szkoleń">Koszty i Harmonogram Szkoleń</h4>
 <p><strong>Szacowane koszty</strong>: - Kursy krótkie (2-5 dni): 1.500-3.000 PLN za osobę - Studia podyplomowe: ~6.000 PLN za osobę rocznie - <strong>Początkowa inwestycja szkoleniowa dla 3 osób</strong>: 20.000-25.000 PLN</p>
 <p><strong>Zalecana sekwencja szkoleń</strong>:</p>
 <p><strong>Rok 1</strong>: - Podstawy BIM dla całego personelu (budowanie świadomości) - Szkolenia specyficzne dla oprogramowania dla 3-5 kluczowych osób - Certyfikacja BIM Manager dla 1-2 liderów</p>
@@ -854,14 +846,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level3" id="fundamentalne-transformacje-przepływu-pracy">
-<h3 class="anchored" data-anchor-id="fundamentalne-transformacje-przepływu-pracy">Fundamentalne Transformacje Przepływu Pracy</h3>
+<h3 data-anchor-id="fundamentalne-transformacje-przepływu-pracy">Fundamentalne Transformacje Przepływu Pracy</h3>
 <section class="level4" id="tradycyjne-vs.-bim-podejścia">
-<h4 class="anchored" data-anchor-id="tradycyjne-vs.-bim-podejścia">Tradycyjne vs. BIM Podejścia</h4>
+<h4 data-anchor-id="tradycyjne-vs.-bim-podejścia">Tradycyjne vs. BIM Podejścia</h4>
 <p><strong>Tradycyjne podejścia</strong>: - Sekwencyjne fazy projektowania - Rysunki 2D wymieniane przez e-mail lub FTP - Koordynacja ręczna - Późne wykrywanie kolizji - Dokumentacja papierowa - Ograniczona wizualizacja dla interesariuszy</p>
 <p><strong>Podejścia BIM</strong>: - Równoczesne wspólne projektowanie - Centralizowane modele 3D w CDE - Automatyczne wykrywanie kolizji - Wczesna identyfikacja problemów - Cyfrowa dokumentacja - Dostęp dla interesariuszy w czasie rzeczywistym</p>
 </section>
 <section class="level4" id="przyjęcie-common-data-environment">
-<h4 class="anchored" data-anchor-id="przyjęcie-common-data-environment">Przyjęcie Common Data Environment</h4>
+<h4 data-anchor-id="przyjęcie-common-data-environment">Przyjęcie Common Data Environment</h4>
 <p>Stany informacji zgodnie z ISO 19650:</p>
 <ol type="1">
 <li><strong>Work in Progress (WIP)</strong>: Indywidualna praca, nie udostępniana</li>
@@ -872,7 +864,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Reguły CDE</strong>: - Wszystkie informacje projektowe w jednej centralnej lokalizacji - Automatyczna kontrola wersji - Jasno zdefiniowane prawa dostępu zgodne z macierzą RACI - Regularna synchronizacja (codzienna lub cotygodniowa) - Eliminacja załączników e-mail dla danych projektowych</p>
 </section>
 <section class="level4" id="regularne-cykle-koordynacji">
-<h4 class="anchored" data-anchor-id="regularne-cykle-koordynacji">Regularne Cykle Koordynacji</h4>
+<h4 data-anchor-id="regularne-cykle-koordynacji">Regularne Cykle Koordynacji</h4>
 <p><strong>Tygodniowy przepływ pracy</strong>:</p>
 <p><strong>Poniedziałek</strong>: Aktualizacje modeli dyscyplin do CDE w stanie Shared</p>
 <p><strong>Wtorek-Środa</strong>: - Spotkania koordynacyjne (30-60 minut) - Przegląd wyników wykrywania kolizji - Przypisywanie problemów odpowiedzialnym stronom - Priorytetyzacja rozwiązań (krytyczne vs. niekrytyczne)</p>
@@ -881,9 +873,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level3" id="realistyczne-harmonogramy-według-wielkości-firmy">
-<h3 class="anchored" data-anchor-id="realistyczne-harmonogramy-według-wielkości-firmy">Realistyczne Harmonogramy Według Wielkości Firmy</h3>
+<h3 data-anchor-id="realistyczne-harmonogramy-według-wielkości-firmy">Realistyczne Harmonogramy Według Wielkości Firmy</h3>
 <section class="level4" id="małe-firmy-5-20-osób-18-24-miesięcy">
-<h4 class="anchored" data-anchor-id="małe-firmy-5-20-osób-18-24-miesięcy">Małe Firmy (5-20 osób): 18-24 miesięcy</h4>
+<h4 data-anchor-id="małe-firmy-5-20-osób-18-24-miesięcy">Małe Firmy (5-20 osób): 18-24 miesięcy</h4>
 <ul>
 <li><strong>Miesiące 1-3</strong>: Przygotowanie - Ocena, strategia, szkolenia podstawowe</li>
 <li><strong>Miesiące 4-9</strong>: Pilot - Pierwszy projekt BIM, operacjonalizacja CDE</li>
@@ -893,7 +885,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level4" id="średnie-firmy-20-100-osób-12-18-miesięcy">
-<h4 class="anchored" data-anchor-id="średnie-firmy-20-100-osób-12-18-miesięcy">Średnie Firmy (20-100 osób): 12-18 miesięcy</h4>
+<h4 data-anchor-id="średnie-firmy-20-100-osób-12-18-miesięcy">Średnie Firmy (20-100 osób): 12-18 miesięcy</h4>
 <ul>
 <li><strong>Miesiące 1-2</strong>: Przygotowanie - Ocena, zatwierdzenie przez kierownictwo</li>
 <li><strong>Miesiące 3-6</strong>: Początkowe wdrożenie - 2-3 projekty pilotażowe, szkolenie 10+ personelu</li>
@@ -902,7 +894,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 </section>
 <section class="level4" id="duże-firmy-100-osób-24-36-miesięcy">
-<h4 class="anchored" data-anchor-id="duże-firmy-100-osób-24-36-miesięcy">Duże Firmy (100+ osób): 24-36 miesięcy</h4>
+<h4 data-anchor-id="duże-firmy-100-osób-24-36-miesięcy">Duże Firmy (100+ osób): 24-36 miesięcy</h4>
 <ul>
 <li><strong>Miesiące 1-6</strong>: Strategia - Kompleksowa ocena, planowanie departament po departamencie</li>
 <li><strong>Miesiące 7-12</strong>: Departamenty pilotażowe - Pełne możliwości BIM w 2-3 departamentach</li>
@@ -913,9 +905,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="wsparcie-rządu-aktywność-bez-wpływu">
-<h2 class="anchored" data-anchor-id="wsparcie-rządu-aktywność-bez-wpływu">Wsparcie Rządu: Aktywność Bez Wpływu</h2>
+<h2 data-anchor-id="wsparcie-rządu-aktywność-bez-wpływu">Wsparcie Rządu: Aktywność Bez Wpływu</h2>
 <section class="level3" id="strategia-narodowa-i-zasoby">
-<h3 class="anchored" data-anchor-id="strategia-narodowa-i-zasoby">Strategia Narodowa i Zasoby</h3>
+<h3 data-anchor-id="strategia-narodowa-i-zasoby">Strategia Narodowa i Zasoby</h3>
 <p><strong>Mapa drogowa i strategia</strong>: Opublikowana w lipcu 2020 roku przez Ministerstwo Rozwoju z finansowaniem ze Structural Reform Support Service Komisji Europejskiej i PwC jako partnerem konsultingowym. Kompleksowa mapa drogowa obejmująca implementację 2021-2030 zawiera obszerne macierze odnoszące się do:</p>
 <ul>
 <li>MacroBIM dla programowania inwestycyjnego</li>
@@ -939,12 +931,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Postęp w kierunku tych celów pozostaje niejasny na listopad 2025.</p>
 </section>
 <section class="level3" id="rozwój-standardów">
-<h3 class="anchored" data-anchor-id="rozwój-standardów">Rozwój Standardów</h3>
+<h3 data-anchor-id="rozwój-standardów">Rozwój Standardów</h3>
 <p><strong>BIM Standard PL</strong>: Rozpoczęty w 2018 z deweloperami w tym PZITB, SARP, PZPB i główni wykonawcy (Budimex, Skanska, Warbud, Porr). Status pozostaje propozycją do oceny rynkowej, a nie oficjalnym mandatem. Treść obejmuje kompleksowy podręcznik BIM z materiałami edukacyjnymi skierowanymi do inwestycji sektora publicznego.</p>
 <p><strong>Członkostwo w EU BIM Task Group</strong>: Polska postępuje w pracy w kierunku zgodności ISO 19650, ale nie istnieją jeszcze polskie specyficzne obowiązkowe standardy.</p>
 </section>
 <section class="level3" id="godnie-zauważalnie-nieobecne-wsparcie-finansowe">
-<h3 class="anchored" data-anchor-id="godnie-zauważalnie-nieobecne-wsparcie-finansowe">Godnie Zauważalnie Nieobecne Wsparcie Finansowe</h3>
+<h3 data-anchor-id="godnie-zauważalnie-nieobecne-wsparcie-finansowe">Godnie Zauważalnie Nieobecne Wsparcie Finansowe</h3>
 <p><strong>Obecnie brak</strong>: - Bezpośrednie dotacje na oprogramowanie BIM lub szkolenia - Granty wspierające adopcję BIM przez MŚP - Zwolnienia podatkowe lub zachęty</p>
 <p><strong>Dostępne</strong>: - Fundusze UE przez SRSS dla projektów rządowych - Finansowanie badań wspiera programy uniwersyteckie BIM</p>
 <p><strong>Planowane wsparcie</strong> (zgodnie z planem finansowym 2025-2030, w opracowaniu): - Pomoc dla małych i średnich firm - Modernizacja infrastruktury technologicznej - Finansowanie edukacji i szkoleń</p>
@@ -952,15 +944,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="komentarz-ekspertów-realistyczne-oczekiwania">
-<h2 class="anchored" data-anchor-id="komentarz-ekspertów-realistyczne-oczekiwania">Komentarz Ekspertów: Realistyczne Oczekiwania</h2>
+<h2 data-anchor-id="komentarz-ekspertów-realistyczne-oczekiwania">Komentarz Ekspertów: Realistyczne Oczekiwania</h2>
 <section class="level3" id="głosy-z-branży">
-<h3 class="anchored" data-anchor-id="głosy-z-branży">Głosy z Branży</h3>
+<h3 data-anchor-id="głosy-z-branży">Głosy z Branży</h3>
 <p><strong>Arkadiusz Leśko</strong>, Dyrektor Techniczny Arkance Systems Polska: &gt; “Bardzo dużo zależy od ludzi organizujących przetarg. Polska na poziomie krajowym nie ma obowiązkowych standardów związanych z BIM i nie ma wytycznych dla zamówień publicznych, jak przeprowadzać przetarg wykorzystując BIM. Polskie firmy mają kapitał ludzki zdolny do realizacji najbardziej wymagających projektów z wykorzystaniem technologii BIM, i robią to na projektach poza Polską. Nadszedł czas, aby wykorzystać ten potencjał w polskich projektach.”</p>
 <p><strong>Maciej Zuber</strong>, Architekt, członek Grupy Roboczej BIM (2022): &gt; “Pytanie nie powinno brzmieć, czy nakazać BIM przez prawo, ale od kiedy. Prędzej czy później zostanie narzucone przez optymalizację kosztów.”</p>
 <p>Ta perspektywa sugeruje, że siły rynkowe mogą ostatecznie napędzać adopcję nawet bez mandatów prawnych.</p>
 </section>
 <section class="level3" id="wnioski-badań-akademickich">
-<h3 class="anchored" data-anchor-id="wnioski-badań-akademickich">Wnioski Badań Akademickich</h3>
+<h3 data-anchor-id="wnioski-badań-akademickich">Wnioski Badań Akademickich</h3>
 <p>Badania opublikowane w MDPI w 2024 roku stwierdziły: &gt; “Terminy podane w mapie drogowej 2020 dla obowiązkowego BIM, 2025 dla dużych inwestycji publicznych powyżej 10 milionów euro i 2030 dla wszystkich inwestycji publicznych, wydają się nie do utrzymania. <strong>Realistyczny termin to 2035 rok</strong>, jeśli decyzje zostaną podjęte już teraz.”</p>
 <p>Badania dalej zauważyły: &gt; “Ciągła niepewność i brak decyzji rządowych w sprawie mandatu BIM w sektorze budowlanym wywołuje obawy nie tylko wśród przedsiębiorstw, ale także zamawiających publicznych.”</p>
 <p><strong>Analiza SWOT</strong> (2020): &gt; “Trudno liczyć na szybką dynamikę zmian w Polsce we wdrażaniu BIM w przemyśle budowlanym.”</p>
@@ -970,13 +962,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="wnioski-przygotuj-się-teraz-na-nieuchronne-mandaty">
-<h2 class="anchored" data-anchor-id="wnioski-przygotuj-się-teraz-na-nieuchronne-mandaty">Wnioski: Przygotuj Się Teraz na Nieuchronne Mandaty</h2>
+<h2 data-anchor-id="wnioski-przygotuj-się-teraz-na-nieuchronne-mandaty">Wnioski: Przygotuj Się Teraz na Nieuchronne Mandaty</h2>
 <p>Polska trajektoria BIM 2030 łączy ambitne cele polityczne z opóźnieniami wdrożeniowymi i lukami regulacyjnymi. Ramy prawne umożliwiają, ale nie nakazują adopcji BIM, tworząc strategiczną niepewność dla firm budowlanych oceniających znaczące inwestycje w technologię, szkolenia i transformację procesów. Obecne wskaźniki adopcji między 12-43% w zależności od metodologii pomiaru ujawniają przemysł budowlany nieprzygotowany na uniwersalne obowiązkowe wymagania w ciągu pięciu lat.</p>
 <p>Infrastruktura techniczna istnieje poprzez adopcję ISO 19650, dostępne szablony z BIM Standard PL i dojrzałe międzynarodowe platformy oprogramowania. Instytucje edukacyjne i dostawcy szkoleń oferują ścieżki certyfikacji. Organizacje zawodowe zapewniają platformy uczenia się rówieśniczego i rzecznictwa. Polscy profesjonaliści budowlani wykazują możliwości BIM w projektach międzynarodowych.</p>
 <p><strong>Brakujące elementy to obowiązkowe wymagania, mechanizmy egzekucji, zachęty finansowe i ujednolicone standardy krajowe.</strong></p>
 <p>Konsensus ekspertów sugeruje, że 2035 rok stanowi realistyczny harmonogram dla uniwersalnej obowiązkowej adopcji, uznając, że cele 2030 mogą okazać się nie do utrzymania bez natychmiastowego działania rządu. To pięcioletnie przedłużenie zapewnia przestrzeń do oddychania dla firm, ale nie powinno zachęcać do samozadowolenia. <strong>Wcześni adoptorzy zdominują duże projekty publiczne, gdy obowiązkowe wymagania w końcu nadejdą</strong>, posiadając dopracowane procesy, wyszkolony personel, zbudowane portfela projektowe i ustalone przewagi konkurencyjne.</p>
 <section class="level3" id="dlaczego-działać-teraz-mimo-niepewności">
-<h3 class="anchored" data-anchor-id="dlaczego-działać-teraz-mimo-niepewności">Dlaczego Działać Teraz, Mimo Niepewności</h3>
+<h3 data-anchor-id="dlaczego-działać-teraz-mimo-niepewności">Dlaczego Działać Teraz, Mimo Niepewności</h3>
 <ol type="1">
 <li><p><strong>Przewaga wczesnego adopta</strong>: Firmy z dojrzałymi możliwościami BIM będą wygrywać największe przetargi, gdy wymogi staną się obowiązkowe</p></li>
 <li><p><strong>Harmonogram wdrożenia</strong>: 12-24 miesiące do pełnej możliwości oznacza rozpoczęcie teraz dla gotowości 2025-2030</p></li>
@@ -987,7 +979,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ol>
 </section>
 <section class="level3" id="obowiązki-według-interesariuszy">
-<h3 class="anchored" data-anchor-id="obowiązki-według-interesariuszy">Obowiązki według Interesariuszy</h3>
+<h3 data-anchor-id="obowiązki-według-interesariuszy">Obowiązki według Interesariuszy</h3>
 <p>Choć nie są jeszcze prawnie zdefiniowane, proponowane obowiązki według BIM Standard PL obejmują:</p>
 <p><strong>Zamawiający i klienci</strong>: - Definiowanie OIR, AIR, EIR - Określanie wymagań zarządzania informacją - Zapewnienie specyfikacji CDE</p>
 <p><strong>Projektanci i architekci</strong>: - Produkcja modeli informacyjnych zgodnych z EIR - Koordynacja międzydyscyplinarna - Zapewnienie jakości i dokładności modelu</p>
@@ -995,85 +987,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Nowe role</strong> (nieformalne): - <strong>BIM Manager</strong>: Nadzór nad strategią i zgodność - <strong>BIM Coordinator</strong>: Koordynacja techniczna i wykrywanie kolizji - <strong>Information Manager</strong>: Administracja CDE</p>
 </section>
 </section>
-</div>
 <section class="level2" id="potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030">
-<h2 class="anchored" data-anchor-id="potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030">Potrzebujesz Pomocy w Przygotowaniu do BIM 2030?</h2>
-<div class="cta-section">
+<h2 data-anchor-id="potrzebujesz-pomocy-w-przygotowaniu-do-bim-2030">Potrzebujesz Pomocy w Przygotowaniu do BIM 2030?</h2>
+<div class="bim-reading-callout">
 <p>BIM Takeoff łączy 20 lat doświadczenia międzynarodowego ze znajomością polskiego rynku, oferując kompleksowe wsparcie w przygotowaniu Państwa organizacji do nadchodzących wymagań BIM.</p>
 <section class="level3" id="nasze-usługi">
-<h3 class="anchored" data-anchor-id="nasze-usługi">Nasze Usługi</h3>
-<div class="feature-grid">
-<div class="feature-card">
+<h3 data-anchor-id="nasze-usługi">Nasze Usługi</h3>
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Ocena Gotowości BIM</strong></p>
 <p>Audyt możliwości i mapa drogowa wdrożenia</p>
 </div>
-<div class="feature-card">
+<div class="bim-reading-note">
 <p><strong>Strategia Implementacji</strong></p>
 <p>Planowanie technologii, procesów i szkoleń zespołu</p>
 </div>
-<div class="feature-card">
+<div class="bim-reading-note">
 <p><strong>Wsparcie Projektu Pilotażowego</strong></p>
 <p>Doradztwo w pierwszym projekcie BIM z przygotowaniem EIR i BEP</p>
 </div>
-<div class="feature-card">
+<div class="bim-reading-note">
 <p><strong>Zgodność ISO 19650</strong></p>
 <p>Wdrożenie międzynarodowych standardów w polskim kontekście</p>
 </div>
-<div class="feature-card">
+<div class="bim-reading-note">
 <p><strong>Kosztorysowanie BIM 5D</strong></p>
 <p>Zaawansowane usługi kosztowe i harmonogramowanie 4D</p>
 </div>
 </div>
 </section>
 <section class="level3" id="dlaczego-bim-takeoff">
-<h3 class="anchored" data-anchor-id="dlaczego-bim-takeoff">Dlaczego BIM Takeoff?</h3>
+<h3 data-anchor-id="dlaczego-bim-takeoff">Dlaczego BIM Takeoff?</h3>
 <p><strong>Dwadzieścia lat pracy</strong> na rynkach UK i Australii • <strong>Zgodność z ISO 19650</strong> • <strong>Znajomość polskich standardów KNR/KNNR</strong> • <strong>Praktyczne wdrożenie</strong>, nie tylko teoria</p>
 </section>
 </div>
-<!-- Contact Section -->
-<section style="padding: 80px 20px; background: linear-gradient(135deg, #2C2C2C 0%, #1a1a1a 100%); margin-top: 60px;">
-<div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-<h2 class="fw-bold mb-4 anchored" style="color: #FFFFFF; font-size: 2.5rem;">Zapraszamy do Kontaktu</h2>
-<p style="color: #E0E0E0; font-size: 1.2rem; margin-bottom: 40px;">
-      Umów bezpłatną 30-minutową konsultację, podczas której omówimy Państwa potrzeby i przedstawimy plan przygotowania do BIM 2030.
-    </p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 40px;">
-<div>
-<div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i>
-</div>
-<a href="tel:+48508209313" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          +48 508 209 313
-        </a>
-</div>
-<div>
-<div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-envelope-fill"></i>
-</div>
-<a href="mailto:info@bimtakeoff.com" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          info@bimtakeoff.com
-        </a>
-</div>
-<div>
-<div style="color: #FF9900; font-size: 2rem; margin-bottom: 10px;">
-<i aria-hidden="true" class="bi bi-globe"></i>
-</div>
-<a href="https://bimtakeoff.com" style="color: #FF9900; font-size: 1.2rem; font-weight: 600; text-decoration: none;">
-          bimtakeoff.com
-        </a>
+<div class="bim-reading-contact">
+<h2>
+Zapraszamy do Kontaktu
+</h2>
+<p>Umów bezpłatną 30-minutową konsultację, podczas której omówimy Państwa potrzeby i przedstawimy plan przygotowania do BIM 2030.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> · <a href="https://bimtakeoff.com">bimtakeoff.com</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../kontakt.html">Umów Konsultację</a> <a class="bim-reading-link" href="tel:+48508209313">Zadzwoń Teraz</a></p>
 </div>
 </div>
-<div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 40px;">
-<a class="btn btn-primary" href="../kontakt.html" style="background: #FF9900; border: none; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
-        Umów Konsultację
-      </a>
-<a class="btn btn-outline-light" href="tel:+48508209313" style="border: 2px solid #FFFFFF; padding: 15px 40px; font-size: 1.1rem; font-weight: 600; border-radius: 8px; text-decoration: none; color: #FFFFFF; display: inline-block;">
-        Zadzwoń Teraz
-      </a>
-</div>
-</div>
-</section>
-<div class="container">
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1089,10 +1046,11 @@ O tym przewodniku
 <p><strong>Źródła</strong>: Ministerstwo Rozwoju i Technologii, buildingSMART Polska, MDPI Research, European Construction Observatory, PwC Analysis, BIM Standard PL</p>
 </div>
 </div>
+</section>
 <section class="level2" id="dodatkowe-zasoby">
-<h2 class="anchored" data-anchor-id="dodatkowe-zasoby">Dodatkowe Zasoby</h2>
+<h2 data-anchor-id="dodatkowe-zasoby">Dodatkowe Zasoby</h2>
 <section class="level3" id="przydatne-linki">
-<h3 class="anchored" data-anchor-id="przydatne-linki">Przydatne Linki</h3>
+<h3 data-anchor-id="przydatne-linki">Przydatne Linki</h3>
 <ul>
 <li><a href="https://www.gov.pl/web/rozwoj-technologia">Ministerstwo Rozwoju i Technologii - BIM</a></li>
 <li><a href="https://www.plbim.org/">BIM Standard PL</a></li>
@@ -1100,7 +1058,7 @@ O tym przewodniku
 </ul>
 </section>
 <section class="level3" id="dokumenty-do-pobrania">
-<h3 class="anchored" data-anchor-id="dokumenty-do-pobrania">Dokumenty do Pobrania</h3>
+<h3 data-anchor-id="dokumenty-do-pobrania">Dokumenty do Pobrania</h3>
 <ul>
 <li><a href="https://www.gov.pl/web/rozwoj-technologia/mapa-drogowa-dla-wdrozenia-metodyki-bim-w-zamowieniach-publicznych">Mapa drogowa cyfryzacji procesu budowlanego</a> (Ministerstwo Rozwoju, 2020)</li>
 <li><a href="https://www.gov.pl/web/rozwoj-technologia/cyfryzacja-procesu-budowlanego---szablony-dokumentow-bim">Szablony EIR i BEP</a> (BIM Standard PL)</li>
@@ -1109,29 +1067,12 @@ O tym przewodniku
 </ul>
 </section>
 </section>
-</div>
-<style>
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-  transition: all 0.3s ease;
-}
-
-@media (max-width: 768px) {
-  .display-4 {
-    font-size: 2rem !important;
-  }
-  
-  h1 {
-    font-size: 2rem !important;
-  }
-  
-  .hero-subtitle {
-    font-size: 1.1rem !important;
-  }
-}
-</style>
+<section class="level2 bim-reading-next" id="czytaj-także">
+<h2 data-anchor-id="czytaj-także">Czytaj także</h2>
+<p><a class="bim-reading-link" href="../zasoby/publikacje/index.html">Wszystkie publikacje</a></p>
 </section>
+</div>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1153,13 +1094,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1556,18 +1490,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

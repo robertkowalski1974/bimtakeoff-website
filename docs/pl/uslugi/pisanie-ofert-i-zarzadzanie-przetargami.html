@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -66,23 +65,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -198,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Pisanie Ofert i Zarządzanie Przetargami | Wygraj Przetargi" property="og:title"/>
-<meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -209,74 +207,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Z jakim wyprzedzeniem należy się zgłosić, aby uzyskać wsparcie w przetargu?",
+      "name": "Czy przygotujecie samą część techniczną?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Idealnie 3-4 tygodnie na kompleksowy przetarg. Jednak rutynowo obsługujemy pilne możliwości z 2-tygodniowym wyprzedzeniem. Przy wyjątkowo napiętych terminach (7 dni lub mniej), możemy zapewnić ukierunkowane wsparcie w konkretnych elementach, jak wycena czy kontrola zgodności, chociaż pełna obsługa jest wyzwaniem."
+        "text": "Tak. Potrzebujemy informacji o zakresie, sposobie realizacji i harmonogramie, które mają znaleźć się w odpowiedziach."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie pomóc nam wygrać konkurencyjne przetargi, gdzie nie jesteśmy najtańsi?",
+      "name": "Z jakim wyprzedzeniem się zgłosić?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Większość przetargów punktuje jakość obok ceny (na przykład 60/40 albo 70/30). Piszemy część techniczną tak, aby odpowiadała dokładnie na punktowane kryteria, zamiast opisywać firmę ogólnie. Tam, gdzie kryteria jakościowe ważą dużo, oferta droższa od najtańszej nadal bywa wybierana – decyduje różnica punktowa, a nie sama cena."
+        "text": "Prześlij termin, kryteria i obecny stan dokumentacji. Na tej podstawie potwierdzimy, co możemy przygotować."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy musimy dzielić się z Wami pełnym rozpisaniem kosztów?",
+      "name": "Czy wspieracie mniejsze firmy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Niekoniecznie. Dla usług wyceny, tak, potrzebujemy pełnej przejrzystości do weryfikacji dokładności. Dla samego pisania technicznego możemy pracować z Waszym podsumowaniem cenowym i stawkami netto bez widzenia rozbicia marży. Standardowo podpisujemy umowy NDA i traktujemy wszystkie informacje klientów z absolutną poufnością."
+        "text": "Tak. Możemy sprawdzić gotową ofertę, przygotować wybrane odpowiedzi lub uporządkować całą część techniczną."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy obiecujecie, że wygram przetarg?",
+      "name": "Czy pomagacie przy umowach ramowych?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Nie. O wyniku decyduje cena, pole konkurencyjne i relacja z zamawiającym – tego nie kontrolujemy. Kontrolujemy to, czy oferta jest kompletna, zgodna z wymaganiami formalnymi, policzona z dokumentacji i napisana pod kryteria oceny. Wyniki przetargów klientów obejmuje poufność, więc nie publikujemy statystyk wygranych."
+        "text": "Tak. Porządkujemy dowody zdolności wykonawcy i dopasowujemy je do wymagań poszczególnych części zamówienia."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie pomóc z aplikacjami ramowymi i długoterminowymi nominacjami?",
+      "name": "Czy pomagacie po złożeniu oferty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Wniosek do umowy ramowej wymaga innego podejścia niż oferta na jeden projekt: liczy się wykazanie powtarzalnych zdolności, zasobów i historii realizacji, a nie rozwiązanie dla konkretnego placu. Przygotowujemy takie wnioski dla postępowań krajowych i zagranicznych, w tym systemów DPS i nominacji panelowych."
+        "text": "Możemy wesprzeć przygotowanie wyjaśnień i przekazanie przyjętych założeń zespołowi robót."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy pracujecie z mniejszymi wykonawcami i MŚP?",
+      "name": "Jak ustalacie cenę?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Mniejszy wykonawca zwykle nie ma własnego działu ofert, a musi konkurować z tymi, którzy go mają. Najczęściej zamawiane są u nas dwie części: wycena z przedmiarem i narracja techniczna. Zakres dopasowujemy do wielkości postępowania."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Co się dzieje, jeśli wygramy? Czy zapewniacie wsparcie poprozetargowe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak! Wielu klientów angażuje nas do usług poprozetargowych, w tym szczegółowego planowania kosztów, wdrażania inżynierii wartości, wyceny zleceń zmian, wniosków o płatność postępu i negocjacji końcowego rozliczenia. Możemy również zapewnić bieżącą koordynację BIM i wsparcie kosztorysowe przez cały czas realizacji projektu."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie pomóc zidentyfikować odpowiednie możliwości przetargowe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak. Oferujemy usługi monitorowania przetargów, gdzie monitorujemy platformy ogłoszeń kontraktowych (Find a Tender, Contracts Finder, portale sektorowe) w poszukiwaniu możliwości dopasowanych do Waszych możliwości. Dostarczamy tygodniowe podsumowania z rekomendacjami dotyczącymi udziału w przetargu, oszczędzając Waszemu zespołowi godzin wyszukiwania i pozwalając skupić się na możliwościach o wysokim prawdopodobieństwie."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Ile kosztują usługi pisania ofert?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Po przesłaniu dokumentów przetargowych odpowiadamy w ciągu jednego dnia roboczego."
+        "text": "Podajemy cenę za uzgodniony zakres przed rozpoczęciem pracy."
       }
     }
   ]
@@ -444,7 +418,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -523,501 +503,135 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="profesjonalne-pisanie-ofert-i-zarządzanie-przetargami">
-<h1>Profesjonalne Pisanie Ofert i Zarządzanie Przetargami</h1>
-<section class="level3" id="wygraj-więcej-przetargów-z-kompletnymi-zgodnymi-ofertami">
-<h3 class="anchored" data-anchor-id="wygraj-więcej-przetargów-z-kompletnymi-zgodnymi-ofertami">Wygraj Więcej Przetargów z Kompletnymi, Zgodnymi Ofertami</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Kompletna, zgodna oferta złożona w terminie.<br/>
-Od wyceny po narrację techniczną.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kompletne pakiety przetargowe</strong> - Doskonałość techniczna i komercyjna
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Konkurencyjne ceny</strong> - Równowaga między marżą a prawdopodobieństwem wygranej
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Szybka realizacja</strong> - Dotrzymanie napiętych terminów składania ofert
-</p>
+<div class="folio">
+<header class="folio-opening art-bid">
+<div class="folio-copy">
+<span aria-hidden="true" id="profesjonalne-pisanie-ofert-i-zarządzanie-przetargami"></span>
+<div class="micro slash">Dokumentacja ofertowa</div>
+<h1>Przygotowanie ofert i obsługa przetargów budowlanych<span>.</span></h1>
+<p>Porządkujemy wymagania, opracowujemy część techniczną i sprawdzamy kompletność dokumentacji przed zatwierdzeniem oferty przez wykonawcę.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów dokumentację ofertową <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="wygraj-więcej-przetargów-z-kompletnymi-zgodnymi-ofertami"></span>
+<span aria-hidden="true" id="dlaczego-większość-przetargów-przegrywa-przed-oceną"></span>
+<span aria-hidden="true" id="typowe-błędy-w-ofertach"></span>
+<span aria-hidden="true" id="koszt-słabych-ofert"></span>
+<span aria-hidden="true" id="nasze-profesjonalne-rozwiązanie-ofertowe"></span>
+<span aria-hidden="true" id="nasze-kompleksowe-usługi-przetargowe"></span>
+<span aria-hidden="true" id="kompleksowe-wsparcie-przetargowe"></span>
+<span aria-hidden="true" id="analiza-opłacalności-udziału"></span>
+<span aria-hidden="true" id="strategia-cenowa"></span>
+<span aria-hidden="true" id="pisanie-techniczne"></span>
+<span aria-hidden="true" id="zarządzanie-zgodnością"></span>
+<span aria-hidden="true" id="planowanie-harmonogramu"></span>
+<span aria-hidden="true" id="wsparcie-prezentacji"></span>
+<span aria-hidden="true" id="nasz-sprawdzony-6-etapowy-proces-przetargowy"></span>
+<span aria-hidden="true" id="etap-1-szybka-ocena-możliwości"></span>
+<span aria-hidden="true" id="etap-2-planowanie-oferty-i-zebranie-zespołu"></span>
+<span aria-hidden="true" id="etap-3-opracowanie-rozwiązania-technicznego"></span>
+<span aria-hidden="true" id="etap-4-wycena-komercyjna"></span>
+<span aria-hidden="true" id="etap-5-przegląd-i-dopracowanie-oferty"></span>
+<span aria-hidden="true" id="etap-6-złożenie-i-prezentacja"></span>
+<span aria-hidden="true" id="typy-przetargów-które-wspieramy"></span>
+<span aria-hidden="true" id="przetargi-generalnego-wykonawcy"></span>
+<span aria-hidden="true" id="przetargi-na-pakiety-branżowe"></span>
+<span aria-hidden="true" id="aplikacje-ramowe"></span>
+<span aria-hidden="true" id="zamówienia-publiczne"></span>
+<span aria-hidden="true" id="przetargi-międzynarodowe"></span>
+<span aria-hidden="true" id="możliwości-sektora-prywatnego"></span>
+<span aria-hidden="true" id="co-jest-zawarte-w-naszych-usługach-przetargowych"></span>
+<span aria-hidden="true" id="pełne-zarządzanie-przetargiem"></span>
+<span aria-hidden="true" id="opcjonalne-ulepszenia"></span>
+<h2>Ustalmy, co trzeba wykazać w ofercie</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="dlaczego-większość-przetargów-przegrywa-przed-oceną">
-<h2 class="anchored" data-anchor-id="dlaczego-większość-przetargów-przegrywa-przed-oceną">Dlaczego Większość Przetargów Przegrywa Przed Oceną</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="typowe-błędy-w-ofertach" style="">
-<h3 class="anchored" data-anchor-id="typowe-błędy-w-ofertach">Typowe Błędy w Ofertach</h3>
-<p>Wykonawcy tracą szansę na wygranie przetargów przez błędy, którym można zapobiec:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Niezgodne oferty (automatycznie odrzucone)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Ogólne odpowiedzi skopiowane z poprzednich ofert
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Błędy i braki w wycenie
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Słabe narracje techniczne
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Pośpiech w ostatniej chwili obniża jakość
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Brak pozycjonowania konkurencyjnego lub różnicowania
-</p>
-</div>
-<section class="level4 callout-box" id="koszt-słabych-ofert" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="koszt-słabych-ofert">Koszt słabych ofert</h4>
-<p>Oferta odrzucona na weryfikacji formalnej nigdy nie trafia do oceny merytorycznej – cena nie ma wtedy znaczenia. Wśród ofert dopuszczonych przegrywa ta, która odpowiada ogólnikami na pytania punktowane szczegółowo.</p>
-</section>
-</section>
-<section class="level3" id="nasze-profesjonalne-rozwiązanie-ofertowe" style="">
-<h3 class="anchored" data-anchor-id="nasze-profesjonalne-rozwiązanie-ofertowe">Nasze Profesjonalne Rozwiązanie Ofertowe</h3>
-<p>Strategiczne, zgodne oferty, które wygrywają:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kompletność formalna</strong> - lista kontrolna wymagań obowiązkowych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Odpowiedzi na zamówienie</strong> - dostosowane do kryteriów oceny
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dokładna wycena</strong> - zweryfikowane ilości i stawki
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Przekonujące narracje</strong> - demonstracja możliwości
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Wczesne przygotowanie</strong> - jakość ponad pośpiech
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Strategia konkurencyjna</strong> - pozycjonowanie wobec rywali
-</p>
+<div>
+<p>Z SWZ lub zaproszenia do składania ofert tworzymy wykaz wymagań, załączników, terminów i odpowiedzialności. Przygotowujemy opis sposobu realizacji, harmonogram, plan organizacji robót i odpowiedzi na oceniane kryteria na podstawie materiałów wykonawcy. Dla każdej odpowiedzi wskazujemy źródło danych.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Oferta na roboty w czynnym budynku</h2>
+<figure aria-hidden="true" class="folio-sketch art-bid figure"></figure>
+</div>
+<div>
+<p>Zamawiający wymaga opisu, jak wykonawca utrzyma dojście do czynnych pomieszczeń. Z planu robót i harmonogramu bierzemy kolejność zmian dostępu, sposób oznakowania i warunki przekazania kolejnego etapu. Opis odsyła do planu z zaznaczoną trasą.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie do zespołu wykonawcy.</strong> Czy zarządca potwierdził trasę dojścia i godziny dostaw? Wpisujemy wymagane uzgodnienie do listy otwartych pozycji przed zatwierdzeniem oferty.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="nasze-kompleksowe-usługi-przetargowe">
-<h2 class="anchored" data-anchor-id="nasze-kompleksowe-usługi-przetargowe">Nasze Kompleksowe Usługi Przetargowe</h2>
-<section class="level3" id="kompleksowe-wsparcie-przetargowe" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="kompleksowe-wsparcie-przetargowe">Kompleksowe Wsparcie Przetargowe</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="analiza-opłacalności-udziału" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="analiza-opłacalności-udziału"><i aria-hidden="true" class="bi bi-clipboard-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Analiza Opłacalności Udziału</h4>
-<p><strong>Wsparcie Decyzji Przedprzetargowej</strong></p>
-<ul>
-<li>Dopasowanie wielkości i złożoności projektu</li>
-<li>Relacje z klientem i historia płatności</li>
-<li>Ocena krajobrazu konkurencyjnego</li>
-<li>Sprawdzenie dostępności zasobów</li>
-<li>Oczekiwana marża vs ryzyko</li>
-<li>Ocena zgodności strategicznej</li>
-</ul>
-<p><strong>Rezultat:</strong> Rekomendacja czy przystąpić do przetargu z uzasadnieniem</p>
-</section>
-<section class="level4" id="strategia-cenowa" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="strategia-cenowa"><i aria-hidden="true" class="bi bi-calculator" style="color: var(--bim-orange); margin-right: 12px;"></i>Strategia Cenowa</h4>
-<p><strong>Kompleksowa Wycena</strong></p>
-<ul>
-<li>Przygotowanie Przedmiaru Robót (Bill of Quantities)</li>
-<li>Weryfikacja stawek materiałowych i robocizny</li>
-<li>Zarządzanie ofertami podwykonawców</li>
-<li>Modelowanie kosztów robót przygotowawczych</li>
-<li>Kalkulacja rezerwy na ryzyko</li>
-<li>Analiza optymalizacji marży</li>
-</ul>
-<p><strong>Rezultat:</strong> Kompletne zestawienie kosztów z ścieżką audytu</p>
-</section>
-<section class="level4" id="pisanie-techniczne" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="pisanie-techniczne"><i aria-hidden="true" class="bi bi-file-earmark-text" style="color: var(--bim-orange); margin-right: 12px;"></i>Pisanie Techniczne</h4>
-<p><strong>Przekonujące Narracje</strong></p>
-<ul>
-<li>Opisy metod i harmonogramy</li>
-<li>Plany BHP</li>
-<li>Procedury zapewnienia jakości</li>
-<li>Zarządzanie środowiskowe</li>
-<li>Studia przypadków i CV</li>
-<li>Innowacje i inżynieria wartości</li>
-</ul>
-<p><strong>Rezultat:</strong> Profesjonalne opracowanie techniczne</p>
-</section>
-<section class="level4" id="zarządzanie-zgodnością" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="zarządzanie-zgodnością"><i aria-hidden="true" class="bi bi-list-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Zarządzanie Zgodnością</h4>
-<p><strong>Zapewnienie Zgodności</strong></p>
-<ul>
-<li>Lista kontrolna wymagań obowiązkowych</li>
-<li>Weryfikacja kompletności dokumentów</li>
-<li>Zgodność formatu i struktury</li>
-<li>Śledzenie terminów i składania</li>
-<li>Kontrola jakości</li>
-<li>Ostateczna kontrola przed złożeniem</li>
-</ul>
-<p><strong>Rezultat:</strong> W pełni zgodny pakiet przetargowy</p>
-</section>
-<section class="level4" id="planowanie-harmonogramu" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="planowanie-harmonogramu"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Planowanie Harmonogramu</h4>
-<p><strong>Realistyczne Harmonogramy</strong></p>
-<ul>
-<li>Szczegółowy harmonogram budowy</li>
-<li>Analiza ścieżki krytycznej</li>
-<li>Obciążenie i wyrównywanie zasobów</li>
-<li>Dostosowanie kamieni milowych do potrzeb klienta</li>
-<li>Rezerwy na ryzyko i awaryjne</li>
-<li>Planowanie etapów i logistyki</li>
-</ul>
-<p><strong>Rezultat:</strong> Profesjonalny harmonogram MS Project/P6</p>
-</section>
-<section class="level4" id="wsparcie-prezentacji" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="wsparcie-prezentacji"><i aria-hidden="true" class="bi bi-people-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Wsparcie Prezentacji</h4>
-<p><strong>Profesjonalna Prezentacja</strong></p>
-<ul>
-<li>Przygotowanie prezentacji</li>
-<li>Opracowanie kluczowych przekazów</li>
-<li>Przewidywanie pytań oceniających</li>
-<li>Próbne wywiady</li>
-<li>Materiały wizualne i grafika</li>
-<li>Instruktaż i coaching zespołu</li>
-</ul>
-<p><strong>Rezultat:</strong> Zwycięska prezentacja i pewny zespół</p>
-</section>
+<section class="folio-section" id="umowy-ramowe">
+<div>
+<h2>Postępowania wieloetapowe i umowy ramowe</h2>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Wybierz poszczególne usługi lub zaangażuj nas w kompleksowe zarządzanie przetargiem od ogłoszenia do podpisania umowy.</strong></p>
+<div>
+<p>Mapujemy wymagania dla części zamówienia na referencje, doświadczenie zespołu, dostępność sprzętu i dokumenty podmiotowe. Przy stałej współpracy możemy utrzymywać uporządkowany zestaw materiałów do kolejnych ofert. W pojedynczym postępowaniu koncentrujemy się na wymaganiach i warunkach danego zadania.</p>
 </div>
 </section>
-</section>
+<section class="folio-section">
+<div>
+<h2>Dokumentacja do zatwierdzenia</h2>
 </div>
-<section class="level2" id="nasz-sprawdzony-6-etapowy-proces-przetargowy">
-<h2 class="anchored" data-anchor-id="nasz-sprawdzony-6-etapowy-proces-przetargowy">Nasz Sprawdzony 6-Etapowy Proces Przetargowy</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="etap-1-szybka-ocena-możliwości">
-<h4 class="anchored" data-anchor-id="etap-1-szybka-ocena-możliwości">Etap 1: Szybka Ocena Możliwości</h4>
-<p><strong>Czas trwania:</strong> 1-2 dni</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Przegląd dokumentów i wymagań przetargowych</li>
-<li>Przeprowadzenie analizy opłacalności udziału w przetargu</li>
-<li>Ocena pozycjonowania konkurencyjnego</li>
-<li>Ocena dostępności zasobów</li>
-<li>Szacowanie kosztów oferty i oczekiwanej marży</li>
-<li>Przedstawienie rekomendacji czy przystąpić do przetargu</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Rekomendację strategiczną z analizą wspierającą</p>
-</section>
-<section class="level4 process-step" id="etap-2-planowanie-oferty-i-zebranie-zespołu">
-<h4 class="anchored" data-anchor-id="etap-2-planowanie-oferty-i-zebranie-zespołu">Etap 2: Planowanie Oferty i Zebranie Zespołu</h4>
-<p><strong>Czas trwania:</strong> 1-2 dni</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Opracowanie planu oferty i macierzy odpowiedzialności</li>
-<li>Ustalenie harmonogramu i kamieni milowych składania</li>
-<li>Podział pracy nad poszczególnymi częściami oferty</li>
-<li>Zaplanowanie spotkań z zamawiającym w celu wyjaśnienia wątpliwości</li>
-<li>Rozpoczęcie angażowania podwykonawców</li>
-<li>Utworzenie szablonów i struktury dokumentów</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Kompleksowy plan oferty i briefing zespołu</p>
-</section>
-<section class="level4 process-step" id="etap-3-opracowanie-rozwiązania-technicznego">
-<h4 class="anchored" data-anchor-id="etap-3-opracowanie-rozwiązania-technicznego">Etap 3: Opracowanie Rozwiązania Technicznego</h4>
-<p><strong>Czas trwania:</strong> 5-10 dni</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Projektowanie metodologii i sekwencji budowy</li>
-<li>Opracowanie strategii BHP</li>
-<li>Tworzenie planów jakości i środowiskowych</li>
-<li>Przygotowanie harmonogramu budowy (MS Project/P6)</li>
-<li>Identyfikacja możliwości inżynierii wartości</li>
-<li>Szkic narracji technicznych dla każdego kryterium oceny</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Kompletny szkic opracowania technicznego</p>
-</section>
-<section class="level4 process-step" id="etap-4-wycena-komercyjna">
-<h4 class="anchored" data-anchor-id="etap-4-wycena-komercyjna">Etap 4: Wycena Komercyjna</h4>
-<p><strong>Czas trwania:</strong> 3-7 dni (równolegle z Etapem 3)</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Przygotowanie szczegółowego Przedmiaru Robót</li>
-<li>Uzyskanie i ocena ofert podwykonawców</li>
-<li>Weryfikacja stawek materiałowych i robocizny</li>
-<li>Kalkulacja robót przygotowawczych i kosztów placu budowy</li>
-<li>Ocena i wycena ryzyk</li>
-<li>Optymalizacja marży i konkurencyjności</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Szczegółowy harmonogram cenowy gotowy do przeglądu</p>
-</section>
-<section class="level4 process-step" id="etap-5-przegląd-i-dopracowanie-oferty">
-<h4 class="anchored" data-anchor-id="etap-5-przegląd-i-dopracowanie-oferty">Etap 5: Przegląd i Dopracowanie Oferty</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Niezależny przegląd oferty przed złożeniem</li>
-<li>Kontrola zgodności z wszystkimi wymaganiami</li>
-<li>Ocena w kontekście prawdopodobnej strategii konkurencji</li>
-<li>Dopracowanie wyceny i narracji technicznej</li>
-<li>Wzmocnienie słabych obszarów zidentyfikowanych w przeglądzie</li>
-<li>Ostatnie sprawdzenie kompletności dokumentów</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Ulepszoną ofertę gotową do złożenia</p>
-</section>
-<section class="level4 process-step" id="etap-6-złożenie-i-prezentacja">
-<h4 class="anchored" data-anchor-id="etap-6-złożenie-i-prezentacja">Etap 6: Złożenie i Prezentacja</h4>
-<p><strong>Czas trwania:</strong> 1-2 dni</p>
-<p><strong>Co robimy:</strong></p>
-<ul>
-<li>Formatowanie i finalizacja wszystkich dokumentów</li>
-<li>Złożenie elektroniczne lub fizyczne (zgodnie z wymaganiami)</li>
-<li>Uzyskanie potwierdzenia złożenia</li>
-<li>Przygotowanie materiałów prezentacyjnych (jeśli wymagane)</li>
-<li>Przeprowadzenie próbnego wywiadu i briefingu zespołu</li>
-<li>Wsparcie podczas wywiadu/prezentacji u klienta</li>
-</ul>
-<p><strong>Co otrzymujesz:</strong> Złożony przetarg i zespół gotowy do prezentacji</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Całkowity czas trwania:</strong> 12-25 dni roboczych w zależności od złożoności przetargu i okresu zwrotu</p>
+<div>
+<p>Otrzymujesz wykaz wymagań i dowodów, projekty odpowiedzi technicznych, rejestr pytań oraz listę kontrolną dokumentów. Możemy objąć pracą wybór postępowań, przegląd przygotowanej oferty albo wsparcie przy wyjaśnieniach po jej złożeniu.</p>
+<nav aria-label="Powiązane usługi"><p><a class="folio-link no-external" href="../wygrywanie-przetargow.html">Wycena przetargowa i wsparcie ofertowe</a></p></nav>
 </div>
 </section>
-<section class="level2" id="typy-przetargów-które-wspieramy">
-<h2 class="anchored" data-anchor-id="typy-przetargów-które-wspieramy">Typy Przetargów, Które Wspieramy</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="przetargi-generalnego-wykonawcy">
-<h3 class="anchored" data-anchor-id="przetargi-generalnego-wykonawcy"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>Przetargi Generalnego Wykonawcy</h3>
-<p>Projektuj i buduj, tradycyjne, kontrakty zarządzające, zarządzanie budową, przetargi dwuetapowe</p>
-</section>
-<section class="level3 feature-card" id="przetargi-na-pakiety-branżowe">
-<h3 class="anchored" data-anchor-id="przetargi-na-pakiety-branżowe"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;"></i>Przetargi na Pakiety Branżowe</h3>
-<p>Instalacje mechaniczne, elektryczne, sanitarne, konstrukcje stalowe, elewacje, roboty ziemne, branże specjalistyczne</p>
-</section>
-<section class="level3 feature-card" id="aplikacje-ramowe">
-<h3 class="anchored" data-anchor-id="aplikacje-ramowe"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Aplikacje Ramowe</h3>
-<p>Wieloletnie umowy ramowe, kontrakty z możliwością zlecenia, DPS (Dynamiczne Systemy Zakupów), nominacje panelowe</p>
-</section>
-<section class="level3 feature-card" id="zamówienia-publiczne">
-<h3 class="anchored" data-anchor-id="zamówienia-publiczne"><i aria-hidden="true" class="bi bi-bank" style="color: var(--bim-orange); margin-right: 12px;"></i>Zamówienia Publiczne</h3>
-<p>OJEU/Find a Tender, przetargi samorządowe, NFZ, MON, uczelnie, budownictwo społeczne</p>
-</section>
-<section class="level3 feature-card" id="przetargi-międzynarodowe">
-<h3 class="anchored" data-anchor-id="przetargi-międzynarodowe"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange); margin-right: 12px;"></i>Przetargi Międzynarodowe</h3>
-<p>Kontrakty FIDIC, procedury Banku Światowego, projekty banków rozwoju, międzynarodowe JV</p>
-</section>
-<section class="level3 feature-card" id="możliwości-sektora-prywatnego">
-<h3 class="anchored" data-anchor-id="możliwości-sektora-prywatnego"><i aria-hidden="true" class="bi bi-briefcase" style="color: var(--bim-orange); margin-right: 12px;"></i>Możliwości Sektora Prywatnego</h3>
-<p>Klienci z największych firm, deweloperzy, właściciele nieruchomości, projekty PPP, kontrakty negocjowane</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Czy przygotujecie samą część techniczną?</summary>
+<p>Tak. Potrzebujemy informacji o zakresie, sposobie realizacji i harmonogramie, które mają znaleźć się w odpowiedziach.</p>
+</details>
+<details>
+<summary>Z jakim wyprzedzeniem się zgłosić?</summary>
+<p>Prześlij termin, kryteria i obecny stan dokumentacji. Na tej podstawie potwierdzimy, co możemy przygotować.</p>
+</details>
+<details>
+<summary>Czy wspieracie mniejsze firmy?</summary>
+<p>Tak. Możemy sprawdzić gotową ofertę, przygotować wybrane odpowiedzi lub uporządkować całą część techniczną.</p>
+</details>
+<details>
+<summary>Czy pomagacie przy umowach ramowych?</summary>
+<p>Tak. Porządkujemy dowody zdolności wykonawcy i dopasowujemy je do wymagań poszczególnych części zamówienia.</p>
+</details>
+<details>
+<summary>Czy pomagacie po złożeniu oferty?</summary>
+<p>Możemy wesprzeć przygotowanie wyjaśnień i przekazanie przyjętych założeń zespołowi robót.</p>
+</details>
+<details>
+<summary>Jak ustalacie cenę?</summary>
+<p>Podajemy cenę za uzgodniony zakres przed rozpoczęciem pracy.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="co-jest-zawarte-w-naszych-usługach-przetargowych">
-<h2 class="anchored" data-anchor-id="co-jest-zawarte-w-naszych-usługach-przetargowych">Co Jest Zawarte w Naszych Usługach Przetargowych</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="pełne-zarządzanie-przetargiem" style="">
-<h3 class="anchored" data-anchor-id="pełne-zarządzanie-przetargiem">Pełne Zarządzanie Przetargiem</h3>
-<p>Kompleksowe wsparcie od otrzymania do złożenia:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza opłacalności udziału</strong> i doradztwo strategiczne
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Szczegółowy przedmiar robót</strong> ze ścieżką audytu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kompletne opracowanie techniczne</strong> (wszystkie narracje)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Harmonogram budowy</strong> (MS Project/Primavera)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dokumentacja zgodności</strong> (BHP, Jakość, Środowisko)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Niezależny audyt oferty</strong> i dopracowanie
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Sformatowana oferta</strong> gotowa do przesłania/dostarczenia
-</p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="gotowi-wygrać-następny-przetarg"></span>
+<span aria-hidden="true" id="potrzebujesz-pomocy-teraz"></span>
+<h2>Prześlij wymagania ofertowe</h2>
+<p>Prześlij SWZ lub zaproszenie, kryteria oceny, terminy i dotychczasowe materiały wykonawcy. Wskaż odpowiedzi, które wymagają opracowania.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-</section>
-<section class="level3" id="opcjonalne-ulepszenia" style="">
-<h3 class="anchored" data-anchor-id="opcjonalne-ulepszenia">Opcjonalne Ulepszenia</h3>
-<p>Wzmocnij swoją ofertę poprzez:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Plan Wykonania BIM</strong> - Zgodny z ISO 19650
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Animacja Planowania 4D</strong> - Wizualny harmonogram
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Plany Logistyki Placu Budowy</strong> - Rysunki 2D/3D
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Propozycje Inżynierii Wartości</strong> - Zidentyfikowane oszczędności
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Materiały Prezentacyjne</strong> - PowerPoint i grafika
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Coaching Wywiadów</strong> - Przygotowanie zespołu
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Negocjacje Poprozetargowe</strong> - Wsparcie podczas wyjaśnień
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Z jakim wyprzedzeniem należy się zgłosić, aby uzyskać wsparcie w przetargu?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Idealnie 3-4 tygodnie na kompleksowy przetarg. Jednak rutynowo obsługujemy pilne możliwości z 2-tygodniowym wyprzedzeniem. Przy wyjątkowo napiętych terminach (7 dni lub mniej), możemy zapewnić ukierunkowane wsparcie w konkretnych elementach, jak wycena czy kontrola zgodności, chociaż pełna obsługa jest wyzwaniem.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pomóc nam wygrać konkurencyjne przetargi, gdzie nie jesteśmy najtańsi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Większość przetargów punktuje jakość obok ceny (na przykład 60/40 albo 70/30). Piszemy część techniczną tak, aby odpowiadała dokładnie na punktowane kryteria, zamiast opisywać firmę ogólnie. Tam, gdzie kryteria jakościowe ważą dużo, oferta droższa od najtańszej nadal bywa wybierana – decyduje różnica punktowa, a nie sama cena.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy musimy dzielić się z Wami pełnym rozpisaniem kosztów?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Niekoniecznie. Dla usług wyceny, tak, potrzebujemy pełnej przejrzystości do weryfikacji dokładności. Dla samego pisania technicznego możemy pracować z Waszym podsumowaniem cenowym i stawkami netto bez widzenia rozbicia marży. Standardowo podpisujemy umowy NDA i traktujemy wszystkie informacje klientów z absolutną poufnością.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy obiecujecie, że wygram przetarg?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Nie. O wyniku decyduje cena, pole konkurencyjne i relacja z zamawiającym – tego nie kontrolujemy. Kontrolujemy to, czy oferta jest kompletna, zgodna z wymaganiami formalnymi, policzona z dokumentacji i napisana pod kryteria oceny. Wyniki przetargów klientów obejmuje poufność, więc nie publikujemy statystyk wygranych.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pomóc z aplikacjami ramowymi i długoterminowymi nominacjami?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Wniosek do umowy ramowej wymaga innego podejścia niż oferta na jeden projekt: liczy się wykazanie powtarzalnych zdolności, zasobów i historii realizacji, a nie rozwiązanie dla konkretnego placu. Przygotowujemy takie wnioski dla postępowań krajowych i zagranicznych, w tym systemów DPS i nominacji panelowych.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy pracujecie z mniejszymi wykonawcami i MŚP?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Mniejszy wykonawca zwykle nie ma własnego działu ofert, a musi konkurować z tymi, którzy go mają. Najczęściej zamawiane są u nas dwie części: wycena z przedmiarem i narracja techniczna. Zakres dopasowujemy do wielkości postępowania.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co się dzieje, jeśli wygramy? Czy zapewniacie wsparcie poprozetargowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak! Wielu klientów angażuje nas do usług poprozetargowych, w tym szczegółowego planowania kosztów, wdrażania inżynierii wartości, wyceny zleceń zmian, wniosków o płatność postępu i negocjacji końcowego rozliczenia. Możemy również zapewnić bieżącą koordynację BIM i wsparcie kosztorysowe przez cały czas realizacji projektu.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pomóc zidentyfikować odpowiednie możliwości przetargowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Oferujemy usługi monitorowania przetargów, gdzie monitorujemy platformy ogłoszeń kontraktowych (Find a Tender, Contracts Finder, portale sektorowe) w poszukiwaniu możliwości dopasowanych do Waszych możliwości. Dostarczamy tygodniowe podsumowania z rekomendacjami dotyczącymi udziału w przetargu, oszczędzając Waszemu zespołowi godzin wyszukiwania i pozwalając skupić się na możliwościach o wysokim prawdopodobieństwie.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Ile kosztują usługi pisania ofert?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Po przesłaniu dokumentów przetargowych odpowiadamy w ciągu jednego dnia roboczego.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowi-wygrać-następny-przetarg">
-<h2 class="anchored" data-anchor-id="gotowi-wygrać-następny-przetarg">Gotowi Wygrać Następny Przetarg?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Nie Pozwól, Aby Słabe Oferty Kosztowały Cię Kontraktów
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Profesjonalne wsparcie ofertowe zwraca się z pojedynczą wygraną.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Dokumenty przetargowe i termin składania. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Przedmiar i wycena liczone z dokumentacji</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Lista kontrolna wymagań formalnych</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Doświadczenie w sektorze publicznym i prywatnym</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat doświadczenia międzynarodowego</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz Pomocy Teraz?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1039,13 +653,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1442,18 +1049,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

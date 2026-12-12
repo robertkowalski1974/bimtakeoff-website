@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -66,23 +65,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -198,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Precyzyjne Kosztorysowanie Instalacji MEP" property="og:title"/>
-<meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -209,66 +207,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Jaki LOD (Poziom Szczegółowości) potrzebujecie do dokładnego kosztorysowania MEP?",
+      "name": "Jakiej dokładności modelu potrzebujecie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Przy LOD 300 pracujemy ze schematycznym trasowaniem i zestawieniami wyposażenia. LOD 350 i wyżej daje szczegół poziomu wytwarzania: złączki, wsporniki, akcesoria. Model LOD 200 uzupełniamy specyfikacjami i schematami, a przyjęte założenia wypisujemy w rejestrze."
+        "text": "Prześlij model, jeśli jest dostępny, wraz ze schematami i zestawieniami. Wskażemy, które pozycje wymagają dodatkowych danych."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak obsługujecie koszty koordynacji MEP?",
+      "name": "Czy da się wycenić nieskoordynowane trasy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Uwzględniamy koordynację w naszych szacunkach zarówno jako czas (spotkania koordynacyjne, rozwiązywanie kolizji), jak i materiał (koszty przekierowań, dodatkowe złączki). W złożonych projektach koordynacja może dodać 3-5% do kosztów MEP. Modelujemy również ryzyko rozwoju projektu - ile projektu jest jeszcze do sfinalizowania i jaki ma to wpływ na pewność wyceny."
+        "text": "Tak, na opisanych założeniach. Wskazujemy odcinki i roboty, które trzeba zweryfikować po koordynacji."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie kosztorysować MEP dla projektów z nieskoordynowanymi modelami?",
+      "name": "Czy wyceniacie automatykę i rozruch?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, ale dodajemy rezerwę koordynacyjną (5-10%), aby uwzględnić kolizje, które zostaną wykryte i rozwiązane podczas budowy. Możemy również uruchomić detekcję kolizji w ramach naszej usługi i dostarczyć oszacowanie kosztów rozwiązania kolizji, pomagając zrozumieć ryzyko koordynacyjne w kategoriach pieniężnych."
+        "text": "Tak. Możemy rozdzielić urządzenia, oprogramowanie, integrację, próby funkcjonalne i dokumentację odbiorową."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy uwzględniacie testy i rozruch w szacunkach?",
+      "name": "Czy porównujecie koszty z danymi rynkowymi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, oczywiście. T&C to często 3-8% kosztów instalacji MEP i często pomijane. Uwzględniamy: przed-rozruch, testy funkcjonalne, weryfikację wydajności, testy integracji, testy świadków, rozruch sezonowy i monitorowanie wad przez 12 miesięcy. Każdy system ma specyficzne wymagania testowe, które odpowiednio wyceniamy."
+        "text": "Gdy istnieją porównywalne dane, podajemy źródło, datę i zakres porównania."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak wyceniacie integrację BMS/sterowań?",
+      "name": "Jak wyceniacie urządzenia o długim terminie dostawy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Koszty BMS obejmują: urządzenia (sterowniki, czujniki, siłowniki), licencje na oprogramowanie, programowanie, grafiki i pulpity, integrację z systemami specjalistycznymi, szkolenia i dokumentację. Zazwyczaj 5-15% kosztów MEP w zależności od poziomu inteligencji budynku. Wyceniamy według wytycznych BSRIA dla poziomów specyfikacji BMS."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie porównać nasze koszty MEP z normami branżowymi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak. Porównujemy ze stawkami z wcześniejszych wycen i z publikowanymi wskaźnikami rynkowymi. Dostarczamy porównania PLN/m² według typu budynku, udziału MEP w koszcie projektu i stawek jednostkowych system po systemie. To pomaga określić, czy specyfikacja jest zawyżona/zaniżona w porównaniu z normami rynkowymi dla podobnych budynków."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: A co z MEP dla remontów/budynków istniejących?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: MEP remontowe jest bardziej złożone z powodu: badań istniejących instalacji, ryzyka azbestu/zanieczyszczenia, pracy w zajętych budynkach, etapowania/usług tymczasowych, wiązania z istniejącymi systemami i niewiadomych za ścianami/sufitami. Zazwyczaj dodajemy 15-25% rezerwy dla pracy MEP w istniejącym budynku i zalecamy badania inwazyjne w celu zmniejszenia niepewności."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak obsługujecie wycenę wyposażenia o długim czasie realizacji?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Dla głównego wyposażenia (agregaty, generatory, rozdzielnice, UPS) uzyskujemy wyceny budżetowe od producentów/dostawców i uwzględniamy terminy dostaw w naszej ocenie. Oznaczamy elementy na ścieżce krytycznej i zalecamy wczesne zamówienia. Modelujemy również ryzyko walutowe dla importowanego wyposażenia i scenariusze inflacji dla pozycji o długim czasie realizacji."
+        "text": "Korzystamy z dostępnych ofert budżetowych i zapisujemy osobno termin dostawy oraz ważność ceny."
       }
     }
   ]
@@ -436,7 +410,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -515,491 +495,122 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="precyzyjne-kosztorysowanie-instalacji-mep">
-<h1>Precyzyjne Kosztorysowanie Instalacji MEP</h1>
-<section class="level3" id="złożone-systemy-kosztorysowane-z-chirurgiczną-precyzją">
-<h3 class="anchored" data-anchor-id="złożone-systemy-kosztorysowane-z-chirurgiczną-precyzją">Złożone systemy kosztorysowane z chirurgiczną precyzją</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Szczegółowe przedmiary MEP ze skoordynowanych modeli BIM.<br/>
-Ilości bez kolizji, liczone element po elemencie.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Pełna koordynacja M&amp;E</strong> – mechanika, elektryka, sanitarne, przeciwpożarowe
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zintegrowana detekcja kolizji</strong> – wstępnie zwalidowane ilości
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Systemy złożone</strong> – centra danych, przemysł, ochrona zdrowia
-</p>
+<div class="folio">
+<header class="folio-opening art-services">
+<div class="folio-copy">
+<span aria-hidden="true" id="precyzyjne-kosztorysowanie-instalacji-mep"></span>
+<div class="micro slash">Instalacje</div>
+<h1>Kosztorysowanie instalacji sanitarnych i elektrycznych<span>.</span></h1>
+<p>Przedmiary i wyceny instalacji wewnętrznych oraz sieci zewnętrznych. Pokazujemy osobno urządzenia, trasy, automatykę i prace odbiorowe.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Zapytaj o kosztorys instalacji <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="złożone-systemy-kosztorysowane-z-chirurgiczną-precyzją"></span>
+<span aria-hidden="true" id="wyzwanie-kosztów-mep"></span>
+<span aria-hidden="true" id="tradycyjne-kosztorysowanie-mep-zawodzi"></span>
+<span aria-hidden="true" id="ukryte-koszty"></span>
+<span aria-hidden="true" id="nasze-rozwiązanie-oparte-na-bim"></span>
+<span aria-hidden="true" id="systemy-mep-które-kosztorysujemy"></span>
+<span aria-hidden="true" id="systemy-hvac"></span>
+<span aria-hidden="true" id="instalacje-elektryczne"></span>
+<span aria-hidden="true" id="instalacje-sanitarne"></span>
+<span aria-hidden="true" id="ochrona-przeciwpożarowa"></span>
+<span aria-hidden="true" id="dane-i-komunikacja"></span>
+<span aria-hidden="true" id="sterowanie-budynkiem"></span>
+<span aria-hidden="true" id="nasz-proces-kosztorysowania-mep"></span>
+<span aria-hidden="true" id="przegląd-koordynacji-modelu"></span>
+<span aria-hidden="true" id="odczyt-danych-system-po-systemie"></span>
+<span aria-hidden="true" id="kosztorysowanie-specjalistycznych-podsystemów"></span>
+<span aria-hidden="true" id="kosztorysowanie-integracji-i-koordynacji"></span>
+<span aria-hidden="true" id="ocena-ryzyk-i-rezerw"></span>
+<span aria-hidden="true" id="końcowe-raportowanie-kosztów"></span>
+<span aria-hidden="true" id="specjalistyczne-zastosowania-mep"></span>
+<span aria-hidden="true" id="złożone-środowiska-w-których-jesteśmy-ekspertami"></span>
+<span aria-hidden="true" id="centra-danych"></span>
+<span aria-hidden="true" id="placówki-ochrony-zdrowia"></span>
+<span aria-hidden="true" id="przemysł-wytwórczy"></span>
+<span aria-hidden="true" id="laboratoria"></span>
+<span aria-hidden="true" id="dlaczego-wybrać-bim-takeoff-do-kosztorysowania-mep"></span>
+<span aria-hidden="true" id="znajomość-instalacji-nie-tylko-cen"></span>
+<span aria-hidden="true" id="doświadczenie-w-systemach-złożonych"></span>
+<span aria-hidden="true" id="podejście-bim-native"></span>
+<h2>Zakres według instalacji</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="wyzwanie-kosztów-mep">
-<h2 class="anchored" data-anchor-id="wyzwanie-kosztów-mep">Wyzwanie Kosztów MEP</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="tradycyjne-kosztorysowanie-mep-zawodzi" style="">
-<h3 class="anchored" data-anchor-id="tradycyjne-kosztorysowanie-mep-zawodzi">Tradycyjne kosztorysowanie MEP zawodzi</h3>
-<p>Instalacje mechaniczne, elektryczne i sanitarne stanowią 30-50% kosztów projektu, ale często są źle kosztorysowane:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Wycena ryczałtowa (PLN/mkw, PLN/kW)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Niekompletne przedmiary pomijają rurociągi
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Kolizje wykrywane podczas instalacji
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Koszty koordynacji niedoszacowane
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Testy i rozruch pominięte
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Złożoność integracji niewyceniona
-</p>
-</div>
-<section class="level4 callout-box" id="ukryte-koszty" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="ukryte-koszty">Ukryte koszty</h4>
-<p>W obiektach technicznych instalacje to największa pozycja kosztowa. Błąd popełniony na tej pozycji przenosi się wprost na budżet całego projektu, a wychodzi dopiero na montażu.</p>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-oparte-na-bim" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-oparte-na-bim">Nasze rozwiązanie oparte na BIM</h3>
-<p>Skoordynowany odczyt danych z modelu 3D z pełną integracją systemów:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ilości bez kolizji</strong> ze skoordynowanych modeli
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Każdy komponent zliczony</strong> - złączki, mocowania, akcesoria
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Sprawdzenie system po systemie</strong> przed wydaniem przedmiaru
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Koszty koordynacji i testów uwzględnione
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Wyceniona integracja sterowań i BMS
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Uwzględnione testy i weryfikacja wydajności
-</p>
+<div>
+<p>Mierzymy przewody, kanały, kable i osprzęt, sprawdzając je ze schematami i zestawieniami urządzeń. Układ kosztorysu może obejmować wentylację i klimatyzację, ogrzewanie, instalacje wodno-kanalizacyjne, elektryczne, teletechniczne, automatykę i sieci zewnętrzne.</p>
+<p>W budynkach użytkowanych wyodrębniamy prace przygotowawcze, instalacje tymczasowe i ograniczenia związane z wyłączeniami. Przy rozwijanym projekcie rozróżniamy pomiar, oferty budżetowe dostawców i założenia dotyczące wyposażenia lub tras.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Wymiana centrali wentylacyjnej</h2>
+<figure aria-hidden="true" class="folio-sketch art-services figure"></figure>
+</div>
+<div>
+<p>Cenę centrali przyjmujemy na podstawie zestawienia urządzeń i dostępnej oferty dostawcy. Osobno wykazujemy transport na stanowisko, przejścia do istniejących kanałów, zasilanie i udział automatyka w rozruchu.</p>
+<blockquote class="blockquote">
+<p><strong>Granica pakietów.</strong> Kto dostarcza czujniki, wykonuje okablowanie i włącza centralę do BMS? Odnosimy pytanie do schematu i wykazu punktów, aby rozdzielić koszty między branże.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="systemy-mep-które-kosztorysujemy">
-<h2 class="anchored" data-anchor-id="systemy-mep-które-kosztorysujemy">Systemy MEP, Które Kosztorysujemy</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="systemy-hvac">
-<h3 class="anchored" data-anchor-id="systemy-hvac"><i aria-hidden="true" class="bi bi-snow" style="color: var(--bim-orange); margin-right: 12px;"></i>Systemy HVAC</h3>
-<p><strong>Ogrzewanie, Chłodzenie i Wentylacja</strong></p>
-<ul>
-<li>Agregaty chłodnicze i kotły</li>
-<li>Centrale wentylacyjne</li>
-<li>Kanały (wszystkie rozmiary)</li>
-<li>Systemy VAV i VRF</li>
-<li>Pompy ciepła</li>
-<li>Rurociągi i izolacja</li>
-<li>Sterowanie i BMS</li>
-</ul>
-<p><strong>Ekspertyza:</strong> Wysokościowce, czyste pomieszczenia, laboratoria</p>
-</section>
-<section class="level3 feature-card" id="instalacje-elektryczne">
-<h3 class="anchored" data-anchor-id="instalacje-elektryczne"><i aria-hidden="true" class="bi bi-lightning-charge-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Instalacje Elektryczne</h3>
-<p><strong>Zasilanie i Dystrybucja</strong></p>
-<ul>
-<li>Rozdzielnice WN/NN</li>
-<li>Transformatory i UPS</li>
-<li>Generatory i ATS</li>
-<li>Rozdzielnice</li>
-<li>Prowadzenie kabli</li>
-<li>Oświetlenie i sterowanie</li>
-<li>Systemy awaryjne</li>
-</ul>
-<p><strong>Ekspertyza:</strong> Centra danych (Tier III/IV), obciążenia przemysłowe</p>
-</section>
-<section class="level3 feature-card" id="instalacje-sanitarne">
-<h3 class="anchored" data-anchor-id="instalacje-sanitarne"><i aria-hidden="true" class="bi bi-droplet-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Instalacje Sanitarne</h3>
-<p><strong>Woda i Ścieki</strong></p>
-<ul>
-<li>Systemy ciepłej/zimnej wody</li>
-<li>Hydrofornie</li>
-<li>Kanalizacja nadziemna/podziemna</li>
-<li>Zbieranie wody deszczowej</li>
-<li>Recykling wody szarej</li>
-<li>Przepompownie</li>
-<li>Uzdatnianie wody</li>
-</ul>
-<p><strong>Ekspertyza:</strong> Wysokościowce, woda procesowa przemysłowa</p>
-</section>
-<section class="level3 feature-card" id="ochrona-przeciwpożarowa">
-<h3 class="anchored" data-anchor-id="ochrona-przeciwpożarowa"><i aria-hidden="true" class="bi bi-fire" style="color: var(--bim-orange); margin-right: 12px;"></i>Ochrona Przeciwpożarowa</h3>
-<p><strong>Systemy Bezpieczeństwa Życia</strong></p>
-<ul>
-<li>Systemy tryskaczowe</li>
-<li>Alarmy i detekcja pożaru</li>
-<li>Kontrola/wyciąg dymu</li>
-<li>Hydranty wewnętrzne</li>
-<li>Gaszenie gazowe FM200</li>
-<li>Oświetlenie awaryjne</li>
-<li>Systemy dźwiękowe</li>
-</ul>
-<p><strong>Ekspertyza:</strong> PN-EN 12845, normy krajowe</p>
-</section>
-<section class="level3 feature-card" id="dane-i-komunikacja">
-<h3 class="anchored" data-anchor-id="dane-i-komunikacja"><i aria-hidden="true" class="bi bi-hdd-network-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Dane i Komunikacja</h3>
-<p><strong>Infrastruktura IT</strong></p>
-<ul>
-<li>Okablowanie strukturalne</li>
-<li>Sieci światłowodowe</li>
-<li>Chłodzenie serwerowni</li>
-<li>UPS i dystrybucja energii</li>
-<li>Zarządzanie kablami</li>
-<li>CCTV i kontrola dostępu</li>
-<li>Systemy AV</li>
-</ul>
-<p><strong>Ekspertyza:</strong> Centra danych hiperskalowe, misja krytyczna</p>
-</section>
-<section class="level3 feature-card" id="sterowanie-budynkiem">
-<h3 class="anchored" data-anchor-id="sterowanie-budynkiem"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>Sterowanie Budynkiem</h3>
-<p><strong>Integracja i Automatyka</strong></p>
-<ul>
-<li>Systemy BMS/SCADA</li>
-<li>Sterowniki DDC</li>
-<li>Pomiary i monitoring</li>
-<li>Protokoły integracji</li>
-<li>Pulpity i analityka</li>
-<li>Konserwacja predykcyjna</li>
-<li>Czujniki IoT</li>
-</ul>
-<p><strong>Ekspertyza:</strong> Wszyscy główni dostawcy BMS</p>
-</section>
+<section class="folio-section">
+<div>
+<h2>Przedmiar i wycena do sprawdzenia</h2>
+</div>
+<div>
+<p>Otrzymujesz edytowalne zestawienie według instalacji, odniesienia do ofert urządzeń i wykaz robót towarzyszących. Zakres rozruchu, prób, pomiarów i dokumentacji odbiorowej wynika ze specyfikacji i uzgodnień dla danej branży.</p>
 </div>
 </section>
-<section class="level2" id="nasz-proces-kosztorysowania-mep">
-<h2 class="anchored" data-anchor-id="nasz-proces-kosztorysowania-mep">Nasz Proces Kosztorysowania MEP</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="przegląd-koordynacji-modelu">
-<h4 class="anchored" data-anchor-id="przegląd-koordynacji-modelu">Przegląd Koordynacji Modelu</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Przegląd modeli BIM MEP (Revit MEP, AutoCAD MEP)</li>
-<li>Uruchomienie detekcji kolizji (Navisworks, Solibri)</li>
-<li>Walidacja kompletności systemu</li>
-<li>Sprawdzenie zgodności ze specyfikacją</li>
-<li>Weryfikacja harmonogramów wyposażenia</li>
-<li>Ocena LOD (Poziomu Szczegółowości)</li>
-</ul>
-<p><strong>Rezultat:</strong> Raport jakości modelu z rejestrem kolizji</p>
-</section>
-<section class="level4 process-step" id="odczyt-danych-system-po-systemie">
-<h4 class="anchored" data-anchor-id="odczyt-danych-system-po-systemie">Odczyt danych system po systemie</h4>
-<p><strong>Czas trwania:</strong> 4-6 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Odczyt ilości z modelu dla każdego systemu</li>
-<li>Uwzględnienie wszystkich złączek i akcesoriów</li>
-<li>Uwzględnienie tras koordynacyjnych</li>
-<li>Obliczenie nakładów pracy</li>
-<li>Uwzględnienie testów i rozruchu</li>
-<li>Wycena integracji sterowań</li>
-<li>Dodanie testów wydajności</li>
-</ul>
-<p><strong>Rezultat:</strong> Szczegółowy przedmiar robót MEP</p>
-</section>
-<section class="level4 process-step" id="kosztorysowanie-specjalistycznych-podsystemów">
-<h4 class="anchored" data-anchor-id="kosztorysowanie-specjalistycznych-podsystemów">Kosztorysowanie Specjalistycznych Podsystemów</h4>
-<p><strong>Czas trwania:</strong> 3-4 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Wycena skomplikowanego wyposażenia (agregaty, UPS, generatory)</li>
-<li>Kosztorysowanie instalacji specjalistycznych (czyste pomieszczenia, laboratoria)</li>
-<li>Uwzględnienie testów fabrycznych/świadków</li>
-<li>Obliczenie wymagań dźwigowych/sprzętowych</li>
-<li>Wycena usług tymczasowych</li>
-<li>Uwzględnienie części zamiennych i szkoleń</li>
-</ul>
-<p><strong>Rezultat:</strong> Harmonogramy kosztów podsystemów</p>
-</section>
-<section class="level4 process-step" id="kosztorysowanie-integracji-i-koordynacji">
-<h4 class="anchored" data-anchor-id="kosztorysowanie-integracji-i-koordynacji">Kosztorysowanie Integracji i Koordynacji</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Programowanie integracji BMS</li>
-<li>Koordynacja wielodyscyplinowa</li>
-<li>Sekwencje testów i rozruchu</li>
-<li>Weryfikacja wydajności</li>
-<li>Dokumentacja przekazania</li>
-<li>Produkcja podręcznika O&amp;M</li>
-</ul>
-<p><strong>Rezultat:</strong> Zestawienie kosztów integracji</p>
-</section>
-<section class="level4 process-step" id="ocena-ryzyk-i-rezerw">
-<h4 class="anchored" data-anchor-id="ocena-ryzyk-i-rezerw">Ocena Ryzyk i Rezerw</h4>
-<p><strong>Czas trwania:</strong> 1-2 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Identyfikacja ryzyk specyficznych dla MEP</li>
-<li>Ocena etapu rozwoju projektu</li>
-<li>Wycena rezerw koordynacyjnych</li>
-<li>Modelowanie terminów dostaw wyposażenia</li>
-<li>Ocena złożoności instalacji</li>
-<li>Rekomendacje mitygacji ryzyka</li>
-</ul>
-<p><strong>Rezultat:</strong> Rejestr ryzyk MEP z rekomendacją rezerw</p>
-</section>
-<section class="level4 process-step" id="końcowe-raportowanie-kosztów">
-<h4 class="anchored" data-anchor-id="końcowe-raportowanie-kosztów">Końcowe Raportowanie Kosztów</h4>
-<p><strong>Czas trwania:</strong> 2 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Konsolidacja wszystkich kosztów MEP</li>
-<li>Utworzenie zestawienia system po systemie</li>
-<li>Przygotowanie elementarnego planu kosztów</li>
-<li>Porównanie z benchmarkami</li>
-<li>Prezentacja wyników i rekomendacji</li>
-<li>Dostarczenie opcji optymalizacji wartości</li>
-</ul>
-<p><strong>Rezultat:</strong> Kompleksowy raport kosztów MEP</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Całkowity Czas:</strong> 14-20 dni roboczych<br/>
-<strong>Całkowity Czas Projektu:</strong> 3-4 tygodnie na kompletny plan kosztów MEP</p>
+<div>
+<details>
+<summary>Jakiej dokładności modelu potrzebujecie?</summary>
+<p>Prześlij model, jeśli jest dostępny, wraz ze schematami i zestawieniami. Wskażemy, które pozycje wymagają dodatkowych danych.</p>
+</details>
+<details>
+<summary>Czy da się wycenić nieskoordynowane trasy?</summary>
+<p>Tak, na opisanych założeniach. Wskazujemy odcinki i roboty, które trzeba zweryfikować po koordynacji.</p>
+</details>
+<details>
+<summary>Czy wyceniacie automatykę i rozruch?</summary>
+<p>Tak. Możemy rozdzielić urządzenia, oprogramowanie, integrację, próby funkcjonalne i dokumentację odbiorową.</p>
+</details>
+<details>
+<summary>Czy porównujecie koszty z danymi rynkowymi?</summary>
+<p>Gdy istnieją porównywalne dane, podajemy źródło, datę i zakres porównania.</p>
+</details>
+<details>
+<summary>Jak wyceniacie urządzenia o długim terminie dostawy?</summary>
+<p>Korzystamy z dostępnych ofert budżetowych i zapisujemy osobno termin dostawy oraz ważność ceny.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="specjalistyczne-zastosowania-mep">
-<h2 class="anchored" data-anchor-id="specjalistyczne-zastosowania-mep">Specjalistyczne Zastosowania MEP</h2>
-<section class="level3" id="złożone-środowiska-w-których-jesteśmy-ekspertami" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="złożone-środowiska-w-których-jesteśmy-ekspertami">Złożone środowiska, w których jesteśmy ekspertami</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="centra-danych" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="centra-danych">Centra Danych</h4>
-<p><strong>Infrastruktura krytyczna dla misji</strong></p>
-<ul>
-<li>Zgodność Tier III/IV</li>
-<li>Nadmiarowość N+1, 2N</li>
-<li>Obudowy gorących/zimnych korytarzy</li>
-<li>Gęstość mocy 15-25 kW/szafa</li>
-<li>Chłodzenie precyzyjne</li>
-<li>Dobór generatorów i UPS</li>
-<li>Systemy zarządzania kablami</li>
-</ul>
-<p><strong>Proporcja MEP:</strong> 60-70% kosztów projektu</p>
-</section>
-<section class="level4" id="placówki-ochrony-zdrowia" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="placówki-ochrony-zdrowia">Placówki Ochrony Zdrowia</h4>
-<p><strong>Środowiska opieki krytycznej</strong></p>
-<ul>
-<li>Wentylacja wg norm medycznych</li>
-<li>Systemy gazów medycznych</li>
-<li>Środki kontroli infekcji</li>
-<li>Wentylacja sal operacyjnych</li>
-<li>Systemy zasilania krytycznego</li>
-<li>Integracja przyzywu pielęgniarek</li>
-<li>Obiekty dekontaminacji</li>
-</ul>
-<p><strong>Proporcja MEP:</strong> 45-55% kosztów projektu</p>
-</section>
-<section class="level4" id="przemysł-wytwórczy" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="przemysł-wytwórczy">Przemysł Wytwórczy</h4>
-<p><strong>Proces i produkcja</strong></p>
-<ul>
-<li>Systemy sprężonego powietrza</li>
-<li>Chłodzenie/ogrzewanie procesowe</li>
-<li>Odprowadzanie pyłu/oparów</li>
-<li>Elektryka wysokich obciążeń (3-fazowa)</li>
-<li>Oczyszczanie ścieków</li>
-<li>Wytwarzanie pary</li>
-<li>Zgodność ATEX</li>
-</ul>
-<p><strong>Proporcja MEP:</strong> 40-50% kosztów projektu</p>
-</section>
-<section class="level4" id="laboratoria" style="padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="laboratoria">Laboratoria</h4>
-<p><strong>Obiekty badawcze</strong></p>
-<ul>
-<li>Systemy okapów digestorium</li>
-<li>Gazy procesowe</li>
-<li>Specjalistyczna wentylacja</li>
-<li>Kontrola zanieczyszczeń</li>
-<li>Obiekty myjące</li>
-<li>Systemy awaryjne</li>
-<li>Monitoring środowiskowy</li>
-</ul>
-<p><strong>Proporcja MEP:</strong> 50-60% kosztów projektu</p>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="gotowy-na-precyzyjne-kosztorysowanie-mep"></span>
+<span aria-hidden="true" id="potrzebujesz-pomocy-teraz"></span>
+<h2>Prześlij dokumentację instalacji</h2>
+<p>Prześlij rzuty, schematy, zestawienia urządzeń, specyfikacje i termin wyceny. Dołącz uzyskane oferty dostawców oraz informacje o istniejących instalacjach.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
-</section>
 </div>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaki LOD (Poziom Szczegółowości) potrzebujecie do dokładnego kosztorysowania MEP?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać. Przy LOD 300 pracujemy ze schematycznym trasowaniem i zestawieniami wyposażenia. LOD 350 i wyżej daje szczegół poziomu wytwarzania: złączki, wsporniki, akcesoria. Model LOD 200 uzupełniamy specyfikacjami i schematami, a przyjęte założenia wypisujemy w rejestrze.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie koszty koordynacji MEP?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Uwzględniamy koordynację w naszych szacunkach zarówno jako czas (spotkania koordynacyjne, rozwiązywanie kolizji), jak i materiał (koszty przekierowań, dodatkowe złączki). W złożonych projektach koordynacja może dodać 3-5% do kosztów MEP. Modelujemy również ryzyko rozwoju projektu - ile projektu jest jeszcze do sfinalizowania i jaki ma to wpływ na pewność wyceny.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie kosztorysować MEP dla projektów z nieskoordynowanymi modelami?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, ale dodajemy rezerwę koordynacyjną (5-10%), aby uwzględnić kolizje, które zostaną wykryte i rozwiązane podczas budowy. Możemy również uruchomić detekcję kolizji w ramach naszej usługi i dostarczyć oszacowanie kosztów rozwiązania kolizji, pomagając zrozumieć ryzyko koordynacyjne w kategoriach pieniężnych.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy uwzględniacie testy i rozruch w szacunkach?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, oczywiście. T&amp;C to często 3-8% kosztów instalacji MEP i często pomijane. Uwzględniamy: przed-rozruch, testy funkcjonalne, weryfikację wydajności, testy integracji, testy świadków, rozruch sezonowy i monitorowanie wad przez 12 miesięcy. Każdy system ma specyficzne wymagania testowe, które odpowiednio wyceniamy.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak wyceniacie integrację BMS/sterowań?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Koszty BMS obejmują: urządzenia (sterowniki, czujniki, siłowniki), licencje na oprogramowanie, programowanie, grafiki i pulpity, integrację z systemami specjalistycznymi, szkolenia i dokumentację. Zazwyczaj 5-15% kosztów MEP w zależności od poziomu inteligencji budynku. Wyceniamy według wytycznych BSRIA dla poziomów specyfikacji BMS.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie porównać nasze koszty MEP z normami branżowymi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Porównujemy ze stawkami z wcześniejszych wycen i z publikowanymi wskaźnikami rynkowymi. Dostarczamy porównania PLN/m² według typu budynku, udziału MEP w koszcie projektu i stawek jednostkowych system po systemie. To pomaga określić, czy specyfikacja jest zawyżona/zaniżona w porównaniu z normami rynkowymi dla podobnych budynków.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: A co z MEP dla remontów/budynków istniejących?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: MEP remontowe jest bardziej złożone z powodu: badań istniejących instalacji, ryzyka azbestu/zanieczyszczenia, pracy w zajętych budynkach, etapowania/usług tymczasowych, wiązania z istniejącymi systemami i niewiadomych za ścianami/sufitami. Zazwyczaj dodajemy 15-25% rezerwy dla pracy MEP w istniejącym budynku i zalecamy badania inwazyjne w celu zmniejszenia niepewności.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie wycenę wyposażenia o długim czasie realizacji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Dla głównego wyposażenia (agregaty, generatory, rozdzielnice, UPS) uzyskujemy wyceny budżetowe od producentów/dostawców i uwzględniamy terminy dostaw w naszej ocenie. Oznaczamy elementy na ścieżce krytycznej i zalecamy wczesne zamówienia. Modelujemy również ryzyko walutowe dla importowanego wyposażenia i scenariusze inflacji dla pozycji o długim czasie realizacji.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="dlaczego-wybrać-bim-takeoff-do-kosztorysowania-mep">
-<h2 class="anchored" data-anchor-id="dlaczego-wybrać-bim-takeoff-do-kosztorysowania-mep">Dlaczego Wybrać BIM Takeoff do Kosztorysowania MEP?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; margin: 48px 0;">
-<section class="level3" id="znajomość-instalacji-nie-tylko-cen" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="znajomość-instalacji-nie-tylko-cen"><i aria-hidden="true" class="bi bi-diagram-3-fill" style="color: var(--bim-orange);"></i> Znajomość instalacji, nie tylko cen</h3>
-<p><strong>Kosztorysowanie od strony projektu systemu</strong></p>
-<p>Czytamy dokumentację MEP jak inżynier, a nie jak arkusz stawek. Dzięki temu widzimy, gdzie brakuje systemu, gdzie specyfikacja jest przeszacowana i które założenie projektowe trzeba potwierdzić, zanim policzy się ilości. To jest różnica między wyceną, która wygląda kompletnie, a wyceną, która odpowiada temu, co da się zmontować.</p>
-</section>
-<section class="level3" id="doświadczenie-w-systemach-złożonych" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="doświadczenie-w-systemach-złożonych"><i aria-hidden="true" class="bi bi-boxes" style="color: var(--bim-orange);"></i> Doświadczenie w Systemach Złożonych</h3>
-<p><strong>Od centrów danych do sal operacyjnych</strong></p>
-<p>Wyceniamy instalacje w obiektach o wysokich wymaganiach technicznych: centra danych z nadmiarowością zasilania i chłodzenia, sale operacyjne, pomieszczenia czyste oraz zakłady przemysłowe z wyposażeniem stref zagrożonych wybuchem.</p>
-</section>
-<section class="level3" id="podejście-bim-native" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="podejście-bim-native"><i aria-hidden="true" class="bi bi-cpu-fill" style="color: var(--bim-orange);"></i> Podejście BIM-Native</h3>
-<p><strong>Odczyt z skoordynowanego modelu</strong></p>
-<p>Pracujemy bezpośrednio ze sfederowanymi modelami MEP, uruchamiając detekcję kolizji przed odczytem ilości. Oznacza to, że nasze ilości są wolne od kolizji i gotowe do instalacji. Dostarczamy również raporty koordynacyjne identyfikujące problemy projektowe, które mogą wpłynąć na koszty - dając widoczność przed pojawieniem się problemów na placu budowy.</p>
-</section>
-</div>
-</section>
-<section class="level2" id="gotowy-na-precyzyjne-kosztorysowanie-mep">
-<h2 class="anchored" data-anchor-id="gotowy-na-precyzyjne-kosztorysowanie-mep">Gotowy Na Precyzyjne Kosztorysowanie MEP?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Nie pozwól, aby niepewność MEP wykoleliła projekt
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Ilości MEP bez kolizji, sprawdzone system po systemie.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Model MEP lub rysunki i specyfikacja. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden system z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Przedmiar system po systemie</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Założenia wypisane, nie ukryte w sumie</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Detekcja kolizji wliczona</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat doświadczenia ze złożonymi systemami</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz Pomocy Teraz?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny Pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1021,13 +632,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1424,18 +1028,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

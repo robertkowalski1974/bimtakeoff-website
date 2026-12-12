@@ -31,7 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -68,23 +67,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -212,7 +211,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "author": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": [
       "BIM 5D Cost Estimation",
       "Quantity Surveying",
@@ -225,6 +224,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "url": "https://www.bimtakeoff.com"
   },
   "mainEntityOfPage": "https://www.bimtakeoff.com/pl/zasoby/publikacje/ai-przedmiary-deklaracje-vs-rzeczywistosc.html",
+  "datePublished": "2025-11-23",
   "description": "Analiza dokładności oprogramowania AI do przedmiarów, ujawniająca przepaść między obietnicami producentów a rzeczywistą wydajnością."
 }
 </script>
@@ -377,7 +377,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -452,12 +458,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <header class="quarto-title-block default" id="title-block-header">
 <div class="quarto-title">
 <h1 class="title">AI w przedmiarach budowlanych: między deklaracjami marketingowymi a rzeczywistością</h1>
-<div class="quarto-categories">
-<div class="quarto-category">Technologie Budowlane</div>
-<div class="quarto-category">AI</div>
-<div class="quarto-category">Kosztorysowanie</div>
-<div class="quarto-category">Recenzja Oprogramowania</div>
-</div>
 </div>
 <div>
 <div class="description">
@@ -479,47 +479,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../../images/header-background.jpg" preload="none"> <source data-src="../../../images/hero-video.webm" type="video/webm"/> <source data-src="../../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="ai-w-przedmiarach-budowlanych">
+<div class="bim-reading bim-reading-article">
+<div class="bim-reading-masthead">
+<p><a class="bim-reading-kicker" href="../../zasoby/publikacje/index.html">Publikacje</a></p>
+<section class="level1" id="ai-w-przedmiarach-budowlanych">
 <h1>AI w przedmiarach budowlanych</h1>
-<section class="level3" id="między-deklaracjami-marketingowymi-a-rzeczywistością">
-<h3 class="anchored" data-anchor-id="między-deklaracjami-marketingowymi-a-rzeczywistością">Między deklaracjami marketingowymi a rzeczywistością</h3>
+<p class="bim-reading-subtitle" id="między-deklaracjami-marketingowymi-a-rzeczywistością">
+Między deklaracjami marketingowymi a rzeczywistością
+</p>
+<p class="bim-reading-deck">
+Dlaczego deklaracje 97-98% dokładności wymagają znaczącego nadzoru specjalistów
+</p>
+<p class="bim-reading-byline">
+Robert Kowalski <span aria-hidden="true">/</span> <time datetime="2025-11-23">23 listopada 2025</time>
+</p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Dlaczego deklaracje 97-98% dokładności wymagają znaczącego nadzoru specjalistów</p>
 </div>
+<div aria-hidden="true" class="bim-reading-cover reading-study art-data">
 </div>
-</div>
-<div class="container">
+<div class="bim-reading-prose">
 <section class="level2" id="obietnica-kontra-rzeczywistość">
-<h2 class="anchored" data-anchor-id="obietnica-kontra-rzeczywistość">Obietnica kontra rzeczywistość</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%); border-left: 4px solid var(--bim-orange);">
+<h2 data-anchor-id="obietnica-kontra-rzeczywistość">Obietnica kontra rzeczywistość</h2>
+<div class="bim-reading-note">
 <p>Oprogramowanie do przedmiarów budowlanych oparte na sztucznej inteligencji obiecuje oszczędność czasu rzędu 80–90% oraz dokładność na poziomie 95–99%, jednak brakuje niezależnej weryfikacji, a wyniki wymagają znaczących ręcznych korekt. Specjaliści branżowi, tacy jak Robert Kowalski, mają prawo być sceptyczni — kompleksowe badania pokazują, że <strong>deklaracje marketingowe znacząco zawyżają możliwości</strong>, a rzeczywiste oszczędności czasu są bliższe 40–60%, przy czym dokładność silnie zależy od jakości dokumentacji.</p>
 </div>
 <p>Jako osoba głęboko zaangażowana w sektor kosztorysowania i wyceny z 20-letnim międzynarodowym doświadczeniem, obserwowałem szybki rozwój narzędzi AI do przedmiarów z zaciekawieniem. Po obszernych badaniach deklaracji producentów, doświadczeń użytkowników, walidacji akademickiej i standardów profesjonalnych, wnioski są jasne: chociaż AI w przedmiarach reprezentuje autentyczny postęp technologiczny, przepaść między obietnicami marketingowymi a rzeczywistością operacyjną pozostaje znacząca.</p>
 <p>Brytyjski Instytut Rzeczoznawców Majątkowych (RICS) wprowadził obowiązek nadzoru specjalistów nad wszystkimi wynikami generowanymi przez AI, uznając, że automatyzacja nie może zastąpić wiedzy rzeczoznawcy kosztorysowego. Choć technologia wykazuje rzeczywisty potencjał, osiągając dokładność 97–98% w idealnych projektach, <strong>nie istnieją niezależne testy porównawcze</strong>, wszystkie deklaracje dotyczące dokładności pochodzą od samych producentów, a weryfikacja akademicka jest szczątkowa.</p>
 </section>
 <section class="level2" id="obecny-rynek-prawdziwa-ai-a-przemianowane-narzędzia-cyfrowe">
-<h2 class="anchored" data-anchor-id="obecny-rynek-prawdziwa-ai-a-przemianowane-narzędzia-cyfrowe">Obecny rynek: prawdziwa AI a przemianowane narzędzia cyfrowe</h2>
+<h2 data-anchor-id="obecny-rynek-prawdziwa-ai-a-przemianowane-narzędzia-cyfrowe">Obecny rynek: prawdziwa AI a przemianowane narzędzia cyfrowe</h2>
 <p>Rynek oprogramowania do przedmiarów budowlanych dzieli się na dwa odrębne pokolenia. Tradycyjne narzędzia cyfrowe, takie jak PlanSwift, Bluebeam Revu i OnScreen Takeoff, dominują od 20 lat, ale wymagają rozległych pomiarów manualnych metodą „kliknij i obrysuj”. Nowa fala platform stawiających AI na pierwszym miejscu pojawiła się między 2022 a 2024 rokiem — Togal.AI, Beam AI, Kreo Software i Workpack — deklarując automatyzację 80–90% procesu z wykorzystaniem widzenia komputerowego i głębokiego uczenia maszynowego.</p>
 <section class="level3" id="liderzy-rynku">
-<h3 class="anchored" data-anchor-id="liderzy-rynku">Liderzy rynku</h3>
-<div class="feature-grid">
-<section class="level4 feature-card" id="togal.ai">
-<h4 class="anchored" data-anchor-id="togal.ai">Togal.AI</h4>
+<h3 data-anchor-id="liderzy-rynku">Liderzy rynku</h3>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="togal.ai">
+<h4 data-anchor-id="togal.ai">Togal.AI</h4>
 <p>Pionier rynku z 2022 roku, dysponujący zastrzeżonymi algorytmami deklarującymi <strong>98% dokładność na rzutach kondygnacji</strong>. System automatycznie wykrywa pomieszczenia, ściany, drzwi i okna, wykorzystując standardy pomiarowe AIA. Jednak firma otwarcie przyznaje ograniczenia: nieregularne kształty mogą być usuwane niespójnie w zależności od jakości planu, dokumentacja instalacji MEP i konstrukcji jest nadal w fazie rozwoju, a przegląd przez człowieka pozostaje konieczny. Z około 1000 użytkownikami i trzema przyznanymi patentami Togal reprezentuje najbardziej dojrzałe rozwiązanie stawiające AI na pierwszym miejscu.</p>
 </section>
-<section class="level4 feature-card" id="beam-ai">
-<h4 class="anchored" data-anchor-id="beam-ai">Beam AI</h4>
+<section class="level4 bim-reading-note" id="beam-ai">
+<h4 data-anchor-id="beam-ai">Beam AI</h4>
 <p>Przyjmuje odmienne podejście jako usługa „zrobione za Ciebie” zamiast oprogramowania samoobsługowego. Wykonawcy przesyłają plany i otrzymują sprawdzone przedmiary w ciągu 24–72 godzin, przy czym Beam deklaruje dokładność ±1%. Co kluczowe, ta dokładność zależy od <strong>kosztorysantów sprawdzających każdy przedmiar wygenerowany przez AI</strong> — automatyzacja nie jest w pełni autonomiczna. Z 48 milionami dolarów finansowania i ponad 1100 firmami korzystającymi z platformy Beam obsługuje wykonawców przetwarzających ponad 500 arkuszy rocznie.</p>
 </section>
-<section class="level4 feature-card" id="kreo-software">
-<h4 class="anchored" data-anchor-id="kreo-software">Kreo Software</h4>
+<section class="level4 bim-reading-note" id="kreo-software">
+<h4 data-anchor-id="kreo-software">Kreo Software</h4>
 <p>Deklaruje „dokładność do 98,5%” poprzez swój „Agencyjny Przepływ Pracy”, który autonomicznie odczytuje rysunki i generuje raporty. System uczy się na danych użytkowników, tworząc spersonalizowane szablony i obsługując złożone obliczenia, jak dachy wielospadowe i ściany wielowarstwowe. Jednak recenzje użytkowników na Capterra pokazują inny obraz: <em>„Automatyczny pomiar potrafi być trochę chaotyczny i spędzam tyle samo czasu, porządkując dane, co przy zwykłym przedmiarze”</em>.</p>
 </section>
 </div>
@@ -527,8 +529,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="luka-w-weryfikacji-akademickiej-gdzie-są-dowody">
-<h2 class="anchored" data-anchor-id="luka-w-weryfikacji-akademickiej-gdzie-są-dowody">Luka w weryfikacji akademickiej: gdzie są dowody?</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<h2 data-anchor-id="luka-w-weryfikacji-akademickiej-gdzie-są-dowody">Luka w weryfikacji akademickiej: gdzie są dowody?</h2>
+<div class="bim-reading-note bim-reading-note--information">
 <p>Najbardziej krytycznym odkryciem jest znacząca luka w badaniach akademickich weryfikujących dokładność AI/ML w przedmiarach budowlanych. Większość prac akademickich koncentruje się na podejściach opartych na BIM (ekstrakcja ilości z gotowych modeli 3D) zamiast na analizie rysunków 2D przez AI. To reprezentuje fundamentalną rozbieżność między komercyjnymi deklaracjami producentów a rygorystyczną weryfikacją naukową.</p>
 </div>
 <p>Nieliczne istotne badania ujawniają ważne ograniczenia:</p>
@@ -544,11 +546,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p><strong>Nie istnieją kompleksowe badania walidacyjne porównujące AI z manualnym przedmiarem w wielu typach projektów z rygorystyczną analizą statystyczną.</strong></p>
 </section>
 <section class="level2" id="dokładność-jest-zależna-od-jakości-dokumentacji-i-specyfiki-projektu">
-<h2 class="anchored" data-anchor-id="dokładność-jest-zależna-od-jakości-dokumentacji-i-specyfiki-projektu">Dokładność jest zależna od jakości dokumentacji i specyfiki projektu</h2>
+<h2 data-anchor-id="dokładność-jest-zależna-od-jakości-dokumentacji-i-specyfiki-projektu">Dokładność jest zależna od jakości dokumentacji i specyfiki projektu</h2>
 <p>Dokładność AI silnie zależy od jakości dokumentów źródłowych i typu projektu — fakt, który producenci często ukrywają w drobnym druku. Technologia <strong>działa najlepiej na czystych, wektorowych plikach PDF z czytelnymi symbolami i standardowymi konwencjami</strong>, ale <strong>ma problemy z</strong>: zeskanowanymi lub niskojasności rysunkami, planami z ręcznymi adnotacjami, historycznymi lub mieszanymi formatami dokumentów, rozmytymi lub niskorzednymi plikami oraz niestandardowymi symbolami.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin: 32px 0;">
-<section class="level3" id="ai-działa-dobrze" style="padding: 20px; background: #e8f5e9; border-radius: 8px; border-left: 4px solid #4caf50;">
-<h3 class="anchored" data-anchor-id="ai-działa-dobrze"><i aria-hidden="true" class="bi bi-check-circle-fill" style="color: #4caf50;"></i> AI działa dobrze</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note bim-reading-note--positive" id="ai-działa-dobrze">
+<h3 data-anchor-id="ai-działa-dobrze">AI działa dobrze</h3>
 <ul>
 <li>Nowe budowy z czystymi modelami BIM</li>
 <li>Powtarzalne projekty mieszkaniowe</li>
@@ -557,8 +559,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li>Czyste specyfikacje</li>
 </ul>
 </section>
-<section class="level3" id="ai-zwykle-zawodzi" style="padding: 20px; background: #ffebee; border-radius: 8px; border-left: 4px solid #f44336;">
-<h3 class="anchored" data-anchor-id="ai-zwykle-zawodzi"><i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #f44336;"></i> AI zwykle zawodzi</h3>
+<section class="level3 bim-reading-note bim-reading-note--warning" id="ai-zwykle-zawodzi">
+<h3 data-anchor-id="ai-zwykle-zawodzi">AI zwykle zawodzi</h3>
 <ul>
 <li>Remonty z niejasnym stanem istniejącym</li>
 <li>Złożone projekty niestandardowe</li>
@@ -571,24 +573,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Opinie użytkowników konsekwentnie potwierdzają to ograniczenie. Recenzent Kreo stwierdził: <em>„Kreo działa najlepiej z rysunkami wektorowymi i nowoczesnymi rzutami budynków”</em>. Inny zauważył: <em>„Kreo AI nie radzi sobie dobrze ze skanami zarejestrowanych planów kondominiów”</em>.</p>
 </section>
 <section class="level2" id="ukryte-koszty-czasowe-czego-producenci-nie-mówią">
-<h2 class="anchored" data-anchor-id="ukryte-koszty-czasowe-czego-producenci-nie-mówią">Ukryte koszty czasowe: czego producenci nie mówią</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); border-left: 4px solid var(--bim-orange);">
+<h2 data-anchor-id="ukryte-koszty-czasowe-czego-producenci-nie-mówią">Ukryte koszty czasowe: czego producenci nie mówią</h2>
+<div class="bim-reading-note">
 <p>Producenci skupiają się mocno na czasie automatycznego pomiaru, ale wygodnie pomijają znaczący wysiłek wymagany przed i po przetwarzaniu przez AI. Kompletny przepływ pracy ujawnia, dlaczego rzeczywiste oszczędności czasu mieszczą się między 40-60%, a nie reklamowanymi 80-90%.</p>
 </div>
 <section class="level3" id="zadania-przed-przetwarzaniem">
-<h3 class="anchored" data-anchor-id="zadania-przed-przetwarzaniem">Zadania przed przetwarzaniem</h3>
+<h3 data-anchor-id="zadania-przed-przetwarzaniem">Zadania przed przetwarzaniem</h3>
 <p>Zanim AI może rozpocząć, kosztorysanci muszą: - Zweryfikować skalę i kalibrację rysunku - Sprawdzić brakujące lub niekompletne arkusze - Zidentyfikować niestandardowe symbole lub konwencje - Przygotować reguły pomiarowe specyficzne dla projektu - Przesłać i zorganizować dokumenty</p>
 <p>Użytkownicy muszą ręcznie weryfikować, że cyfrowe pomiary odpowiadają rzeczywistości — krytyczny krok często pomijany w obliczeniach oszczędności czasu.</p>
 </section>
 <section class="level3" id="podczas-przetwarzania-przez-ai">
-<h3 class="anchored" data-anchor-id="podczas-przetwarzania-przez-ai">Podczas przetwarzania przez AI</h3>
+<h3 data-anchor-id="podczas-przetwarzania-przez-ai">Podczas przetwarzania przez AI</h3>
 <p>Kosztorysanci muszą: - Nauczyć AI rozpoznawać niestandardowe symbole - Zdefiniować parametry pomiarowe dla wymagań specyficznych dla projektu - Ustalić reguły dla specjalnych warunków - Monitorować przetwarzanie pod kątem błędów</p>
 <p>Ta praca konfiguracyjna pochłania znaczący czas przy pierwszym użyciu i musi być powtarzana dla różnych typów projektów.</p>
 </section>
 <section class="level3" id="przetwarzanie-końcowe-najbardziej-czasochłonna-faza">
-<h3 class="anchored" data-anchor-id="przetwarzanie-końcowe-najbardziej-czasochłonna-faza">Przetwarzanie końcowe: najbardziej czasochłonna faza</h3>
+<h3 data-anchor-id="przetwarzanie-końcowe-najbardziej-czasochłonna-faza">Przetwarzanie końcowe: najbardziej czasochłonna faza</h3>
 <p>Wielu użytkowników zgłasza, że spędza „tyle samo czasu, porządkując dane, co przy zwykłym przedmiarze”. Zadania obejmują:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin: 24px 0;">
+<div class="bim-reading-columns">
 <ul>
 <li>Sprawdzanie wszystkich wyników AI pod kątem dokładności</li>
 <li>Organizację „chaotycznych” danych w użyteczne formaty</li>
@@ -601,13 +603,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Jeden użytkownik zauważył: <em>„Lewy panel jest mylący”</em> i narzekał na potrzebę ręcznej konsolidacji pomiarów, które inne systemy grupują automatycznie.</p>
 </section>
 <section class="level3" id="obowiązkowa-kontrola-jakości">
-<h3 class="anchored" data-anchor-id="obowiązkowa-kontrola-jakości">Obowiązkowa kontrola jakości</h3>
+<h3 data-anchor-id="obowiązkowa-kontrola-jakości">Obowiązkowa kontrola jakości</h3>
 <p>Standardy RICS wyraźnie wymagają: - Krzyżowego sprawdzania krytycznych ilości - Porównywania z historycznymi wskaźnikami - Stosowania profesjonalnego osądu do anomalii - Przeglądu i zatwierdzenia przez klienta</p>
 <p>Standard RICS wyraźnie stwierdza: <em>„Rzeczoznawcy muszą ocenić niezawodność wyników AI i pozostać odpowiedzialni za całą pracę”</em>. Jeśli wyniki są niewiarygodne, klienci muszą być powiadomieni.</p>
 </section>
 <section class="level3" id="ukryte-koszty-czasowe-nieuwzględnione-w-deklaracjach-producentów">
-<h3 class="anchored" data-anchor-id="ukryte-koszty-czasowe-nieuwzględnione-w-deklaracjach-producentów">Ukryte koszty czasowe nieuwzględnione w deklaracjach producentów</h3>
-<div style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
+<h3 data-anchor-id="ukryte-koszty-czasowe-nieuwzględnione-w-deklaracjach-producentów">Ukryte koszty czasowe nieuwzględnione w deklaracjach producentów</h3>
+<div class="bim-reading-note">
 <p>Kiedy te czynniki są uwzględnione, odkrycie Rady Przemysłu Budowlanego o <strong>„40% szybciej niż tradycyjne metody”</strong> wydaje się bardziej realistyczne niż deklaracje producentów o 80–90%:</p>
 <ul>
 <li>Krzywa uczenia i czas szkolenia (Workpack wymaga trzech sesji szkoleniowych)</li>
@@ -621,27 +623,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="standardy-profesjonalne-dlaczego-rics-nakazuje-nadzór">
-<h2 class="anchored" data-anchor-id="standardy-profesjonalne-dlaczego-rics-nakazuje-nadzór">Standardy profesjonalne: dlaczego RICS nakazuje nadzór</h2>
-<div class="callout-box" style="background: linear-gradient(135deg, #f0f8ff 0%, #d6ebff 100%); border-left: 4px solid #0066cc;">
+<h2 data-anchor-id="standardy-profesjonalne-dlaczego-rics-nakazuje-nadzór">Standardy profesjonalne: dlaczego RICS nakazuje nadzór</h2>
+<div class="bim-reading-note bim-reading-note--information">
 <p>Brytyjski Instytut Rzeczoznawców Majątkowych uznał za konieczne stworzenie obowiązkowych standardów właśnie ze względu na obawy dotyczące niezawodności AI. Globalny Standard RICS dotyczący Użycia AI, obowiązujący od marca 2026 roku, wymaga obowiązkowego nadzoru specjalistów nad wszystkimi wynikami AI.</p>
 </div>
 <section class="level3" id="kluczowe-wymagania">
-<h3 class="anchored" data-anchor-id="kluczowe-wymagania">Kluczowe wymagania</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="nadzór-specjalistów" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="nadzór-specjalistów">Nadzór specjalistów</h4>
+<h3 data-anchor-id="kluczowe-wymagania">Kluczowe wymagania</h3>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="nadzór-specjalistów">
+<h4 data-anchor-id="nadzór-specjalistów">Nadzór specjalistów</h4>
 <p>Wyniki AI muszą być sprawdzane przez wykwalifikowanych rzeczoznawców. Carys Rowlands, współautorka Standardów RICS, wyjaśniła: <em>„Nasi członkowie zaczynają używać AI na co dzień i używają go czasami w dość znaczący sposób”</em>.</p>
 </section>
-<section class="level4" id="oceny-ryzyka" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="oceny-ryzyka">Oceny ryzyka</h4>
+<section class="level4 bim-reading-note" id="oceny-ryzyka">
+<h4 data-anchor-id="oceny-ryzyka">Oceny ryzyka</h4>
 <p>Obowiązkowe pisemne oceny ryzyka dla wszystkich zastosowań AI. Obejmuje to dokumentację ograniczeń, procedur walidacji i procesów awaryjnych w przypadku awarii AI.</p>
 </section>
-<section class="level4" id="wyrywkowe-kontrole" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="wyrywkowe-kontrole">Wyrywkowe kontrole</h4>
+<section class="level4 bim-reading-note" id="wyrywkowe-kontrole">
+<h4 data-anchor-id="wyrywkowe-kontrole">Wyrywkowe kontrole</h4>
 <p>Regularne losowe przeglądy wyników generowanych przez AI są wymagane do utrzymania standardów jakości i identyfikacji systematycznych błędów.</p>
 </section>
-<section class="level4" id="profesjonalny-sceptycyzm" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="profesjonalny-sceptycyzm">Profesjonalny sceptycyzm</h4>
+<section class="level4 bim-reading-note" id="profesjonalny-sceptycyzm">
+<h4 data-anchor-id="profesjonalny-sceptycyzm">Profesjonalny sceptycyzm</h4>
 <p>Stosowany przez cały proces. Rzeczoznawcy pozostają odpowiedzialni za całą pracę — AI nie przenosi odpowiedzialności.</p>
 </section>
 </div>
@@ -652,29 +654,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </section>
 </section>
 <section class="level2" id="porównanie-ai-z-tradycyjnymi-metodami-prawdziwy-postęp-z-zastrzeżeniami">
-<h2 class="anchored" data-anchor-id="porównanie-ai-z-tradycyjnymi-metodami-prawdziwy-postęp-z-zastrzeżeniami">Porównanie AI z tradycyjnymi metodami: prawdziwy postęp z zastrzeżeniami</h2>
+<h2 data-anchor-id="porównanie-ai-z-tradycyjnymi-metodami-prawdziwy-postęp-z-zastrzeżeniami">Porównanie AI z tradycyjnymi metodami: prawdziwy postęp z zastrzeżeniami</h2>
 <p>Porównując pokolenia technologii przedmiarowej, <strong>istnieją rzeczywiste ulepszenia, ale nie spełniają one szumu marketingowego.</strong></p>
-<div style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;">
-<h3 class="anchored" style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-strong">
+<h3>
 Ewolucja technologii: trzy pokolenia
 </h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 24px;">
-<section class="level4" id="tradycyjny-ręczny" style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 class="anchored" data-anchor-id="tradycyjny-ręczny">Tradycyjny ręczny</h4>
+<div class="bim-reading-columns">
+<section class="level4 bim-reading-note" id="tradycyjny-ręczny">
+<h4 data-anchor-id="tradycyjny-ręczny">Tradycyjny ręczny</h4>
 <p><strong>Czas:</strong> 20-40 godzin na projekt<br/>
 <strong>Dokładność:</strong> Zmienna (5-10% współczynnik błędów)<br/>
 <strong>Proces:</strong> Drukowane rysunki, linijki skalowe, kalkulatory<br/>
 <strong>Problem:</strong> Bardzo podatny na błędy (88% arkuszy kalkulacyjnych zawiera błędy formuł)</p>
 </section>
-<section class="level4" id="cyfrowy-pierwszej-generacji" style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 class="anchored" data-anchor-id="cyfrowy-pierwszej-generacji">Cyfrowy pierwszej generacji</h4>
+<section class="level4 bim-reading-note" id="cyfrowy-pierwszej-generacji">
+<h4 data-anchor-id="cyfrowy-pierwszej-generacji">Cyfrowy pierwszej generacji</h4>
 <p><strong>Czas:</strong> 5-10 godzin na projekt<br/>
 <strong>Dokładność:</strong> 2-5% współczynnik błędów<br/>
 <strong>Proces:</strong> OnScreen Takeoff, PlanSwift<br/>
 <strong>Korzyść:</strong> 15-krotny wzrost produktywności nad papierem, cyfrowe narzędzia pomiarowe</p>
 </section>
-<section class="level4" id="obecny-oparty-na-ai" style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 8px;">
-<h4 class="anchored" data-anchor-id="obecny-oparty-na-ai">Obecny oparty na AI</h4>
+<section class="level4 bim-reading-note" id="obecny-oparty-na-ai">
+<h4 data-anchor-id="obecny-oparty-na-ai">Obecny oparty na AI</h4>
 <p><strong>Czas:</strong> 1-2 godziny (tylko przegląd)<br/>
 <strong>Dokładność:</strong> ±1-2% z przeglądem QA<br/>
 <strong>Proces:</strong> Togal.AI, Beam AI, Kreo<br/>
@@ -683,8 +685,8 @@ Ewolucja technologii: trzy pokolenia
 </div>
 </div>
 <section class="level3" id="udokumentowane-rzeczywiste-zyski-produktywności">
-<h3 class="anchored" data-anchor-id="udokumentowane-rzeczywiste-zyski-produktywności">Udokumentowane rzeczywiste zyski produktywności</h3>
-<div style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
+<h3 data-anchor-id="udokumentowane-rzeczywiste-zyski-produktywności">Udokumentowane rzeczywiste zyski produktywności</h3>
+<div class="bim-reading-note">
 <p>Rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:</p>
 <ul>
 <li>Wykonawcy składają 2-5 razy więcej ofert bez dodatkowego personelu (rzeczywista korzyść)</li>
@@ -697,15 +699,15 @@ Ewolucja technologii: trzy pokolenia
 </section>
 </section>
 <section class="level2" id="przyszła-trajektoria-przyrostowa-poprawa-nie-perfekcja">
-<h2 class="anchored" data-anchor-id="przyszła-trajektoria-przyrostowa-poprawa-nie-perfekcja">Przyszła trajektoria: przyrostowa poprawa, nie perfekcja</h2>
+<h2 data-anchor-id="przyszła-trajektoria-przyrostowa-poprawa-nie-perfekcja">Przyszła trajektoria: przyrostowa poprawa, nie perfekcja</h2>
 <p>Masywne inwestycje venture capital sygnalizują zaufanie rynku, ale również ujawniają realistyczne ograniczenia. <strong>3,7 miliarda dolarów wpłynęło do technologii budowlanych przez Q3 2025</strong> (ponad dwa razy więcej niż w 2024 roku), przy czym <strong>technologie oparte na AI przejęły 2,22 miliarda dolarów i 46% inwestycji w contech w Q1 2025</strong>.</p>
 <section class="level3" id="znaczące-rundy-finansowania">
-<h3 class="anchored" data-anchor-id="znaczące-rundy-finansowania">Znaczące rundy finansowania</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
+<h3 data-anchor-id="znaczące-rundy-finansowania">Znaczące rundy finansowania</h3>
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Beam AI</strong></p>
 <p>30,5 miliona dolarów Serii B (listopad 2025)</p>
-<div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;">
+<div class="bim-reading-note-divider">
 <ul>
 <li>Całkowite finansowanie: 48 milionów dolarów</li>
 <li>Obsługuje ponad 1100 firm</li>
@@ -713,10 +715,10 @@ Ewolucja technologii: trzy pokolenia
 </ul>
 </div>
 </div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-note">
 <p><strong>Trunk Tools</strong></p>
 <p>20 milionów dolarów Serii A</p>
-<div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;">
+<div class="bim-reading-note-divider">
 <ul>
 <li>Agenty AI dla produktywności budowlanej</li>
 <li>Skupienie na automatyzacji przepływu pracy</li>
@@ -724,10 +726,10 @@ Ewolucja technologii: trzy pokolenia
 </ul>
 </div>
 </div>
-<div style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); border-left: 4px solid var(--bim-orange);">
+<div class="bim-reading-note">
 <p><strong>Buildots</strong></p>
 <p>15 milionów dolarów</p>
-<div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #eee;">
+<div class="bim-reading-note-divider">
 <ul>
 <li>Całkowite finansowanie: 121 milionów dolarów</li>
 <li>Zarządzanie budową oparte na AI</li>
@@ -739,7 +741,7 @@ Ewolucja technologii: trzy pokolenia
 <p>Rynek przeszedł od „spekulacyjnej euforii do strategicznej dojrzałości”, z firmami budowlanymi grawitującymi ku sprawdzonym startupom Serii B+ zamiast wczesnych eksperymentów.</p>
 </section>
 <section class="level3" id="prognozy-ekspertów-ostrożny-optymizm">
-<h3 class="anchored" data-anchor-id="prognozy-ekspertów-ostrożny-optymizm">Prognozy ekspertów: ostrożny optymizm</h3>
+<h3 data-anchor-id="prognozy-ekspertów-ostrożny-optymizm">Prognozy ekspertów: ostrożny optymizm</h3>
 <p>Jennifer Johnson, CPO ConstructConnect (ASPE Summit 2024), podkreśliła:</p>
 <blockquote class="blockquote">
 <p>„AI NIE zastąpi miejsc pracy, ale uwolni kosztorysantów od powtarzalnych zadań, koncentrując się na zwiększeniu produktywności i pomagając szybciej wdrażać nowych kosztorysantów”.</p>
@@ -748,117 +750,89 @@ Ewolucja technologii: trzy pokolenia
 </section>
 </section>
 <section class="level2" id="optymalne-podejście-wspomaganie-nie-zastępowanie">
-<h2 class="anchored" data-anchor-id="optymalne-podejście-wspomaganie-nie-zastępowanie">Optymalne podejście: wspomaganie, nie zastępowanie</h2>
-<div style="padding: 32px; background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%); border-radius: 8px; margin: 48px 0;">
-<h3 class="anchored" style="border-bottom: 3px solid #4caf50; padding-bottom: 16px; margin-bottom: 24px;">
+<h2 data-anchor-id="optymalne-podejście-wspomaganie-nie-zastępowanie">Optymalne podejście: wspomaganie, nie zastępowanie</h2>
+<div class="bim-reading-note">
+<h3>
 Kluczowe zasady sukcesu
 </h3>
 <p>Optymalne podejście łączy automatyzację AI z profesjonalnym nadzorem. Przyszłość branży budowlanej obejmuje:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 24px;">
-<div style="padding: 20px; background: white; border-radius: 8px;">
+<div class="bim-reading-columns">
+<div class="bim-reading-note">
 <p><strong>Kosztorysanci jako analitycy danych</strong><br/>
 Funkcjonujący jako weryfikatorzy jakości zamiast ręcznych pomiarowców</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px;">
+<div class="bim-reading-note">
 <p><strong>AI dla strukturalnych zadań</strong><br/>
 Obsługa powtarzalnych pomiarów, podczas gdy ludzie skupiają się na kontekstowym osądzie</p>
 </div>
-<div style="padding: 20px; background: white; border-radius: 8px;">
+<div class="bim-reading-note">
 <p><strong>Ciągłe doskonalenie</strong><br/>
 Systemy uczące się na większych zbiorach danych, a nowsze technologie, jak GPT-4 Vision, dojrzewają</p>
 </div>
 </div>
 </div>
 <section class="level3" id="kryteria-ewaluacji-dla-specjalistów">
-<h3 class="anchored" data-anchor-id="kryteria-ewaluacji-dla-specjalistów">Kryteria ewaluacji dla specjalistów</h3>
+<h3 data-anchor-id="kryteria-ewaluacji-dla-specjalistów">Kryteria ewaluacji dla specjalistów</h3>
 <p>Oceniając narzędzia AI do przedmiarów, pytaj producentów o:</p>
-<div style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; margin: 32px 0;">
+<div class="bim-reading-note">
 <p><strong>Kluczowe pytania:</strong> 1. Wskaźniki dokładności na zeskanowanych lub niskojasności rysunkach (nie tylko czystych PDF) 2. Procent wyników wymagających ręcznej korekty 3. Czas spędzony na czyszczeniu danych 4. Studia przypadków nieudanych wdrożeń (nie tylko sukcesów) 5. Konkretne dane treningowe użyte i metodologia walidacji 6. Obsługa niestandardowych symboli 7. Obowiązkowe kroki QA po przetworzeniu 8. Implikacje ubezpieczenia od odpowiedzialności zawodowej</p>
 </div>
 </section>
 <section class="level3" id="sygnały-ostrzegawcze-na-które-należy-uważać">
-<h3 class="anchored" data-anchor-id="sygnały-ostrzegawcze-na-które-należy-uważać">Sygnały ostrzegawcze, na które należy uważać</h3>
+<h3 data-anchor-id="sygnały-ostrzegawcze-na-które-należy-uważać">Sygnały ostrzegawcze, na które należy uważać</h3>
 <p>Deklaracje 95-99% dokładności bez zastrzeżeń brakują niezależnej walidacji i stosują się tylko do idealnych warunków. Terminy takie jak „w pełni zautomatyzowany” lub „nie wymaga ręcznej pracy” są sygnałami ostrzegawczymi — wszystkie systemy wymagają profesjonalnego nadzoru.</p>
 </section>
 </section>
 <section class="level2" id="podsumowanie">
-<h2 class="anchored" data-anchor-id="podsumowanie">Podsumowanie</h2>
-<div style="padding: 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; color: white; margin: 48px 0;">
-<h3 class="anchored" style="color: white; border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<h2 data-anchor-id="podsumowanie">Podsumowanie</h2>
+<div class="bim-reading-strong">
+<h3>
 Kompleksowe badania potwierdzają:
 </h3>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
+<p>
 Oprogramowanie do przedmiarów AI reprezentuje rzeczywisty postęp technologiczny, ale znacząco odbiega od obietnic marketingowych. Producenci deklarujący oszczędność czasu 80-90% i dokładność 95-99% bez zastrzeżeń zawyżają możliwości — rzeczywiste oszczędności czasu wynoszą między 40-60%, znaczące ręczne korekty pozostają konieczne, a dokładność silnie zależy od jakości rysunku i typu projektu.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6; margin-bottom: 24px;">
-<strong style="color: var(--bim-orange);">Najbardziej przygnębiające odkrycia:</strong> kompleksowe testy porównawcze stron trzecich nie istnieją, weryfikacja akademicka jest szczątkowa bez standaryzowanych metodologii testowania, wszystkie deklaracje dotyczące dokładności pochodzą od samych producentów bez niezależnej weryfikacji, a organy profesjonalne jak RICS wprowadzają obecnie obowiązek ludzkiego nadzoru specjalnie ze względu na obawy dotyczące niezawodności.
+<p>
+<strong>Najbardziej przygnębiające odkrycia:</strong> kompleksowe testy porównawcze stron trzecich nie istnieją, weryfikacja akademicka jest szczątkowa bez standaryzowanych metodologii testowania, wszystkie deklaracje dotyczące dokładności pochodzą od samych producentów bez niezależnej weryfikacji, a organy profesjonalne jak RICS wprowadzają obecnie obowiązek ludzkiego nadzoru specjalnie ze względu na obawy dotyczące niezawodności.
 </p>
-<p style="color: white; font-size: 18px; line-height: 1.6;">
-Jednak <strong style="color: var(--bim-orange);">rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:</strong> udokumentowane zyski produktywności umożliwiające składanie 2-5 razy więcej ofert bez dodatkowego personelu, oszczędności czasu 40-60% na rutynowych zadaniach pomiarowych reprezentują rzeczywistą wartość, a dokładność 97-98% w idealnych projektach przewyższa metody ręczne.
+<p>
+Jednak <strong>rzeczywiste korzyści istnieją dla tych z realistycznymi oczekiwaniami:</strong> udokumentowane zyski produktywności umożliwiające składanie 2-5 razy więcej ofert bez dodatkowego personelu, oszczędności czasu 40-60% na rutynowych zadaniach pomiarowych reprezentują rzeczywistą wartość, a dokładność 97-98% w idealnych projektach przewyższa metody ręczne.
 </p>
 </div>
 <p>Dla Roberta Kowalskiego i innych rzeczoznawców kosztorysowych doświadczających rozczarowania narzędziami AI do przedmiarów problemem nie jest fundamentalna awaria narzędzi, ale raczej napompowany marketing tworzący nierealistyczne oczekiwania. <strong>Technologia działa — ale wymaga profesjonalnej wiedzy do walidacji, korygowania i interpretowania wyników.</strong> Ci, którzy traktują AI jako narzędzie produktywności w ramach profesjonalnego przepływu pracy, osiągają rzeczywiste korzyści. Ci, którzy oczekują automatyzacji „ustaw i zapomnij”, będą nadal rozczarowani.</p>
 <p>Najlepszy punkt, jak eksperci branżowi konsekwentnie zauważają, leży w synergii obliczeniowej szybkości AI z ludzkim osądem, doświadczeniem i kontekstowym zrozumieniem — partnerstwem między technologią a wiedzą, zamiast technologii zastępującej wiedzę.</p>
 <hr/>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Potrzebujesz profesjonalnego kosztorysowania?
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
+<p>
 BIM Takeoff zapewnia dokładność profesjonalnej wiedzy wzmocnionej technologią BIM 5D opartą na AI. Rozumiemy zarówno możliwości, jak i ograniczenia automatyzacji.
 </p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../../kontakt.html">Kontakt</a> <a class="cta-secondary" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Zobacz nasze usługi</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../../kontakt.html">Kontakt</a> <a class="bim-reading-link" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Zobacz nasze usługi</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Profesjonalna walidacja wszystkich wyników</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>Profesjonalna walidacja wszystkich wyników</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Dokładność ±3-5% z nadzorem specjalistów</strong>
+<p>
+<strong>Dokładność ±3-5% z nadzorem specjalistów</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat międzynarodowego doświadczenia</strong>
+<p>
+<strong>20 lat międzynarodowego doświadczenia</strong>
 </p>
 </div>
 </div>
 </div>
 </section>
+<section class="level2 bim-reading-next" id="czytaj-także">
+<h2 data-anchor-id="czytaj-także">Czytaj także</h2>
+<p><a class="bim-reading-link" href="../../zasoby/publikacje/ai-czy-zastapi-kosztorysantow.html">Czy AI zastąpi kosztorysantów? Rzeczywistość cyfrowej rewolucji w budownictwie</a></p>
+</section>
 </div>
-<style>
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 24px;
-  margin: 32px 0;
-}
-
-.feature-card {
-  padding: 24px;
-  background: white;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.callout-box {
-  padding: 24px;
-  border-radius: 8px;
-  margin: 32px 0;
-}
-
-@media (max-width: 768px) {
-  .feature-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -880,13 +854,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1283,18 +1250,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../../js/scroll-effects.js"></script>
+<script src="../../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../../js/consent-banner.js?v=20261212"></script>
 <script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

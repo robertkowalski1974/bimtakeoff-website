@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,26 +277,26 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Do you prepare the Gateway 2 application itself?",
+      "name": "Do you prepare the Gateway 2 application?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The application is the client’s, and the design and fire safety evidence comes from the design team. We measure and price the remediation scope so the cost evidence in the pack matches the specification and the drawings that go with it."
+        "text": "Our role is measurement and estimating. The applicant and the design team retain their responsibilities for the application and its evidence."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you price from the FRAEW report alone?",
+      "name": "Can you price from a FRAEW alone?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can price the scope the report identifies, but we need drawings to measure it. Where the report describes a defect that the drawings do not resolve, we list it as an assumption with the quantity it affects, so it can be closed out before submission."
+        "text": "It can identify work to price. We use drawings and survey records to measure the extent and flag anything that remains uncertain."
       }
     },
     {
       "@type": "Question",
-      "name": "How is the scaffold priced?",
+      "name": "How do you price scaffold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As its own schedule, elevation by elevation, with the face area, the height to parapet and the ground or access restriction recorded for each. Access is usually the item that moves most between options, so it is kept separate from the facade rates."
+        "text": "We schedule it by elevation, with face areas, heights and ground or access restrictions visible."
       }
     },
     {
@@ -304,15 +304,15 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
       "name": "Do you carry waking watch and decant costs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only as the client instructs, on the duration you give us, and shown as separate lines. We do not invent a duration for either."
+        "text": "Where instructed, on the durations you provide, shown separately."
       }
     },
     {
       "@type": "Question",
-      "name": "How accurate are the quantities?",
+      "name": "How can I check the quantities?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it."
+        "text": "We reference the applicable drawing, detail or survey record and identify any quantity based on an assumption."
       }
     }
   ]
@@ -484,7 +484,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -568,127 +574,107 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="page-banner">
-<section class="level1 container" id="bsr-gateway-2-cost-consultant-for-facade-remediation">
-<h1>BSR Gateway 2 cost consultant for facade remediation</h1>
-<div class="page-banner-lead">
-<p>The cost side of a Gateway 2 application: scope measured from the FRAEW report and the survey drawings, access and phasing priced, assumptions written down rather than absorbed.</p>
+<div class="folio">
+<header class="folio-opening art-fire">
+<div class="folio-copy">
+<span aria-hidden="true" id="bsr-gateway-2-cost-consultant-for-facade-remediation"></span>
+<div class="micro slash">Façade remediation</div>
+<h1>Gateway 2 cost support for façade remediation<span>.</span></h1>
+<p>A measured cost package that follows the remediation design and survey evidence for the team preparing a Gateway 2 submission.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss a Gateway 2 package <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+</div>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="what-gateway-2-is"></span>
+<span aria-hidden="true" id="who-this-is-for"></span>
+<span aria-hidden="true" id="facade-subcontractors"></span>
+<span aria-hidden="true" id="main-contractors"></span>
+<span aria-hidden="true" id="managing-agents-and-registered-providers"></span>
+<span aria-hidden="true" id="what-a-remediation-cost-package-contains"></span>
+<span aria-hidden="true" id="send-the-pack"></span>
+<span aria-hidden="true" id="we-come-back-within-one-working-day"></span>
+<span aria-hidden="true" id="you-get-the-measured-cost-package"></span>
+<h2>Put the cost plan alongside the design evidence</h2>
+</div>
+<div>
+<p>For a façade remediation submission, we align the cost plan with the design issue the application team has chosen. We work with managing agents, registered providers, main contractors and specialist subcontractors. We cross-reference the scope to the fire risk appraisal of the external wall (FRAEW), intrusive survey evidence, specified remediation details and numbered elevations. The applicant and its advisers manage the application and the designers provide the design and fire safety evidence.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>When the survey identifies a missing cavity barrier</h2>
+<figure aria-hidden="true" class="folio-sketch art-fire figure"></figure>
 </div>
-<div class="container">
-<section class="level2" id="what-gateway-2-is">
-<h2 class="anchored" data-anchor-id="what-gateway-2-is">What Gateway 2 is</h2>
-<p>The Building Safety Act created the Building Safety Regulator (BSR) and made building control for higher-risk buildings its responsibility. Gateway 2 is the point before work starts: the client applies to the BSR, and the application has to show the regulator what is being built, to what specification, and on what basis the work has been planned and costed. Remediation work to an existing higher-risk building goes through the same door.</p>
-<p>The part we do is the cost evidence. A Gateway 2 pack that says “recladding, provisional sum” does not answer the question the regulator asked. A cost plan that traces every item back to a numbered elevation, a specification clause and a line in the FRAEW report does.</p>
-</section>
-<section class="level2" id="who-this-is-for">
-<h2 class="anchored" data-anchor-id="who-this-is-for">Who this is for</h2>
-<div class="feature-grid">
-<section class="level3 card-base" id="facade-subcontractors">
-<h3 class="anchored" data-anchor-id="facade-subcontractors">Facade subcontractors</h3>
-<p>You are bidding remediation work on a higher-risk building and the main contractor needs a priced scope that stands up in the Gateway 2 submission, not just a lump sum on a letterhead.</p>
-</section>
-<section class="level3 card-base" id="main-contractors">
-<h3 class="anchored" data-anchor-id="main-contractors">Main contractors</h3>
-<p>You are the applicant or you are supporting one, and you need the remediation cost plan measured and set out against the specification before it goes to the BSR.</p>
-</section>
-<section class="level3 card-base" id="managing-agents-and-registered-providers">
-<h3 class="anchored" data-anchor-id="managing-agents-and-registered-providers">Managing agents and registered providers</h3>
-<p>You hold the building, you have the FRAEW report, and you need a cost that the freeholder, the funder or the leaseholders can read line by line.</p>
-</section>
+<div>
+<p>A survey records a missing horizontal barrier at a compartment line. We trace the indicated extent against the elevations and detail drawings, schedule the measured lengths and keep opening-up and reinstatement visible in the estimate.</p>
+<blockquote class="blockquote">
+<p><strong>Evidence question.</strong> The survey confirms the defect at the opened location. Has the designer confirmed the extent and the treatment at the adjoining elevation? We record the unresolved length beside the relevant detail and keep the affected allowance explicit.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="what-a-remediation-cost-package-contains">
-<h2 class="anchored" data-anchor-id="what-a-remediation-cost-package-contains">What a remediation cost package contains</h2>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="what-to-send"></span>
+<span aria-hidden="true" id="how-it-works"></span>
+<span aria-hidden="true" id="what-it-costs"></span>
+<h2>What the cost package contains</h2>
+</div>
+<div>
 <ul>
-<li><strong>Measured scope from the evidence you hold.</strong> Areas, lengths and counts taken from the FRAEW or PAS 9980 assessment, the EWS1 position, the intrusive survey record and the as-built elevations. Every quantity refers back to the elevation it came from.</li>
-<li><strong>Access and scaffold schedule.</strong> Face by face: length, height to parapet, scaffold height, face area, ground conditions and any restriction on the pavement or the podium. Priced separately from the facade work so the access cost is visible.</li>
-<li><strong>Phasing with residents in place.</strong> Work sequenced by elevation or by stair core, with the protection, the out-of-hours restriction and the resident liaison allowance shown as their own items.</li>
-<li><strong>Cavity barriers and fire-stopping.</strong> Horizontal and vertical barriers, compartment line fire-stopping, window and door perimeter detail, balcony and soffit junctions, measured to the specified system rather than to a rate per square metre of elevation.</li>
-<li><strong>Waking watch and decant allowances.</strong> Carried where you instruct us to carry them, on the duration you give us, and labelled so the regulator and the funder can see what has been assumed.</li>
-<li><strong>Contingency stated separately.</strong> Never buried in a rate. The contingency sits on its own line with the reason for it written next to it.</li>
+<li>A measured bill for removal, replacement and reinstatement, with barrier, opening and balcony interfaces itemised.</li>
+<li>A separate access schedule by elevation, with scaffold dimensions and ground or podium constraints.</li>
+<li>Agreed phasing, resident protection and liaison costs. Waking watch and decant are shown separately when instructed, using the duration supplied.</li>
+<li>A register of scope assumptions and exclusions, with contingency shown separately and its basis stated.</li>
 </ul>
-<p>Delivered in Excel in your estimating layout, as a CITE/eBQ file for import, or in the bill format the main contractor has issued. Measured to NRM2 or SMM7, whichever your bill is written to.</p>
-</section>
-<section class="level2" id="what-to-send">
-<h2 class="anchored" data-anchor-id="what-to-send">What to send</h2>
-<p>The FRAEW or PAS 9980 report, the survey drawings and any intrusive investigation record, the as-built elevations, the remediation specification or NBS output, the planning conditions, and the date the application is going in. If the design has been through a fire engineer, send that report too. IFC or Revit if a model exists. We do not need one.</p>
-<p>Attach up to 20 MB with the form. For a larger pack, email us and we send an upload link.</p>
-</section>
-<section class="level2" id="how-it-works">
-<h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="send-the-pack">
-<h4 class="anchored" data-anchor-id="send-the-pack">Send the pack</h4>
-<p>The FRAEW report, the drawings, the specification and your submission date.</p>
-</section>
-<section class="level4 process-step" id="we-come-back-within-one-working-day">
-<h4 class="anchored" data-anchor-id="we-come-back-within-one-working-day">We come back within one working day</h4>
-<p>You get the scope we would measure, a fixed fee and a delivery date. Turnaround is set per package, against your submission date, not against a standard promise.</p>
-</section>
-<section class="level4 process-step" id="you-get-the-measured-cost-package">
-<h4 class="anchored" data-anchor-id="you-get-the-measured-cost-package">You get the measured cost package</h4>
-<p>Scope, access schedule, phasing, contingency and the assumption list, in your format.</p>
-</section>
+<p>We issue Excel, CITE/eBQ or your contractor’s bill format. We can measure to NRM2 or SMM7 where the bill calls for it.</p>
+<nav aria-label="Related services"><p><a class="folio-link no-external" href="facade-remediation-cost-consultant.html">Façade remediation tender pricing</a> · <a class="folio-link no-external" href="../industries/remediation.html">Cladding and façade remediation</a> · <a class="folio-link no-external" href="trade-specific-specialist-services.html">Specialist trade packages</a></p></nav>
 </div>
 </section>
-<section class="level2" id="what-it-costs">
-<h2 class="anchored" data-anchor-id="what-it-costs">What it costs</h2>
-<p>Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>Do you prepare the Gateway 2 application?</summary>
+<p>Our role is measurement and estimating. The applicant and the design team retain their responsibilities for the application and its evidence.</p>
+</details>
+<details>
+<summary>Can you price from a FRAEW alone?</summary>
+<p>It can identify work to price. We use drawings and survey records to measure the extent and flag anything that remains uncertain.</p>
+</details>
+<details>
+<summary>How do you price scaffold?</summary>
+<p>We schedule it by elevation, with face areas, heights and ground or access restrictions visible.</p>
+</details>
+<details>
+<summary>Do you carry waking watch and decant costs?</summary>
+<p>Where instructed, on the durations you provide, shown separately.</p>
+</details>
+<details>
+<summary>How can I check the quantities?</summary>
+<p>We reference the applicable drawing, detail or survey record and identify any quantity based on an assumption.</p>
+</details>
+</div>
 </section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently asked questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you prepare the Gateway 2 application itself?</strong></p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="send-us-the-drawings-for-your-gateway-2-package"></span>
+<h2>Send the Gateway 2 cost brief</h2>
+<p>Send the FRAEW, survey and as-built elevations, remediation specification, relevant fire engineer’s information and the proposed submission date.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div class="faq-answer">
-<p>A: No. The application is the client’s, and the design and fire safety evidence comes from the design team. We measure and price the remediation scope so the cost evidence in the pack matches the specification and the drawings that go with it.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you price from the FRAEW report alone?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We can price the scope the report identifies, but we need drawings to measure it. Where the report describes a defect that the drawings do not resolve, we list it as an assumption with the quantity it affects, so it can be closed out before submission.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How is the scaffold priced?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: As its own schedule, elevation by elevation, with the face area, the height to parapet and the ground or access restriction recorded for each. Access is usually the item that moves most between options, so it is kept separate from the facade rates.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you carry waking watch and decant costs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Only as the client instructs, on the duration you give us, and shown as separate lines. We do not invent a duration for either.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are the quantities?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</div>
-</div>
-</div>
-<p>Related: <a href="../industries/remediation.html">facade and cladding remediation</a> for the wider remediation service, <a href="../services/facade-remediation-cost-consultant.html">facade remediation cost consultant</a> for pricing the package at tender, and <a href="../services/trade-specific-specialist-services.html">specialist trade packages</a> for the trades that sit alongside the facade.</p>
-</section>
-<section class="level2" id="send-us-the-drawings-for-your-gateway-2-package">
-<h2 class="anchored" data-anchor-id="send-us-the-drawings-for-your-gateway-2-package">Send us the drawings for your Gateway 2 package</h2>
-<div class="callout-box text-center">
-<p>Send the FRAEW report and one elevation and see what comes back. If your submission date is inside 72 hours, ring instead.</p>
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -713,13 +699,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

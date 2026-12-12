@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,58 +277,50 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What information do you need to provide an estimate?",
+      "name": "Do you need a model?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ideally, a BIM model (IFC or Revit file). If unavailable, we work with 2D drawings + specifications (timelines may extend 2-3 days)."
+        "text": "A coordinated model can support measurement. We can also prepare an estimate from issued drawings and specifications."
       }
     },
     {
       "@type": "Question",
-      "name": "How accurate are your estimates?",
+      "name": "How do you show accuracy as the design develops?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quantities are measured to the drawings and the specification you send. Where a BIM model is available we extract from it directly and cross-check against the drawings; where it isn’t, we work from 2D drawings and specifications, and this may extend the timeline. Backed by 20 years experience across the UK, Australia and Poland."
+        "text": "We set out which work has been measured, which elements are provisional and which decisions could change the budget."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you work with projects already in construction?",
+      "name": "Can you price a tender return?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes! We provide ongoing cost control including weekly reports, change order analysis, and budget tracking."
+        "text": "Yes. We can prepare a priced bill in the format required for the tender and provide the qualifications and queries that support it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you integrate with our existing software?",
+      "name": "Can you pick up an estimate during construction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, we export to Excel, MS Project, Primavera P6, and most cost management platforms."
+        "text": "Yes. Send the agreed budget, current package values and variations so we can reconcile the starting position."
       }
     },
     {
       "@type": "Question",
-      "name": "What project sizes do you handle?",
+      "name": "Can I use the cost plan in my existing system?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the industry. For warehouses and logistics centres, we handle projects from 5,000 sqm to 100,000+ sqm. For residential and commercial projects, our expertise ranges from small developments to large-scale mixed-use complexes. Each project type has different complexity factors beyond just size."
+        "text": "We deliver in Excel and can agree a field mapping or export format for the target system at the start."
       }
     },
     {
       "@type": "Question",
-      "name": "How do your fees compare?",
+      "name": "How is the fee set?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you provide estimates for tendering?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. We offer full tendering support including: quantity take-off, detailed cost estimation, bid document preparation, contractor negotiations, and handover support. Our comprehensive service covers the entire tendering lifecycle."
+        "text": "We quote per agreed package before starting."
       }
     }
   ]
@@ -500,7 +492,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -584,292 +582,116 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<link href="../css/home.css" rel="stylesheet"/>
-<link href="../css/practice.css" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js"></script>
-<div class="cutaway trade-opening">
+<div class="folio">
+<header class="folio-opening art-cost">
+<div class="folio-copy">
+<div class="micro slash">Estimating</div>
+<h1>Construction cost estimating and budget planning<span>.</span></h1>
+<p>A cost plan built from measured quantities, package rates and explicit allowances, so you can explain the budget and track what moves it.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss a cost plan <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+</div>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
 <div>
-<div class="micro slash">Tender pricing</div>
-<h1>Cost estimation and budget planning<span>.</span></h1>
-<p>We measure from your drawings or BIM model and check quantities against the specification. You get a priced bill for the agreed package.</p>
-<a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
-<a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+<span aria-hidden="true" id="the-cost-of-outdated-estimation-methods"></span>
+<span aria-hidden="true" id="the-problem"></span>
+<span aria-hidden="true" id="real-impact"></span>
+<span aria-hidden="true" id="our-solution"></span>
+<span aria-hidden="true" id="our-proven-5-step-process"></span>
+<span aria-hidden="true" id="initial-consultation-project-analysis"></span>
+<span aria-hidden="true" id="link-bim-entities-with-cost-base"></span>
+<span aria-hidden="true" id="automated-quantity-take-off"></span>
+<span aria-hidden="true" id="cost-estimation-analysis"></span>
+<span aria-hidden="true" id="budget-planning-reporting"></span>
+<span aria-hidden="true" id="key-benefits"></span>
+<span aria-hidden="true" id="faster-turnaround"></span>
+<span aria-hidden="true" id="accuracy"></span>
+<span aria-hidden="true" id="comprehensive-nothing-missed"></span>
+<span aria-hidden="true" id="transparent-full-visibility"></span>
+<span aria-hidden="true" id="flexible-multi-scenario-analysis"></span>
+<span aria-hidden="true" id="integrated-connects-everything"></span>
+<h2>From the first budget to the tender estimate</h2>
 </div>
-<div aria-hidden="true" class="study-image detail-cost"></div>
+<div>
+<p>At concept stage, we organise the estimate by element, show the information behind each allowance and identify the items that need design development. As the drawings or model develop, those allowances can become measured, priced packages.</p>
+<p>For tendering, we work to the contractor’s package structure or issued bill. We distinguish measured work, supplier quotations, preliminaries and project risk, and record the basis of each rate or allowance. We can work from 2D drawings, an IFC or Revit model, or a combination.</p>
 </div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>BIM 5D cost estimation</strong> is the process of extracting quantity data from Building Information Models and linking it to cost databases and project schedules to produce construction budgets. Rather than measuring quantities by hand from 2D drawings alone, BIM 5D cost estimation extracts them from the 3D model and connects them to the 4th dimension (time) and 5th dimension (cost).</p>
+</section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>Where a cost plan earns its detail</h2>
+<figure aria-hidden="true" class="folio-sketch art-cost figure"></figure>
 </div>
-<section class="level2" id="the-cost-of-outdated-estimation-methods">
-<h2 class="anchored" data-anchor-id="the-cost-of-outdated-estimation-methods">The Cost of Outdated Estimation Methods</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="the-problem" style="">
-<h3 class="anchored" data-anchor-id="the-problem">The Problem</h3>
-<p>Traditional cost estimation is slow, inaccurate, and risky:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> 6-8 weeks for detailed estimates
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> ±15-20% accuracy margins
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Manual errors and missed items
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> No real-time updates for design changes
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Fragmented data across multiple spreadsheets
-</p>
-</div>
-<section class="level4 callout-box" id="real-impact" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="real-impact">Real Impact</h4>
+<div>
+<p>A warehouse extension needs a dock leveller and a pit. We measure the pit concrete from the structural details and price the leveller from the equipment specification. The estimate shows each item under the relevant work package.</p>
 <blockquote class="blockquote">
-<p>“For a large warehouse project, a 15% cost overrun can mean the difference between profit and loss, potentially jeopardizing project financing and stakeholder confidence.”</p>
+<p><strong>Scope question.</strong> Who supplies the pit edge angles and casts in the fixings? We identify the interfaces between the equipment quotation and the builders’ work package before the estimates are totalled.</p>
 </blockquote>
-</section>
-</section>
-<section class="level3" id="our-solution" style="">
-<h3 class="anchored" data-anchor-id="our-solution">Our Solution</h3>
-<p>Advanced 5D BIM Cost Estimation combines 3D modelling with cost and time data:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>A few days</strong>, not weeks, for comprehensive estimates
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Quantities checked against the drawings and specification
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Automated quantity take-offs from BIM models
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Real-time cost impact of design changes
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Integrated data in one intelligent system
-</p>
 </div>
 </section>
+<section class="folio-section">
+<div>
+<h2>What the estimating team receives</h2>
 </div>
-</section>
-<section class="level2" id="our-proven-5-step-process">
-<h2 class="anchored" data-anchor-id="our-proven-5-step-process">Our Proven 5-Step Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-consultation-project-analysis">
-<h4 class="anchored" data-anchor-id="initial-consultation-project-analysis">Initial Consultation &amp; Project Analysis</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
+<div>
 <ul>
-<li>Review project documentation</li>
-<li>Understand your requirements and constraints</li>
-<li>Assess project complexity and risks</li>
-<li>Define scope and deliverables</li>
+<li>An editable cost plan or priced bill, grouped by the agreed elements or work packages.</li>
+<li>The quantity and rate basis, with the drawing or model issue used.</li>
+<li>A schedule of allowances, exclusions and qualifications.</li>
+<li>A comparison with the preceding cost plan, where a baseline exists.</li>
 </ul>
-<p><strong>Your Investment:</strong> Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</section>
-<section class="level4 process-step" id="link-bim-entities-with-cost-base">
-<h4 class="anchored" data-anchor-id="link-bim-entities-with-cost-base">Link BIM Entities with Cost Base</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Ingest IFC and Revit files from various platforms</li>
-<li>Validate model accuracy and completeness</li>
-<li>Set up 5D BIM environment</li>
-<li>Link BIM entities with cost databases</li>
-</ul>
-<p><strong>Deliverable:</strong> Validated 5D BIM model</p>
-</section>
-<section class="level4 process-step" id="automated-quantity-take-off">
-<h4 class="anchored" data-anchor-id="automated-quantity-take-off">Automated Quantity Take-off</h4>
-<p><strong>Duration:</strong> 1-2 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Extract quantities automatically from BIM model</li>
-<li>Cross-check with 2D drawings</li>
-<li>Identify any discrepancies or missing elements</li>
-<li>Generate detailed Bill of Quantities (BOQ)</li>
-</ul>
-<p><strong>Deliverable:</strong> Comprehensive BOQ with measurements</p>
-</section>
-<section class="level4 process-step" id="cost-estimation-analysis">
-<h4 class="anchored" data-anchor-id="cost-estimation-analysis">Cost Estimation &amp; Analysis</h4>
-<p><strong>Duration:</strong> 2-3 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Apply current market rates</li>
-<li>Factor in project-specific risks</li>
-<li>Run multi-scenario cost analysis</li>
-<li>Provide value engineering recommendations</li>
-</ul>
-<p><strong>Deliverable:</strong> Detailed cost estimate with breakdown</p>
-</section>
-<section class="level4 process-step" id="budget-planning-reporting">
-<h4 class="anchored" data-anchor-id="budget-planning-reporting">Budget Planning &amp; Reporting</h4>
-<p><strong>Duration:</strong> 1 day</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Develop cashflow projections</li>
-<li>Create budget allocation by phase</li>
-<li>Prepare comprehensive cost report</li>
-<li>Present findings and recommendations</li>
-</ul>
-<p><strong>Deliverable:</strong> Executive summary + detailed report</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Timeline:</strong> 6-10 working days<br/>
-<strong>Total Project Duration:</strong> Typically 2-3 weeks from start to finish</p>
 </div>
 </section>
-<section class="level2" id="key-benefits">
-<h2 class="anchored" data-anchor-id="key-benefits">6 Key Benefits</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="faster-turnaround">
-<h3 class="anchored" data-anchor-id="faster-turnaround"><i aria-hidden="true" class="bi bi-lightning-charge-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Faster Turnaround</h3>
-<p><strong>Traditional method:</strong> 6-8 weeks <strong>Our 5D BIM method:</strong> days, not weeks <strong>Real-time updates</strong> within hours</p>
-</section>
-<section class="level3 feature-card" id="accuracy">
-<h3 class="anchored" data-anchor-id="accuracy"><i aria-hidden="true" class="bi bi-bullseye" style="color: var(--bim-orange); margin-right: 12px;"></i>Accuracy</h3>
-<p>Checked against the drawings and specification you send, not estimated from a template. <strong>Backed by</strong> 20 years experience</p>
-</section>
-<section class="level3 feature-card" id="comprehensive-nothing-missed">
-<h3 class="anchored" data-anchor-id="comprehensive-nothing-missed"><i aria-hidden="true" class="bi bi-list-check" style="color: var(--bim-orange); margin-right: 12px;"></i>Comprehensive: Nothing Missed</h3>
-<p>Automated extraction from BIM<br/>
-Cross-referenced with drawings<br/>
-All trades included</p>
-</section>
-<section class="level3 feature-card" id="transparent-full-visibility">
-<h3 class="anchored" data-anchor-id="transparent-full-visibility"><i aria-hidden="true" class="bi bi-eye-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Transparent: Full Visibility</h3>
-<p>Interactive 3D cost model<br/>
-Drill-down to any element<br/>
-See where every dollar goes</p>
-</section>
-<section class="level3 feature-card" id="flexible-multi-scenario-analysis">
-<h3 class="anchored" data-anchor-id="flexible-multi-scenario-analysis"><i aria-hidden="true" class="bi bi-shuffle" style="color: var(--bim-orange); margin-right: 12px;"></i>Flexible: Multi-Scenario Analysis</h3>
-<p>Compare design alternatives<br/>
-Test different materials<br/>
-Make informed decisions</p>
-</section>
-<section class="level3 feature-card" id="integrated-connects-everything">
-<h3 class="anchored" data-anchor-id="integrated-connects-everything"><i aria-hidden="true" class="bi bi-diagram-3-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Integrated: Connects Everything</h3>
-<p>Links 3D model + costs + schedule<br/>
-Real-time design change impact<br/>
-Ongoing support</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
+</div>
+<div>
+<details>
+<summary>Do you need a model?</summary>
+<p>A coordinated model can support measurement. We can also prepare an estimate from issued drawings and specifications.</p>
+</details>
+<details>
+<summary>How do you show accuracy as the design develops?</summary>
+<p>We set out which work has been measured, which elements are provisional and which decisions could change the budget.</p>
+</details>
+<details>
+<summary>Can you price a tender return?</summary>
+<p>Yes. We can prepare a priced bill in the format required for the tender and provide the qualifications and queries that support it.</p>
+</details>
+<details>
+<summary>Can you pick up an estimate during construction?</summary>
+<p>Yes. Send the agreed budget, current package values and variations so we can reconcile the starting position.</p>
+</details>
+<details>
+<summary>Can I use the cost plan in my existing system?</summary>
+<p>We deliver in Excel and can agree a field mapping or export format for the target system at the start.</p>
+</details>
+<details>
+<summary>How is the fee set?</summary>
+<p>We quote per agreed package before starting.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What information do you need to provide an estimate?</strong></p>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-to-get-started"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send the design for an estimate</h2>
+<p>Send the design issue, specification, target budget if you have one and the date of the decision or return.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div class="faq-answer">
-<p>A: Ideally, a BIM model (IFC or Revit file). If unavailable, we work with 2D drawings + specifications (timelines may extend 2-3 days).</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are your estimates?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Quantities are measured to the drawings and the specification you send. Where a BIM model is available we extract from it directly and cross-check against the drawings; where it isn’t, we work from 2D drawings and specifications, and this may extend the timeline. Backed by 20 years experience across the UK, Australia and Poland.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you work with projects already in construction?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes! We provide ongoing cost control including weekly reports, change order analysis, and budget tracking.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you integrate with our existing software?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we export to Excel, MS Project, Primavera P6, and most cost management platforms.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What project sizes do you handle?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: It depends on the industry. For warehouses and logistics centres, we handle projects from 5,000 sqm to 100,000+ sqm. For residential and commercial projects, our expertise ranges from small developments to large-scale mixed-use complexes. Each project type has different complexity factors beyond just size.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do your fees compare?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you provide estimates for tendering?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. We offer full tendering support including: quantity take-off, detailed cost estimation, bid document preparation, contractor negotiations, and handover support. Our comprehensive service covers the entire tendering lifecycle.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-get-started">
-<h2 class="anchored" data-anchor-id="ready-to-get-started">Ready to Get Started?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Let Outdated Methods Delay Your Project
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Get quantities measured to your drawings and specification, priced per package before we start.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send Us Your Drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Share your BIM model or drawings and we’ll scope the work
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See a sample measured takeoff before you commit
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Experienced Surveyors</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>ISO 19650 Standards</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 Years Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
 </section>
 </div>
 </main> <!-- /main -->
@@ -893,13 +715,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

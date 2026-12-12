@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -66,23 +65,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -198,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Kosztorysowanie BREEAM i ESG | Budynki Zrównoważone" property="og:title"/>
-<meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -209,66 +207,42 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Jaka jest typowa premia kosztowa dla BREEAM Excellent vs Good?",
+      "name": "Ile kosztuje wyższy poziom BREEAM?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Różnica zależy od typu budynku, skali i specyfikacji bazowej, więc nie podajemy jednej liczby dla wszystkich projektów. Liczymy premię kosztową dla konkretnego projektu, punkt po punkcie, żeby było widać, który poziom oceny jest osiągalny w budżecie."
+        "text": "Wyceniamy zmiany potrzebne w danym projekcie na podstawie przyjętego poziomu wyjściowego i listy kredytów asesora."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak obliczacie koszty emisji CO2?",
+      "name": "Czy zestawiacie koszt i ślad węglowy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Korzystamy z baz danych emisji (ICE, EPD) do obliczenia kgCO2e na materiał lub element. Przeliczamy to na koszty przy użyciu bieżącej i prognozowanej ceny emisji CO2, w kilku scenariuszach cenowych. Oceniamy zarówno emisję wbudowaną początkową (materiały, budowa), jak i emisję w całym cyklu życia (konserwacja, wymiana, koniec życia), aby uzyskać pełny obraz."
+        "text": "Tak. Łączymy obmiar lub przedmiar z deklaracjami EPD i innymi danymi, podając zakres porównania."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie modelować ROI dla inwestycji net zero?",
+      "name": "Czy można porównać koszty w cyklu życia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak. Nasze 30-letnie modele kosztów cyklu życia obejmują: oszczędności kosztów energii, unikanie podatku od emisji CO2, różnice konserwacyjne, zwiększoną wartość aktywów, koszty zgodności regulacyjnej i pozyskanie dotacji/zachęt. Dostarczamy analizy NPV, IRR i okresu zwrotu, umożliwiające podejmowanie decyzji na poziomie zarządu."
+        "text": "Tak. Uzgadniamy okres analizy, ceny energii, koszty utrzymania i cykle wymiany."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy pracujecie z projektami dążącymi do wielu certyfikacji?",
+      "name": "Czy wyceniacie bioróżnorodność i raportowanie ESG?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, oczywiście. Wiele projektów dąży do BREEAM + WELL, lub LEED + Net Zero Carbon. Identyfikujemy punkty wspólne, aby zminimalizować powielanie kosztów, priorytetyzujemy certyfikacje na podstawie wartości rynkowej i optymalizujemy ogólną strategię zrównoważoności dla maksymalnego poziomu certyfikacji przy najniższych kosztach."
+        "text": "Możemy ująć prace, utrzymanie i monitoring oraz gromadzenie danych i weryfikację, jeśli brief określa wymagania."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak radzicie sobie z niepewnością przyszłych cen emisji?",
+      "name": "Kto potwierdza wpływ zmiany na certyfikację?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Modelujemy kilka scenariuszy cenowych – konserwatywny, średni i wysoki – na podstawie notowań EU ETS i zapowiedzi regulacyjnych. Pokazujemy zakres ryzyka zamiast jednej wartości, a scenariusze aktualizujemy, gdy zmienia się rynek."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie wycenić wymagania wzrostu bioróżnorodności netto?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, wyceniamy ulepszenia ekologiczne na miejscu, tworzenie siedlisk poza miejscem, płatności za kompensację bioróżnorodności, bieżące zobowiązania zarządzania i wymagania monitoringu. Używamy metryk bioróżnorodności Defra i stawek bankowości siedlisk dla dokładnych 30-letnich prognoz kosztów."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Co jeśli musimy zoptymalizować wartość bez utraty certyfikacji?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Nasze podejście do optymalizacji wartości priorytetyzuje redukcje kosztów, które nie wpływają na certyfikację. Przepriorytetyzowujemy punkty (np. rezygnujemy z drogich, dążymy do tańszych), optymalizujemy specyfikacje systemów, etapujemy wdrożenie i wykorzystujemy punkty innowacyjne. Nasz cel: osiągnąć certyfikację przy najniższych kosztach."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak wyceniacie zgodność raportowania ESG?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Koszty raportowania ESG obejmują: systemy zbierania danych, urządzenia monitorujące, weryfikację zewnętrzną, przygotowanie rocznych raportów i utrzymanie certyfikacji. Modelujemy je jako koszty operacyjne w skali roku i uwzględniamy w analizie kosztów całego cyklu życia."
+        "text": "Potwierdza go asesor projektu. Dostarczamy zestawienie kosztów i zakresów do tej decyzji."
       }
     }
   ]
@@ -436,7 +410,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -515,454 +495,114 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="kosztorysowanie-breeam-i-esg">
-<h1>Kosztorysowanie BREEAM i ESG</h1>
-<section class="level3" id="uczyń-zrównoważony-rozwój-opłacalnym-nie-tylko-zgodnym-z-normami">
-<h3 class="anchored" data-anchor-id="uczyń-zrównoważony-rozwój-opłacalnym-nie-tylko-zgodnym-z-normami">Uczyń zrównoważony rozwój opłacalnym, nie tylko zgodnym z normami</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Modelowanie kosztów dla certyfikacji zielonych budynków.<br/>
-Wyceniamy punkt po punkcie, z wypisanymi założeniami.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>BREEAM Excellent/Outstanding</strong> - Planowanie kosztów dla wszystkich kategorii
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zgodność ESG</strong> - Modelowanie kosztów środowiskowych, społecznych, zarządczych
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ocena emisji w całym cyklu życia</strong> - Kosztorysowanie emisji wbudowanej i operacyjnej
-</p>
+<div class="folio">
+<header class="folio-opening art-green">
+<div class="folio-copy">
+<span aria-hidden="true" id="kosztorysowanie-breeam-i-esg"></span>
+<div class="micro slash">Cele środowiskowe</div>
+<h1>Kosztorysowanie wymagań BREEAM i ESG<span>.</span></h1>
+<p>Pokazujemy wpływ wymagań środowiskowych na nakłady inwestycyjne, utrzymanie i dokumentację potrzebną do oceny.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Porównaj koszty wymagań <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="uczyń-zrównoważony-rozwój-opłacalnym-nie-tylko-zgodnym-z-normami"></span>
+<span aria-hidden="true" id="wyzwanie-kosztów-zielonego-budownictwa"></span>
+<span aria-hidden="true" id="problem-z-tradycyjnymi-podejściami"></span>
+<span aria-hidden="true" id="rzeczywisty-koszt"></span>
+<span aria-hidden="true" id="nasze-rozwiązanie-oparte-na-dowodach"></span>
+<span aria-hidden="true" id="co-kosztorysujemy"></span>
+<span aria-hidden="true" id="certyfikacja-breeam"></span>
+<span aria-hidden="true" id="emisje-i-energia"></span>
+<span aria-hidden="true" id="raportowanie-esg"></span>
+<span aria-hidden="true" id="efektywność-zasobów"></span>
+<span aria-hidden="true" id="zdrowie-i-dobrostan"></span>
+<span aria-hidden="true" id="gospodarka-obiegu-zamkniętego"></span>
+<span aria-hidden="true" id="nasz-proces-modelowania-kosztów-zrównoważoności"></span>
+<span aria-hidden="true" id="przegląd-strategii-zrównoważoności"></span>
+<span aria-hidden="true" id="wstępna-ocena-emisji-i-zużycia-energii"></span>
+<span aria-hidden="true" id="szczegółowa-analiza-kosztów-punktowych"></span>
+<span aria-hidden="true" id="modelowanie-kosztów-całego-cyklu-życia"></span>
+<span aria-hidden="true" id="opracowanie-analizy-biznesowej"></span>
+<span aria-hidden="true" id="optymalizacja-wartości"></span>
+<span aria-hidden="true" id="certyfikacje-i-standardy-które-wspieramy"></span>
+<span aria-hidden="true" id="standardy-globalne"></span>
+<h2>Ustalmy punkt odniesienia z asesorem</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="wyzwanie-kosztów-zielonego-budownictwa">
-<h2 class="anchored" data-anchor-id="wyzwanie-kosztów-zielonego-budownictwa">Wyzwanie Kosztów Zielonego Budownictwa</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="problem-z-tradycyjnymi-podejściami" style="">
-<h3 class="anchored" data-anchor-id="problem-z-tradycyjnymi-podejściami">Problem z Tradycyjnymi Podejściami</h3>
-<p>Elementy zrównoważoności są często postrzegane jako dodatkowe koszty bez wyraźnego zwrotu z inwestycji:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Szacunki oparte na domysłach typu “10-15% narzutu za zrównoważoność”
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Brak rozróżnienia między kategoriami punktów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Oszczędności operacyjne ignorowane w analizie biznesowej
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Koszty emisji traktowane jako obciążenie regulacyjne
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Koszty cyklu życia nie są prawidłowo oceniane
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Przy optymalizacji kosztów funkcje zrównoważoności są usuwane w pierwszej kolejności
-</p>
-</div>
-<section class="level4 callout-box" id="rzeczywisty-koszt" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="rzeczywisty-koszt">Rzeczywisty koszt</h4>
-<p>Bez policzonych kosztów zrównoważoności projekt albo przekracza budżet przy podstawowej zgodności, albo nie dotrzymuje zobowiązań ESG. Obie sytuacje kosztują w rozmowie z inwestorem.</p>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-oparte-na-dowodach" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-oparte-na-dowodach">Nasze Rozwiązanie Oparte na Dowodach</h3>
-<p>Szczegółowe modelowanie kosztów, które pokazuje, co kosztuje każdy punkt. Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Szczegółowe kosztorysowanie punktowe</strong> dla BREEAM/LEED/WELL
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>30-letnia analiza cyklu życia</strong> z oszczędnościami operacyjnymi
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Kosztorysowanie emisji wbudowanej</strong> (tCO2e)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Scenariusze ceny emisji CO2 według bieżących notowań i prognoz
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Zestawienia kosztów gotowe do raportowania ESG
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Optymalizacja wartości zachowująca cele zrównoważoności
-</p>
+<div>
+<p>Z listy kredytów BREEAM lub wymagań ESG wyodrębniamy działania mające wpływ na koszt. Do pozycji przypisujemy zakres projektu, wymagane dowody i etap decyzji. Możemy ująć zużycie energii i wody, materiały o niższym śladzie węglowym, zieleń i bioróżnorodność oraz koszty monitoringu.</p>
+<p>Gdy inwestor rozważa kilka systemów oceny, pokazujemy wspólne działania, aby dane wymaganie nie obciążało kosztorysu dwukrotnie. Założenia do cen emisji i kosztów utrzymania podajemy przy porównaniu.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Beton o niższym śladzie węglowym</h2>
+<figure aria-hidden="true" class="folio-sketch art-green figure"></figure>
+</div>
+<div>
+<p>Porównujemy mieszanki dla tej samej objętości i wymagań konstrukcyjnych. W kosztach pokazujemy różnicę w dostawie i ewentualny wpływ na kolejność robót. Do porównania emisji korzystamy z deklaracji środowiskowych EPD o porównywalnym zakresie, jeśli są dostępne.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie projektowe.</strong> Czy zaproponowana mieszanka pozwoli rozdeskować element w terminie przyjętym w harmonogramie? Wskazujemy, co muszą potwierdzić projektant konstrukcji i dostawca.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="co-kosztorysujemy">
-<h2 class="anchored" data-anchor-id="co-kosztorysujemy">Co Kosztorysujemy</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="certyfikacja-breeam">
-<h3 class="anchored" data-anchor-id="certyfikacja-breeam"><i aria-hidden="true" class="bi bi-award-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Certyfikacja BREEAM</h3>
-<p><strong>Wszystkie poziomy certyfikacji</strong></p>
-<ul>
-<li>BREEAM Pass do Outstanding</li>
-<li>Analiza punktów w poszczególnych kategoriach</li>
-<li>Punkty innowacyjne</li>
-<li>Wpływ wyboru materiałów</li>
-<li>Koszty strategii energetycznej</li>
-<li>Środki efektywności wodnej</li>
-<li>Punkty po budowie</li>
-</ul>
-<p><strong>Zakres:</strong> premia kosztowa liczona dla docelowej oceny, punkt po punkcie</p>
-</section>
-<section class="level3 feature-card" id="emisje-i-energia">
-<h3 class="anchored" data-anchor-id="emisje-i-energia"><i aria-hidden="true" class="bi bi-globe-europe-africa" style="color: var(--bim-orange); margin-right: 12px;"></i>Emisje i energia</h3>
-<p><strong>Budynki neutralne emisyjnie</strong></p>
-<ul>
-<li>Emisja wbudowana (w materiałach i konstrukcji)</li>
-<li>Emisja operacyjna (30 lat użytkowania)</li>
-<li>Systemy energii odnawialnej</li>
-<li>Środki efektywności energetycznej</li>
-<li>Koszty kompensacji emisji</li>
-<li>Przyszły podatek od emisji CO2</li>
-<li>Scenariusze dekarbonizacji sieci</li>
-</ul>
-<p><strong>Analiza zwrotu z inwestycji:</strong> okres zwrotu liczony dla przyjętych scenariuszy</p>
-</section>
-<section class="level3 feature-card" id="raportowanie-esg">
-<h3 class="anchored" data-anchor-id="raportowanie-esg"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>Raportowanie ESG</h3>
-<p><strong>Analiza dla inwestorów instytucjonalnych</strong></p>
-<ul>
-<li>Koszty zgodności z UN SDG</li>
-<li>Metryki raportowania GRESB</li>
-<li>Koszty ryzyka klimatycznego TCFD</li>
-<li>Tworzenie wartości społecznej</li>
-<li>Zasady gospodarki o obiegu zamkniętym</li>
-<li>Wzrost bioróżnorodności netto</li>
-<li>Zaangażowanie społeczności</li>
-</ul>
-<p><strong>Gotowe dla interesariuszy:</strong> Analizy biznesowe na poziomie zarządu</p>
-</section>
-<section class="level3 feature-card" id="efektywność-zasobów">
-<h3 class="anchored" data-anchor-id="efektywność-zasobów"><i aria-hidden="true" class="bi bi-droplet-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Efektywność Zasobów</h3>
-<p><strong>Zrównoważone Materiały i Systemy</strong></p>
-<ul>
-<li>Premie za zrównoważone materiały</li>
-<li>Zbieranie/recykling wody</li>
-<li>Systemy gospodarki odpadami</li>
-<li>Zrównoważony drenaż (SuDS)</li>
-<li>Beton niskoemisyjny</li>
-<li>Cele recyklingu</li>
-<li>Odpowiedzialne pozyskiwanie</li>
-</ul>
-<p><strong>Koszty i korzyści:</strong> Pełna analiza zwrotu</p>
-</section>
-<section class="level3 feature-card" id="zdrowie-i-dobrostan">
-<h3 class="anchored" data-anchor-id="zdrowie-i-dobrostan"><i aria-hidden="true" class="bi bi-heart-pulse-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Zdrowie i Dobrostan</h3>
-<p><strong>Projektowanie skoncentrowane na użytkownikach</strong></p>
-<ul>
-<li>Standard WELL Building</li>
-<li>Systemy jakości powietrza wewnętrznego</li>
-<li>Optymalizacja oświetlenia naturalnego</li>
-<li>Wydajność akustyczna</li>
-<li>Elementy projektowania biofilnego</li>
-<li>Funkcje aktywnego projektowania</li>
-<li>Systemy komfortu użytkowników</li>
-</ul>
-<p><strong>Wzrost produktywności:</strong> wymierne korzyści biznesowe</p>
-</section>
-<section class="level3 feature-card" id="gospodarka-obiegu-zamkniętego">
-<h3 class="anchored" data-anchor-id="gospodarka-obiegu-zamkniętego"><i aria-hidden="true" class="bi bi-arrow-repeat" style="color: var(--bim-orange); margin-right: 12px;"></i>Gospodarka Obiegu Zamkniętego</h3>
-<p><strong>Aktywa przyszłości</strong></p>
-<ul>
-<li>Projektowanie pod demontaż</li>
-<li>Paszporty materiałowe</li>
-<li>Potencjał ponownego użycia/remontu</li>
-<li>Premie za adaptowalność</li>
-<li>Budownictwo modularne</li>
-<li>Planowanie końca życia</li>
-<li>Zachowanie wartości aktywów</li>
-</ul>
-<p><strong>Wartość długoterminowa:</strong> perspektywa 50+ lat</p>
-</section>
+<section class="folio-section">
+<div>
+<h2>Co trafia do zestawienia</h2>
+</div>
+<div>
+<p>Rejestr wycenionych działań, kosztorys wariantów z odniesieniem do projektu oraz wykaz założeń. W uzgodnionym zakresie zestawiamy nakłady początkowe z kosztami eksploatacji, serwisu i wymiany w przyjętym okresie.</p>
 </div>
 </section>
-<section class="level2" id="nasz-proces-modelowania-kosztów-zrównoważoności">
-<h2 class="anchored" data-anchor-id="nasz-proces-modelowania-kosztów-zrównoważoności">Nasz Proces Modelowania Kosztów Zrównoważoności</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="przegląd-strategii-zrównoważoności">
-<h4 class="anchored" data-anchor-id="przegląd-strategii-zrównoważoności">Przegląd Strategii Zrównoważoności</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Przegląd celów zrównoważoności (BREEAM, LEED, Net Zero, etc.)</li>
-<li>Zrozumienie zobowiązań ESG i wymagań inwestorów</li>
-<li>Ocena potrzeb zgodności regulacyjnej</li>
-<li>Identyfikacja dostępnych zachęt i dotacji</li>
-<li>Przegląd strategii materiałowych i energetycznych</li>
-<li>Określenie mierników sukcesu</li>
-</ul>
-<p><strong>Rezultat:</strong> Zakres i podejście do kosztorysowania zrównoważoności</p>
-</section>
-<section class="level4 process-step" id="wstępna-ocena-emisji-i-zużycia-energii">
-<h4 class="anchored" data-anchor-id="wstępna-ocena-emisji-i-zużycia-energii">Wstępna ocena emisji i zużycia energii</h4>
-<p><strong>Czas trwania:</strong> 3-4 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Obliczenie emisji wbudowanej (materiały, budowa)</li>
-<li>Modelowanie zużycia energii operacyjnej (30 lat)</li>
-<li>Ocena potencjału energii odnawialnej</li>
-<li>Benchmarking według Part L/RIBA 2030</li>
-<li>Identyfikacja punktów krytycznych dla emisji</li>
-<li>Opracowanie ścieżek dekarbonizacji</li>
-</ul>
-<p><strong>Rezultat:</strong> Raport oceny emisji z implikacjami kosztowymi</p>
-</section>
-<section class="level4 process-step" id="szczegółowa-analiza-kosztów-punktowych">
-<h4 class="anchored" data-anchor-id="szczegółowa-analiza-kosztów-punktowych">Szczegółowa analiza kosztów punktowych</h4>
-<p><strong>Czas trwania:</strong> 4-5 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Kosztorysowanie każdego punktu BREEAM/LEED osobno</li>
-<li>Ocena opłacalności dążenia do punktów</li>
-<li>Identyfikacja “łatwych” punktów</li>
-<li>Modelowanie materiałów i systemów premium</li>
-<li>Obliczenie kosztów zrównoważonych M&amp;E</li>
-<li>Ocena systemów wody i odpadów</li>
-</ul>
-<p><strong>Rezultat:</strong> Szczegółowe zestawienie kosztów zrównoważoności</p>
-</section>
-<section class="level4 process-step" id="modelowanie-kosztów-całego-cyklu-życia">
-<h4 class="anchored" data-anchor-id="modelowanie-kosztów-całego-cyklu-życia">Modelowanie Kosztów Całego Cyklu Życia</h4>
-<p><strong>Czas trwania:</strong> 3-4 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>30-letnia prognoza kosztów operacyjnych</li>
-<li>Różnice w kosztach konserwacji</li>
-<li>Analiza oszczędności energii</li>
-<li>Scenariusze podatku od emisji CO2</li>
-<li>Planowanie cyklu wymiany</li>
-<li>Ocena wartości rezydualnej</li>
-</ul>
-<p><strong>Rezultat:</strong> 30-letni model kosztów z analizą NPV</p>
-</section>
-<section class="level4 process-step" id="opracowanie-analizy-biznesowej">
-<h4 class="anchored" data-anchor-id="opracowanie-analizy-biznesowej">Opracowanie Analizy Biznesowej</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Obliczenia ROI dla inwestycji w zrównoważoność</li>
-<li>Analiza okresu zwrotu</li>
-<li>Ramy raportowania ESG</li>
-<li>Materiały prezentacyjne dla inwestorów</li>
-<li>Ocena ryzyk i możliwości</li>
-<li>Rekomendacje optymalizacji wartości</li>
-</ul>
-<p><strong>Rezultat:</strong> Analiza biznesowa dla zarządu na temat zrównoważoności</p>
-</section>
-<section class="level4 process-step" id="optymalizacja-wartości">
-<h4 class="anchored" data-anchor-id="optymalizacja-wartości">Optymalizacja wartości</h4>
-<p><strong>Czas trwania:</strong> 2-3 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Identyfikacja możliwości redukcji kosztów</li>
-<li>Zachowanie wydajności zrównoważoności</li>
-<li>Przepriorytetyzowanie celów punktowych</li>
-<li>Analiza alternatywnych materiałów</li>
-<li>Strategie etapowania</li>
-<li>Możliwości punktów innowacyjnych</li>
-</ul>
-<p><strong>Rezultat:</strong> Zoptymalizowana strategia zrównoważoności</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Całkowity Czas:</strong> 16-22 dni roboczych<br/>
-<strong>Całkowity Czas Projektu:</strong> 4-5 tygodni od rozpoczęcia do analizy biznesowej</p>
+<div>
+<details>
+<summary>Ile kosztuje wyższy poziom BREEAM?</summary>
+<p>Wyceniamy zmiany potrzebne w danym projekcie na podstawie przyjętego poziomu wyjściowego i listy kredytów asesora.</p>
+</details>
+<details>
+<summary>Czy zestawiacie koszt i ślad węglowy?</summary>
+<p>Tak. Łączymy obmiar lub przedmiar z deklaracjami EPD i innymi danymi, podając zakres porównania.</p>
+</details>
+<details>
+<summary>Czy można porównać koszty w cyklu życia?</summary>
+<p>Tak. Uzgadniamy okres analizy, ceny energii, koszty utrzymania i cykle wymiany.</p>
+</details>
+<details>
+<summary>Czy wyceniacie bioróżnorodność i raportowanie ESG?</summary>
+<p>Możemy ująć prace, utrzymanie i monitoring oraz gromadzenie danych i weryfikację, jeśli brief określa wymagania.</p>
+</details>
+<details>
+<summary>Kto potwierdza wpływ zmiany na certyfikację?</summary>
+<p>Potwierdza go asesor projektu. Dostarczamy zestawienie kosztów i zakresów do tej decyzji.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="certyfikacje-i-standardy-które-wspieramy">
-<h2 class="anchored" data-anchor-id="certyfikacje-i-standardy-które-wspieramy">Certyfikacje i Standardy, Które Wspieramy</h2>
-<section class="level3" id="standardy-globalne" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="standardy-globalne">Standardy Globalne</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 32px 0;">
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>Certyfikacje Zielonych Budynków</strong></p>
-<ul>
-<li>BREEAM (UK, International)</li>
-<li>LEED (US, Global)</li>
-<li>WELL Building Standard</li>
-<li>DGNB (Germany)</li>
-<li>HQE (France)</li>
-<li>Green Star (Australia)</li>
-<li>NABERS (Australia)</li>
-</ul>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="gotowy-na-budowanie-zrównoważone-i-zyskowne"></span>
+<span aria-hidden="true" id="potrzebujesz-pomocy-teraz"></span>
+<h2>Prześlij założenia środowiskowe</h2>
+<p>Prześlij cele środowiskowe, listę kredytów lub wymagania inwestora, dokumentację stanu wyjściowego i warianty do porównania.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>Standardy emisji i zużycia energii</strong></p>
-<ul>
-<li>RIBA 2030 Climate Challenge</li>
-<li>LETI Design Targets</li>
-<li>UK Building Regulations Part L</li>
-<li>Net Zero Carbon Buildings</li>
-<li>PAS 2080 Carbon Management</li>
-<li>ISO 14064 Carbon Accounting</li>
-<li>Science Based Targets (SBTi)</li>
-</ul>
-</div>
-<div style="text-align: center; padding: 32px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<p><strong>Standardy Raportowania ESG</strong></p>
-<ul>
-<li>GRESB Real Estate</li>
-<li>TCFD Climate Reporting</li>
-<li>UN Sustainable Development Goals</li>
-<li>GRI Sustainability Standards</li>
-<li>EU Taxonomy Compliance</li>
-<li>SFDR (Sustainable Finance)</li>
-<li>CDP Carbon Disclosure</li>
-</ul>
-</div>
-</div>
-<div style="text-align: center; margin-top: 24px; padding: 20px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;">
-<p><strong>Nie widzisz swojego standardu?</strong> Pracujemy z nowymi ramami na całym świecie. Skontaktuj się z nami, aby omówić swoje konkretne wymagania.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
-</section>
 </div>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaka jest typowa premia kosztowa dla BREEAM Excellent vs Good?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Różnica zależy od typu budynku, skali i specyfikacji bazowej, więc nie podajemy jednej liczby dla wszystkich projektów. Liczymy premię kosztową dla konkretnego projektu, punkt po punkcie, żeby było widać, który poziom oceny jest osiągalny w budżecie.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obliczacie koszty emisji CO2?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Korzystamy z baz danych emisji (ICE, EPD) do obliczenia kgCO2e na materiał lub element. Przeliczamy to na koszty przy użyciu bieżącej i prognozowanej ceny emisji CO2, w kilku scenariuszach cenowych. Oceniamy zarówno emisję wbudowaną początkową (materiały, budowa), jak i emisję w całym cyklu życia (konserwacja, wymiana, koniec życia), aby uzyskać pełny obraz.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie modelować ROI dla inwestycji net zero?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak. Nasze 30-letnie modele kosztów cyklu życia obejmują: oszczędności kosztów energii, unikanie podatku od emisji CO2, różnice konserwacyjne, zwiększoną wartość aktywów, koszty zgodności regulacyjnej i pozyskanie dotacji/zachęt. Dostarczamy analizy NPV, IRR i okresu zwrotu, umożliwiające podejmowanie decyzji na poziomie zarządu.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy pracujecie z projektami dążącymi do wielu certyfikacji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, oczywiście. Wiele projektów dąży do BREEAM + WELL, lub LEED + Net Zero Carbon. Identyfikujemy punkty wspólne, aby zminimalizować powielanie kosztów, priorytetyzujemy certyfikacje na podstawie wartości rynkowej i optymalizujemy ogólną strategię zrównoważoności dla maksymalnego poziomu certyfikacji przy najniższych kosztach.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak radzicie sobie z niepewnością przyszłych cen emisji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Modelujemy kilka scenariuszy cenowych – konserwatywny, średni i wysoki – na podstawie notowań EU ETS i zapowiedzi regulacyjnych. Pokazujemy zakres ryzyka zamiast jednej wartości, a scenariusze aktualizujemy, gdy zmienia się rynek.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie wycenić wymagania wzrostu bioróżnorodności netto?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, wyceniamy ulepszenia ekologiczne na miejscu, tworzenie siedlisk poza miejscem, płatności za kompensację bioróżnorodności, bieżące zobowiązania zarządzania i wymagania monitoringu. Używamy metryk bioróżnorodności Defra i stawek bankowości siedlisk dla dokładnych 30-letnich prognoz kosztów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co jeśli musimy zoptymalizować wartość bez utraty certyfikacji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Nasze podejście do optymalizacji wartości priorytetyzuje redukcje kosztów, które nie wpływają na certyfikację. Przepriorytetyzowujemy punkty (np. rezygnujemy z drogich, dążymy do tańszych), optymalizujemy specyfikacje systemów, etapujemy wdrożenie i wykorzystujemy punkty innowacyjne. Nasz cel: osiągnąć certyfikację przy najniższych kosztach.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak wyceniacie zgodność raportowania ESG?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Koszty raportowania ESG obejmują: systemy zbierania danych, urządzenia monitorujące, weryfikację zewnętrzną, przygotowanie rocznych raportów i utrzymanie certyfikacji. Modelujemy je jako koszty operacyjne w skali roku i uwzględniamy w analizie kosztów całego cyklu życia.</p>
-</div>
-</div>
-</div>
-<p>:::</p>
-</section>
-<section class="level2" id="gotowy-na-budowanie-zrównoważone-i-zyskowne">
-<h2 class="anchored" data-anchor-id="gotowy-na-budowanie-zrównoważone-i-zyskowne">Gotowy Na Budowanie Zrównoważone i Zyskowne?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Nie opieraj zrównoważoności na domysłach
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Uzyskaj modelowanie kosztów oparte na danych, które dowodzi opłacalności inwestycji w zrównoważoność.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Rysunki, specyfikacja i cele certyfikacji. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Kosztorysowanie punkt po punkcie dla BREEAM</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>30-letnia analiza cyklu życia</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Zestawienia gotowe do raportowania ESG</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat międzynarodowego doświadczenia</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz Pomocy Teraz?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny Pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -984,13 +624,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1387,18 +1020,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

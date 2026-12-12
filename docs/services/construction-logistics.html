@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -277,74 +277,42 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "When should we engage logistics planning on a project?",
+      "name": "Can you work from 2D plans?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ideally at RIBA Stage 3 (Spatial Coordination) or earlier for complex sites. This allows logistics constraints to inform design decisions. Absolute latest: 8-12 weeks before site mobilisation. Urban projects with crane permits require earlier engagement (16-20 weeks before start) to allow for authority approvals."
+        "text": "Yes. We can use verified dimensions or develop a simple site model from the drawings for sequencing."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help us win tenders by showing better logistics solutions than competitors?",
+      "name": "When should we commission logistics planning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "High-quality logistics planning in a tender submission demonstrates competence and de-risks the project for the client - clear site planning, phasing strategies, and 4D animations set a submission apart. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree."
+        "text": "Once access, phasing or temporary works choices could affect the design, tender or programme."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you handle temporary works design or just coordination?",
+      "name": "Can you check crane coverage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We coordinate temporary works requirements and prepare schedules, but detailed structural design (scaffolding, falsework, propping) must be by certified Temporary Works Design companies. We work closely with TWC (Temporary Works Coordinator) and TWS (Temporary Works Supervisor) to ensure integrated planning. We can recommend specialist TW design firms if needed."
+        "text": "We can review indicative reach, height and loads using the crane data supplied. The appointed lifting team confirms selection and prepares the lift plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you optimise our existing site layout to improve efficiency?",
+      "name": "Do you design the temporary works?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Mid-project optimisation is common. We analyse current layouts, identify bottlenecks and inefficiencies, and propose improvements to material placement, routes, and double-handling. It works best when implemented at a natural break point, such as topping out or a phase transition."
+        "text": "We identify and coordinate the requirements. The appointed temporary works designers design and check them."
       }
     },
     {
       "@type": "Question",
-      "name": "What if we don’t have a BIM model yet?",
+      "name": "Can you review logistics during construction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We can work from 2D drawings to create 3D site models for logistics planning. For early-stage projects, even sketch designs are sufficient for concept logistics. The earlier we’re engaged, the more value we add - but we can deliver useful planning at any stage, even with limited design information."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How accurate are your crane coverage analyses?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Accuracy depends on the manufacturer data we base the analysis on - we use actual crane specifications from Liebherr, Potain, Wolff and others, including wind speed deratings, load charts, and boom configurations. Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. Modelling coverage in 3D before crane selection catches gaps and over-sailing conflicts that guesswork misses."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you create 4D animations for client presentations?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. 4D animations are useful stakeholder communication tools - showing construction sequences, phasing, and logistics operations over time. They help with client confidence, planning approvals, neighbour engagement, and internal team coordination. Cost depends on the length and complexity of the animation and is quoted before we start."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you provide on-site support during construction?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, weekly or monthly site visits for logistics coordination support are available. Services include: reviewing actual vs planned layouts, updating plans for design changes, optimising phasing based on progress, coordinating major lifts and deliveries, and attending planning meetings. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s the typical ROI on logistics planning?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The return comes from what planning avoids: crane hire errors, programme slippage, rework and material damage from a poorly sequenced site, and delays caused by missed regulatory approvals. We don’t quote a multiple, because it depends entirely on the project - but the cost of fixing a logistics conflict on site is reliably higher than the cost of catching it in the model first."
+        "text": "Yes. We compare the current programme and site layout and identify constraints for upcoming phases."
       }
     }
   ]
@@ -516,7 +484,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -600,531 +574,125 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="construction-logistics-site-coordination">
-<h1>Construction Logistics &amp; Site Coordination</h1>
-<section class="level3" id="plan-site-operations-before-breaking-ground">
-<h3 class="anchored" data-anchor-id="plan-site-operations-before-breaking-ground">Plan Site Operations Before Breaking Ground</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>4D planning and visual logistics simulation.<br/>
-Eliminate conflicts before they cost time and money.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Site Logistics Plans</strong> - 2D/3D/4D visualisation
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Crane Planning</strong> - Coverage analysis and clash detection
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Sequencing Optimisation</strong> - Maximum efficiency, minimum delays
-</p>
+<div class="folio">
+<header class="folio-opening art-logistics">
+<div class="folio-copy">
+<span aria-hidden="true" id="construction-logistics-site-coordination"></span>
+<div class="micro slash">Site operations</div>
+<h1>Construction logistics and 4D site planning<span>.</span></h1>
+<p>Review site access, lifting, temporary works interfaces and the sequence of construction before committing to a layout or programme.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Discuss your site logistics <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="plan-site-operations-before-breaking-ground"></span>
+<span aria-hidden="true" id="why-site-logistics-separate-winners-from-losers"></span>
+<span aria-hidden="true" id="reactive-site-management"></span>
+<span aria-hidden="true" id="the-logistics-cost-multiplier"></span>
+<span aria-hidden="true" id="our-proactive-logistics-solution"></span>
+<span aria-hidden="true" id="our-comprehensive-logistics-services"></span>
+<span aria-hidden="true" id="virtual-construction-planning"></span>
+<span aria-hidden="true" id="site-logistics-plans"></span>
+<span aria-hidden="true" id="crane-hoist-planning"></span>
+<span aria-hidden="true" id="d-planning"></span>
+<span aria-hidden="true" id="delivery-management"></span>
+<span aria-hidden="true" id="temporary-works"></span>
+<span aria-hidden="true" id="sequencing-optimisation"></span>
+<span aria-hidden="true" id="our-proven-5-step-logistics-planning-process"></span>
+<span aria-hidden="true" id="step-1-site-analysis-constraints"></span>
+<span aria-hidden="true" id="step-2-concept-logistics-planning"></span>
+<span aria-hidden="true" id="step-3-detailed-design-3d-modelling"></span>
+<span aria-hidden="true" id="step-4-4d-simulation-optimisation"></span>
+<span aria-hidden="true" id="step-5-implementation-support"></span>
+<span aria-hidden="true" id="project-types-we-plan"></span>
+<span aria-hidden="true" id="high-rise-construction"></span>
+<span aria-hidden="true" id="complex-refurbishment"></span>
+<span aria-hidden="true" id="large-scale-groundworks"></span>
+<span aria-hidden="true" id="operational-facilities"></span>
+<span aria-hidden="true" id="infrastructure-projects"></span>
+<span aria-hidden="true" id="modular-offsite"></span>
+<span aria-hidden="true" id="software-technologies-we-use"></span>
+<span aria-hidden="true" id="planning-simulation-tools"></span>
+<span aria-hidden="true" id="specialised-analysis"></span>
+<span aria-hidden="true" id="standard-deliverables"></span>
+<span aria-hidden="true" id="optional-enhancements"></span>
+<h2>Draw the site as it changes through the programme</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<div class="definition-block" style="background: #f8f9fa; border-left: 4px solid #FF9900; padding: 24px 32px; margin: 32px 0 48px 0; border-radius: 0 8px 8px 0;">
-<p><strong>Construction logistics planning</strong> estimates and manages the site setup, temporary works, and material delivery requirements that support the main construction programme. Logistics costs – including tower cranes, hoists, scaffolding, welfare facilities, site roads, and material storage – are frequently under-estimated in tenders. BIM Takeoff models logistics requirements from BIM data, capturing phased site setup, crane reach analysis, and material delivery scheduling.</p>
-</div>
-<section class="level2" id="why-site-logistics-separate-winners-from-losers">
-<h2 class="anchored" data-anchor-id="why-site-logistics-separate-winners-from-losers">Why Site Logistics Separate Winners from Losers</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="reactive-site-management" style="">
-<h3 class="anchored" data-anchor-id="reactive-site-management">Reactive Site Management</h3>
-<p>Most sites plan logistics as they go:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Crane conflicts discovered mid-lift
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Material deliveries block site access
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Inadequate laydown space causes delays
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Trade stacking and sequence conflicts
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Temporary works designed multiple times
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Client surprises about site impact
-</p>
-</div>
-<section class="level4 callout-box" id="the-logistics-cost-multiplier" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-logistics-cost-multiplier">The Logistics Cost Multiplier</h4>
-<p>Poor logistics planning adds to programme duration, and every lost week adds to prelim costs. Planning the site properly, before mobilisation, is cheaper than fixing conflicts once the crane is already on hire.</p>
-</section>
-</section>
-<section class="level3" id="our-proactive-logistics-solution" style="">
-<h3 class="anchored" data-anchor-id="our-proactive-logistics-solution">Our Proactive Logistics Solution</h3>
-<p>Virtual construction planning before mobilisation:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Crane conflicts</strong> resolved in 3D before hire
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Delivery schedules</strong> coordinated with space availability
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Optimised layouts</strong> for better productivity
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>4D simulation</strong> visualises sequence conflicts
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Single temporary works</strong> design used throughout
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Client visualisation</strong> builds confidence and reduces surprises
-</p>
+<div>
+<p>We prepare stage-by-stage site layouts covering gates, vehicle paths, pedestrian routes, laydown, hoists and crane positions. We check the space each activity needs and map key activities to the programme for 4D views where useful.</p>
+<p>For an occupied site, we show the access the building operator or public needs to keep. Temporary works design and lift approval stay with the appointed specialists. We record their design inputs and decisions in the logistics schedule.</p>
 </div>
 </section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Worked example</div>
+<h2>Two deliveries, one gate</h2>
+<figure aria-hidden="true" class="folio-sketch art-logistics figure"></figure>
+</div>
+<div>
+<p>On a constrained site, a façade delivery and a concrete pour both need the same gate and marshalling area. We mark the required vehicle space and routes on the relevant phase plan. The programme links show which delivery window or laydown plan needs to change.</p>
+<blockquote class="blockquote">
+<p><strong>Operational question.</strong> Can the delivery vehicle leave without using the pedestrian access route? We flag the gate and turning constraint for the site team to confirm against the vehicle size and agreed traffic controls.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="our-comprehensive-logistics-services">
-<h2 class="anchored" data-anchor-id="our-comprehensive-logistics-services">Our Comprehensive Logistics Services</h2>
-<section class="level3" id="virtual-construction-planning" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="virtual-construction-planning">Virtual Construction Planning</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="site-logistics-plans" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="site-logistics-plans"><i aria-hidden="true" class="bi bi-map" style="color: var(--bim-orange); margin-right: 12px;"></i>Site Logistics Plans</h4>
-<p><strong>2D/3D Layouts</strong></p>
-<ul>
-<li>Temporary works placement</li>
-<li>Welfare facilities and site offices</li>
-<li>Material storage and laydown areas</li>
-<li>Plant and equipment locations</li>
-<li>Pedestrian and vehicle routes</li>
-<li>Hoarding and access points</li>
-</ul>
-<p><strong>Deliverables:</strong> CAD drawings and 3D models</p>
-</section>
-<section class="level4" id="crane-hoist-planning" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="crane-hoist-planning"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange); margin-right: 12px;"></i>Crane &amp; Hoist Planning</h4>
-<p><strong>Coverage Analysis</strong></p>
-<ul>
-<li>Crane type selection and positioning</li>
-<li>Lift zone coverage mapping</li>
-<li>Over-sailing and radius checks</li>
-<li>Multiple crane coordination</li>
-<li>Mobile crane positioning</li>
-<li>Hoist capacity and locations</li>
-</ul>
-<p><strong>Deliverables:</strong> Coverage diagrams and 3D simulations</p>
-</section>
-<section class="level4" id="d-planning" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="d-planning"><i aria-hidden="true" class="bi bi-film" style="color: var(--bim-orange); margin-right: 12px;"></i>4D Planning</h4>
-<p><strong>Time-Based Simulation</strong></p>
-<ul>
-<li>Link 3D model to construction programme</li>
-<li>Visualise build sequence over time</li>
-<li>Identify spatial conflicts</li>
-<li>Optimise resource movements</li>
-<li>Generate animation for stakeholders</li>
-<li>Support planning workshops</li>
-</ul>
-<p><strong>Deliverables:</strong> 4D animations and flythrough videos</p>
-</section>
-<section class="level4" id="delivery-management" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="delivery-management"><i aria-hidden="true" class="bi bi-truck" style="color: var(--bim-orange); margin-right: 12px;"></i>Delivery Management</h4>
-<p><strong>Just-In-Time Scheduling</strong></p>
-<ul>
-<li>Material delivery schedules</li>
-<li>Consolidation center planning</li>
-<li>Off-site manufacturing coordination</li>
-<li>Supplier access requirements</li>
-<li>Unloading and handling logistics</li>
-<li>Permit-to-load management</li>
-</ul>
-<p><strong>Deliverables:</strong> Detailed delivery schedules</p>
-</section>
-<section class="level4" id="temporary-works" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="temporary-works"><i aria-hidden="true" class="bi bi-bricks" style="color: var(--bim-orange); margin-right: 12px;"></i>Temporary Works</h4>
-<p><strong>Design Coordination</strong></p>
-<ul>
-<li>Scaffolding and access strategies</li>
-<li>Temporary supports and propping</li>
-<li>Protection and hoarding</li>
-<li>Site roads and hardstanding</li>
-<li>Power and services</li>
-<li>Welfare and site establishment</li>
-</ul>
-<p><strong>Deliverables:</strong> Temporary works schedules and drawings</p>
-</section>
-<section class="level4" id="sequencing-optimisation" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="sequencing-optimisation"><i aria-hidden="true" class="bi bi-bar-chart-steps" style="color: var(--bim-orange); margin-right: 12px;"></i>Sequencing Optimisation</h4>
-<p><strong>Efficiency Analysis</strong></p>
-<ul>
-<li>Trade installation sequences</li>
-<li>Critical path optimisation</li>
-<li>Work front planning</li>
-<li>Float analysis and protection</li>
-<li>Parallel working opportunities</li>
-<li>Milestone achievement planning</li>
-</ul>
-<p><strong>Deliverables:</strong> Optimised construction programme</p>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="whats-included-in-our-logistics-planning"></span>
+<h2>The logistics package</h2>
 </div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Integrated approach: All logistics services work together for comprehensive site planning.</strong></p>
+<div>
+<p>You receive phasing layouts, an access and constraint register, and an agreed set of sections, crane coverage diagrams or 4D views. We can prepare tender graphics and animations or revise the plan against the live programme during the works.</p>
 </div>
 </section>
-</section>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="frequently-asked-questions"></span>
+<h2>Common questions</h2>
 </div>
-<section class="level2" id="our-proven-5-step-logistics-planning-process">
-<h2 class="anchored" data-anchor-id="our-proven-5-step-logistics-planning-process">Our Proven 5-Step Logistics Planning Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="step-1-site-analysis-constraints">
-<h4 class="anchored" data-anchor-id="step-1-site-analysis-constraints">Step 1: Site Analysis &amp; Constraints</h4>
-<p><strong>Duration:</strong> 3-5 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Site visit and survey (topography, access, boundaries)</li>
-<li>Review site constraints (neighbours, highways, utilities)</li>
-<li>Identify permit and approval requirements</li>
-<li>Assess existing structures and obstructions</li>
-<li>Understand client operational constraints</li>
-<li>Review programme and key milestones</li>
-</ul>
-<p><strong>What You Receive:</strong> Site constraints report with opportunities/risks</p>
-</section>
-<section class="level4 process-step" id="step-2-concept-logistics-planning">
-<h4 class="anchored" data-anchor-id="step-2-concept-logistics-planning">Step 2: Concept Logistics Planning</h4>
-<p><strong>Duration:</strong> 5-10 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Develop site layout options (2-3 alternatives)</li>
-<li>Preliminary crane/hoist positioning</li>
-<li>Identify temporary works requirements</li>
-<li>Plan major deliveries and access routes</li>
-<li>Assess welfare and facility needs</li>
-<li>Present options with pros/cons</li>
-</ul>
-<p><strong>What You Receive:</strong> Concept logistics plans for review</p>
-</section>
-<section class="level4 process-step" id="step-3-detailed-design-3d-modelling">
-<h4 class="anchored" data-anchor-id="step-3-detailed-design-3d-modelling">Step 3: Detailed Design &amp; 3D Modelling</h4>
-<p><strong>Duration:</strong> 10-15 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Develop selected option into detailed design</li>
-<li>Create 3D site model with temporary works</li>
-<li>Perform crane coverage and over-sailing analysis</li>
-<li>Design delivery routes and turning circles</li>
-<li>Coordinate with subcontractors and suppliers</li>
-<li>Check compliance with regulations</li>
-</ul>
-<p><strong>What You Receive:</strong> Detailed 2D/3D logistics plans</p>
-</section>
-<section class="level4 process-step" id="step-4-4d-simulation-optimisation">
-<h4 class="anchored" data-anchor-id="step-4-4d-simulation-optimisation">Step 4: 4D Simulation &amp; Optimisation</h4>
-<p><strong>Duration:</strong> 5-10 days</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Link site model to construction programme</li>
-<li>Create 4D construction sequence simulation</li>
-<li>Identify spatial and temporal conflicts</li>
-<li>Optimise phasing and work fronts</li>
-<li>Generate animations for stakeholder communication</li>
-<li>Refine programme based on 4D insights</li>
-</ul>
-<p><strong>What You Receive:</strong> 4D animations and optimised programme</p>
-</section>
-<section class="level4 process-step" id="step-5-implementation-support">
-<h4 class="anchored" data-anchor-id="step-5-implementation-support">Step 5: Implementation Support</h4>
-<p><strong>Duration:</strong> Ongoing (as needed)</p>
-<p><strong>What We Do:</strong></p>
-<ul>
-<li>Prepare site setup drawings for contractor</li>
-<li>Support pre-construction planning meetings</li>
-<li>Assist with temporary works submissions</li>
-<li>Update plans for design/programme changes</li>
-<li>Provide on-site support during mobilisation</li>
-<li>Monthly logistics review and optimisation</li>
-</ul>
-<p><strong>What You Receive:</strong> Continuous planning support</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Total Planning Duration:</strong> 20-40 working days | <strong>Implementation Support:</strong> Throughout construction</p>
+<div>
+<details>
+<summary>Can you work from 2D plans?</summary>
+<p>Yes. We can use verified dimensions or develop a simple site model from the drawings for sequencing.</p>
+</details>
+<details>
+<summary>When should we commission logistics planning?</summary>
+<p>Once access, phasing or temporary works choices could affect the design, tender or programme.</p>
+</details>
+<details>
+<summary>Can you check crane coverage?</summary>
+<p>We can review indicative reach, height and loads using the crane data supplied. The appointed lifting team confirms selection and prepares the lift plan.</p>
+</details>
+<details>
+<summary>Do you design the temporary works?</summary>
+<p>We identify and coordinate the requirements. The appointed temporary works designers design and check them.</p>
+</details>
+<details>
+<summary>Can you review logistics during construction?</summary>
+<p>Yes. We compare the current programme and site layout and identify constraints for upcoming phases.</p>
+</details>
 </div>
 </section>
-<section class="level2" id="project-types-we-plan">
-<h2 class="anchored" data-anchor-id="project-types-we-plan">Project Types We Plan</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="high-rise-construction">
-<h3 class="anchored" data-anchor-id="high-rise-construction"><i aria-hidden="true" class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;"></i>High-Rise Construction</h3>
-<p>Tower cranes, multiple hoists, vertical logistics, small footprints, urban constraints</p>
-</section>
-<section class="level3 feature-card" id="complex-refurbishment">
-<h3 class="anchored" data-anchor-id="complex-refurbishment"><i aria-hidden="true" class="bi bi-bricks" style="color: var(--bim-orange); margin-right: 12px;"></i>Complex Refurbishment</h3>
-<p>Live buildings, phased access, protection, occupant coordination, limited space</p>
-</section>
-<section class="level3 feature-card" id="large-scale-groundworks">
-<h3 class="anchored" data-anchor-id="large-scale-groundworks"><i aria-hidden="true" class="bi bi-boxes" style="color: var(--bim-orange); margin-right: 12px;"></i>Large-Scale Groundworks</h3>
-<p>Earthworks sequencing, haul roads, muck-away, piling rigs, dewatering</p>
-</section>
-<section class="level3 feature-card" id="operational-facilities">
-<h3 class="anchored" data-anchor-id="operational-facilities"><i aria-hidden="true" class="bi bi-hospital" style="color: var(--bim-orange); margin-right: 12px;"></i>Operational Facilities</h3>
-<p>Hospitals, data centres, airports - working around live operations</p>
-</section>
-<section class="level3 feature-card" id="infrastructure-projects">
-<h3 class="anchored" data-anchor-id="infrastructure-projects"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Infrastructure Projects</h3>
-<p>Roads, bridges, utilities - public interface, traffic management, phasing</p>
-</section>
-<section class="level3 feature-card" id="modular-offsite">
-<h3 class="anchored" data-anchor-id="modular-offsite"><i aria-hidden="true" class="bi bi-building-add" style="color: var(--bim-orange); margin-right: 12px;"></i>Modular &amp; Offsite</h3>
-<p>Factory logistics, transport planning, just-in-time delivery, assembly sequencing</p>
-</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="ready-to-optimise-your-site-operations"></span>
+<span aria-hidden="true" id="need-help-now"></span>
+<h2>Send your site plans</h2>
+<p>Send the site boundary, access plans, latest programme and any vehicle, lifting or occupancy constraints.</p>
+<p>We reply within one working day. We confirm the scope, fee and delivery date before work begins.</p>
+<p><a href="tel:+442032399967">+44 (0)20 3239 9967</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
 </div>
-</section>
-<section class="level2" id="software-technologies-we-use">
-<h2 class="anchored" data-anchor-id="software-technologies-we-use">Software &amp; Technologies We Use</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="planning-simulation-tools" style="">
-<h3 class="anchored" data-anchor-id="planning-simulation-tools">Planning &amp; Simulation Tools</h3>
-<p>Professional-grade software for logistics planning:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Navisworks</strong> - 4D simulation and clash detection
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Synchro PRO</strong> - Advanced 4D/5D construction planning
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Primavera P6</strong> - Construction scheduling
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>AutoCAD/Revit</strong> - 2D/3D site modeling
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>SketchUp</strong> - Quick 3D visualisation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>GEOPAK</strong> - Civil engineering and earthworks
-</p>
-</div>
-</section>
-<section class="level3" id="specialised-analysis" style="">
-<h3 class="anchored" data-anchor-id="specialised-analysis">Specialised Analysis</h3>
-<p>Crane and logistics-specific tools:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cranimax</strong> - Tower crane planning software
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3D Lift Plan</strong> - Mobile crane planning
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>AutoTURN</strong> - Vehicle turning analysis
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Manufacturer tools</strong> - Liebherr, Potain crane config
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>GPS/Survey</strong> - Site topography and as-built
-</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send your documents <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="whats-included-in-our-logistics-planning">
-<h2 class="anchored" data-anchor-id="whats-included-in-our-logistics-planning">What’s Included in Our Logistics Planning</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="standard-deliverables" style="">
-<h3 class="anchored" data-anchor-id="standard-deliverables">Standard Deliverables</h3>
-<p>Every logistics planning engagement includes:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>2D Site Layout Plans</strong> (AutoCAD format)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>3D Site Models</strong> (Revit or SketchUp)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Crane Coverage Analysis</strong> (lift zones and radii)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Phasing Plans</strong> (show evolution over time)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Logistics Schedules</strong> (deliveries, temp works)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Supporting Documentation</strong> (reports and analysis)
-</p>
-</div>
-</section>
-<section class="level3" id="optional-enhancements" style="">
-<h3 class="anchored" data-anchor-id="optional-enhancements">Optional Enhancements</h3>
-<p>Strengthen your logistics planning:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>4D Animations</strong> - Time-based construction simulation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>VR Walkthroughs</strong> - Immersive site visualisation
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Traffic Management Plans</strong> - Highways approvals
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Environmental Impact</strong> - Noise, dust, vibration modeling
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>On-Site Support</strong> - Weekly logistics coordination
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Lean Construction Planning</strong> - Last Planner System integration
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Monthly Updates</strong> - Replan for actual progress
-</p>
-</div>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: When should we engage logistics planning on a project?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Ideally at RIBA Stage 3 (Spatial Coordination) or earlier for complex sites. This allows logistics constraints to inform design decisions. Absolute latest: 8-12 weeks before site mobilisation. Urban projects with crane permits require earlier engagement (16-20 weeks before start) to allow for authority approvals.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you help us win tenders by showing better logistics solutions than competitors?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: High-quality logistics planning in a tender submission demonstrates competence and de-risks the project for the client - clear site planning, phasing strategies, and 4D animations set a submission apart. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you handle temporary works design or just coordination?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We coordinate temporary works requirements and prepare schedules, but detailed structural design (scaffolding, falsework, propping) must be by certified Temporary Works Design companies. We work closely with TWC (Temporary Works Coordinator) and TWS (Temporary Works Supervisor) to ensure integrated planning. We can recommend specialist TW design firms if needed.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you optimise our existing site layout to improve efficiency?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. Mid-project optimisation is common. We analyse current layouts, identify bottlenecks and inefficiencies, and propose improvements to material placement, routes, and double-handling. It works best when implemented at a natural break point, such as topping out or a phase transition.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What if we don’t have a BIM model yet?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We can work from 2D drawings to create 3D site models for logistics planning. For early-stage projects, even sketch designs are sufficient for concept logistics. The earlier we’re engaged, the more value we add - but we can deliver useful planning at any stage, even with limited design information.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How accurate are your crane coverage analyses?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Accuracy depends on the manufacturer data we base the analysis on - we use actual crane specifications from Liebherr, Potain, Wolff and others, including wind speed deratings, load charts, and boom configurations. Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it. Modelling coverage in 3D before crane selection catches gaps and over-sailing conflicts that guesswork misses.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you create 4D animations for client presentations?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes. 4D animations are useful stakeholder communication tools - showing construction sequences, phasing, and logistics operations over time. They help with client confidence, planning approvals, neighbour engagement, and internal team coordination. Cost depends on the length and complexity of the animation and is quoted before we start.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Do you provide on-site support during construction?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, weekly or monthly site visits for logistics coordination support are available. Services include: reviewing actual vs planned layouts, updating plans for design changes, optimising phasing based on progress, coordinating major lifts and deliveries, and attending planning meetings. Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s the typical ROI on logistics planning?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: The return comes from what planning avoids: crane hire errors, programme slippage, rework and material damage from a poorly sequenced site, and delays caused by missed regulatory approvals. We don’t quote a multiple, because it depends entirely on the project - but the cost of fixing a logistics conflict on site is reliably higher than the cost of catching it in the model first.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-optimise-your-site-operations">
-<h2 class="anchored" data-anchor-id="ready-to-optimise-your-site-operations">Ready to Optimise Your Site Operations?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Don’t Leave Site Success to Chance
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Professional logistics planning identifies conflicts before they become delays and costs.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Send us your drawings
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your site challenges
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Free sample takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-See planning quality before you commit
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>3D/4D Planning</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Crane Planning</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Urban Site Experience</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="need-help-now" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="need-help-now">Need Help Now?</h3>
-<p><strong>Contact:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
-<p><strong>Office hours:</strong> Monday to Friday, 08:00 to 18:00 UK time. Enquiries answered within one working day.</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1146,13 +714,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

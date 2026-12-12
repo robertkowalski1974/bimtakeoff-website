@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/industries/infrastructure-civil.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Infrastructure cost estimation for roads, bridges, tunnels, utilities and earthworks. Civil engineering costed to your drawings, 7-12 day turnaround." name="description"/>
+<meta content="Quantity takeoffs and cost estimates for highways, drainage, utilities and earthworks, with quantities by chainage and phase." name="description"/>
 <title>BIM Takeoff - Infrastructure &amp; Civil Works Cost Estimation | BIM 5D</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -69,16 +68,10 @@ ul.task-list li input[type="checkbox"] {
 <!-- Google Search Console Verification -->
 <meta content="uKCAy6U0rzgAeygUNJ_9rIigdfvB-upjfjNAoYhvnuA" name="google-site-verification"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="../images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
 <link as="style" href="../css/styles.css?v=20260906" rel="preload"/>
 <link href="../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
@@ -86,6 +79,12 @@ ul.task-list li input[type="checkbox"] {
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
 <link href="../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Infrastructure &amp; Civil Works Cost Estimation | BIM 5D" name="twitter:title"/>
-<meta content="Infrastructure cost estimation for roads, bridges, tunnels, utilities and earthworks. Civil engineering costed to your drawings, 7-12 day turnaround." name="twitter:description"/>
+<meta content="Quantity takeoffs and cost estimates for highways, drainage, utilities and earthworks, with quantities by chainage and phase." name="twitter:description"/>
 <!-- Organization Structured Data (Global) -->
 <script type="application/ld+json">
 {
@@ -146,7 +145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "founder": {
     "@type": "Person",
     "name": "Robert Kowalski",
-    "jobTitle": "Quantity Surveyor & BIM 5D Cost Estimation Specialist",
+    "jobTitle": "Construction Estimator",
     "knowsAbout": ["BIM 5D Cost Estimation", "Quantity Surveying", "Construction Cost Management", "Automated Quantity Takeoff", "Building Safety Act Compliance"]
   },
   "areaServed": [
@@ -219,9 +218,10 @@ function loadEnglishChat() {
     document.head.appendChild(script);
 }
 
-if (window.location.pathname === '/' || window.location.pathname === '/index.html') {
+if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
+    window.location.pathname === '/services/automated-quantity-takeoff.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening');
+        var opening = document.querySelector('.takeoff-opening, #wall-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -266,7 +266,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 }
 </script>
 <meta content="BIM Takeoff - Infrastructure &amp; Civil Works Cost Estimation | BIM 5D" property="og:title"/>
-<meta content="Infrastructure cost estimation for roads, bridges, tunnels, utilities and earthworks. Civil engineering costed to your drawings, 7-12 day turnaround." property="og:description"/>
+<meta content="Quantity takeoffs and cost estimates for highways, drainage, utilities and earthworks, with quantities by chainage and phase." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
@@ -277,66 +277,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why do infrastructure projects have higher uncertainty than buildings?",
+      "name": "Can you use a model and conventional sections?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Infrastructure projects face inherent uncertainty from ground conditions (revealed only during construction), utility clashes (survey limitations), linear project variability (changing conditions over distance), and environmental constraints (protected species, contamination). We manage this with explicit risk allowances for these factors. Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you optimise earthworks for cut/fill balance?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we use mass haul analysis to optimise cut/fill balance, minimising import/export costs and environmental impact. Our BIM workflows calculate earthworks volumes along the entire route and model different vertical alignment scenarios to find the optimal balance, helping reduce earthworks costs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you handle utility diversion costs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We systematically assess utility diversions based on survey data, identifying clashes and protection requirements. Our estimates include diversion works, protective measures, temporary diversions, and utility company charges. We factor in risk allowances for unexpected utilities as surveys are rarely 100% comprehensive."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you cost bridge structures and major civil works?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. We have extensive experience costing bridge structures (RC and steel), retaining walls, culverts, and underpasses. For complex structures over 50m span, we work with specialist structural engineers to ensure accuracy. Our estimates include foundations, substructures, superstructures, parapets, and finishes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you account for ground condition risks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We review geotechnical reports to understand ground risks and include appropriate contingencies (typically 10-15% for ground-related risks). We separately identify rock excavation allowances, contamination treatment, ground improvement, and dewatering requirements based on site investigation findings. We can model different ground scenarios if uncertainty is high."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you model phased construction to maintain traffic flow?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we regularly prepare phased delivery estimates that maintain operational access. We model traffic management costs, night/weekend working premiums, diversion routes, and the productivity impact of working in constrained conditions. This is critical for highway improvement projects and works in urban areas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How quickly can you assess alternative route alignments?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For route optioneering, we can typically compare 2-3 alignment alternatives within 5-7 days. Our BIM workflows allow rapid calculation of earthworks volumes, pavement quantities, and structure requirements for each option. This is valuable during early design stages when route selection is still being finalised."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What’s your fee structure for infrastructure projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees vary based on project type, length/scale, and complexity. As a guide: - Local roads (500m-2km): £12,000-20,000 - Major roads (2-10km): £25,000-45,000 - Major infrastructure (10km+ or complex): £45,000-80,000+ - Bridge structures: £8,000-25,000 per structure (depending on span/complexity) Express service carries a 30% premium where available. Contact us for a specific quote."
+        "text": "Yes. We identify the model, survey or drawing used for each quantity and list the sections that need confirmation."
       }
     }
   ]
@@ -489,7 +433,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="dropdown-item" href="../resources/what-is-bim-5d-cost-estimation.html">
 <span class="dropdown-text">What is BIM 5D Cost Estimation?</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-sectors" role="button">
+<span class="menu-text">Sectors</span>
+</a>
+<ul aria-labelledby="nav-menu-sectors" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../industries/residential-development.html">
 <span class="dropdown-text">Residential Development</span></a>
@@ -567,529 +517,78 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 <div>
 <div class="description">
-    Infrastructure cost estimation for roads, bridges, tunnels, utilities and earthworks. Civil engineering costed to your drawings, 7-12 day turnaround.
+    Quantity takeoffs and cost estimates for highways, drainage, utilities and earthworks, with quantities by chainage and phase.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../images/header-background.jpg" preload="none"> <source data-src="../images/hero-video.webm" type="video/webm"/> <source data-src="../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-civil">
+<div class="folio-copy">
+<div class="micro slash">Infrastructure and civil works</div>
+<h1 id="infrastructure-civil-works">Quantity takeoffs for civil works<span>.</span></h1>
+<p>We measure drainage, earthworks and other civil work packages from plans, profiles and sections. We identify quantities that depend on ground conditions or existing services.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="infrastructure-civil-works">
-<h1>Infrastructure &amp; Civil Works</h1>
-<section class="level3" id="precision-costing-for-major-civil-engineering-projects">
-<h3 class="anchored" data-anchor-id="precision-costing-for-major-civil-engineering-projects">Precision Costing for Major Civil Engineering Projects</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="infrastructure-projects-complex-civil-engineering">
+<div>
+<span id="infrastructure-project-types"></span>
+<div class="micro slash">Illustrative example</div>
+<h2>Where does drainage reinstatement start and stop?</h2>
+<p>A new surface-water drain runs along a road before crossing a junction. The trench section changes at the crossing. The tender needs the pipework and the reinstatement extents for each part.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-civil figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>From Roads &amp; Bridges to Major Utilities &amp; Earthworks.<br/>
-Delivered in 7-12 days, measured to your drawings and specification.</p>
+<section class="folio-section" id="key-cost-drivers-in-infrastructure-projects">
+<div>
+<span id="our-infrastructure-estimation-process"></span>
+<div class="micro slash">Quantity takeoff</div>
+<h2>Measure by chainage, depth and surface</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Civil Engineering Expertise</strong> - Roads, bridges, utilities, earthworks
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Multi-Discipline Coordination</strong> - Geotechnical, structural, utilities
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>International Experience</strong> - UK, EU &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="infrastructure-projects-complex-civil-engineering">
-<h2 class="anchored" data-anchor-id="infrastructure-projects-complex-civil-engineering">Infrastructure Projects: Complex Civil Engineering</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="industry-challenges" style="">
-<h3 class="anchored" data-anchor-id="industry-challenges">Industry Challenges</h3>
-<p>Infrastructure construction faces unique scale and complexity challenges:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Ground conditions</strong> - Geotechnical unknowns &amp; site investigations
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Scale complexity</strong> - Linear projects with variable conditions
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Multi-discipline coordination</strong> - Civil, structural, utilities, landscaping
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Traffic management</strong> - Works in operational environments
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Environmental constraints</strong> - Statutory approvals &amp; mitigations
-</p>
-</div>
-<section class="level4 callout-box" id="the-risk" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="the-risk">The Risk</h4>
-<blockquote class="blockquote">
-<p>“Infrastructure projects are inherently uncertain with ground conditions, utility clashes, and environmental constraints. Traditional estimation struggles with linear project complexity, and unmanaged risk shows up as cost overruns later. Early, accurate cost modelling is critical for securing public funding and maintaining project viability.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="our-infrastructure-solution" style="">
-<h3 class="anchored" data-anchor-id="our-infrastructure-solution">Our Infrastructure Solution</h3>
-<p>Specialised 5D BIM for civil engineering and infrastructure projects:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>7-12 days</strong> for complete estimate (vs 10-16 weeks traditional)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Earthworks optimisation</strong> - Cut/fill balance &amp; haulage analysis
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Linear project expertise</strong> - Roads, utilities, drainage networks
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Bridge &amp; structure costing</strong> - Detailed civil structures analysis
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Risk allowances</strong> - Ground conditions, utilities, environmental
-</p>
-</div>
-<section class="level4 callout-box" id="proven-results" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="proven-results">Proven Results</h4>
+<div>
 <ul>
-<li><strong>Comprehensive infrastructure experience</strong> across UK, EU, Australia</li>
-<li><strong>Major civil projects</strong> successfully delivered</li>
-<li><strong>Average 9 days</strong> from BIM model to detailed estimate</li>
-<li><strong>Risk allowances</strong> included for ground conditions and utility uncertainty</li>
+<li>Measure pipe runs by diameter, material and chainage. Count chambers and connections and assign them to their locations.</li>
+<li>Calculate trench excavation, bedding and backfill from the specified sections. Group lengths using the depth bands in the bill.</li>
+<li>Set out reinstatement by surface type and extent. Flag crossings and service conflicts where the survey or detail is incomplete.</li>
 </ul>
-</section>
-</section>
+<h3>What you receive</h3>
+<p>A chainage-based takeoff and bill for pipework, excavation and reinstatement. The quantity notes record ground, spoil disposal and existing service assumptions.</p>
 </div>
 </section>
-<section class="level2" id="infrastructure-specific-services">
-<h2 class="anchored" data-anchor-id="infrastructure-specific-services">Infrastructure-Specific Services</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="roads-highways">
-<h3 class="anchored" data-anchor-id="roads-highways"><i aria-hidden="true" class="bi bi-sign-turn-right" style="color: var(--bim-orange); margin-right: 12px;"></i>Roads &amp; Highways</h3>
-<p><strong>Linear Infrastructure Costing</strong></p>
-<p>Detailed analysis of: - Earthworks (cut/fill/balance) - Pavement construction - Drainage &amp; surface water - Street lighting &amp; signage - Traffic management</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="bridges-structures">
-<h3 class="anchored" data-anchor-id="bridges-structures"><i aria-hidden="true" class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;"></i>Bridges &amp; Structures</h3>
-<p><strong>Civil Structures Expertise</strong></p>
-<p>Complete costing for: - RC &amp; steel bridge structures - Abutments &amp; foundations - Bridge decks &amp; parapets - Retaining walls &amp; wing walls - Culverts &amp; underpasses</p>
-<p><a href="../services/automated-quantity-takeoff.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="utilities-services">
-<h3 class="anchored" data-anchor-id="utilities-services"><i aria-hidden="true" class="bi bi-droplet-half" style="color: var(--bim-orange); margin-right: 12px;"></i>Utilities &amp; Services</h3>
-<p><strong>Underground Infrastructure</strong></p>
-<p>Analysis of: - Water mains &amp; distribution - Sewerage &amp; drainage networks - Gas &amp; electricity services - Telecommunications ducting - Utility diversions &amp; protection</p>
-<p><a href="../services/multi-scenario-analysis.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="earthworks-optimisation">
-<h3 class="anchored" data-anchor-id="earthworks-optimisation"><i aria-hidden="true" class="bi bi-gear-wide-connected" style="color: var(--bim-orange); margin-right: 12px;"></i>Earthworks Optimisation</h3>
-<p><strong>Cut/Fill Mass Haul Analysis</strong></p>
-<p>Strategic planning for: - Bulk earthworks volumes - Cut/fill balance optimisation - Haulage route planning - Spoil disposal &amp; import - Ground improvement works</p>
-<p><a href="../services/fast-track-cost-control.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="drainage-systems">
-<h3 class="anchored" data-anchor-id="drainage-systems"><i aria-hidden="true" class="bi bi-water" style="color: var(--bim-orange); margin-right: 12px;"></i>Drainage Systems</h3>
-<p><strong>Surface &amp; Foul Water Networks</strong></p>
-<p>Comprehensive costing: - Storm water management - Foul water drainage - Attenuation &amp; treatment - SuDS (sustainable drainage) - Pumping stations</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
-<section class="level3 feature-card" id="traffic-management">
-<h3 class="anchored" data-anchor-id="traffic-management"><i aria-hidden="true" class="bi bi-exclamation-triangle" style="color: var(--bim-orange); margin-right: 12px;"></i>Traffic Management</h3>
-<p><strong>Operational Environment Works</strong></p>
-<p>Planning &amp; costing for: - Temporary traffic management - Phased construction sequences - Public safety measures - Diversion routes - Night/weekend working premiums</p>
-<p><a href="../services/construction-logistics.html">Learn More →</a></p>
-</section>
+<section class="folio-section folio-muted" id="frequently-asked-questions">
+<div>
+<h2>Tender questions</h2>
 </div>
-</section>
-<section class="level2" id="infrastructure-project-types">
-<h2 class="anchored" data-anchor-id="infrastructure-project-types">Infrastructure Project Types</h2>
-<section class="level3" id="understanding-civil-engineering-project-complexity" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="understanding-civil-engineering-project-complexity">Understanding Civil Engineering Project Complexity</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="local-roads-access" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="local-roads-access">Local Roads &amp; Access</h4>
-<p><strong>Length:</strong> 500m - 2km<br/>
-<strong>Type:</strong> Single carriageway<br/>
-<strong>Complexity:</strong> Medium<br/>
-<strong>Timeline:</strong> 7-8 days<br/>
-<strong>Typical Cost:</strong> £800-1,500 per linear metre</p>
-<p><strong>Characteristics:</strong> - Estate roads &amp; access ways - Standard construction depths - Basic drainage systems - Street lighting &amp; furniture - Limited earthworks - Standard utilities diversions</p>
-</section>
-<section class="level4" id="major-roads-junctions" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="major-roads-junctions">Major Roads &amp; Junctions</h4>
-<p><strong>Length:</strong> 2-10km<br/>
-<strong>Type:</strong> Dual carriageway/major junctions<br/>
-<strong>Complexity:</strong> High<br/>
-<strong>Timeline:</strong> 9-11 days<br/>
-<strong>Typical Cost:</strong> £1,500-3,500 per linear metre</p>
-<p><strong>Characteristics:</strong> - Dual carriageway sections - Complex junction works - Significant earthworks - Major drainage networks - Bridges/structures (up to 50m span) - Extensive utilities coordination - Traffic management complexity</p>
-</section>
-<section class="level4" id="major-infrastructure" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="major-infrastructure">Major Infrastructure</h4>
-<p><strong>Length:</strong> 10km+ or complex structures<br/>
-<strong>Type:</strong> Highways/major bridges<br/>
-<strong>Complexity:</strong> Very High<br/>
-<strong>Timeline:</strong> 11-12 days<br/>
-<strong>Typical Cost:</strong> £3,000-8,000+ per linear metre</p>
-<p><strong>Characteristics:</strong> - Motorway/highway construction - Major bridge structures (50m+ span) - Tunnels &amp; underpasses - Complex geotechnical works - Environmental mitigations - Major utility diversions - Extensive traffic management - Multi-phase delivery</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="key-cost-drivers-in-infrastructure-projects">
-<h2 class="anchored" data-anchor-id="key-cost-drivers-in-infrastructure-projects">Key Cost Drivers in Infrastructure Projects</h2>
-<section class="level3" id="typical-major-road-project-breakdown-per-linear-metre" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h3 class="anchored" data-anchor-id="typical-major-road-project-breakdown-per-linear-metre">Typical Major Road Project Breakdown (per linear metre)</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 24px 0;">
-<section class="level4" id="earthworks-subgrade-25-30" style="">
-<h4 class="anchored" data-anchor-id="earthworks-subgrade-25-30">Earthworks &amp; Subgrade (25-30%)</h4>
+<div>
+<details>
+<summary>Can you use a model and conventional sections?</summary>
+<p>Yes. We identify the model, survey or drawing used for each quantity and list the sections that need confirmation.</p>
+</details>
+<h3 id="infrastructure-specific-services">Related services</h3>
+<span id="why-choose-bim-takeoff-for-infrastructure"></span>
 <ul>
-<li>Bulk excavation &amp; fill: £180-320/m</li>
-<li>Formation treatment: £80-140/m</li>
-<li>Subgrade preparation: £60-100/m</li>
-<li>Haulage &amp; disposal: £100-180/m</li>
-<li>Ground improvement: £80-160/m</li>
-<li><strong>Subtotal:</strong> £500-900/m</li>
-</ul>
-</section>
-<section class="level4" id="pavement-construction-20-25" style="">
-<h4 class="anchored" data-anchor-id="pavement-construction-20-25">Pavement Construction (20-25%)</h4>
-<ul>
-<li>Sub-base layers: £120-200/m</li>
-<li>Base course: £140-220/m</li>
-<li>Binder &amp; surface course: £180-280/m</li>
-<li>Kerbs &amp; edging: £80-140/m</li>
-<li><strong>Subtotal:</strong> £520-840/m</li>
-</ul>
-</section>
-<section class="level4" id="drainage-utilities-20-25" style="">
-<h4 class="anchored" data-anchor-id="drainage-utilities-20-25">Drainage &amp; Utilities (20-25%)</h4>
-<ul>
-<li>Storm water drainage: £180-320/m</li>
-<li>Foul water systems: £120-220/m</li>
-<li>Utility diversions: £140-280/m</li>
-<li>Attenuation structures: £100-200/m</li>
-<li><strong>Subtotal:</strong> £540-1,020/m</li>
-</ul>
-</section>
-<section class="level4" id="structures-furniture-15-20" style="">
-<h4 class="anchored" data-anchor-id="structures-furniture-15-20">Structures &amp; Furniture (15-20%)</h4>
-<ul>
-<li>Bridge structures (allowance): £200-400/m</li>
-<li>Retaining walls: £120-240/m</li>
-<li>Street lighting: £80-140/m</li>
-<li>Signs &amp; road markings: £40-80/m</li>
-<li>Safety barriers: £60-120/m</li>
-<li><strong>Subtotal:</strong> £500-980/m</li>
-</ul>
-</section>
-<section class="level4" id="traffic-management-10-15" style="">
-<h4 class="anchored" data-anchor-id="traffic-management-10-15">Traffic Management (10-15%)</h4>
-<ul>
-<li>Temporary traffic management: £120-240/m</li>
-<li>Public safety measures: £60-120/m</li>
-<li>Diversion routes: £80-160/m</li>
-<li>Night/weekend premiums: £100-200/m</li>
-<li><strong>Subtotal:</strong> £360-720/m</li>
-</ul>
-</section>
-<section class="level4" id="other-elements-10-15" style="">
-<h4 class="anchored" data-anchor-id="other-elements-10-15">Other Elements (10-15%)</h4>
-<ul>
-<li>Landscaping &amp; environment: £80-160/m</li>
-<li>Site clearance: £60-120/m</li>
-<li>Environmental mitigations: £100-200/m</li>
-<li>Preliminaries (12-15%): £280-520/m</li>
-<li>Contingency (8-12%): £200-420/m</li>
-<li><strong>Subtotal:</strong> £720-1,420/m</li>
-</ul>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: var(--bim-charcoal); border-radius: 8px;">
-<h3 class="anchored" style="color: #FFFFFF; margin-top: 0;">
-Total Typical Range: £3,140-5,880 per linear metre
-</h3>
-<p style="color: #FFFFFF; font-style: italic;">
-(Dual carriageway standard, excluding land acquisition and major structures)
-</p>
-<p style="color: #FFFFFF;">
-<strong>NOTE:</strong> Actual costs vary significantly based on:
-</p>
-<ul style="color: #FFFFFF; text-align: left; display: inline-block;">
-<li>
-Ground conditions &amp; geotechnical complexity
-</li>
-<li>
-Earthworks cut/fill balance
-</li>
-<li>
-Bridge structures &amp; retaining walls
-</li>
-<li>
-Utility diversions &amp; clashes
-</li>
-<li>
-Traffic management complexity
-</li>
-<li>
-Environmental constraints &amp; mitigations
-</li>
+<li><a class="folio-link no-external" href="../services/automated-quantity-takeoff.html">Model-based quantity takeoff</a></li>
+<li><a class="folio-link no-external" href="../services/multi-scenario-analysis.html">Option comparisons</a></li>
+<li><a class="folio-link no-external" href="../services/fast-track-cost-control.html">Cost control</a></li>
+<li><a class="folio-link no-external" href="../services/construction-logistics.html">Construction logistics</a></li>
 </ul>
 </div>
 </section>
-</section>
-<section class="level2" id="our-infrastructure-estimation-process">
-<h2 class="anchored" data-anchor-id="our-infrastructure-estimation-process">Our Infrastructure Estimation Process</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="initial-review-site-analysis">
-<h4 class="anchored" data-anchor-id="initial-review-site-analysis">Initial Review &amp; Site Analysis</h4>
-<p><strong>Days 1-2 (8-10 hours)</strong></p>
-<p><strong>What We Do:</strong> - Review civil engineering designs - Analyse geotechnical reports - Assess site constraints - Review utility surveys - Identify environmental constraints</p>
-<p><strong>Client Provides:</strong> - Civil engineering drawings/BIM - Geotechnical investigation reports - Utility survey data - Environmental impact assessments - Traffic management requirements</p>
-<p><strong>Output:</strong> Project plan with risk register</p>
-</section>
-<section class="level4 process-step" id="earthworks-ground-analysis">
-<h4 class="anchored" data-anchor-id="earthworks-ground-analysis">Earthworks &amp; Ground Analysis</h4>
-<p><strong>Days 2-5</strong></p>
-<p><strong>What We Do:</strong> - Calculate earthworks volumes - Analyse cut/fill balance - Assess haulage requirements - Evaluate ground improvement needs - Model mass haul optimisation</p>
-<p><strong>Technology:</strong> - BIM 5D volume extraction - Cut/fill optimisation software - Haulage route modelling - Ground treatment analysis</p>
-<p><strong>Output:</strong> Earthworks quantity take-off with optimisation</p>
-</section>
-<section class="level4 process-step" id="linear-infrastructure-quantification">
-<h4 class="anchored" data-anchor-id="linear-infrastructure-quantification">Linear Infrastructure Quantification</h4>
-<p><strong>Days 3-7</strong></p>
-<p><strong>What We Do:</strong> - Quantify road pavement layers - Measure drainage networks - Calculate structure requirements - Count street furniture elements - Assess utility diversions</p>
-<p><strong>Coverage:</strong> - Carriageways &amp; hard standings - Footways &amp; cycleways - Drainage systems - Landscaping &amp; environmental works - Traffic management zones</p>
-<p><strong>Output:</strong> Complete linear infrastructure BOQ</p>
-</section>
-<section class="level4 process-step" id="structures-utilities-analysis">
-<h4 class="anchored" data-anchor-id="structures-utilities-analysis">Structures &amp; Utilities Analysis</h4>
-<p><strong>Days 5-8</strong></p>
-<p><strong>What We Do:</strong> - Cost bridge structures - Calculate retaining walls - Quantify utility diversions - Assess environmental mitigations - Measure traffic management scope</p>
-<p><strong>Integration:</strong> - Multi-discipline coordination - Utility clash resolution - Environmental compliance - Traffic phasing optimisation</p>
-<p><strong>Output:</strong> Structures &amp; utilities cost breakdown</p>
-</section>
-<section class="level4 process-step" id="cost-application-risk-modeling">
-<h4 class="anchored" data-anchor-id="cost-application-risk-modeling">Cost Application &amp; Risk Modeling</h4>
-<p><strong>Days 8-10</strong></p>
-<p><strong>What We Do:</strong> - Apply civil engineering rates - Factor in ground risk allowances - Calculate traffic management costs - Include environmental measures - Model alternative scenarios - Add risk contingency (10-15%)</p>
-<p><strong>Database Sources:</strong> - Civil engineering benchmarks (UK/AU) - Highway construction rates - Specialist subcontractor quotes - Recent infrastructure projects</p>
-<p><strong>Output:</strong> Detailed cost estimate with risk analysis</p>
-</section>
-<section class="level4 process-step" id="quality-review-presentation">
-<h4 class="anchored" data-anchor-id="quality-review-presentation">Quality Review &amp; Presentation</h4>
-<p><strong>Days 10-12</strong></p>
-<p><strong>What We Do:</strong> - Civil engineering peer review - Geotechnical risk assessment - Utility coordination verification - Benchmark comparison - Risk workshop (optional)</p>
-<p><strong>Deliverables:</strong> - Executive summary (4-6 pages) - Cost breakdown by element - Earthworks mass haul diagram - Risk register with allowances - Alternative scenarios - Phasing cost analysis</p>
-<p><strong>Format:</strong> PDF + Excel workbooks</p>
-<p><strong>Support:</strong> 90 days post-delivery included</p>
-</section>
+<section class="folio-end" id="ready-to-estimate-your-infrastructure-project">
+<div>
+<h2>Send the drainage plans, profiles and sections</h2>
+<p>Include the chamber schedule, survey information, specification and details for crossings. Identify the work limits and any staged reinstatement.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Email us</a>
 </div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Typical Total Duration:</strong> 9-12 working days from design receipt to final report<br/>
-<strong>Express Service:</strong> Limited availability for urgent projects (7-8 days) at 30% premium</p>
-</div>
-</section>
-<section class="level2" id="why-choose-bim-takeoff-for-infrastructure">
-<h2 class="anchored" data-anchor-id="why-choose-bim-takeoff-for-infrastructure">Why Choose BIM Takeoff for Infrastructure?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="civil-engineering-expertise" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="civil-engineering-expertise">Civil Engineering Expertise</h3>
-<ul>
-<li><strong>Comprehensive infrastructure experience</strong></li>
-<li><strong>Major civil projects</strong> delivered</li>
-<li><strong>Linear project</strong> specialists</li>
-<li><strong>3 markets</strong> (UK, EU, Australia)</li>
-</ul>
-</section>
-<section class="level3" id="earthworks-optimisation-1" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="earthworks-optimisation-1">Earthworks Optimisation</h3>
-<ul>
-<li><strong>Cut/fill balance</strong> analysis</li>
-<li><strong>Mass haul</strong> optimisation</li>
-<li><strong>Haulage route</strong> planning</li>
-<li><strong>Ground treatment</strong> expertise</li>
-</ul>
-</section>
-<section class="level3" id="risk-based-accuracy" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="risk-based-accuracy">Risk-Based Accuracy</h3>
-<ul>
-<li><strong>Risk allowances</strong> built into every estimate</li>
-<li><strong>Ground condition</strong> contingencies</li>
-<li><strong>Utility clash</strong> provisions</li>
-<li><strong>Environmental risk</strong> modelling</li>
-</ul>
-</section>
-<section class="level3" id="rapid-delivery" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="rapid-delivery">Rapid Delivery</h3>
-<ul>
-<li><strong>9-12 days</strong> typical turnaround</li>
-<li><strong>7-8 days</strong> express (limited)</li>
-<li><strong>2-3 days</strong> change analysis</li>
-</ul>
-</section>
-<section class="level3" id="multi-discipline" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="multi-discipline">Multi-Discipline</h3>
-<ul>
-<li><strong>Civil, structural, utilities</strong> integrated</li>
-<li><strong>Traffic management</strong> planning</li>
-<li><strong>Environmental</strong> compliance</li>
-<li><strong>Geotechnical</strong> coordination</li>
-</ul>
-</section>
-<section class="level3" id="quality-assurance" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="quality-assurance">Quality Assurance</h3>
-<ul>
-<li><strong>Civil engineering review</strong> included</li>
-<li><strong>Risk assessment</strong> workshop</li>
-<li><strong>Benchmark validation</strong></li>
-<li><strong>90-day support</strong> period</li>
-</ul>
-</section>
-</div>
-</section>
-<section class="level2" id="frequently-asked-questions">
-<h2 class="anchored" data-anchor-id="frequently-asked-questions">Frequently Asked Questions</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Why do infrastructure projects have higher uncertainty than buildings?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Infrastructure projects face inherent uncertainty from ground conditions (revealed only during construction), utility clashes (survey limitations), linear project variability (changing conditions over distance), and environmental constraints (protected species, contamination). We manage this with explicit risk allowances for these factors. Quantities are measured to the drawings and the specification you send. Where the information is incomplete we list the assumption rather than absorb it.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you optimise earthworks for cut/fill balance?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we use mass haul analysis to optimise cut/fill balance, minimising import/export costs and environmental impact. Our BIM workflows calculate earthworks volumes along the entire route and model different vertical alignment scenarios to find the optimal balance, helping reduce earthworks costs.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you handle utility diversion costs?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We systematically assess utility diversions based on survey data, identifying clashes and protection requirements. Our estimates include diversion works, protective measures, temporary diversions, and utility company charges. We factor in risk allowances for unexpected utilities as surveys are rarely 100% comprehensive.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you cost bridge structures and major civil works?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Absolutely. We have extensive experience costing bridge structures (RC and steel), retaining walls, culverts, and underpasses. For complex structures over 50m span, we work with specialist structural engineers to ensure accuracy. Our estimates include foundations, substructures, superstructures, parapets, and finishes.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How do you account for ground condition risks?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: We review geotechnical reports to understand ground risks and include appropriate contingencies (typically 10-15% for ground-related risks). We separately identify rock excavation allowances, contamination treatment, ground improvement, and dewatering requirements based on site investigation findings. We can model different ground scenarios if uncertainty is high.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: Can you model phased construction to maintain traffic flow?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Yes, we regularly prepare phased delivery estimates that maintain operational access. We model traffic management costs, night/weekend working premiums, diversion routes, and the productivity impact of working in constrained conditions. This is critical for highway improvement projects and works in urban areas.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: How quickly can you assess alternative route alignments?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: For route optioneering, we can typically compare 2-3 alignment alternatives within 5-7 days. Our BIM workflows allow rapid calculation of earthworks volumes, pavement quantities, and structure requirements for each option. This is valuable during early design stages when route selection is still being finalised.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>Q: What’s your fee structure for infrastructure projects?</strong></p>
-</div>
-<div class="faq-answer">
-<p>A: Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree. Fees vary based on project type, length/scale, and complexity. As a guide: - Local roads (500m-2km): £12,000-20,000 - Major roads (2-10km): £25,000-45,000 - Major infrastructure (10km+ or complex): £45,000-80,000+ - Bridge structures: £8,000-25,000 per structure (depending on span/complexity)</p>
-<p>Express service carries a 30% premium where available. Contact us for a specific quote.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="ready-to-estimate-your-infrastructure-project">
-<h2 class="anchored" data-anchor-id="ready-to-estimate-your-infrastructure-project">Ready to Estimate Your Infrastructure Project?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Stop Underestimating Civil Engineering Complexity
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Get the multi-discipline coordination and risk management your infrastructure project demands. Proven civil engineering expertise across UK, EU &amp; Australia.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Schedule Call
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Discuss your project requirements with us
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Get Quote
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-We respond within one working day, Monday to Friday, with a detailed proposal
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Sample Takeoff
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Send your drawings for a free sample takeoff
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../contact.html#sample" style="color: var(--bim-orange); text-decoration: underline;">Get Started →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../contact.html">Send us your drawings</a> <a class="cta-secondary" href="../contact.html#sample">Free sample takeoff</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Civil Engineering Specialists</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Earthworks Optimisation Experts</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>9-12 Day Turnaround</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Risk Allowances Built Into Every Estimate</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../contact.html">Send us your drawings</a>
+<a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </section>
 </div>
@@ -1114,13 +613,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

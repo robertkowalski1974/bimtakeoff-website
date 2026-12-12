@@ -29,7 +29,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -66,23 +65,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -198,7 +197,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Kontrola Kosztów | Monitorowanie w Czasie Rzeczywistym" property="og:title"/>
-<meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -209,74 +207,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Jak szybko możecie skonfigurować nasz projekt?",
+      "name": "Co trzeba przekazywać na bieżąco?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Konfiguracja zajmuje 3-5 dni. Potrzebujemy budżetu bazowego, struktury kodowania kosztów i dostępu do dokumentów kontraktowych. Jeśli macie model 5D BIM, możemy go bezpośrednio zaimportować. Bez BIM, konfiguracja może zająć 5-7 dni. Najszybsze wdrożenie to 48 godzin dla pilnego projektu."
+        "text": "Postęp robót, dokumenty rozliczeniowe, nowe zamówienia oraz zgłoszenia i polecenia zmian."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jakich informacji potrzebujecie od nas co tydzień?",
+      "name": "Czy można zacząć w trakcie budowy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Potrzebujemy danych o postępie (ilości zainstalowane), rzeczywiste koszty (faktury/karty czasu pracy) oraz wszelkie zamówienia dodatkowe lub zmiany. Większość klientów dostarcza to prostym szablonem Excel, który dostarczamy. Przesłanie danych zajmuje zespołowi zazwyczaj 2-3 godziny tygodniowo. Możemy także zintegrować się bezpośrednio z oprogramowaniem do zarządzania projektami."
+        "text": "Tak. Najpierw uzgadniamy dane historyczne i podstawę pierwszej prognozy."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy możecie pracować z projektami już w trakcie realizacji?",
+      "name": "Czy sprawdzacie rozliczenia wykonawcy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, oczywiście! Specjalizujemy się w przejmowaniu kontroli kosztów w trakcie projektu. Uzgodnimy wszystkie dane historyczne, zweryfikujemy linię bazową i będziecie gotowi do pracy w ciągu tygodnia. Jest to szczególnie wartościowe, gdy istniejąca kontrola kosztów jest opóźniona lub gdy zmieniające się okoliczności projektu wymagają bardziej rygorystycznego nadzoru."
+        "text": "Możemy zweryfikować ilości i podstawę rozliczenia na potrzeby osoby zatwierdzającej."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Jak obsługujecie wnioski o płatność wykonawcy?",
+      "name": "Co robicie przy prognozowanym przekroczeniu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Przeglądamy i weryfikujemy wnioski o płatność wykonawcy względem rzeczywistego postępu. Nasza usługa obejmuje sprawdzanie zgłoszonych ilości, weryfikację stawek, zapewnienie prawidłowych wycen i wydanie rekomendacji płatności. Chroni to przed nadpłatą i zapewnia płacenie tylko za prawidłowo wykonaną pracę."
+        "text": "Wskazujemy pozycję, kwotę, przyczynę i decyzję potrzebną do ograniczenia skutków."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Co się dzieje, jeśli zidentyfikujemy potencjalne przekroczenie kosztów?",
+      "name": "Czy skorzystacie z naszego programu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Natychmiast oznaczamy problem statusem Czerwonym w naszym raporcie, kwantyfikujemy potencjalny wpływ, identyfikujemy pierwotną przyczynę i dostarczamy zalecane strategie mitygacji. Może to obejmować alternatywy optymalizacji wartości, dostosowania zakresu, podejścia etapowe lub ulepszone strategie zakupowe. Naszym celem jest dostarczanie wykonalnych rozwiązań, a nie tylko raportowanie problemów."
+        "text": "Uzgadniamy eksport danych, mapowanie kodów i sposób aktualizacji."
       }
     },
     {
       "@type": "Question",
-      "name": "P: Czy integrujecie się z naszym istniejącym oprogramowaniem do zarządzania kosztami?",
+      "name": "Jak naliczacie opłaty?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Tak, możemy zintegrować się z większością głównych platform, w tym Procore, BIM 360, Oracle Primavera, MS Project i różnymi systemami księgowymi. Eksportujemy dane w formatach kompatybilnych z Twoimi systemami. Jeśli potrzebna jest integracja przez API, możemy to zorganizować dla klientów pakietu Premium."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jakie wielkości projektów zazwyczaj obsługujecie?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Obsługujemy projekty od 8 mln PLN do 800 mln PLN+. Mniejsze projekty zazwyczaj używają naszego pakietu Podstawowego z raportowaniem co dwa tygodnie. Projekty średniej wielkości (20-200 mln PLN) najlepiej sprawdzają się z pakietem Profesjonalnym z cotygodniowym raportowaniem. Duże złożone projekty korzystają z naszego pakietu Premium z dedykowanym zarządzaniem i śledzeniem w czasie rzeczywistym."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy możecie pomóc z optymalizacją wartości podczas budowy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, oczywiście! Nasze bieżące monitorowanie kosztów identyfikuje możliwości optymalizacji wartości w miarę postępu projektu. Możemy szybko analizować alternatywne materiały, metody wykonania lub kolejność, które mogą obniżyć koszty bez narażania jakości. Jest to zawarte w pakietach Profesjonalnym i Premium."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak naliczacie opłaty za usługi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Stawka zależy od wybranego pakietu i częstotliwości raportowania; podajemy ją po przejrzeniu dokumentów kontraktowych."
+        "text": "Uzgadniamy opłatę za rozpoczęcie i zakres cyklicznego raportowania."
       }
     }
   ]
@@ -444,7 +418,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -523,540 +503,158 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="bieżąca-kontrola-kosztów-i-monitorowanie-w-czasie-rzeczywistym">
-<h1>Bieżąca Kontrola Kosztów i Monitorowanie w Czasie Rzeczywistym</h1>
-<section class="level3" id="zapobiegaj-przekroczeniom-budżetu-zanim-do-nich-dojdzie">
-<h3 class="anchored" data-anchor-id="zapobiegaj-przekroczeniom-budżetu-zanim-do-nich-dojdzie">Zapobiegaj przekroczeniom budżetu, zanim do nich dojdzie</h3>
-</section>
-</section>
-<div class="hero-subtitle">
-<p>Cotygodniowe raporty kosztowe w 24 godziny od przesłania danych. Odchylenia widać w tygodniu, w którym powstały, a nie po zamknięciu miesiąca.</p>
-</div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Śledzenie kosztów w czasie rzeczywistym</strong> - Wiedz gdzie stoisz co tydzień
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza zmian w ciągu 24 godzin</strong> - Szybka reakcja na zamówienia dodatkowe
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Prognozowanie predykcyjne</strong> - Wczesne ostrzeżenie o ryzykach budżetowych
-</p>
+<div class="folio">
+<header class="folio-opening art-speed">
+<div class="folio-copy">
+<span aria-hidden="true" id="bieżąca-kontrola-kosztów-i-monitorowanie-w-czasie-rzeczywistym"></span>
+<div class="micro slash">Kontrola budżetu</div>
+<h1>Kontrola kosztów w trakcie budowy<span>.</span></h1>
+<p>Uzgadniamy budżet, zamówienia, rozliczenia i roboty dodatkowe. Raport pokazuje prognozę kosztu końcowego i przyczyny zmian.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Omów kontrolę kosztów budowy <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="zapobiegaj-przekroczeniom-budżetu-zanim-do-nich-dojdzie"></span>
+<span aria-hidden="true" id="ukryty-koszt-słabej-kontroli-kosztów"></span>
+<span aria-hidden="true" id="tradycyjne-raportowanie-zawodzi"></span>
+<span aria-hidden="true" id="prawdziwy-koszt"></span>
+<span aria-hidden="true" id="nasze-rozwiązanie-w-trybie-przyspieszonym"></span>
+<span aria-hidden="true" id="co-przyspiesza-naszą-kontrolę-kosztów"></span>
+<span aria-hidden="true" id="trzy-filary-szybkiego-raportowania-kosztów"></span>
+<span aria-hidden="true" id="szybkość"></span>
+<span aria-hidden="true" id="widoczność"></span>
+<span aria-hidden="true" id="przewidywanie"></span>
+<span aria-hidden="true" id="nasz-kompleksowy-proces-kontroli-kosztów"></span>
+<span aria-hidden="true" id="wstępna-konfiguracja-i-linia-bazowa-tydzień-1"></span>
+<span aria-hidden="true" id="cotygodniowe-monitorowanie-kosztów"></span>
+<span aria-hidden="true" id="szybka-analiza-zmian"></span>
+<span aria-hidden="true" id="miesięczne-prognozowanie-i-raportowanie"></span>
+<span aria-hidden="true" id="proaktywne-zarządzanie-kosztami"></span>
+<span aria-hidden="true" id="rozliczenie-końcowe-i-zamknięcie"></span>
+<span aria-hidden="true" id="co-jest-zawarte-w-cotygodniowym-raporcie"></span>
+<span aria-hidden="true" id="podstawowe-elementy-raportowania"></span>
+<span aria-hidden="true" id="zaawansowana-analityka"></span>
+<span aria-hidden="true" id="dostęp-do-panelu-w-czasie-rzeczywistym"></span>
+<span aria-hidden="true" id="aktualne-dane-kosztowe-zawsze-pod-ręką"></span>
+<span aria-hidden="true" id="interaktywne-wykresy"></span>
+<span aria-hidden="true" id="inteligentne-alerty"></span>
+<span aria-hidden="true" id="eksport-i-integracja"></span>
+<span aria-hidden="true" id="panele-business-intelligence"></span>
+<span aria-hidden="true" id="dostęp-dla-wielu-użytkowników"></span>
+<span aria-hidden="true" id="pakiety-usług-wybierz-swój-poziom-kontroli"></span>
+<span aria-hidden="true" id="podstawowy"></span>
+<span aria-hidden="true" id="profesjonalny"></span>
+<span aria-hidden="true" id="premium"></span>
+<span aria-hidden="true" id="dlaczego-wybrać-bim-takeoff-do-kontroli-kosztów"></span>
+<span aria-hidden="true" id="doświadczenie"></span>
+<span aria-hidden="true" id="tempo-pracy"></span>
+<span aria-hidden="true" id="dokładność"></span>
+<span aria-hidden="true" id="technologia"></span>
+<h2>Ustalmy stan na dzień raportu</h2>
 </div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="ukryty-koszt-słabej-kontroli-kosztów">
-<h2 class="anchored" data-anchor-id="ukryty-koszt-słabej-kontroli-kosztów">Ukryty Koszt Słabej Kontroli Kosztów</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="tradycyjne-raportowanie-zawodzi" style="">
-<h3 class="anchored" data-anchor-id="tradycyjne-raportowanie-zawodzi">Tradycyjne Raportowanie Zawodzi</h3>
-<p>Miesięczne raporty kosztowe dostarczane 2-3 tygodnie po zakończeniu miesiąca to za wolno jak na współczesne budownictwo:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Opóźnienie 4-6 tygodni między problemem a jego wykryciem
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Brak systemu wczesnego ostrzegania przed przekroczeniami
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Zamówienia dodatkowe gromadzą się bez bieżącej analizy
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Ograniczona widoczność trendów kosztowych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Reaktywne, a nie proaktywne zarządzanie
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> Niespodzianki po zakończeniu projektu
-</p>
-</div>
-<section class="level4 callout-box" id="prawdziwy-koszt" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="prawdziwy-koszt">Prawdziwy koszt</h4>
-<p>Przekroczenie wykryte po kilku tygodniach zostawia niewiele opcji naprawy. To samo przekroczenie widoczne w tygodniu, w którym powstało, daje czas na optymalizację wartości, etapowanie albo świadomą decyzję o zmianie zakresu.</p>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-w-trybie-przyspieszonym" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-w-trybie-przyspieszonym">Nasze rozwiązanie w trybie przyspieszonym</h3>
-<p>Dane kosztowe aktualizowane co tydzień, oparte na modelu 5D BIM i przeglądzie postępu:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Cotygodniowe aktualizacje</strong> dostarczane w ciągu 24 godzin
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> System <strong>wczesnego ostrzegania</strong> przy progach budżetowych
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza zmian w dniu zgłoszenia</strong>
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Śledzenie budżetu vs rzeczywiste w czasie rzeczywistym
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Proaktywne strategie optymalizacji kosztów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> Brak niespodzianek po zakończeniu projektu
-</p>
-</div>
-</section>
-</div>
-</section>
-<section class="level2" id="co-przyspiesza-naszą-kontrolę-kosztów">
-<h2 class="anchored" data-anchor-id="co-przyspiesza-naszą-kontrolę-kosztów">Co przyspiesza naszą kontrolę kosztów</h2>
-<section class="level3" id="trzy-filary-szybkiego-raportowania-kosztów" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="trzy-filary-szybkiego-raportowania-kosztów">Trzy filary szybkiego raportowania kosztów</h3>
-<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin: 32px 0;">
-<section class="level4" id="szybkość" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="szybkość"><i aria-hidden="true" class="bi bi-lightning-charge-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>1. Szybkość</h4>
-<p><strong>Cotygodniowy Cykl Raportowania</strong></p>
-<p>Tradycyjne miesięczne raporty to za mało. Zapewniamy:</p>
-<ul>
-<li>Cotygodniowe aktualizacje kosztowe (24-godzinny czas realizacji)</li>
-<li>Analiza zmian w dniu zgłoszenia</li>
-<li>Ocena wpływu zamówienia dodatkowego w 24-48 godzin</li>
-<li>Dostęp do panelu w czasie rzeczywistym</li>
-<li>Natychmiastowe alerty dla progów budżetowych</li>
-</ul>
-<p><strong>Rezultat:</strong> Reaguj na problemy kilka tygodni wcześniej niż przy tradycyjnym raportowaniu.</p>
-</section>
-<section class="level4" id="widoczność" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="widoczność"><i aria-hidden="true" class="bi bi-eye-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>2. Widoczność</h4>
-<p><strong>Pełna Przejrzystość Kosztów</strong></p>
-<p>Kontroluj dokładnie, na co wydawane są środki:</p>
-<ul>
-<li>Budżet vs rzeczywiste według kodu kosztowego</li>
-<li>Koszty zobowiązane vs prognozowane</li>
-<li>Śledzenie wpływu zamówień dodatkowych</li>
-<li>Analiza trendów kosztowych</li>
-<li>Prognozowanie przepływów pieniężnych</li>
-<li>Zestawienia według branż</li>
-</ul>
-<p><strong>Rezultat:</strong> Pełna transparentność umożliwia świadome podejmowanie decyzji na każdym etapie.</p>
-</section>
-<section class="level4" id="przewidywanie" style="background: white; padding: 32px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); border-top: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="przewidywanie"><i aria-hidden="true" class="bi bi-graph-up-arrow" style="color: var(--bim-orange); margin-right: 12px;"></i>3. Przewidywanie</h4>
-<p><strong>System Wczesnego Ostrzegania</strong></p>
-<p>Wykryj problemy, zanim staną się krytyczne:</p>
-<ul>
-<li>Prognozowanie oparte na trendach</li>
-<li>Flagowanie ryzyka (Czerwony/Bursztynowy/Zielony)</li>
-<li>Prognozy kosztów zakończenia</li>
-<li>Analiza tempa wypalania rezerw</li>
-<li>Wpływ harmonogramu na koszty</li>
-<li>Rekomendacje strategii mitygacji</li>
-</ul>
-<p><strong>Rezultat:</strong> Proaktywne zarządzanie zapobiega przekroczeniom kosztów zamiast na nie reagować.</p>
-</section>
-</div>
-<div style="text-align: center; margin-top: 32px; padding: 24px; background: rgba(255, 153, 0, 0.1); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<p><strong>Trzy filary razem:</strong> kontrola od pierwszego dnia budowy do rozliczenia końcowego.</p>
+<div>
+<p>Porównujemy zatwierdzony budżet z umowami, zamówieniami, fakturami, rozliczeniami oraz otwartymi zmianami. Gdy zaczynamy w trakcie robót, zapisujemy źródła i status kwot, które przenosimy do pierwszego raportu.</p>
+<table class="table" data-quarto-postprocess="true">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Dane wejściowe</th>
+<th data-quarto-table-cell-role="th">Co widać w raporcie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Umowy, zamówienia i faktury</td>
+<td>Wydatki poniesione, kwoty zakontraktowane i pozostałe zobowiązania</td>
+</tr>
+<tr class="even">
+<td>Protokoły, obmiary i rozliczenia</td>
+<td>Pozycje zgłoszone, sprawdzone i wymagające udokumentowania</td>
+</tr>
+<tr class="odd">
+<td>Polecenia zmian i zgłoszenia wykonawców</td>
+<td>Roboty dodatkowe zatwierdzone i zmiany w toku</td>
+</tr>
+<tr class="even">
+<td>Aktualny harmonogram</td>
+<td>Skutki przesunięć lub wydłużenia robót, o ile można je powiązać z kosztami</td>
+</tr>
+</tbody>
+</table>
 </div>
 </section>
-</section>
+<section class="folio-section folio-muted">
+<div>
+<div class="micro slash">Przykład</div>
+<h2>Zmiana po zamówieniu drzwi</h2>
+<figure aria-hidden="true" class="folio-sketch art-speed figure"></figure>
 </div>
-<section class="level2" id="nasz-kompleksowy-proces-kontroli-kosztów">
-<h2 class="anchored" data-anchor-id="nasz-kompleksowy-proces-kontroli-kosztów">Nasz Kompleksowy Proces Kontroli Kosztów</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="wstępna-konfiguracja-i-linia-bazowa-tydzień-1">
-<h4 class="anchored" data-anchor-id="wstępna-konfiguracja-i-linia-bazowa-tydzień-1">Wstępna Konfiguracja i Linia Bazowa (Tydzień 1)</h4>
-<p><strong>Czas trwania:</strong> 3-5 dni</p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Przegląd dokumentów kontraktowych i budżetu bazowego</li>
-<li>Konfiguracja struktury kodowania kosztów (zgodna z Twoim systemem)</li>
-<li>Import bazowych ilości i stawek</li>
-<li>Konfiguracja modelu 5D BIM z danymi kosztowymi</li>
-<li>Ustalenie formatów i harmonogramów raportowania</li>
-<li>Ustawienie progów budżetowych i wyzwalaczy alertów</li>
-<li>Szkolenie zespołu w zakresie wymagań raportowania</li>
-</ul>
-<p><strong>Rezultat:</strong> System kontroli kosztów gotowy na start projektu</p>
-</section>
-<section class="level4 process-step" id="cotygodniowe-monitorowanie-kosztów">
-<h4 class="anchored" data-anchor-id="cotygodniowe-monitorowanie-kosztów">Cotygodniowe Monitorowanie Kosztów</h4>
-<p><strong>Bieżące przez cały projekt</strong></p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Zbieranie danych o postępie z placu budowy</li>
-<li>Aktualizacja ilości na podstawie wykonanych robót</li>
-<li>Rejestrowanie rzeczywistych kosztów z faktur/kart czasu pracy</li>
-<li>Śledzenie zamówień dodatkowych i zmian</li>
-<li>Obliczanie wartości wypracowanej vs rzeczywiste wydatki</li>
-<li>Identyfikacja odchyleń i trendów kosztowych</li>
-<li>Generowanie cotygodniowego raportu kosztowego</li>
-</ul>
-<p><strong>Rezultat:</strong> Cotygodniowy raport kosztowy (dostarczany w ciągu 24 godzin od przesłania danych)</p>
-</section>
-<section class="level4 process-step" id="szybka-analiza-zmian">
-<h4 class="anchored" data-anchor-id="szybka-analiza-zmian">Szybka Analiza Zmian</h4>
-<p><strong>Na żądanie (24-48 godzinny czas realizacji)</strong></p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Otrzymanie żądania zmiany lub RFI</li>
-<li>Ekstrakcja ilości z zaktualizowanego modelu BIM</li>
-<li>Zastosowanie aktualnych stawek rynkowych</li>
-<li>Obliczenie pełnego wpływu kosztowego (bezpośrednie + pośrednie)</li>
-<li>Ocena implikacji harmonogramowych</li>
-<li>Porównanie alternatyw jeśli dotyczy</li>
-<li>Przygotowanie wyceny zamówienia dodatkowego</li>
-</ul>
-<p><strong>Rezultat:</strong> Szczegółowa analiza zmiany z rekomendacjami</p>
-</section>
-<section class="level4 process-step" id="miesięczne-prognozowanie-i-raportowanie">
-<h4 class="anchored" data-anchor-id="miesięczne-prognozowanie-i-raportowanie">Miesięczne Prognozowanie i Raportowanie</h4>
-<p><strong>Koniec każdego miesiąca</strong></p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Kompleksowa analiza pozycji kosztowej</li>
-<li>Aktualizacja prognozy kosztu końcowego</li>
-<li>Ocena wykorzystania rezerw</li>
-<li>Przegląd zobowiązań i rozliczeń międzyokresowych</li>
-<li>Prognoza przepływów pieniężnych (następne 3 miesiące)</li>
-<li>Przegląd rejestru ryzyka</li>
-<li>Streszczenie wykonawcze z kluczowymi problemami</li>
-</ul>
-<p><strong>Rezultat:</strong> Miesięczny raport wykonawczy z prognozą do zakończenia</p>
-</section>
-<section class="level4 process-step" id="proaktywne-zarządzanie-kosztami">
-<h4 class="anchored" data-anchor-id="proaktywne-zarządzanie-kosztami">Proaktywne Zarządzanie Kosztami</h4>
-<p><strong>Ciągłe przez cały projekt</strong></p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Monitorowanie trendów kosztowych i sygnałów wczesnego ostrzegania</li>
-<li>Identyfikacja możliwości optymalizacji wartości</li>
-<li>Sugerowanie alternatywnych materiałów/metod</li>
-<li>Śledzenie wpływu harmonogramu na koszty</li>
-<li>Rekomendacja strategii mitygacji</li>
-<li>Wsparcie decyzji zakupowych</li>
-<li>Ułatwienie podejmowania decyzji związanych z kosztami</li>
-</ul>
-<p><strong>Rezultat:</strong> Strategiczne doradztwo kosztowe i rekomendacje</p>
-</section>
-<section class="level4 process-step" id="rozliczenie-końcowe-i-zamknięcie">
-<h4 class="anchored" data-anchor-id="rozliczenie-końcowe-i-zamknięcie">Rozliczenie Końcowe i Zamknięcie</h4>
-<p><strong>Zakończenie projektu</strong></p>
-<p><strong>Nasze działania:</strong></p>
-<ul>
-<li>Uzgodnienie wszystkich rzeczywistych vs budżet</li>
-<li>Finalizacja rozliczeń zamówień dodatkowych</li>
-<li>Weryfikacja ostatecznych roszczeń wykonawcy</li>
-<li>Rozwiązanie pozostałych zmian</li>
-<li>Przygotowanie końcowego raportu kosztowego</li>
-<li>Dokumentacja wyciągniętych wniosków</li>
-<li>Archiwizacja danych kosztowych projektu</li>
-</ul>
-<p><strong>Rezultat:</strong> Rozliczenie końcowe i raport zamknięcia projektu</p>
-</section>
+<div>
+<p>Nowe zestawienie stolarki zmienia okucia dla części zamówionych drzwi. Zachowujemy wartość pierwotnego zamówienia w raporcie bazowym. W rejestrze zmian wykazujemy nowe pozycje i ich wpływ na prognozę do czasu uzgodnienia wyceny.</p>
+<blockquote class="blockquote">
+<p><strong>Pytanie o status.</strong> Czy wykonawca otrzymał polecenie zmiany i czy cenę już zatwierdzono? Status potwierdzamy na podstawie dokumentu i oddzielamy prognozę od uzgodnionej wartości.</p>
+</blockquote>
 </div>
 </section>
-<section class="level2" id="co-jest-zawarte-w-cotygodniowym-raporcie">
-<h2 class="anchored" data-anchor-id="co-jest-zawarte-w-cotygodniowym-raporcie">Co Jest Zawarte w Cotygodniowym Raporcie?</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin: 48px 0;">
-<section class="level3" id="podstawowe-elementy-raportowania" style="">
-<h3 class="anchored" data-anchor-id="podstawowe-elementy-raportowania">Podstawowe Elementy Raportowania</h3>
-<p>Każdy cotygodniowy raport zawiera:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Podsumowanie Budżet vs Rzeczywiste</strong> - Aktualna pozycja na pierwszy rzut oka
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Zestawienie Według Kodów Kosztowych</strong> - Szczegółowa analiza według branż
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dziennik Zamówień Dodatkowych</strong> - Wszystkie zmiany śledzone i wycenione
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Prognoza do Zakończenia</strong> - Przewidywane koszty końcowe
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Rejestr Ryzyka</strong> - Pozycje oznaczone Czerwony/Bursztynowy/Zielony
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza Trendów</strong> - Porównania tydzień do tygodnia
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Pozycje Działań</strong> - Zalecane kolejne kroki
-</p>
+<section class="folio-section">
+<div>
+<h2>Co otrzymuje zespół</h2>
+</div>
+<div>
+<p>Edytowalny raport z prognozą kosztu końcowego, rejestrem zmian i zestawieniem różnic w stosunku do ostatniego wydania. Możemy objąć zakresem sprawdzanie obmiarów i rozliczeń. Uzgadniamy częstotliwość raportów i osoby odpowiedzialne za źródła danych.</p>
 </div>
 </section>
-<section class="level3" id="zaawansowana-analityka" style="">
-<h3 class="anchored" data-anchor-id="zaawansowana-analityka">Zaawansowana Analityka</h3>
-<p>Dodatkowe spostrzeżenia dostępne:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza Wartości Wypracowanej</strong> - Wskaźniki efektywności (CPI, SPI)
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Prognozy Przepływów Pieniężnych</strong> - Perspektywa 8-12 tygodni
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Śledzenie Rezerw</strong> - Tempo wypalania i pozostały bufor
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Możliwości Optymalizacji Wartości</strong> - Sugestie optymalizacji kosztów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Wskaźniki Produktywności</strong> - Śledzenie efektywności pracy
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Dane Benchmarkingowe</strong> - Porównanie z podobnymi projektami
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-plus-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Niestandardowe Panele</strong> - Dostosowane do potrzeb interesariuszy
-</p>
+<section class="folio-section">
+<div>
+<span aria-hidden="true" id="najczęściej-zadawane-pytania"></span>
+<h2>Najczęściej zadawane pytania</h2>
+</div>
+<div>
+<details>
+<summary>Co trzeba przekazywać na bieżąco?</summary>
+<p>Postęp robót, dokumenty rozliczeniowe, nowe zamówienia oraz zgłoszenia i polecenia zmian.</p>
+</details>
+<details>
+<summary>Czy można zacząć w trakcie budowy?</summary>
+<p>Tak. Najpierw uzgadniamy dane historyczne i podstawę pierwszej prognozy.</p>
+</details>
+<details>
+<summary>Czy sprawdzacie rozliczenia wykonawcy?</summary>
+<p>Możemy zweryfikować ilości i podstawę rozliczenia na potrzeby osoby zatwierdzającej.</p>
+</details>
+<details>
+<summary>Co robicie przy prognozowanym przekroczeniu?</summary>
+<p>Wskazujemy pozycję, kwotę, przyczynę i decyzję potrzebną do ograniczenia skutków.</p>
+</details>
+<details>
+<summary>Czy skorzystacie z naszego programu?</summary>
+<p>Uzgadniamy eksport danych, mapowanie kodów i sposób aktualizacji.</p>
+</details>
+<details>
+<summary>Jak naliczacie opłaty?</summary>
+<p>Uzgadniamy opłatę za rozpoczęcie i zakres cyklicznego raportowania.</p>
+</details>
+</div>
+</section>
+<section class="folio-end">
+<div>
+<span aria-hidden="true" id="gotowy-aby-przejąć-kontrolę-nad-kosztami-projektu"></span>
+<span aria-hidden="true" id="potrzebujesz-pomocy-teraz"></span>
+<h2>Prześlij bieżące dane o kosztach</h2>
+<p>Prześlij zatwierdzony budżet, bieżący raport, kody kosztów oraz rejestr zmian. Podaj datę następnego raportu lub rozliczenia.</p>
+<p>Odpowiadamy w ciągu jednego dnia roboczego. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a href="tel:+48508209313">+48 508 209 313</a> · <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
-</section>
-<section class="level2" id="dostęp-do-panelu-w-czasie-rzeczywistym">
-<h2 class="anchored" data-anchor-id="dostęp-do-panelu-w-czasie-rzeczywistym">Dostęp do Panelu w Czasie Rzeczywistym</h2>
-<section class="level3" id="aktualne-dane-kosztowe-zawsze-pod-ręką" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 48px 32px; border-radius: 12px; margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="aktualne-dane-kosztowe-zawsze-pod-ręką">Aktualne dane kosztowe zawsze pod ręką</h3>
-<p>Oprócz cotygodniowych raportów, dostęp do danych kosztowych projektu w dowolnym momencie przez nasz bezpieczny panel online.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="interaktywne-wykresy" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="interaktywne-wykresy"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange);"></i> Interaktywne Wykresy</h4>
-<p>Wizualizacja w czasie rzeczywistym: - Krzywe wydatków budżet vs rzeczywiste - Zestawienie kosztów według branż - Trendy wpływu zamówień dodatkowych - Trajektorie prognoz - Wszystko można filtrować według zakresu dat, kodu kosztowego lub fazy</p>
-</section>
-<section class="level4" id="inteligentne-alerty" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="inteligentne-alerty"><i aria-hidden="true" class="bi bi-bell-fill" style="color: var(--bim-orange);"></i> Inteligentne Alerty</h4>
-<p>Automatyczne powiadomienia o: - Naruszeniach progów budżetowych - Nietypowych wzorcach kosztowych - Oczekujących zatwierdzeniach zmian - Zmiany prognozy &gt;2% - Wysyłane na e-mail/SMS</p>
-</section>
-<section class="level4" id="eksport-i-integracja" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="eksport-i-integracja"><i aria-hidden="true" class="bi bi-file-earmark-spreadsheet" style="color: var(--bim-orange);"></i> Eksport i Integracja</h4>
-<p>Bezproblemowy dostęp do danych: - Eksport do Excel jednym kliknięciem - Generowanie raportów PDF - Dostępna integracja API - Kompatybilne z głównymi platformami zarządzania kosztami - Archiwum danych historycznych</p>
-</section>
-<section class="level4" id="panele-business-intelligence" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="panele-business-intelligence"><i aria-hidden="true" class="bi bi-graph-up" style="color: var(--bim-orange);"></i> Panele Business Intelligence</h4>
-<p>Kompleksowe rozwiązania BI: - <strong>Niestandardowe panele PowerBI</strong> dostosowane do KPI - <strong>Integracja z Tableau</strong> dla zaawansowanej analityki - <strong>Panele wykonawcze</strong> do raportowania zarządu - <strong>Widoki portfolio wieloprojektowego</strong> w całej organizacji - <strong>Automatyczne odświeżanie danych</strong> ze źródeł projektu - <strong>Zoptymalizowane na urządzenia mobilne</strong> dla dostępu w drodze</p>
-</section>
-<section class="level4" id="dostęp-dla-wielu-użytkowników" style="padding: 24px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
-<h4 class="anchored" data-anchor-id="dostęp-dla-wielu-użytkowników"><i aria-hidden="true" class="bi bi-people-fill" style="color: var(--bim-orange);"></i> Dostęp Dla Wielu Użytkowników</h4>
-<p>Uprawnienia oparte na rolach: - Widok wykonawczy (podsumowanie wysokiego poziomu) - Kierownik projektu (szczegółowe dane) - Kosztorysant (pełny dostęp) - Wykonawca (ograniczony widok) - Bezpieczny dostęp w chmurze 24/7</p>
-</section>
-</div>
-<div style="text-align: center; margin-top: 24px; padding: 20px; background: rgba(255, 153, 0, 0.1); border-radius: 8px;">
-<p><strong>Pulpit uruchamiamy</strong> na przykładowych danych projektu, zanim wejdą do niego dane rzeczywiste.</p>
-</div>
-</section>
-<p>:::</p>
-</section>
-<section class="level2" id="pakiety-usług-wybierz-swój-poziom-kontroli">
-<h2 class="anchored" data-anchor-id="pakiety-usług-wybierz-swój-poziom-kontroli">Pakiety Usług: Wybierz Swój Poziom Kontroli</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="podstawowy">
-<h3 class="anchored" data-anchor-id="podstawowy"><i aria-hidden="true" class="bi bi-speedometer" style="color: var(--bim-orange); margin-right: 12px;"></i>Podstawowy</h3>
-<p><strong>Dla mniejszych projektów lub ograniczonych budżetów</strong></p>
-<ul>
-<li>Raporty kosztowe co dwa tygodnie</li>
-<li>Miesięczne aktualizacje prognoz</li>
-<li>Analiza zamówień dodatkowych (czas realizacji: 48-72 godz.)</li>
-<li>Wsparcie e-mail</li>
-<li>Podstawowy dostęp do panelu</li>
-</ul>
-<p><strong>Najlepsze dla:</strong> projekty &lt;20 mln PLN, stabilny zakres</p>
-</section>
-<section class="level3 feature-card" id="profesjonalny">
-<h3 class="anchored" data-anchor-id="profesjonalny"><i aria-hidden="true" class="bi bi-speedometer2" style="color: var(--bim-orange); margin-right: 12px;"></i>Profesjonalny</h3>
-<p><strong>Nasz najpopularniejszy pakiet</strong></p>
-<ul>
-<li>Cotygodniowe raporty kosztowe (czas realizacji: 24 godz.)</li>
-<li>Miesięczne prognozowanie i analiza ryzyka</li>
-<li>Szybka analiza zmian (czas realizacji: 24-48 godz.)</li>
-<li>Proaktywne doradztwo w zakresie zarządzania kosztami</li>
-<li>Pełny panel z alertami</li>
-<li>Wsparcie telefoniczne i e-mail</li>
-</ul>
-<p><strong>Najlepsze dla:</strong> projekty 20-200 mln PLN, aktywna budowa</p>
-</section>
-<section class="level3 feature-card" id="premium">
-<h3 class="anchored" data-anchor-id="premium"><i aria-hidden="true" class="bi bi-rocket-takeoff-fill" style="color: var(--bim-orange); margin-right: 12px;"></i>Premium</h3>
-<p><strong>Maksymalna kontrola dla złożonych projektów</strong></p>
-<ul>
-<li>Śledzenie kosztów w czasie rzeczywistym (codzienne aktualizacje)</li>
-<li>Cotygodniowe szczegółowe raportowanie</li>
-<li>Analiza zmian tego samego dnia</li>
-<li>Dedykowany menedżer kosztów</li>
-<li><strong>Niestandardowe panele BI (PowerBI/Tableau)</strong></li>
-<li>Zaawansowana analityka i benchmarking</li>
-<li>Wizyty na miejscu (miesięczne)</li>
-<li>Priorytetowe wsparcie (odpowiedź w ciągu jednego dnia roboczego)</li>
-</ul>
-<p><strong>Najlepsze dla:</strong> projekty &gt;200 mln PLN, programy przyspieszone</p>
-</section>
-</div>
-</section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak szybko możecie skonfigurować nasz projekt?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Konfiguracja zajmuje 3-5 dni. Potrzebujemy budżetu bazowego, struktury kodowania kosztów i dostępu do dokumentów kontraktowych. Jeśli macie model 5D BIM, możemy go bezpośrednio zaimportować. Bez BIM, konfiguracja może zająć 5-7 dni. Najszybsze wdrożenie to 48 godzin dla pilnego projektu.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jakich informacji potrzebujecie od nas co tydzień?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Potrzebujemy danych o postępie (ilości zainstalowane), rzeczywiste koszty (faktury/karty czasu pracy) oraz wszelkie zamówienia dodatkowe lub zmiany. Większość klientów dostarcza to prostym szablonem Excel, który dostarczamy. Przesłanie danych zajmuje zespołowi zazwyczaj 2-3 godziny tygodniowo. Możemy także zintegrować się bezpośrednio z oprogramowaniem do zarządzania projektami.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pracować z projektami już w trakcie realizacji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, oczywiście! Specjalizujemy się w przejmowaniu kontroli kosztów w trakcie projektu. Uzgodnimy wszystkie dane historyczne, zweryfikujemy linię bazową i będziecie gotowi do pracy w ciągu tygodnia. Jest to szczególnie wartościowe, gdy istniejąca kontrola kosztów jest opóźniona lub gdy zmieniające się okoliczności projektu wymagają bardziej rygorystycznego nadzoru.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie wnioski o płatność wykonawcy?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Przeglądamy i weryfikujemy wnioski o płatność wykonawcy względem rzeczywistego postępu. Nasza usługa obejmuje sprawdzanie zgłoszonych ilości, weryfikację stawek, zapewnienie prawidłowych wycen i wydanie rekomendacji płatności. Chroni to przed nadpłatą i zapewnia płacenie tylko za prawidłowo wykonaną pracę.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co się dzieje, jeśli zidentyfikujemy potencjalne przekroczenie kosztów?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Natychmiast oznaczamy problem statusem Czerwonym w naszym raporcie, kwantyfikujemy potencjalny wpływ, identyfikujemy pierwotną przyczynę i dostarczamy zalecane strategie mitygacji. Może to obejmować alternatywy optymalizacji wartości, dostosowania zakresu, podejścia etapowe lub ulepszone strategie zakupowe. Naszym celem jest dostarczanie wykonalnych rozwiązań, a nie tylko raportowanie problemów.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy integrujecie się z naszym istniejącym oprogramowaniem do zarządzania kosztami?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, możemy zintegrować się z większością głównych platform, w tym Procore, BIM 360, Oracle Primavera, MS Project i różnymi systemami księgowymi. Eksportujemy dane w formatach kompatybilnych z Twoimi systemami. Jeśli potrzebna jest integracja przez API, możemy to zorganizować dla klientów pakietu Premium.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jakie wielkości projektów zazwyczaj obsługujecie?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Obsługujemy projekty od 8 mln PLN do 800 mln PLN+. Mniejsze projekty zazwyczaj używają naszego pakietu Podstawowego z raportowaniem co dwa tygodnie. Projekty średniej wielkości (20-200 mln PLN) najlepiej sprawdzają się z pakietem Profesjonalnym z cotygodniowym raportowaniem. Duże złożone projekty korzystają z naszego pakietu Premium z dedykowanym zarządzaniem i śledzeniem w czasie rzeczywistym.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy możecie pomóc z optymalizacją wartości podczas budowy?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, oczywiście! Nasze bieżące monitorowanie kosztów identyfikuje możliwości optymalizacji wartości w miarę postępu projektu. Możemy szybko analizować alternatywne materiały, metody wykonania lub kolejność, które mogą obniżyć koszty bez narażania jakości. Jest to zawarte w pakietach Profesjonalnym i Premium.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak naliczacie opłaty za usługi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Stawka zależy od wybranego pakietu i częstotliwości raportowania; podajemy ją po przejrzeniu dokumentów kontraktowych.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="dlaczego-wybrać-bim-takeoff-do-kontroli-kosztów">
-<h2 class="anchored" data-anchor-id="dlaczego-wybrać-bim-takeoff-do-kontroli-kosztów">Dlaczego Wybrać BIM Takeoff do Kontroli Kosztów?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; margin: 48px 0;">
-<section class="level3" id="doświadczenie" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="doświadczenie"><i aria-hidden="true" class="bi bi-award-fill" style="color: var(--bim-orange);"></i> Doświadczenie</h3>
-<p><strong>20 lat na trzech kontynentach</strong></p>
-<p>Prowadzimy kontrolę kosztów na rynku brytyjskim, europejskim i australijskim. Znamy różne ramy kontraktowe, wymagania regulacyjne i praktykę rozliczeń na budowie, więc raport dopasowujemy do konkretnej umowy, a nie do jednego uniwersalnego szablonu.</p>
-</section>
-<section class="level3" id="tempo-pracy" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="tempo-pracy"><i aria-hidden="true" class="bi bi-clock-history" style="color: var(--bim-orange);"></i> Tempo pracy</h3>
-<p><strong>24 godziny od przesłania danych</strong></p>
-<p>Cotygodniowy raport wydajemy w ciągu 24 godzin od otrzymania danych o postępie. Analizę zmiany wydajemy w 24–48 godzin. Tempo bierze się z ustalonego formatu danych i z połączenia kosztów z modelem 5D BIM, a nie z pośpiechu przy liczeniu.</p>
-</section>
-<section class="level3" id="dokładność" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="dokładność"><i aria-hidden="true" class="bi bi-bullseye" style="color: var(--bim-orange);"></i> Dokładność</h3>
-<p><strong>Niezależnie i bez interesu w wyniku</strong></p>
-<p>Nie wykonujemy robót, które wyceniamy, więc nie mamy powodu, żeby zawyżać ani zaniżać kwoty. Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level3" id="technologia" style="background: var(--bim-light-gray); padding: 32px; border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="technologia"><i aria-hidden="true" class="bi bi-diagram-3-fill" style="color: var(--bim-orange);"></i> Technologia</h3>
-<p><strong>Integracja 5D BIM</strong></p>
-<p>Nie tylko raportujemy liczby - łączymy koszty z modelem 3D i harmonogramem budowy. Zapewnia to bezprecedensową widoczność: zobacz dokładnie które elementy kosztują więcej niż planowano, zrozum wpływ harmonogramu na koszty i podejmuj decyzje oparte na danych z pełnym kontekstem.</p>
-</section>
-</div>
-</section>
-<section class="level2" id="gotowy-aby-przejąć-kontrolę-nad-kosztami-projektu">
-<h2 class="anchored" data-anchor-id="gotowy-aby-przejąć-kontrolę-nad-kosztami-projektu">Gotowy, Aby Przejąć Kontrolę Nad Kosztami Projektu?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Nie czekaj na miesięczne raporty, które pokażą ci, co poszło nie tak
-</h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Uzyskaj cotygodniową widoczność i wyprzedź problemy kosztowe zanim staną się problemami.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Prześlij dokumentację
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Budżet bazowy, umowa i struktura kodów kosztowych. Odpowiadamy w ciągu jednego dnia roboczego.
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 8px;">
-Bezpłatny przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Mierzymy jeden element z Twojej dokumentacji, żebyś zobaczył format i sposób pracy.
-</p>
-</div>
-</div>
-<p style="color: var(--bim-white); font-size: 16px; margin-bottom: 32px;">
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-</p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Raport w 24 godziny od przesłania danych</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Wczesne ostrzeganie przy progach budżetowych</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Dostęp do pulpitu z bieżącymi danymi</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat międzynarodowego doświadczenia</strong>
-</p>
-</div>
-</div>
-</div>
-<section class="level3" id="potrzebujesz-pomocy-teraz" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px; text-align: center;">
-<h3 class="anchored" data-anchor-id="potrzebujesz-pomocy-teraz">Potrzebujesz Pomocy Teraz?</h3>
-<p><strong>Kontakt:</strong> <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a> | <a href="tel:+48508209313">+48 508 209 313</a></p>
-<p><strong>Godziny Pracy:</strong> Poniedziałek-Piątek, 9:00-17:00 CET</p>
-</section>
-<p>:::</p>
-</section>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -1078,13 +676,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1481,18 +1072,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -347,7 +346,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -431,242 +436,263 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../../images/header-background.jpg" preload="none"> <source data-src="../../../images/hero-video.webm" type="video/webm"/> <source data-src="../../../images/hero-video.mp4" type="video/mp4"/> </video></p>
-</div>
-<div class="container">
-<section class="level1 hero-title" id="publikacje">
+<div class="bim-reading bim-reading-index">
+<section class="level1 bim-reading-masthead" id="publikacje">
 <h1>Publikacje</h1>
-<section class="level3" id="eksperckie-analizy-bim-i-technologii-budowlanych">
-<h3 class="anchored" data-anchor-id="eksperckie-analizy-bim-i-technologii-budowlanych">Eksperckie analizy BIM i technologii budowlanych</h3>
+<p class="bim-reading-subtitle" id="eksperckie-analizy-bim-i-technologii-budowlanych">
+Eksperckie analizy BIM i technologii budowlanych
+</p>
+<p class="bim-reading-deck">
+Badania oparte na 20-letnim doświadczeniu na rynkach brytyjskim, australijskim i polskim
+</p>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Badania oparte na 20-letnim doświadczeniu na rynkach brytyjskim, australijskim i polskim</p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="najnowsze-publikacje" style="margin: 48px 0; text-align: center;">
-<h2 class="anchored" data-anchor-id="najnowsze-publikacje">Najnowsze publikacje</h2>
+<div class="bim-reading-listing">
+<section class="level2 bim-reading-listing-heading" id="najnowsze-publikacje">
+<h2 data-anchor-id="najnowsze-publikacje">Najnowsze publikacje</h2>
 <p>Nasze badania i analizy pomagają profesjonalistom branży nawigować cyfrową transformację budownictwa.</p>
 </section>
-<div class="publications-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 32px; margin: 48px 0;">
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../../images/construction-crisis-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row bim-reading-row--lead">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-civil">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Branża Budowlana</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Infrastruktura</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Transformacja Cyfrowa</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Branża Budowlana / Infrastruktura / Transformacja Cyfrowa
+</p>
 <section class="level3" id="kryzys-budownictwa-za-40-bilionów-dolarów-wyzwania-przekształcające-globalną-branżę">
-<h3 class="anchored" data-anchor-id="kryzys-budownictwa-za-40-bilionów-dolarów-wyzwania-przekształcające-globalną-branżę">Kryzys budownictwa za 40 bilionów dolarów: Wyzwania przekształcające globalną branżę</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>14 grudnia 2025 | 25 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="kryzys-budownictwa-za-40-bilionów-dolarów-wyzwania-przekształcające-globalną-branżę"><a class="bim-reading-row-link" href="kryzys-budownictwa-40-bilionow-dolarow.html">Kryzys budownictwa za 40 bilionów dolarów: Wyzwania przekształcające globalną branżę</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-12-14">14 grudnia 2025</time> <span aria-hidden="true">/</span> 25 min czytania
+</p>
 <p>Kompleksowa analiza egzystencjalnych wyzwań branży budowlanej: luka infrastrukturalna 40 bilionów dolarów do 2040 roku, kryzys kadrowy z 41% odchodzącymi na emeryturę do 2031 roku, stagnacja produktywności i pilna potrzeba cyfrowej transformacji.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
 <ul>
 <li>Wydatki budowlane muszą wzrosnąć z 13 do 22 bln USD rocznie do 2040</li>
 <li>92% amerykańskich firm zgłasza trudności z obsadzeniem stanowisk</li>
 <li>41% siły roboczej sprzed 2020 przejdzie na emeryturę do 2031</li>
 <li>Środowisko budowane odpowiada za 37% globalnych emisji CO2</li>
 </ul>
-</div>
-<p><a class="cta-primary" href="kryzys-budownictwa-40-bilionow-dolarow.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="716" src="../../../images/EPS-polskie-warunki.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-investor">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Bezpieczeństwo Pożarowe</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Przepisy Budowlane</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Termomodernizacja</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Bezpieczeństwo Pożarowe / Przepisy Budowlane / Termomodernizacja
+</p>
 <section class="level3" id="styropian-na-elewacji-wielorodzinnego-bloku-polskie-przepisy-kontra-brytyjski-rygoryzm">
-<h3 class="anchored" data-anchor-id="styropian-na-elewacji-wielorodzinnego-bloku-polskie-przepisy-kontra-brytyjski-rygoryzm">Styropian na elewacji wielorodzinnego bloku – polskie przepisy kontra brytyjski rygoryzm</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 29 listopada 2025 | ⏱️ 20 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="styropian-na-elewacji-wielorodzinnego-bloku-polskie-przepisy-kontra-brytyjski-rygoryzm"><a class="bim-reading-row-link" href="styropian-na-elewacji-polskie-przepisy-vs-brytyjskie.html">Styropian na elewacji wielorodzinnego bloku – polskie przepisy kontra brytyjski rygoryzm</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-29">📅 29 listopada 2025</time> <span aria-hidden="true">/</span> ⏱️ 20 min czytania
+</p>
 <p>Analiza porównawcza przepisów dotyczących stosowania styropianu na elewacjach budynków wielorodzinnych. Polski limit 25 m vs brytyjski zakaz powyżej 18 m – kluczowe różnice regulacyjne i kierunki zmian legislacyjnych od 2026 r.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - Polska: styropian dozwolony do 25 m; UK: zakaz powyżej 18 m - Planowane obowiązkowe pasy ogniochronne od września 2026 r. - Programy dofinansowania: FTiR (do 41%), Ciepłe Mieszkanie (do 60%) - Transpozycja dyrektywy EPBD do maja 2026 r. zaostrzy przepisy</p>
-</div>
-<p><a class="cta-primary" href="styropian-na-elewacji-polskie-przepisy-vs-brytyjskie.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>Polska: styropian dozwolony do 25 m; UK: zakaz powyżej 18 m</li>
+<li>Planowane obowiązkowe pasy ogniochronne od września 2026 r.</li>
+<li>Programy dofinansowania: FTiR (do 41%), Ciepłe Mieszkanie (do 60%)</li>
+<li>Transpozycja dyrektywy EPBD do maja 2026 r. zaostrzy przepisy</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="724" src="../../../images/construction-failure-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-logistics">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Zarządzanie Projektami</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Megaprojekty</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Analiza Badawcza</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Zarządzanie Projektami / Megaprojekty / Analiza Badawcza
+</p>
 <section class="level3" id="endemiczna-porażka-realizacji-projektów-budowlanych-dlaczego-915-projektów-kończy-się-niepowodzeniem">
-<h3 class="anchored" data-anchor-id="endemiczna-porażka-realizacji-projektów-budowlanych-dlaczego-915-projektów-kończy-się-niepowodzeniem">Endemiczna porażka realizacji projektów budowlanych: dlaczego 91,5% projektów kończy się niepowodzeniem</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 29 listopada 2025 | ⏱️ 25 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="endemiczna-porażka-realizacji-projektów-budowlanych-dlaczego-915-projektów-kończy-się-niepowodzeniem"><a class="bim-reading-row-link" href="endemiczna-porazka-realizacji-projektow-budowlanych.html">Endemiczna porażka realizacji projektów budowlanych: dlaczego 91,5% projektów kończy się niepowodzeniem</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-29">📅 29 listopada 2025</time> <span aria-hidden="true">/</span> ⏱️ 25 min czytania
+</p>
 <p>Analiza badawcza przyczyn systematycznych niepowodzeń projektów budowlanych. Dane Uniwersytetu Oksfordzkiego wskazują, że 91,5% projektów przekracza budżet lub harmonogram, ze średnim przekroczeniem kosztów wynoszącym 62%. Poznaj strukturalne przyczyny stojące za żelaznym prawem megaprojektów.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - 91,5% projektów przekracza budżet, harmonogram lub jedno i drugie - Średnie przekroczenie kosztów wynosi 62% — dane z 16 000 projektów - Wskaźniki przekroczeń pozostają niezmienne od 70 lat pomimo postępu technologicznego - Optymistyczne nastawienie i strategiczne zniekształcanie jako główne przyczyny</p>
-</div>
-<p><a class="cta-primary" href="endemiczna-porazka-realizacji-projektow-budowlanych.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>91,5% projektów przekracza budżet, harmonogram lub jedno i drugie</li>
+<li>Średnie przekroczenie kosztów wynosi 62% — dane z 16 000 projektów</li>
+<li>Wskaźniki przekroczeń pozostają niezmienne od 70 lat pomimo postępu technologicznego</li>
+<li>Optymistyczne nastawienie i strategiczne zniekształcanie jako główne przyczyny</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="1024" src="../../../images/AI-Estimating.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1024"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-data">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Technologie Budowlane</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">AI</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Kosztorysowanie</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Technologie Budowlane / AI / Kosztorysowanie
+</p>
 <section class="level3" id="ai-w-przedmiarach-budowlanych-między-deklaracjami-marketingowymi-a-rzeczywistością">
-<h3 class="anchored" data-anchor-id="ai-w-przedmiarach-budowlanych-między-deklaracjami-marketingowymi-a-rzeczywistością">AI w przedmiarach budowlanych: między deklaracjami marketingowymi a rzeczywistością</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 23 listopada 2025 | ⏱️ 25 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="ai-w-przedmiarach-budowlanych-między-deklaracjami-marketingowymi-a-rzeczywistością"><a class="bim-reading-row-link" href="ai-przedmiary-deklaracje-vs-rzeczywistosc.html">AI w przedmiarach budowlanych: między deklaracjami marketingowymi a rzeczywistością</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-23">📅 23 listopada 2025</time> <span aria-hidden="true">/</span> ⏱️ 25 min czytania
+</p>
 <p>Kompleksowa analiza dokładności oprogramowania do przedmiarów budowlanych opartego na AI, ujawniająca przepaść między obietnicami producentów a rzeczywistą wydajnością. Badania pokazują, że deklaracje marketingowe znacząco zawyżają możliwości — rzeczywiste oszczędności czasu to 40-60% zamiast obiecywanych 80-90%, a dokładność 95-99% nie ma niezależnej weryfikacji.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - Wszystkie deklaracje dokładności pochodzą od producentów — brak niezależnych testów - RICS wprowadził obowiązkowy nadzór specjalistów nad wynikami AI - Rzeczywiste oszczędności czasu: 40-60%, nie 80-90% jak deklarują producenci - Dokładność 97-98% możliwa tylko w idealnych warunkach z czystymi rysunkami wektorowymi</p>
-</div>
-<p><a class="cta-primary" href="ai-przedmiary-deklaracje-vs-rzeczywistosc.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>Wszystkie deklaracje dokładności pochodzą od producentów — brak niezależnych testów</li>
+<li>RICS wprowadził obowiązkowy nadzór specjalistów nad wynikami AI</li>
+<li>Rzeczywiste oszczędności czasu: 40-60%, nie 80-90% jak deklarują producenci</li>
+<li>Dokładność 97-98% możliwa tylko w idealnych warunkach z czystymi rysunkami wektorowymi</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../../images/70Percent.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-bid">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Strategia Przetargowa</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Kosztorysowanie</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">BIM</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Strategia Przetargowa / Kosztorysowanie / BIM
+</p>
 <section class="level3" id="mit-70-ceny-co-naprawdę-wygrywa-przetargi-budowlane">
-<h3 class="anchored" data-anchor-id="mit-70-ceny-co-naprawdę-wygrywa-przetargi-budowlane">Mit 70% ceny: Co naprawdę wygrywa przetargi budowlane</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 22 listopada 2025 | ⏱️ 20 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="mit-70-ceny-co-naprawdę-wygrywa-przetargi-budowlane"><a class="bim-reading-row-link" href="strategie-wygrywania-przetargow.html">Mit 70% ceny: Co naprawdę wygrywa przetargi budowlane</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-22">📅 22 listopada 2025</time> <span aria-hidden="true">/</span> ⏱️ 20 min czytania
+</p>
 <p>Analiza oparta na danych obalająca mit „70% ceny” w zamówieniach budowlanych. Badania pokazują, że 40-50% oceny to kryteria pozacenowe, gdzie dokładne kosztorysowanie i wizualizacja BIM zapewniają mierzalną poprawę współczynnika wygranych o 5-25%.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - Polska prawnie ogranicza cenę do 60%, brytyjskie najlepsze praktyki stosują 40% ceny - Dokładność kosztorysowania to czynnik nr 1 — poprawia współczynnik wygranych z 20% do 35-50% - Strategia BIM dodaje 5-9% do prawdopodobieństwa wygranej - Zwycięzcy inwestują 25% więcej w przygotowanie oferty niż przegrani</p>
-</div>
-<p><a class="cta-primary" href="strategie-wygrywania-przetargow.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>Polska prawnie ogranicza cenę do 60%, brytyjskie najlepsze praktyki stosują 40% ceny</li>
+<li>Dokładność kosztorysowania to czynnik nr 1 — poprawia współczynnik wygranych z 20% do 35-50%</li>
+<li>Strategia BIM dodaje 5-9% do prawdopodobieństwa wygranej</li>
+<li>Zwycięzcy inwestują 25% więcej w przygotowanie oferty niż przegrani</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="1024" src="../../../images/ai-qs-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1024"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-plan">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">AI &amp; Automatyzacja</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Kosztorysowanie</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Przyszłość Pracy</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+AI &amp; Automatyzacja / Kosztorysowanie / Przyszłość Pracy
+</p>
 <section class="level3" id="czy-ai-zastąpi-kosztorysantów-rzeczywistość-cyfrowej-rewolucji-w-budownictwie">
-<h3 class="anchored" data-anchor-id="czy-ai-zastąpi-kosztorysantów-rzeczywistość-cyfrowej-rewolucji-w-budownictwie">Czy AI zastąpi kosztorysantów? Rzeczywistość cyfrowej rewolucji w budownictwie</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 16 listopada 2025 | ⏱️ 15 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="czy-ai-zastąpi-kosztorysantów-rzeczywistość-cyfrowej-rewolucji-w-budownictwie"><a class="bim-reading-row-link" href="ai-czy-zastapi-kosztorysantow.html">Czy AI zastąpi kosztorysantów? Rzeczywistość cyfrowej rewolucji w budownictwie</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-11-16">📅 16 listopada 2025</time> <span aria-hidden="true">/</span> ⏱️ 15 min czytania
+</p>
 <p>Analiza wpływu AI na zawód kosztorysanta oparta na danych. Badania pokazują, że AI przekształci, ale nie zastąpi profesji - ale wykonawcy stoją przed pytaniem o 2,1 mln PLN dotyczącym automatyzacji.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - 2,1 mln PLN rocznych wydatków na analizę przetargową zagrożonych automatyzacją - 70% firm budowlanych ma problem ze znalezieniem pracowników z kompetencjami AI - 44% czasu pracy kosztorysantów może być uwolnione na zadania wyższego rzędu - Sześć krytycznych barier spowalniających adopcję AI w budownictwie</p>
-</div>
-<p><a class="cta-primary" href="ai-czy-zastapi-kosztorysantow.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>2,1 mln PLN rocznych wydatków na analizę przetargową zagrożonych automatyzacją</li>
+<li>70% firm budowlanych ma problem ze znalezieniem pracowników z kompetencjami AI</li>
+<li>44% czasu pracy kosztorysantów może być uwolnione na zadania wyższego rzędu</li>
+<li>Sześć krytycznych barier spowalniających adopcję AI w budownictwie</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
-<div class="publication-card" style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;">
-<div style="position: relative; overflow: hidden; height: 200px;">
-<p><img height="934" src="../../../images/bim-adoption-cover.webp" style="width: 100%; height: 100%; object-fit: cover;" width="1400"/></p>
+<div class="bim-reading-row">
+<div aria-hidden="true" class="bim-reading-thumbnail reading-study art-commercial">
 </div>
-<div style="padding: 24px;">
-<div style="display: flex; gap: 12px; margin-bottom: 12px; flex-wrap: wrap;">
-<p><span style="background: var(--bim-orange); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Adopcja BIM</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Rynek Polski</span> <span style="background: var(--bim-light-gray); color: var(--bim-charcoal); padding: 4px 12px; border-radius: 4px; font-size: 14px; font-weight: 500;">Porównanie UK</span></p>
-</div>
+<div class="bim-reading-row-copy">
+<p class="bim-reading-row-topics">
+Adopcja BIM / Rynek Polski / Porównanie UK
+</p>
 <section class="level3" id="adopcja-bim-na-etapie-przetargów-dlaczego-wykonawcy-stawiają-opór-i-czego-polska-może-nauczyć-się-od-wielkiej-brytanii">
-<h3 class="anchored" data-anchor-id="adopcja-bim-na-etapie-przetargów-dlaczego-wykonawcy-stawiają-opór-i-czego-polska-może-nauczyć-się-od-wielkiej-brytanii">Adopcja BIM na etapie przetargów: Dlaczego wykonawcy stawiają opór i czego Polska może nauczyć się od Wielkiej Brytanii</h3>
-<div style="color: #666; font-size: 14px; margin: 12px 0;">
-<p>📅 5 października 2025 | ⏱️ 20 min czytania</p>
-</div>
-<div style="margin: 16px 0; color: var(--bim-charcoal); line-height: 1.6;">
+<h3 data-anchor-id="adopcja-bim-na-etapie-przetargów-dlaczego-wykonawcy-stawiają-opór-i-czego-polska-może-nauczyć-się-od-wielkiej-brytanii"><a class="bim-reading-row-link" href="adopcja-bim-na-etapie-przetargow.html">Adopcja BIM na etapie przetargów: Dlaczego wykonawcy stawiają opór i czego Polska może nauczyć się od Wielkiej Brytanii</a></h3>
+<p class="bim-reading-row-date">
+<time datetime="2025-10-05">📅 5 października 2025</time> <span aria-hidden="true">/</span> ⏱️ 20 min czytania
+</p>
 <p>Dogłębna analiza barier adopcji BIM podczas przetargów, porównanie sukcesu Wielkiej Brytanii (73% adopcji) z wyzwaniami Polski (8,9% adopcji wśród wykonawców). Kompleksowe zbadanie barier ekonomicznych, technicznych, organizacyjnych i prawnych, z praktycznymi rekomendacjami politycznymi dla mandatu Polski 2030.</p>
-</div>
-<div style="margin: 16px 0; padding: 16px; background: var(--bim-light-gray); border-radius: 6px;">
-<p><strong>Kluczowe spostrzeżenia:</strong> - Luka 64,1 punktu procentowego w adopcji między wykonawcami brytyjskimi i polskimi - 128 400-705 000 USD rocznych nieodzyskanych kosztów BIM dla aktywnych oferentów - Tylko 33% projektów w UK udostępnia BIM na etapie przetargu pomimo mandatu - Sześć priorytetowych obszarów działania dla transformacji Polski</p>
-</div>
-<p><a class="cta-primary" href="adopcja-bim-na-etapie-przetargow.html" style="display: inline-block; margin-top: 16px;">Przeczytaj cały artykuł</a></p>
+<details class="bim-reading-insights">
+<summary>
+Kluczowe wnioski
+</summary>
+<ul>
+<li>Luka 64,1 punktu procentowego w adopcji między wykonawcami brytyjskimi i polskimi</li>
+<li>128 400-705 000 USD rocznych nieodzyskanych kosztów BIM dla aktywnych oferentów</li>
+<li>Tylko 33% projektów w UK udostępnia BIM na etapie przetargu pomimo mandatu</li>
+<li>Sześć priorytetowych obszarów działania dla transformacji Polski</li>
+</ul>
+</details>
 </section>
 </div>
 </div>
 </div>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 800px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
+<div class="bim-reading-index-end">
+<section class="level2 bim-reading-next" id="przewodniki-bim">
+<h2 data-anchor-id="przewodniki-bim">Przewodniki BIM</h2>
+<p><a class="bim-reading-link" href="../../zasoby/czym-jest-kosztorysowanie-bim-5d.html">Czym jest kosztorysowanie BIM 5D?</a></p>
+<p><a class="bim-reading-link" href="../../zasoby/przewodnik-bim-2030.html">Przewodnik BIM 2030 dla Polski</a></p>
+</section>
+<div class="bim-reading-contact">
+<div class="bim-reading-contact-inner">
+<h2>
 Bądź na bieżąco z technologiami budowlanymi
 </h2>
-<p style="color: var(--bim-white); font-size: 18px; margin-bottom: 32px;">
-Subskrybuj, aby otrzymywać nasze najnowsze badania, analizy branżowe i praktyczne przewodniki wdrożeniowe.
+<p>
+Kanał Atom zawiera najnowsze badania, analizy branżowe i praktyczne przewodniki.
 </p>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../../kontakt.html">Skontaktuj się z nami</a> <a class="cta-secondary" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Zobacz nasze usługi</a></p>
+<div class="bim-reading-actions">
+<p><a class="bim-reading-action" href="../../feed.xml">Subskrybuj kanał Atom</a> <a class="bim-reading-action" href="../../kontakt.html">Skontaktuj się z nami</a> <a class="bim-reading-link" href="../../uslugi/kosztorysowanie-i-planowanie-budzetu.html">Zobacz nasze usługi</a></p>
 </div>
-<div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Analizy oparte na badaniach</strong>
+<div class="bim-reading-contact-notes">
+<p>
+<strong>Analizy oparte na badaniach</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>20 lat doświadczenia międzynarodowego</strong>
+<p>
+<strong>20 lat doświadczenia międzynarodowego</strong>
 </p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Rynki brytyjski, australijski i polski</strong>
+<p>
+<strong>Rynki brytyjski, australijski i polski</strong>
 </p>
 </div>
 </div>
 </div>
-<section class="level2" id="o-naszych-publikacjach" style="margin: 48px 0;">
-<h2 class="anchored" data-anchor-id="o-naszych-publikacjach">O naszych publikacjach</h2>
+<section class="level2 bim-reading-note" id="o-naszych-publikacjach">
+<h2 data-anchor-id="o-naszych-publikacjach">O naszych publikacjach</h2>
 <p>Publikacje BIM Takeoff czerpią z 20-letniego międzynarodowego doświadczenia w świadczeniu usług kosztorysowania BIM 5D na rynkach brytyjskim, australijskim i polskim. Nasze badania łączą:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level3" id="analiza-rynku" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="analiza-rynku"><i aria-hidden="true" class="bi bi-graph-up-arrow" style="color: var(--bim-orange);"></i> Analiza rynku</h3>
+<div class="bim-reading-columns">
+<section class="level3 bim-reading-note" id="analiza-rynku">
+<h3 data-anchor-id="analiza-rynku">Analiza rynku</h3>
 <p>Dane z projektów na kilku rynkach: trendy adopcji, bariery i czynniki powodzenia.</p>
 </section>
-<section class="level3" id="perspektywa-międzynarodowa" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="perspektywa-międzynarodowa"><i aria-hidden="true" class="bi bi-globe" style="color: var(--bim-orange);"></i> Perspektywa międzynarodowa</h3>
+<section class="level3 bim-reading-note" id="perspektywa-międzynarodowa">
+<h3 data-anchor-id="perspektywa-międzynarodowa">Perspektywa międzynarodowa</h3>
 <p>Analiza porównawcza rynków budowlanych w UK, Australii i Polsce z lekcjami wyniesionymi z każdego z nich.</p>
 </section>
-<section class="level3" id="praktyczne-wdrożenie" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-left: 4px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="praktyczne-wdrożenie"><i aria-hidden="true" class="bi bi-tools" style="color: var(--bim-orange);"></i> Praktyczne wdrożenie</h3>
+<section class="level3 bim-reading-note" id="praktyczne-wdrożenie">
+<h3 data-anchor-id="praktyczne-wdrożenie">Praktyczne wdrożenie</h3>
 <p>Praktyczne rekomendacje oparte na doświadczeniu praktycznym, a nie tylko analizie teoretycznej.</p>
 </section>
 </div>
 </section>
-<section class="level2" id="tematy-które-poruszamy" style="margin: 48px 0; padding: 32px; background: var(--bim-light-gray); border-radius: 8px;">
-<h2 class="anchored" data-anchor-id="tematy-które-poruszamy">Tematy, które poruszamy</h2>
+<section class="level2 bim-reading-note" id="tematy-które-poruszamy">
+<h2 data-anchor-id="tematy-które-poruszamy">Tematy, które poruszamy</h2>
 <p>Nasze publikacje odnoszą się do najbardziej krytycznych wyzwań stojących przed branżą budowlaną:</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0;">
+<div class="bim-reading-columns">
 <ul>
 <li><strong>Adopcja i wdrażanie BIM</strong></li>
 <li><strong>Zarządzanie przetargami</strong></li>
@@ -679,28 +705,13 @@ Subskrybuj, aby otrzymywać nasze najnowsze badania, analizy branżowe i praktyc
 </ul>
 </div>
 </section>
-<section class="level3" id="masz-pytanie-badawcze" style="margin: 48px 0; text-align: center;">
-<h3 class="anchored" data-anchor-id="masz-pytanie-badawcze">Masz pytanie badawcze?</h3>
+<section class="level3 bim-reading-note" id="masz-pytanie-badawcze">
+<h3 data-anchor-id="masz-pytanie-badawcze">Masz pytanie badawcze?</h3>
 <p>Zapraszamy do współpracy przy badaniach i analizach branżowych.</p>
-<p><a class="cta-secondary" href="../../kontakt.html" style="display: inline-block;">Skontaktuj się z nami</a></p>
+<p><a class="bim-reading-link" href="../../kontakt.html">Skontaktuj się z nami</a></p>
 </section>
 </div>
-<style>
-.publication-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-}
-
-.publications-grid {
-  margin-top: 48px;
-}
-
-@media (max-width: 768px) {
-  .publications-grid {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
+</div>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -722,13 +733,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1125,18 +1129,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../../js/scroll-effects.js"></script>
+<script src="../../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../../js/consent-banner.js?v=20261212"></script>
 <script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

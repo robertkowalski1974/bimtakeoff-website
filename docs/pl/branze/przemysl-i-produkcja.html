@@ -4,7 +4,7 @@
 <meta charset="utf-8"/><link href="https://www.bimtakeoff.com/pl/branze/przemysl-i-produkcja.html" rel="canonical"/>
 <meta content="quarto-1.4.549" name="generator"/>
 <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
-<meta content="Kosztorysowanie obiektów przemysłowych: zakłady produkcyjne, centra przetwórcze. Duże obciążenia MEP. Przedmiary i kosztorysy w 5–10 dni." name="description"/>
+<meta content="Przedmiary i kosztorysy dla zakładów przemysłowych i produkcyjnych, w tym konstrukcji, fundamentów i podstaw pod urządzenia." name="description"/>
 <title>BIM Takeoff - Kosztorysowanie Przemysłu i Produkcji | BIM 5D</title>
 <style>
 code{white-space: pre-wrap;}
@@ -30,7 +30,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet"/>
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
@@ -67,23 +66,23 @@ ul.task-list li input[type="checkbox"] {
 <!-- Atom Feed Autodiscovery (Polish) -->
 <link href="https://www.bimtakeoff.com/pl/feed.xml" rel="alternate" title="BIM Takeoff - Publikacje" type="application/atom+xml"/>
 <!-- Resource Hints for Performance -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link crossorigin="" href="https://cdn.jsdelivr.net" rel="preconnect"/>
-<!-- Brand font. Loaded here, not via @import in styles.css:
-     an @import blocks rendering of the stylesheet that contains it. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://www.googletagmanager.com" rel="dns-prefetch"/>
 <link href="https://leadbooster-chat.pipedrive.com" rel="dns-prefetch"/>
 <!-- Preload Critical Assets -->
-<link as="image" href="https://www.bimtakeoff.com/images/header-background.jpg" media="(max-width: 480px)" rel="preload"/>
-<link as="style" href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="preload"/>
-<link href="https://www.bimtakeoff.com/css/styles.css?v=20260906" rel="stylesheet"/>
+<link as="style" href="../../css/styles.css?v=20260906" rel="preload"/>
+<link href="../../css/styles.css?v=20260906" rel="stylesheet"/>
 <!-- Bootstrap Icons (deferred for non-critical icons) -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/></noscript>
 <!-- Cookie Consent Banner styles -->
-<link href="https://www.bimtakeoff.com/css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<link href="../../css/consent-banner.css?v=20260906" rel="stylesheet"/>
+<!-- Local typography, navigation and page layouts -->
+<link href="../../css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/folio.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/reading.css?v=20261212b" rel="stylesheet"/>
+<link href="../../css/utility.css?v=20261212b" rel="stylesheet"/>
+<script defer="" src="../../js/home-nav.js?v=20261212b"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -124,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta content="@bimtakeoff" name="twitter:site"/>
 <meta content="@bimtakeoff" name="twitter:creator"/>
 <meta content="BIM Takeoff - Kosztorysowanie Przemysłu i Produkcji | BIM 5D" name="twitter:title"/>
-<meta content="Kosztorysowanie obiektów przemysłowych: zakłady produkcyjne, centra przetwórcze. Duże obciążenia MEP. Przedmiary i kosztorysy w 5–10 dni." name="twitter:description"/>
+<meta content="Przedmiary i kosztorysy dla zakładów przemysłowych i produkcyjnych, w tym konstrukcji, fundamentów i podstaw pod urządzenia." name="twitter:description"/>
 <!-- Organization Structured Data (Polish version) -->
 <script type="application/ld+json">
 {
@@ -199,7 +198,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 <meta content="BIM Takeoff - Kosztorysowanie Przemysłu i Produkcji | BIM 5D" property="og:title"/>
-<meta content="Kosztorysowanie obiektów przemysłowych: zakłady produkcyjne, centra przetwórcze. Duże obciążenia MEP. Przedmiary i kosztorysy w 5–10 dni." property="og:description"/>
+<meta content="Przedmiary i kosztorysy dla zakładów przemysłowych i produkcyjnych, w tym konstrukcji, fundamentów i podstaw pod urządzenia." property="og:description"/>
 <meta content="https://www.bimtakeoff.com/pl/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
@@ -210,66 +209,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "P: Co sprawia, że kosztorysowanie przemysłowe różni się od budownictwa komercyjnego?",
+      "name": "Jak uwzględniacie zmianę rozmieszczenia urządzeń?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O: Obiekty przemysłowe wymagają wyższej nośności konstrukcyjnej ze względu na obciążenia maszynowe, dźwigi pomostowe i wysokie obciążenia podłogi. Systemy MEP są bardziej złożone przez media procesowe (sprężone powietrze, woda procesowa, uzdatnianie odpadów) oraz znacznie wyższe zapotrzebowanie na energię niż w budynkach komercyjnych. Szacowanie zgrubne często nie docenia tych wyspecjalizowanych wymagań."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można oszacować obiekty z systemami dźwigowymi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, mamy obszerne doświadczenie w kosztorysowaniu instalacji dźwigów pomostowych od 5-tonowych dźwigów obrotowych do 50+ tonowych dźwigów pomostowych. Nasze kosztorysy obejmują belki jezdne dźwigów, konstrukcje nośne, dystrybucję elektryczną, sterowanie i złożoność instalacji. Weryfikujemy wymagania nośności konstrukcyjnej ze specyfikacjami dźwigu."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak obsługujecie wymagania wysokiego obciążenia podłogi?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Systematycznie analizujemy strefy obciążenia podłogi i projektujemy odpowiednie systemy fundamentów i płyt. Dla obciążeń przekraczających 500 kg/m² obliczamy wymagania zbrojenia, grubsze płyty i wzmocnione systemy fundamentowe. Nasze modelowanie kosztów konstrukcyjnych uwzględnia izolację wibracji maszyn tam gdzie wymagane."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można kosztorysować systemy mediów procesowych jak sprężone powietrze?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Absolutnie. Obliczamy wszystkie media procesowe, w tym generację i dystrybucję sprężonego powietrza, systemy wody procesowej, uzdatnianie odpadów, magazynowanie chemikaliów i specjalistyczny drenaż. Nasze kosztorysy odzwierciedlają specyfikacje przemysłowe i złożoność integracji mediów ze sprzętem produkcyjnym."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy uwzględniacie sprzęt produkcyjny w kosztorysach?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Koncentrujemy się na strukturze budynku, systemach konstrukcyjnych, infrastrukturze MEP i sprzęcie obsługi materiałów (dźwigi, przenośniki). Maszyny produkcyjne są zazwyczaj wyłączone, ale uwzględniamy wszystkie modyfikacje budynku wymagane do instalacji sprzętu (fundamenty, połączenia serwisowe, platformy dostępowe). Wyjaśniamy granice zakresu na początku projektu."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Czy można modelować fazowaną budowę w celu minimalizacji przestojów produkcji?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Tak, regularnie przygotowujemy kosztorysy fazowanej realizacji, które minimalizują zakłócenia operacyjne. Możemy modelować sekwencje budowy, serwisy tymczasowe, częściową eksploatację obiektu oraz wpływ kosztowy pracy wokół aktywnych obszarów produkcyjnych. Jest to krytyczne dla rozbudowy obiektów i projektów modernizacyjnych."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jak szybko można ocenić koszty dodania nośności dźwigowej?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Dla modernizacji obiektów, takich jak dodanie systemów dźwigowych lub zwiększenie nośności, zazwyczaj możemy dostarczyć koszty w ciągu 3-4 dni. Obejmuje to modyfikacje konstrukcyjne, sprzęt dźwigowy, dystrybucję elektryczną i złożoność instalacji. Nasz workflow BIM 5D pozwala na szybką ocenę wpływu modyfikacji."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "P: Jaka jest wasza struktura opłat za projekty przemysłowe?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają: - Wielkość i typ zakładu (produkcja lekka, ciężka, procesowa) - Wymagania konstrukcyjne i obciążenia - Złożoność systemów MEP i mediów procesowych - Wymagania obsługi materiałów i dźwigów - Termin realizacji (standardowy lub przyspieszony) Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego."
+        "text": "Wskazujemy podstawy i otwory, których dotyczy zmiana. Aktualizujemy ilości według nowych rysunków i zaznaczamy zmienione pozycje."
       }
     }
   ]
@@ -418,7 +361,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="dropdown-item" href="../zasoby/kalkulator-roi.html">
 <span class="dropdown-text">Kalkulator oszczędności</span></a>
 </li>
-<li><hr class="dropdown-divider"/></li>
+</ul>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-branże" role="button">
+<span class="menu-text">Branże</span>
+</a>
+<ul aria-labelledby="nav-menu-branże" class="dropdown-menu">
 <li>
 <a class="dropdown-item" href="../branze/deweloperstwo-mieszkaniowe.html">
 <span class="dropdown-text">Deweloperstwo mieszkaniowe</span></a>
@@ -496,422 +445,77 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div>
 <div class="description">
-    Kosztorysowanie obiektów przemysłowych: zakłady produkcyjne, centra przetwórcze. Duże obciążenia MEP. Przedmiary i kosztorysy w 5–10 dni.
+    Przedmiary i kosztorysy dla zakładów przemysłowych i produkcyjnych, w tym konstrukcji, fundamentów i podstaw pod urządzenia.
   </div>
 </div>
 <div class="quarto-title-meta column-page">
 </div>
 </header>
-<div class="hero-section">
-<div class="hero-video-bg">
-<p><video autoplay="" loop="" muted="" playsinline="" poster="../../images/header-background.jpg" preload="none"> <source data-src="../../images/hero-video.webm" type="video/webm"/> <source data-src="../../images/hero-video.mp4" type="video/mp4"/> </video></p>
+<div class="folio">
+<header class="folio-opening art-industrial">
+<div class="folio-copy">
+<div class="micro slash">Przemysł i produkcja</div>
+<h1 id="przemysł-i-produkcja">Kosztorysy obiektów przemysłowych<span>.</span></h1>
+<p>Mierzymy fundamenty, posadzki i konstrukcje wsporcze w zakładach produkcyjnych oraz przetwórczych. Porównujemy dokumentację konstrukcji z rysunkami dostawcy urządzeń.</p>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
-<div class="container">
-<section class="level1 hero-title" id="przemysł-i-produkcja">
-<h1>Przemysł i Produkcja</h1>
-<section class="level3" id="precyzyjne-kosztorysowanie-infrastruktury-produkcyjnej">
-<h3 class="anchored" data-anchor-id="precyzyjne-kosztorysowanie-infrastruktury-produkcyjnej">Precyzyjne Kosztorysowanie Infrastruktury Produkcyjnej</h3>
+</div>
+<div aria-hidden="true" class="folio-art"></div>
+</header>
+<section class="folio-section folio-muted" id="obiekty-przemysłowe-złożona-infrastruktura-produkcyjna">
+<div>
+<span id="typy-projektów-przemysłowych"></span>
+<span id="dlaczego-wybrać-bim-takeoff-do-projektów-przemysłowych"></span>
+<div class="micro slash">Przykład poglądowy</div>
+<h2>Kto dostarcza kotwy do podstawy urządzenia?</h2>
+<p>Nowa linia produkcyjna wymaga żelbetowego cokołu obok zagłębienia w posadzce. Oba elementy pokazano na rysunkach konstrukcji. Detale kotew i podlewki są w dokumentacji dostawcy.</p>
+</div>
+<figure aria-hidden="true" class="folio-sketch art-industrial figure"></figure>
 </section>
-</section>
-<div class="hero-subtitle">
-<p>Od Lekkiej Montażowni po Przemysł Ciężki i Zakłady Przetwórcze.<br/>
-Gotowe w ciągu 5–10 dni.</p>
+<section class="folio-section" id="nasz-proces-kosztorysowania-przemysłowego">
+<div>
+<div class="micro slash">Przedmiar</div>
+<h2>Zmierz osobno płytę, cokół i mocowania</h2>
 </div>
-<div style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;">
-<div style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;">
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Ekspertyza Przemysłowa</strong> - Duże obciążenia, integracja procesów, wymagania serwisowe
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Specjalizacja w produkcji</strong> - Przepływ produkcji, obsługa materiałów, media
-</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Międzynarodowe Doświadczenie</strong> - UK, UE &amp; Australia
-</p>
-</div>
-</div>
-<div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-</div>
-</div>
-<div class="container">
-<section class="level2" id="obiekty-przemysłowe-złożona-infrastruktura-produkcyjna">
-<h2 class="anchored" data-anchor-id="obiekty-przemysłowe-złożona-infrastruktura-produkcyjna">Obiekty Przemysłowe: Złożona Infrastruktura Produkcyjna</h2>
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin: 48px 0; align-items: start;">
-<section class="level3" id="wyzwania-branżowe" style="">
-<h3 class="anchored" data-anchor-id="wyzwania-branżowe">Wyzwania Branżowe</h3>
-<p>Budownictwo przemysłowe napotyka unikatowe wymagania strukturalne i operacyjne:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Duże obciążenia konstrukcyjne</strong> - Maszyny, dźwigi, systemy magazynowania
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Integracja procesów</strong> - Przepływ produkcji i obsługa materiałów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Wysokie wymagania MEP</strong> - Energia, sprężone powietrze, media procesowe
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Kontrola środowiskowa</strong> - Temperatura, wilgotność, pomieszczenia czyste
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-x-circle-fill" style="color: #dc3545; margin-right: 8px;"></i> <strong>Ograniczenia operacyjne</strong> - Fazowanie wokół harmonogramów produkcji
-</p>
-</div>
-<section class="level4 callout-box" id="ryzyko" style="background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-left: 4px solid #dc3545;">
-<h4 class="anchored" data-anchor-id="ryzyko">Ryzyko</h4>
-<blockquote class="blockquote">
-<p>„Obiekty przemysłowe wymagają wyższej nośności konstrukcyjnej niż budynki komercyjne, a instalacje procesowe stanowią dużą część kosztu. Szacowanie zgrubne często nie docenia złożoności integracji procesów, wymagań fundamentowych i infrastruktury serwisowej, co prowadzi do przekroczeń budżetu.”</p>
-</blockquote>
-</section>
-</section>
-<section class="level3" id="nasze-rozwiązanie-przemysłowe" style="">
-<h3 class="anchored" data-anchor-id="nasze-rozwiązanie-przemysłowe">Nasze Rozwiązanie Przemysłowe</h3>
-<p>Specjalistyczne BIM 5D dla infrastruktury produkcyjnej i przemysłowej:</p>
-<div style="margin: 24px 0;">
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>5–10 dni</strong> na kompletny kosztorys
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Analiza dużych obciążeń</strong> - Nośność konstrukcyjna dla maszyn
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Media procesowe</strong> - Sprężone powietrze, woda procesowa, systemy odpadów
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Obsługa materiałów</strong> - Systemy dźwigowe, przenośniki, rampy załadunkowe
-</p>
-<p style="color: var(--bim-charcoal); margin: 12px 0; font-size: 16px;">
-<i aria-hidden="true" class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;"></i> <strong>Przepływ produkcji</strong> - Optymalizacja układu i efektywność operacyjna
-</p>
-</div>
-<section class="level4 callout-box" id="jak-pracujemy" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid var(--bim-orange);">
-<h4 class="anchored" data-anchor-id="jak-pracujemy">Jak pracujemy</h4>
+<div>
 <ul>
-<li><strong>Mierzymy</strong> z rysunków i specyfikacji, które otrzymujemy</li>
-<li><strong>Wydajemy przedmiar</strong> w układzie pozycji, gotowy do wyceny</li>
-<li><strong>Kosztorys z widocznymi</strong> ilościami, stawkami i założeniami</li>
-<li><strong>Rynki</strong> UK, UE i Polska</li>
+<li>Porównujemy przekroje konstrukcji z aktualnym rysunkiem dostawcy. Zapisujemy wymiary cokołu, głębokość zagłębienia i oznaczenie urządzenia.</li>
+<li>Mierzymy beton i deskowanie według elementów. Zbrojenie ustalamy według zestawień lub wykazujemy uzgodnioną ilość szacunkową.</li>
+<li>Liczymy zestawy kotew i gniazda. Wykazujemy podlewkę oraz zabezpieczenie krawędzi, jeśli przewidziano je na rysunkach. Zapisujemy proponowany podział robót.</li>
 </ul>
-</section>
-</section>
+<h3>Co otrzymasz</h3>
+<p>Zestawienie ilości według lokalizacji urządzeń i etapów oraz pozycje przedmiaru dla uzgodnionego zakresu. Lista pytań wskazuje informacje potrzebne od dostawcy.</p>
 </div>
 </section>
-<section class="level2" id="usługi-dedykowane-przemysłowi">
-<h2 class="anchored" data-anchor-id="usługi-dedykowane-przemysłowi">Usługi Dedykowane Przemysłowi</h2>
-<div class="feature-grid">
-<section class="level3 feature-card" id="konstrukcje-ciężkie">
-<h3 class="anchored" data-anchor-id="konstrukcje-ciężkie"><i aria-hidden="true" class="bi bi-building-gear" style="color: var(--bim-orange); margin-right: 12px;"></i>Konstrukcje Ciężkie</h3>
-<p><strong>Analiza Wysokiej Nośności</strong></p>
-<p>Ekspertyza w: - Fundamentach ciężkich maszyn - Konstrukcjach nośnych dźwigów - Antresolach i platformach magazynowych - Wzmocnionych płytach podłogowych (300+ kg/m²) - Systemach izolacji wibracji</p>
-<p><a href="../uslugi/automatyczny-przedmiar-obmiar.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="media-procesowe">
-<h3 class="anchored" data-anchor-id="media-procesowe"><i aria-hidden="true" class="bi bi-plugin" style="color: var(--bim-orange); margin-right: 12px;"></i>Media Procesowe</h3>
-<p><strong>Systemy Wsparcia Produkcji</strong></p>
-<p>Kompletne kosztorysowanie: - Systemów sprężonego powietrza - Wody procesowej i uzdatniania - Systemów odprowadzania i odpadów - Magazynowania i obsługi chemikaliów - Systemów awaryjnego wyłączania</p>
-<p><a href="../uslugi/automatyczny-przedmiar-obmiar.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="infrastruktura-energetyczna">
-<h3 class="anchored" data-anchor-id="infrastruktura-energetyczna"><i aria-hidden="true" class="bi bi-lightning-charge" style="color: var(--bim-orange); margin-right: 12px;"></i>Infrastruktura Energetyczna</h3>
-<p><strong>Systemy Elektryczne Wysokiego Zapotrzebowania</strong></p>
-<p>Analiza: - Dystrybucji wysokiego napięcia - Centrów sterowania silnikami - Stacji transformatorowych - Generatorów awaryjnych - Korekcji współczynnika mocy</p>
-<p><a href="../uslugi/szybka-kontrola-kosztow.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="obsługa-materiałów">
-<h3 class="anchored" data-anchor-id="obsługa-materiałów"><i aria-hidden="true" class="bi bi-arrows-move" style="color: var(--bim-orange); margin-right: 12px;"></i>Obsługa Materiałów</h3>
-<p><strong>Systemy Przepływu Produkcji</strong></p>
-<p>Szczegółowe kosztorysowanie: - Systemów dźwigowych - Instalacji przenośników - Automatycznych pojazdów kierowanych (AGV) - Obiektów doków załadunkowych - Systemów magazynowania i odbioru</p>
-<p><a href="../uslugi/logistyka-budowlana.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="kontrola-środowiskowa">
-<h3 class="anchored" data-anchor-id="kontrola-środowiskowa"><i aria-hidden="true" class="bi bi-thermometer-snow" style="color: var(--bim-orange); margin-right: 12px;"></i>Kontrola Środowiskowa</h3>
-<p><strong>Zarządzanie Klimatem Procesowym</strong></p>
-<p>Specjalistyczne systemy obejmujące: - Przemysłowe HVAC i wentylację - Instalacje pomieszczeń czystych - Kontrolę temperatury i wilgotności - Ekstrakcję pyłu i oparów - Wentylację obszarów niebezpiecznych</p>
-<p><a href="../uslugi/analiza-wieloscenariuszowa.html">Dowiedz się więcej →</a></p>
-</section>
-<section class="level3 feature-card" id="integracja-produkcyjna">
-<h3 class="anchored" data-anchor-id="integracja-produkcyjna"><i aria-hidden="true" class="bi bi-hammer" style="color: var(--bim-orange); margin-right: 12px;"></i>Integracja Produkcyjna</h3>
-<p><strong>Planowanie Ciągłości Operacyjnej</strong></p>
-<p>Strategiczna analiza: - Etapowej realizacji budowy - Minimalizacji przestojów produkcji - Zapewnienia usług tymczasowych - Harmonogramów uruchomienia - Sekwencji instalacji sprzętu</p>
-<p><a href="../uslugi/logistyka-budowlana.html">Dowiedz się więcej →</a></p>
-</section>
+<section class="folio-section folio-muted" id="najczęściej-zadawane-pytania">
+<div>
+<h2>Pytania przed wyceną</h2>
 </div>
-</section>
-<section class="level2" id="typy-projektów-przemysłowych">
-<h2 class="anchored" data-anchor-id="typy-projektów-przemysłowych">Typy Projektów Przemysłowych</h2>
-<section class="level3" id="zrozumienie-złożoności-obiektów-produkcyjnych" style="margin: 48px 0;">
-<h3 class="anchored" data-anchor-id="zrozumienie-złożoności-obiektów-produkcyjnych">Zrozumienie Złożoności Obiektów Produkcyjnych</h3>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 32px 0;">
-<section class="level4" id="produkcja-lekka" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="produkcja-lekka">Produkcja Lekka</h4>
-<p><strong>Powierzchnia:</strong> 2,000-5,000 m²<br/>
-<strong>Typ:</strong> Montaż i lekka produkcja<br/>
-<strong>Złożoność:</strong> Średnia<br/>
-<strong>Czas realizacji:</strong> 5-6 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Standardowe konstrukcje halowe - Umiarkowane obciążenie podłogi (300-500 kg/m²) - Podstawowe zasilanie 3-fazowe - Standardowe HVAC i oświetlenie - Doki załadunkowe i plac manewrowy - Pomieszczenia biurowe i socjalne</p>
-</section>
-<section class="level4" id="przemysł-ciężki" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="przemysł-ciężki">Przemysł Ciężki</h4>
-<p><strong>Powierzchnia:</strong> 5,000-20,000 m²<br/>
-<strong>Typ:</strong> Obróbka metali i wytwarzanie<br/>
-<strong>Złożoność:</strong> Wysoka<br/>
-<strong>Czas realizacji:</strong> 7-9 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Wzmocnione konstrukcje - Wysokie obciążenia podłogi (500-1,000+ kg/m²) - Systemy dźwigowe (5-50 ton) - Dystrybucja ciężkiej energii - Sprężone powietrze i media procesowe - Kontrola środowiskowa - Systemy uzdatniania odpadów</p>
-</section>
-<section class="level4" id="przemysł-procesowy-i-farmaceutyczny" style="padding: 24px; background: var(--bim-light-gray); border-left: 4px solid var(--bim-orange); border-radius: 4px;">
-<h4 class="anchored" data-anchor-id="przemysł-procesowy-i-farmaceutyczny">Przemysł Procesowy i Farmaceutyczny</h4>
-<p><strong>Powierzchnia:</strong> 5,000-30,000+ m²<br/>
-<strong>Typ:</strong> Spożywczy, farmaceutyczny, chemiczny<br/>
-<strong>Złożoność:</strong> Bardzo wysoka<br/>
-<strong>Czas realizacji:</strong> 9-10 dni<br/>
-<strong>Wycena:</strong> Indywidualna wycena projektu</p>
-<p><strong>Charakterystyka:</strong> - Środowiska pomieszczeń czystych - Kontrolowana temperatura/wilgotność - Instalacje procesowe i zbiorniki - Zautomatyzowana obsługa materiałów - Laboratoria kontroli jakości - Ścisła zgodność regulacyjna - Rozbudowana integracja MEP</p>
-</section>
-</div>
-</section>
-</section>
-<section class="level2" id="nasz-proces-kosztorysowania-przemysłowego">
-<h2 class="anchored" data-anchor-id="nasz-proces-kosztorysowania-przemysłowego">Nasz Proces Kosztorysowania Przemysłowego</h2>
-<div class="process-steps">
-<section class="level4 process-step" id="wstępny-przegląd-i-analiza-procesowa">
-<h4 class="anchored" data-anchor-id="wstępny-przegląd-i-analiza-procesowa">Wstępny Przegląd i Analiza Procesowa</h4>
-<p><strong>Dzień 1-2 (6-8 godzin)</strong></p>
-<p><strong>Co robimy:</strong> - Przegląd modelu BIM (IFC/Revit) lub rysunków 2D - Analiza wymagań procesów produkcyjnych - Ocena wymagań obciążenia konstrukcyjnego - Identyfikacja systemów obsługi materiałów - Przegląd wymagań mediów i serwisu</p>
-<p><strong>Klient dostarcza:</strong> - Układy architektoniczne i konstrukcyjne - Schematy przepływu produkcji - Harmonogramy obciążeń maszynowych - Wymagania serwisowe MEP - Szczegóły infrastruktury placu</p>
-<p><strong>Rezultat:</strong> Plan projektu z przeglądem integracji procesowej</p>
-</section>
-<section class="level4 process-step" id="kwantyfikacja-systemu-konstrukcyjnego">
-<h4 class="anchored" data-anchor-id="kwantyfikacja-systemu-konstrukcyjnego">Kwantyfikacja Systemu Konstrukcyjnego</h4>
-<p><strong>Dni 2-4</strong></p>
-<p><strong>Co robimy:</strong> - Obliczenie fundamentów wzmocnionych - Kalkulacja wymagań konstrukcji stalowej - Pomiar wzmocnionych płyt podłogowych - Liczenie konstrukcji nośnych dźwigów - Ocena obiektów doków załadunkowych</p>
-<p><strong>Technologia:</strong> - Ekstrakcja konstrukcyjna BIM 5D - Weryfikacja nośności - Analiza projektowania fundamentów - Optymalizacja materiałów</p>
-<p><strong>Rezultat:</strong> Kompletny przedmiar konstrukcyjny</p>
-</section>
-<section class="level4 process-step" id="analiza-mep-i-mediów">
-<h4 class="anchored" data-anchor-id="analiza-mep-i-mediów">Analiza MEP i Mediów</h4>
-<p><strong>Dni 3-6</strong></p>
-<p><strong>Co robimy:</strong> - Obliczenie dystrybucji elektrycznej - Kalkulacja mediów procesowych (powietrze, woda) - Pomiar systemów przemysłowych HVAC - Liczenie ekstrakcji i wentylacji - Ocena wymagań ochrony przeciwpożarowej</p>
-<p><strong>Zakres:</strong> - Serwisy hali produkcyjnej - Media obszarów wsparcia - Infrastruktura zewnętrzna - Systemy awaryjne - Kontrola środowiskowa</p>
-<p><strong>Rezultat:</strong> Przedmiar instalacji MEP</p>
-</section>
-<section class="level4 process-step" id="obsługa-materiałów-i-wyposażenie">
-<h4 class="anchored" data-anchor-id="obsługa-materiałów-i-wyposażenie">Obsługa Materiałów i Wyposażenie</h4>
-<p><strong>Dni 4-7</strong></p>
-<p><strong>Co robimy:</strong> - Kosztorysowanie systemów dźwigowych - Kalkulacja instalacji przenośników - Obliczenie systemów magazynowania - Ocena wyposażenia załadunkowego - Pomiar platform dostępowych</p>
-<p><strong>Integracja:</strong> - Optymalizacja przepływu produkcji - Sekwencje instalacji sprzętu - Koordynacja interfejsów konstrukcyjnych - Planowanie połączeń serwisowych</p>
-<p><strong>Rezultat:</strong> Analiza kosztów obsługi materiałów</p>
-</section>
-<section class="level4 process-step" id="zastosowanie-kosztów-i-modelowanie">
-<h4 class="anchored" data-anchor-id="zastosowanie-kosztów-i-modelowanie">Zastosowanie Kosztów i Modelowanie</h4>
-<p><strong>Dni 6-8</strong></p>
-<p><strong>Co robimy:</strong> - Zastosowanie stawek specyficznych dla przemysłu - Uwzględnienie premii za duże obciążenia - Kalkulacja kosztów integracji procesów - Uwzględnienie wymagań uruchomienia - Modelowanie scenariuszy alternatywnych - Dodanie rezerwy (8-12%)</p>
-<p><strong>Źródła baz danych:</strong> - Benchmarki budownictwa przemysłowego - Specjaliści sprzętu ciężkiego - Wykonawcy inżynierii procesowej - Ostatnie projekty produkcyjne</p>
-<p><strong>Rezultat:</strong> Szczegółowy kosztorys według systemów</p>
-</section>
-<section class="level4 process-step" id="przegląd-jakości-i-prezentacja">
-<h4 class="anchored" data-anchor-id="przegląd-jakości-i-prezentacja">Przegląd Jakości i Prezentacja</h4>
-<p><strong>Dni 8-10</strong></p>
-<p><strong>Co robimy:</strong> - Weryfikacja techniczna rozwiązań konstrukcyjnych - Weryfikacja integracji procesów - Potwierdzenie nośności - Porównanie z benchmarkami - Ocena ryzyka</p>
-<p><strong>Materiały do dostarczenia:</strong> - Streszczenie wykonawcze (3-5 stron) - Rozbicie kosztów według strefy/systemu - Przedmiar konstrukcyjny i MEP - Harmonogram obsługi materiałów - Scenariusze alternatywne - Rejestr ryzyka</p>
-<p><strong>Format:</strong> PDF + skoroszyty Excel</p>
-<p><strong>Wsparcie:</strong> 60 dni wsparcia po wdrożeniu wliczone w cenę</p>
-</section>
-</div>
-<div style="text-align: center; margin: 32px 0; padding: 24px; background: var(--bim-light-gray); border-radius: 8px;">
-<p><strong>Standardowy czas realizacji:</strong> 7–10 dni roboczych od otrzymania modelu BIM do raportu końcowego<br/>
-<strong>Tryb przyspieszony:</strong> Dostępny dla pilnych projektów (5–7 dni)</p>
-</div>
-</section>
-<section class="level2" id="dlaczego-wybrać-bim-takeoff-do-projektów-przemysłowych">
-<h2 class="anchored" data-anchor-id="dlaczego-wybrać-bim-takeoff-do-projektów-przemysłowych">Dlaczego Wybrać BIM Takeoff do Projektów Przemysłowych?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0;">
-<section class="level3" id="ekspertyza-przemysłowa" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="ekspertyza-przemysłowa">Ekspertyza Przemysłowa</h3>
+<div>
+<details>
+<summary>Jak uwzględniacie zmianę rozmieszczenia urządzeń?</summary>
+<p>Wskazujemy podstawy i otwory, których dotyczy zmiana. Aktualizujemy ilości według nowych rysunków i zaznaczamy zmienione pozycje.</p>
+</details>
+<h3 id="usługi-dedykowane-przemysłowi">Powiązane usługi</h3>
 <ul>
-<li><strong>Kompleksowe doświadczenie</strong> w obiektach produkcyjnych</li>
-<li><strong>Projekty przemysłu ciężkiego</strong> pomyślnie zrealizowane</li>
-<li><strong>Zrozumienie integracji procesów</strong></li>
-<li><strong>3 rynki</strong> (UK, UE, Australia)</li>
+<li><a class="folio-link no-external" href="../uslugi/automatyczny-przedmiar-obmiar.html">Przedmiar z modelu BIM</a></li>
+<li><a class="folio-link no-external" href="../uslugi/szybka-kontrola-kosztow.html">Kontrola kosztów</a></li>
+<li><a class="folio-link no-external" href="../uslugi/logistyka-budowlana.html">Logistyka budowy</a></li>
+<li><a class="folio-link no-external" href="../uslugi/analiza-wieloscenariuszowa.html">Porównanie wariantów</a></li>
 </ul>
-</section>
-<section class="level3" id="specjalizacja-konstrukcyjna" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="specjalizacja-konstrukcyjna">Specjalizacja konstrukcyjna</h3>
-<ul>
-<li><strong>Ekspertyza analizy</strong> dużych obciążeń</li>
-<li><strong>Modelowanie kosztów</strong> systemów dźwigowych</li>
-<li><strong>Optymalizacja projektowania</strong> fundamentów</li>
-<li><strong>Integracja obsługi</strong> materiałów</li>
-</ul>
-</section>
-<section class="level3" id="podstawa-ilości" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="podstawa-ilości">Podstawa ilości</h3>
-<p>Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
-</section>
-<section class="level3" id="termin" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="termin">Termin</h3>
-<ul>
-<li><strong>7–10 dni</strong> typowa realizacja</li>
-<li><strong>5–7 dni</strong> tryb przyspieszony</li>
-<li><strong>W tym samym dniu</strong> analiza zmian</li>
-</ul>
-</section>
-<section class="level3" id="przewaga-technologiczna" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="przewaga-technologiczna">Przewaga Technologiczna</h3>
-<ul>
-<li><strong>BIM 5D</strong> workflow</li>
-<li><strong>Automatyczna</strong> ekstrakcja ilości</li>
-<li><strong>W czasie rzeczywistym</strong> aktualizacje kosztów</li>
-<li><strong>Modelowanie przepływu</strong> procesów</li>
-</ul>
-</section>
-<section class="level3" id="zapewnienie-jakości" style="padding: 24px; background: var(--bim-light-gray); border-radius: 8px; border-top: 3px solid var(--bim-orange);">
-<h3 class="anchored" data-anchor-id="zapewnienie-jakości">Zapewnienie jakości</h3>
-<ul>
-<li><strong>Weryfikacja techniczna konstrukcji</strong> wliczona</li>
-<li><strong>Weryfikacja integracji</strong> procesów</li>
-<li><strong>Walidacja porównania</strong> z benchmarkami</li>
-<li><strong>Okres wsparcia</strong> 60 dni</li>
-</ul>
-</section>
 </div>
 </section>
-<section class="level2" id="najczęściej-zadawane-pytania">
-<h2 class="anchored" data-anchor-id="najczęściej-zadawane-pytania">Najczęściej Zadawane Pytania</h2>
-<div class="faq-section">
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Co sprawia, że kosztorysowanie przemysłowe różni się od budownictwa komercyjnego?</strong></p>
+<section class="folio-end" id="gotowy-na-kosztorysowanie-projektu-przemysłowego">
+<div>
+<h2>Prześlij rzuty fundamentów i urządzeń</h2>
+<p>Dołącz przekroje konstrukcyjne, detale dostawcy i kolejność montażu, jeśli jest ustalona. Wskaż elementy dostarczane lub montowane przez dostawcę urządzeń.</p>
+<a class="folio-link" href="mailto:info@bimtakeoff.com">Napisz do nas</a>
 </div>
-<div class="faq-answer">
-<p>O: Obiekty przemysłowe wymagają wyższej nośności konstrukcyjnej ze względu na obciążenia maszynowe, dźwigi pomostowe i wysokie obciążenia podłogi. Systemy MEP są bardziej złożone przez media procesowe (sprężone powietrze, woda procesowa, uzdatnianie odpadów) oraz znacznie wyższe zapotrzebowanie na energię niż w budynkach komercyjnych. Szacowanie zgrubne często nie docenia tych wyspecjalizowanych wymagań.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można oszacować obiekty z systemami dźwigowymi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, mamy obszerne doświadczenie w kosztorysowaniu instalacji dźwigów pomostowych od 5-tonowych dźwigów obrotowych do 50+ tonowych dźwigów pomostowych. Nasze kosztorysy obejmują belki jezdne dźwigów, konstrukcje nośne, dystrybucję elektryczną, sterowanie i złożoność instalacji. Weryfikujemy wymagania nośności konstrukcyjnej ze specyfikacjami dźwigu.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak obsługujecie wymagania wysokiego obciążenia podłogi?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Systematycznie analizujemy strefy obciążenia podłogi i projektujemy odpowiednie systemy fundamentów i płyt. Dla obciążeń przekraczających 500 kg/m² obliczamy wymagania zbrojenia, grubsze płyty i wzmocnione systemy fundamentowe. Nasze modelowanie kosztów konstrukcyjnych uwzględnia izolację wibracji maszyn tam gdzie wymagane.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można kosztorysować systemy mediów procesowych jak sprężone powietrze?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Absolutnie. Obliczamy wszystkie media procesowe, w tym generację i dystrybucję sprężonego powietrza, systemy wody procesowej, uzdatnianie odpadów, magazynowanie chemikaliów i specjalistyczny drenaż. Nasze kosztorysy odzwierciedlają specyfikacje przemysłowe i złożoność integracji mediów ze sprzętem produkcyjnym.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy uwzględniacie sprzęt produkcyjny w kosztorysach?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Koncentrujemy się na strukturze budynku, systemach konstrukcyjnych, infrastrukturze MEP i sprzęcie obsługi materiałów (dźwigi, przenośniki). Maszyny produkcyjne są zazwyczaj wyłączone, ale uwzględniamy wszystkie modyfikacje budynku wymagane do instalacji sprzętu (fundamenty, połączenia serwisowe, platformy dostępowe). Wyjaśniamy granice zakresu na początku projektu.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Czy można modelować fazowaną budowę w celu minimalizacji przestojów produkcji?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Tak, regularnie przygotowujemy kosztorysy fazowanej realizacji, które minimalizują zakłócenia operacyjne. Możemy modelować sekwencje budowy, serwisy tymczasowe, częściową eksploatację obiektu oraz wpływ kosztowy pracy wokół aktywnych obszarów produkcyjnych. Jest to krytyczne dla rozbudowy obiektów i projektów modernizacyjnych.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jak szybko można ocenić koszty dodania nośności dźwigowej?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Dla modernizacji obiektów, takich jak dodanie systemów dźwigowych lub zwiększenie nośności, zazwyczaj możemy dostarczyć koszty w ciągu 3-4 dni. Obejmuje to modyfikacje konstrukcyjne, sprzęt dźwigowy, dystrybucję elektryczną i złożoność instalacji. Nasz workflow BIM 5D pozwala na szybką ocenę wpływu modyfikacji.</p>
-</div>
-</div>
-<div class="faq-item">
-<div class="faq-question">
-<p><strong>P: Jaka jest wasza struktura opłat za projekty przemysłowe?</strong></p>
-</div>
-<div class="faq-answer">
-<p>O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy. Na wysokość wyceny wpływają: - Wielkość i typ zakładu (produkcja lekka, ciężka, procesowa) - Wymagania konstrukcyjne i obciążenia - Złożoność systemów MEP i mediów procesowych - Wymagania obsługi materiałów i dźwigów - Termin realizacji (standardowy lub przyspieszony)</p>
-<p>Prześlij dokumentację, a odpowiemy w ciągu jednego dnia roboczego.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="level2" id="gotowy-na-kosztorysowanie-projektu-przemysłowego">
-<h2 class="anchored" data-anchor-id="gotowy-na-kosztorysowanie-projektu-przemysłowego">Gotowy na Kosztorysowanie Projektu Przemysłowego?</h2>
-<div style="margin: 64px 0; padding: 48px 32px; background: linear-gradient(135deg, var(--bim-charcoal) 0%, #3a3a3a 100%); border-radius: 8px; text-align: center;">
-<div style="max-width: 900px; margin: 0 auto;">
-<h2 class="anchored" style="color: var(--bim-white); border-bottom: 3px solid var(--bim-orange); padding-bottom: 16px; margin-bottom: 24px;">
-Przestań Niedoceniać Złożoności Przemysłu Ciężkiego
-</h2>
-<p style="color: var(--bim-white); font-size: 20px; margin-bottom: 32px;">
-Mierzone przedmiary i wycenione kosztorysy dla zakładów produkcyjnych i przetwórczych, z konstrukcją i mediami procesowymi rozpisanymi pozycja po pozycji.
-</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 32px; margin-bottom: 32px;">
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-telephone-fill"></i> Zaplanuj Rozmowę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Omów swoje wymagania produkcyjne bezpośrednio z Robertem Kowalskim
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0; font-size: 18px;">
-<strong>+44 (0) 20 3239 9967</strong>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-file-earmark-text-fill"></i> Otrzymaj wycenę
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Odpowiedź w ciągu jednego dnia roboczego
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="mailto:info@bimtakeoff.com" style="color: var(--bim-orange); text-decoration: underline;">info@bimtakeoff.com</a>
-</p>
-</div>
-<div style="padding: 24px; background: rgba(255, 255, 255, 0.1); border-radius: 8px;">
-<h3 class="anchored" style="color: var(--bim-orange); font-size: 20px; margin-bottom: 12px;">
-<i aria-hidden="true" class="bi bi-calendar-check-fill"></i> Przedmiar próbny
-</h3>
-<p style="color: var(--bim-white); margin: 0;">
-Prześlij fragment dokumentacji, zmierzymy go bez opłaty
-</p>
-<p style="color: var(--bim-white); margin: 12px 0 0 0;">
-<a href="../kontakt.html#probny" style="color: var(--bim-orange); text-decoration: underline;">Prześlij fragment →</a>
-</p>
-</div>
-</div>
-<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px;">
-<p><a class="cta-primary" href="../kontakt.html">Prześlij dokumentację</a> <a class="cta-secondary" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a></p>
-</div>
-<div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.2);">
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Konstrukcje o dużych obciążeniach</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Media procesowe rozpisane pozycjami</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Realizacja 7–10 dni</strong>
-</p>
-<p style="color: var(--bim-white); font-size: 16px; margin: 8px 0;">
-<i aria-hidden="true" class="bi bi-patch-check-fill" style="color: var(--bim-orange);"></i> <strong>Widoczne ilości, stawki i założenia</strong>
-</p>
-</div>
-</div>
+<div class="folio-actions">
+<a class="cta-primary no-external" href="../kontakt.html">Prześlij dokumentację</a>
+<a class="folio-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
 </div>
 </section>
 </div>
@@ -936,13 +540,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     
@@ -1339,18 +936,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-PLB9BH8W" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
-<script src="https://www.bimtakeoff.com/js/scroll-effects.js"></script>
-<script src="https://www.bimtakeoff.com/js/language-switcher.js?v=20260906"></script>
+<script src="../../js/scroll-effects.js"></script>
+<script src="../../js/language-switcher.js?v=20260906"></script>
 <!-- Praevius Logo in Navbar -->
-<script src="https://www.bimtakeoff.com/js/praevius-navbar.js"></script>
+<script src="../../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
-<script src="https://www.bimtakeoff.com/js/engagement-tracking.js"></script>
+<script src="../../js/engagement-tracking.js"></script>
 <!-- Cookie Consent Banner (Consent Mode v2 + LinkedIn Insight Tag loader) -->
-<script>
-// Resolve the shared script from the site root in production and preview.
-var consentScript = document.createElement('script');
-consentScript.src = '/js/consent-banner.js?v=20261212';
-document.head.appendChild(consentScript);
-</script>
+<script src="../../js/consent-banner.js?v=20261212"></script>
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
