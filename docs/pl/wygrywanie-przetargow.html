@@ -82,7 +82,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="./../css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="./../css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="./../css/utility.css?v=20261212b" rel="stylesheet"/>
-<script defer="" src="./../js/home-nav.js?v=20261212b"></script>
+<script defer="" src="./../js/home-nav.js?v=20261212c"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -199,7 +199,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <meta content="BIM Takeoff - Wycena przetargowa i wsparcie ofertowe" property="og:title"/>
 <meta content="Wycena przetargowa i wsparcie ofertowe dla wykonawców i podwykonawców. Kosztorys ofertowy, zastrzeżenia i rejestr pytań. Polska, Wielka Brytania, Australia." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/pl/../images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/tender-winning.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/wygrywanie-przetargow.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/tender-winning.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
@@ -300,6 +300,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li class="nav-item">
 <a class="nav-link" href="./index.html">
 <span class="menu-text">Strona główna</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./index.html#projects">
+<span class="menu-text">Realizacje</span></a>
 </li>
 <li class="nav-item dropdown">
 <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-usługi" role="button">
@@ -636,18 +640,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <use href="#ps-bay"></use>
 <path d="M16 23h44v38H16z" fill="url(#ps-glass)"></path>
 <use href="#ps-frame"></use><g class="ps-mark" data-item="1" data-label="Wschód · Otwór 9 · Obróbki nad oknami · 2,00 m"><path class="ps-ink" d="M13 17h53v2H13z"></path><path class="ps-hit" d="M9 5h61v23H9z"></path></g><g class="ps-mark" data-item="2" data-label="Wschód · Otwór 9 · Okna z ramami · 3,60 m²"><path class="ps-ink ps-pane" d="M14 20h51v44H14z"></path><path class="ps-hit" d="M9 28h61v28H9z"></path></g><g class="ps-mark" data-item="3" data-label="Wschód · Otwór 9 · Parapety aluminiowe · 1 szt."><path class="ps-ink" d="M13 64h53l-3 3H10z"></path><path class="ps-hit" d="M9 56h61v23H9z"></path></g></g></g><path d="M459 227v264" opacity=".76" stroke="#ece0cb" stroke-width="1.6"></path></svg>
-<svg aria-label="Detal okna" class="ps-detail" role="group" viewbox="0 0 760 530">
+<svg aria-label="Detal okna" class="ps-detail" role="group" viewbox="0 0 760 580">
 <defs>
 <lineargradient id="ps-section" x2=".95" y2="1">
-<stop stop-color="#1b272d"></stop><stop offset=".58" stop-color="#62747b"></stop><stop offset="1" stop-color="#364349"></stop>
+<stop class="ps-sky" stop-color="#1b272d"></stop><stop class="ps-horizon" offset=".58" stop-color="#62747b"></stop><stop class="ps-ground" offset="1" stop-color="#364349"></stop>
 </lineargradient>
 </defs>
-<path d="M94 41v382M363 94v396M151 20v369M418 74v385" opacity=".7" stroke="#b3b6b5" stroke-dasharray="4 6" stroke-width="1"></path>
+<path d="M94 41v382M363 94v396M151 20v369M418 74v385" fill="none" opacity=".7" stroke="#b3b6b5" stroke-dasharray="4 6" stroke-width="1"></path>
 <g fill="none" stroke="#adb0aa" stroke-width="1.2" transform="matrix(1 .2 0 1 98 119)">
 <path d="M-19 0h-26m13-10v260m-12-10h25M-37 5l10-10m-10 250 10-10"></path>
-<path d="M0-3v-25m266 25v-25M-8-17h282M-5-12l10-10m256 10 10-10"></path>
+<path d="M0 360v46m266-46v46M-8 390h282M-5 395l10-10m256 10 10-10"></path>
 <g class="ps-dims">
-<text x="133" y="-11">2000 mm</text>
+<text x="133" y="396">2000 mm</text>
 <text transform="translate(-32 120) rotate(-90)" y="6">1800 mm</text>
 </g>
 </g><g class="ps-part" data-item="1" data-label="Obróbki nad oknami"> <g class="ps-metal" transform="matrix(1 .2 0 1 90 42)">
@@ -655,23 +659,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <path class="ps-fold" d="M54-26v18h270v-18zM0 22h270v12H0z"></path>
 <path class="ps-edge" d="M0 34h270l6-3H6zM270 22l54-30"></path>
 </g>
-<path class="ps-leader" d="M354 82 h105"></path>
-<circle cx="354" cy="82" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="73">01</text>
-<text class="ps-part-name" fill="currentColor" x="475" y="104">Obróbki nad oknami</text>
-<rect class="ps-hit" height="90" width="300" x="453" y="37"></rect>
+<path class="ps-leader" d="M354 119 h105"></path>
+<circle cx="354" cy="119" fill="currentColor" r="4"></circle> <text fill="currentColor" x="475" y="110">01</text>
+<text class="ps-part-name" fill="currentColor" x="475" y="141">Obróbki nad oknami</text>
+<rect class="ps-hit" height="90" width="300" x="453" y="74"></rect>
 </g><g class="ps-part" data-item="2" data-label="Okna z ramami"> <g transform="matrix(1 .2 0 1 98 119)">
 <path d="M0 0l38-22h266L266 0zM266 0l38-22v240l-38 22z" fill="#797974" stroke="#cbccc6"></path>
-<path d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"></path>
+<path class="ps-profile" d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"></path>
 <path d="M11 11h75v218H11zM99 11h156v218H99z" fill="url(#ps-section)" stroke="#d4d1c6" stroke-width="2"></path>
 <path d="M12 12h72L12 89zm88 0h146L100 163zm155 206-11 11H129L255 97z" fill="#ced4cf" opacity=".13"></path>
 <path d="M13 21l63 198M13 219L76 21" fill="none" opacity=".65" stroke="#c1d0d5" stroke-dasharray="3 5"></path>
 <path d="M9 176h80m-80 5h80M271-3v239m10-245v240m10-245v242" fill="none" stroke="#272b2c" stroke-width="2"></path>
+<g fill="none" opacity=".8" stroke="#d6e1de" stroke-width="1">
+<path d="M5 5h256v230H5zM91 5v230m4-230v230M14 14h69v211H14zM102 14h150v211H102z"></path>
+<path d="M255 146l-79 80m76-59-58 59m28-13 30-30" opacity=".62"></path>
+</g>
+<path d="M79 104h5v20h-5zM81 111H65v4h16" fill="#b9c3c0" stroke="#435152"></path>
 <path class="ps-ink ps-pane" d="M1 1h264v238H1z"></path>
 </g>
 <path class="ps-leader" d="M354 282 h105"></path>
-<circle cx="354" cy="282" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="273">02</text>
+<circle cx="354" cy="282" fill="currentColor" r="4"></circle> <text fill="currentColor" x="475" y="273">02</text>
 <text class="ps-part-name" fill="currentColor" x="475" y="304">Okna z ramami</text>
 <rect class="ps-hit" height="90" width="300" x="453" y="237"></rect>
 </g><g class="ps-part" data-item="3" data-label="Parapety aluminiowe"> <g class="ps-metal" transform="matrix(1 .2 0 1 79 430)">
@@ -679,11 +686,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <path class="ps-fold" d="M0 0h272v17H0zM66-42v-11h272v11z"></path>
 <path class="ps-edge" d="M0 0v-10l66-43v11zM272 0v-10l66-43v11zM0 17l-3 3h272l3-3z"></path>
 </g>
-<path class="ps-leader" d="M354 464 h105"></path>
-<circle cx="354" cy="464" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="455">03</text>
-<text class="ps-part-name" fill="currentColor" x="475" y="486">Parapety aluminiowe</text>
-<rect class="ps-hit" height="90" width="300" x="453" y="419"></rect>
+<path class="ps-leader" d="M354 480 h105"></path>
+<circle cx="354" cy="480" fill="currentColor" r="4"></circle> <text fill="currentColor" x="475" y="471">03</text>
+<text class="ps-part-name" fill="currentColor" x="475" y="502">Parapety aluminiowe</text>
+<rect class="ps-hit" height="90" width="300" x="453" y="435"></rect>
 </g></svg>
 </div>
 <div aria-hidden="true" class="ps-pick" hidden=""><span></span><b></b></div>
@@ -768,6 +774,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Na typowym detalu okna sprawdzamy, które elementy trzeba wycenić. Na każdej elewacji liczymy otwory. Każdy element mierzymy tylko raz. Łączną ilość w danej pozycji mnożymy przez cenę jednostkową.</p>
 <p>Porównujemy przedmiar z rysunkami i specyfikacją. Sprawdzamy ilości z modelu i mierzymy roboty pokazane tylko na rysunkach. Przy wycenie uwzględniamy uzgodnione ceny dostawców, stawki robocizny i narzuty wykonawcy.</p>
 <p>Możemy wykonać kontrolę gotowej wyceny, przygotować pełny kosztorys branżowy albo uzgodnić regularne wsparcie ofertowe. Przed rozpoczęciem potwierdzamy zakres, cenę i termin.</p>
+<p><a class="no-external" href="realizacje/przetarg-dwuetapowy.html">Jak przygotowaliśmy ofertę w przetargu dwuetapowym <span aria-hidden="true">↗</span></a></p>
 </div>
 </section>
 <section class="folio-section folio-muted">
@@ -1258,7 +1265,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
 <script src="./../js/scroll-effects.js"></script>
-<script src="./../js/language-switcher.js?v=20260906"></script>
+<script src="./../js/language-switcher.js?v=20261212c"></script>
 <!-- Praevius Logo in Navbar -->
 <script src="./../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->

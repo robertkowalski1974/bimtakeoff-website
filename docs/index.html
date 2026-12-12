@@ -85,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="./css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/utility.css?v=20261212b" rel="stylesheet"/>
-<script defer="" src="./js/home-nav.js?v=20261212b"></script>
+<script defer="" src="./js/home-nav.js?v=20261212c"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -221,10 +221,11 @@ function loadEnglishChat() {
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
     window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname.startsWith('/case-studies/') ||
     window.location.pathname === '/tender-winning.html' ||
     window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
+        var opening = document.querySelector('.takeoff-opening, .story-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -270,7 +271,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </script>
 <meta content="BIM Takeoff - Quantity Takeoffs and Priced Bills for Subcontractors" property="og:title"/>
 <meta content="Quantity takeoffs, priced bills and tender pricing for facade, drylining, firestopping, structural and masonry subcontractors. UK, Australia and Poland." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/index.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/index.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/index.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
@@ -344,6 +345,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <li class="nav-item">
 <a aria-current="page" class="nav-link active" href="./index.html">
 <span class="menu-text">Home</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./index.html#projects">
+<span class="menu-text">Case studies</span></a>
 </li>
 <li class="nav-item dropdown">
 <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-services" role="button">
@@ -535,9 +540,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </header>
 <link href="css/home-consent.css" rel="stylesheet"/>
 <link href="css/practice.css" rel="stylesheet"/>
+<link href="css/case-studies.css" rel="stylesheet"/>
 <div class="home-shortcuts">
 <a class="no-external" href="#example">Sample takeoff</a>
-<a class="no-external" href="#case">Projects</a>
+<a class="no-external" href="#projects">Projects</a>
 <a class="no-external" href="#services">Services</a>
 <a class="no-external" href="#practice">Practice</a>
 <a class="ask cta-primary no-external" href="contact.html">Send drawings <i aria-hidden="true">↗</i></a>
@@ -694,29 +700,48 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="practice-copy">
 <div class="micro slash">Robert Kowalski   /   Construction Estimator</div>
 <h2>I measure the work. When you call about a rate, you speak to me.</h2>
-<p>I’ve spent 20 years measuring and pricing construction work in the UK, Australia and Poland. I check every quantity against the drawings and explain any assumptions in the bill.</p>
+<p>I’ve spent 20 years measuring and pricing construction work in the UK, Australia and Poland. For 15 of those years, I’ve helped the same UK contractor price tenders and plan the cost of façade repairs.</p>
 <a class="paper-link no-external" href="contact.html">Discuss your tender ↗</a>
 </div>
 </section>
-<section class="home-section work">
-<div class="micro slash">Other projects</div>
-<h2>Tender packages</h2>
-<article>
-<div>Drylining and screed</div>
-<h3>£7m package, residential tower, central London</h3>
-<p>Partitions, linings and MF ceilings measured by wall type from the GA plans; screed by zone. Bill in the subcontractor's own format.</p>
-</article>
-<article>
-<div>Facade remediation · Gateway 2</div>
-<h3>£15m package, Birmingham</h3>
-<p>Scope and cost from the FRAEW report and survey drawings, priced with access and phasing for the Gateway 2 submission.</p>
-</article>
-<article>
-<div>Structural · Australia</div>
-<h3>AUD 26m defence project, nine buildings</h3>
-<p>Formwork, reinforcement and concrete by element from the structural set, priced in the contractor's schedule format.</p>
-</article>
-<p class="note">We keep tender information confidential.</p>
+<section aria-labelledby="projects-title" class="home-section portfolio" id="projects">
+<div class="micro slash">Selected work</div>
+<div class="portfolio-heading">
+<h2 id="projects-title">Inside three projects<span>.</span></h2>
+<p>These are real commissions. We use a fictional building, documents and figures to protect our clients.</p>
+</div>
+<div class="portfolio-grid">
+<a class="no-external project-link" href="case-studies/two-stage-tender.html">
+<div class="project-image">
+<img alt="" height="1024" loading="lazy" src="images/courtyard-elevation.webp" width="1536"/>
+</div>
+<span class="micro"><b>01</b>   /   Two-stage tender</span>
+<h3>A bid before the design was final</h3>
+<p>We separated design fees from construction costs. The contractor won the tender.</p>
+<span class="project-more">Explore the tender <i aria-hidden="true">↗</i></span>
+</a>
+<a class="no-external project-link" href="case-studies/bsr-document-check.html">
+<div class="project-image">
+<div aria-hidden="true" class="file-preview">
+<span><b>File A   /   R07</b><em>Panel test</em><mark>TX-314</mark></span>
+<span><b>File B   /   R07</b><em>Panel test</em><mark>TX-341</mark></span>
+</div>
+</div>
+<span class="micro"><b>02</b>   /   BSR response</span>
+<h3>One revision, two reports</h3>
+<p>We caught a conflicting test reference and missing attachments before the response reached the regulator.</p>
+<span class="project-more">Compare the files <i aria-hidden="true">↗</i></span>
+</a>
+<a class="no-external project-link" href="case-studies/bathroom-takeoff.html">
+<div class="project-image">
+<img alt="" height="454" loading="lazy" src="images/details/room-types.svg" width="536"/>
+</div>
+<span class="micro"><b>03</b>   /   Waterproofing takeoff</span>
+<h3>Right count, wrong bathroom</h3>
+<p>The subcontractor corrected the room schedule before using it to price the waterproofing.</p>
+<span class="project-more">Check the takeoff <i aria-hidden="true">↗</i></span>
+</a>
+</div>
 </section>
 <section class="home-section pair" id="process">
 <div>
@@ -1186,7 +1211,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
 <script src="./js/scroll-effects.js"></script>
-<script src="./js/language-switcher.js?v=20260906"></script>
+<script src="./js/language-switcher.js?v=20261212c"></script>
 <!-- Polish Navbar Translation (activated only on /pl/ pages) -->
 <!-- Praevius Logo in Navbar -->
 <script src="./js/praevius-navbar.js"></script>

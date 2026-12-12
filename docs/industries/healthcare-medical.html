@@ -84,7 +84,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js?v=20261212b"></script>
+<script defer="" src="../js/home-nav.js?v=20261212c"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -220,10 +220,11 @@ function loadEnglishChat() {
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
     window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname.startsWith('/case-studies/') ||
     window.location.pathname === '/tender-winning.html' ||
     window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
+        var opening = document.querySelector('.takeoff-opening, .story-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -269,7 +270,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </script>
 <meta content="BIM Takeoff - Healthcare &amp; Medical Cost Estimation | Hospital BIM 5D" property="og:title"/>
 <meta content="Construction quantity takeoffs and cost estimates for hospitals, clinics and healthcare refurbishments, with room and phase breakdowns." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/industries/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/industries/healthcare-medical.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/branze/obiekty-medyczne.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/industries/healthcare-medical.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
@@ -336,6 +337,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <li class="nav-item">
 <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../index.html#projects">
+<span class="menu-text">Case studies</span></a>
 </li>
 <li class="nav-item dropdown">
 <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-services" role="button">
@@ -1013,7 +1018,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
 <script src="../js/scroll-effects.js"></script>
-<script src="../js/language-switcher.js?v=20260906"></script>
+<script src="../js/language-switcher.js?v=20261212c"></script>
 <!-- Polish Navbar Translation (activated only on /pl/ pages) -->
 <!-- Praevius Logo in Navbar -->
 <script src="../js/praevius-navbar.js"></script>

@@ -1,5 +1,16 @@
 // All quantities and prices are already present in the static Quarto output.
 (() => {
+  // The text labels are native radio controls. The diagram is a larger pointer target.
+  const rate = document.querySelector('.ps-rate');
+  if (rate && CSS.supports('selector(:has(input:checked))')) {
+    rate.querySelectorAll('.ps-part').forEach(part => {
+      part.addEventListener('click', () => {
+        rate.querySelector('input[value="' + part.dataset.item + '"]').click();
+      });
+    });
+    rate.classList.add('can-pick');
+  }
+
   const demo = document.querySelector('.ps-bill');
   if (!demo) return;
   const one = selector => demo.querySelector(selector);

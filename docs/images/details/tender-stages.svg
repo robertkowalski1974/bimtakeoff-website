@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <!-- Aligned to the joints of the courtyard elevation. Only the blind wall changes. -->
+  <defs>
+    <pattern id="diagonal" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M1 0V14" stroke="#ffb143" stroke-width="2"/>
+    </pattern>
+    <pattern id="boards" x="355" y="68" width="90" height="62.5" patternUnits="userSpaceOnUse">
+      <path d="M0 0H90V62.5H0Z" fill="#e1dfd0" stroke="#7d8179" stroke-width=".75"/>
+      <path d="M0 1H90M0 32H90M45 32V62" fill="none" stroke="#afa997"/>
+      <path d="M0 30H90M0 33H90" stroke="white" opacity=".8"/>
+      <g fill="#e4e6dc" stroke="#757a70" stroke-width=".8">
+        <circle cx="18" cy="15" r="2"/><circle cx="73" cy="15" r="2"/>
+        <circle cx="43" cy="48" r="2"/>
+      </g>
+    </pattern>
+    <pattern id="rails" x="354" y="68" width="33.9" height="62.5" patternUnits="userSpaceOnUse">
+      <path d="M1 0H12L10 62.5H1Z" fill="#413c35" opacity=".13"/>
+      <path d="M4 0H8V62.5H4Z" fill="#34454c"/>
+      <path d="M6 0V62.5" stroke="#fbfcf4" stroke-width="1.5"/>
+      <path d="M7 7H15V15H7ZM7 46H15V54H7Z" stroke="#495257" fill="#b9c3c4" stroke-width=".9"/>
+      <path d="M10 10H12M10 49H12" stroke="#495257" stroke-width="2.5"/>
+    </pattern>
+    <linearGradient id="light" x1="0" x2="1" y1=".5" y2=".31">
+      <stop stop-color="#272627" stop-opacity=".6"/>
+      <stop offset=".46" stop-color="#a9a092" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ffce80" stop-opacity=".23"/>
+    </linearGradient>
+    <linearGradient id="satin" x1="0" x2=".95" y1=".15" y2=".64">
+      <stop stop-color="#676a6a"/>
+      <stop offset=".21" stop-color="#999991"/>
+      <stop offset=".4" stop-color="#b1ae9e"/>
+      <stop offset=".68" stop-color="#cec2ac"/>
+      <stop offset=".84" stop-color="#ebd5af"/>
+      <stop offset="1" stop-color="#f8eaca"/>
+    </linearGradient>
+    <pattern id="folds" x="355" y="68" width="11.25" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 0H4V34H0Z" fill="#262b2c" opacity=".32"/>
+      <path d="M4 0V34" stroke="#fff9ed" stroke-width="1.3" opacity=".72"/>
+      <path d="M.6 0V34" stroke="#303533" opacity=".66"/>
+    </pattern>
+    <path id="wall" d="M355 68H897V443H355Z"/>
+    <path id="joints" d="M355 198.5H897M355 314H897M494.5 68V443M628.5 68V443M761.5 68V443"/>
+    <g id="measure">
+      <path d="M355 94V68H381M871 68H897V94M897 417V443H871M381 443H355V417" stroke="#fffdf3" stroke-width="3.5" fill="none"/>
+      <path d="M494.5 198.5H628.5V314H494.5Z" fill="url(#diagonal)" stroke="#ffad2e" stroke-width="3"/>
+    </g>
+    <g id="exposed">
+      <use href="#wall" fill="url(#boards)"/>
+      <use href="#wall" fill="url(#rails)"/>
+      <use href="#wall" fill="url(#light)" stroke="#323b39" stroke-width="3"/>
+      <path d="M355 197H897M355 313H897" stroke="#343e3b" stroke-width="5"/>
+      <path d="M355 195H897M355 311H897" stroke="#fff" stroke-width="1.2"/>
+      <use href="#joints" stroke="#ffc375" stroke-dasharray="6 4" stroke-width="1.8"/>
+    </g>
+    <g id="reclad">
+      <use href="#wall" fill="url(#satin)"/>
+      <path d="M355 68H495V198H355ZM495 198H628V314H495ZM628 68H761V198H628ZM761 314H897V443H761Z" fill="#ffffdc" opacity=".13"/>
+      <path d="M355 314H628V443H355ZM761 68H897V198H761ZM628 198H761V314H628Z" fill="#564c41" opacity=".09"/>
+      <use href="#wall" fill="url(#folds)" stroke="#372f28" stroke-width="2"/>
+      <use href="#joints" stroke="#fff8d8" stroke-opacity=".85" stroke-width="2.5" y="1.5"/>
+      <use href="#joints" stroke="#292827" stroke-width="2.5"/>
+      <path d="M355 69H897M895 69V441" stroke="#fff3cd" fill="none"/>
+    </g>
+  </defs>
+  <use href="#exposed"/>
+</svg>

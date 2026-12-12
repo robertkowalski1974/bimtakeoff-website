@@ -84,7 +84,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="../css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="../css/utility.css?v=20261212b" rel="stylesheet"/>
-<script defer="" src="../js/home-nav.js?v=20261212b"></script>
+<script defer="" src="../js/home-nav.js?v=20261212c"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -220,10 +220,11 @@ function loadEnglishChat() {
 
 if (window.location.pathname === '/' || window.location.pathname === '/index.html' ||
     window.location.pathname === '/services/automated-quantity-takeoff.html' ||
+    window.location.pathname.startsWith('/case-studies/') ||
     window.location.pathname === '/tender-winning.html' ||
     window.location.pathname === '/services/cost-estimation-budget-planning.html') {
     window.addEventListener('bimtakeoff:consent-ready', function () {
-        var opening = document.querySelector('.takeoff-opening, #wall-example, #priced-scope, #rate-example');
+        var opening = document.querySelector('.takeoff-opening, .story-opening, #wall-example, #priced-scope, #rate-example');
         var narrow = window.matchMedia('(max-width: 900px)');
 
         function loadChatWhenPastOpening() {
@@ -269,66 +270,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </script>
 <meta content="BIM Takeoff - Cost Estimation &amp; Budget Planning | 5D BIM Services" property="og:title"/>
 <meta content="Cost estimation and budget planning for construction projects, measured from your BIM model or drawings and priced per package." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/services/images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="en_GB" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/services/cost-estimation-budget-planning.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/uslugi/kosztorysowanie-i-planowanie-budzetu.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/services/cost-estimation-budget-planning.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Do you need a model?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A coordinated model can support measurement. We can also prepare an estimate from issued drawings and specifications."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you show accuracy as the design develops?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We set out which work has been measured, which elements are provisional and which decisions could change the budget."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you price a tender return?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We can prepare a priced bill in the format required for the tender and provide the qualifications and queries that support it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you pick up an estimate during construction?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Send the agreed budget, current package values and variations so we can reconcile the starting position."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use the cost plan in my existing system?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We deliver in Excel and can agree a field mapping or export format for the target system at the start."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How is the fee set?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We quote per agreed package before starting."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
@@ -395,6 +340,10 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <li class="nav-item">
 <a class="nav-link" href="../index.html">
 <span class="menu-text">Home</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="../index.html#projects">
+<span class="menu-text">Case studies</span></a>
 </li>
 <li class="nav-item dropdown">
 <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-services" role="button">
@@ -585,19 +534,114 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </div>
 </header>
 <link href="../css/priced-example.css" rel="stylesheet"/>
-<div class="folio">
-<header class="folio-opening art-cost">
-<div class="folio-copy">
-<div class="micro slash">Estimating</div>
+<div class="folio estimating">
+<header class="cost-intro folio-copy">
+<div>
+<div class="micro slash">Cost estimating</div>
 <h1>Construction cost estimating and budget planning<span>.</span></h1>
-<p>A cost plan built from measured quantities, package rates and explicit allowances, so you can explain the budget and track what moves it.</p>
+</div>
+<div>
+<p>One window detail gives three bill items. See how we measure and price materials and labour for 24 windows.</p>
 <div class="folio-actions">
-<a class="cta-primary no-external" href="../contact.html">Discuss a cost plan <i aria-hidden="true">↗</i></a>
+<a class="cta-primary no-external" href="../contact.html">Discuss a quote <i aria-hidden="true">↗</i></a>
 <a class="folio-link no-external" href="../contact.html#sample">Free sample takeoff</a>
 </div>
 </div>
-<div aria-hidden="true" class="folio-art"></div>
 </header>
+<section aria-labelledby="ps-title" class="ps-demo ps-rate" id="rate-example" tabindex="-1">
+<div class="ps-stage">
+<h2 class="micro slash" id="ps-title">Select a part of the window</h2>
+<fieldset class="ps-views">
+<legend class="visually-hidden">Bill item</legend>
+<svg aria-label="Window detail" class="ps-detail" role="group" viewbox="0 0 760 580">
+<defs>
+<lineargradient id="ps-section" x2=".95" y2="1">
+<stop class="ps-sky" stop-color="#1b272d"></stop><stop class="ps-horizon" offset=".58" stop-color="#62747b"></stop><stop class="ps-ground" offset="1" stop-color="#364349"></stop>
+</lineargradient>
+</defs>
+<path d="M94 41v382M363 94v396M151 20v369M418 74v385" fill="none" opacity=".7" stroke="#b3b6b5" stroke-dasharray="4 6" stroke-width="1"></path>
+<g fill="none" stroke="#adb0aa" stroke-width="1.2" transform="matrix(1 .2 0 1 98 119)">
+<path d="M-19 0h-26m13-10v260m-12-10h25M-37 5l10-10m-10 250 10-10"></path>
+<path d="M0 360v46m266-46v46M-8 390h282M-5 395l10-10m256 10 10-10"></path>
+<g class="ps-dims">
+<text x="133" y="396">2000 mm</text>
+<text transform="translate(-32 120) rotate(-90)" y="6">1800 mm</text>
+</g>
+</g><g class="ps-part" data-item="1" data-label="Head flashings"> <g class="ps-metal" transform="matrix(1 .2 0 1 90 42)">
+<path d="M0 22l54-30v-18l270 0v18l-54 30z"></path>
+<path class="ps-fold" d="M54-26v18h270v-18zM0 22h270v12H0z"></path>
+<path class="ps-edge" d="M0 34h270l6-3H6zM270 22l54-30"></path>
+</g>
+<path class="ps-leader" d="M354 119 h105"></path>
+<circle cx="354" cy="119" fill="currentColor" r="4"></circle>
+</g><g class="ps-part" data-item="2" data-label="Window units"> <g transform="matrix(1 .2 0 1 98 119)">
+<path d="M0 0l38-22h266L266 0zM266 0l38-22v240l-38 22z" fill="#797974" stroke="#cbccc6"></path>
+<path class="ps-profile" d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"></path>
+<path d="M11 11h75v218H11zM99 11h156v218H99z" fill="url(#ps-section)" stroke="#d4d1c6" stroke-width="2"></path>
+<path d="M12 12h72L12 89zm88 0h146L100 163zm155 206-11 11H129L255 97z" fill="#ced4cf" opacity=".13"></path>
+<path d="M13 21l63 198M13 219L76 21" fill="none" opacity=".65" stroke="#c1d0d5" stroke-dasharray="3 5"></path>
+<path d="M9 176h80m-80 5h80M271-3v239m10-245v240m10-245v242" fill="none" stroke="#272b2c" stroke-width="2"></path>
+<g fill="none" opacity=".8" stroke="#d6e1de" stroke-width="1">
+<path d="M5 5h256v230H5zM91 5v230m4-230v230M14 14h69v211H14zM102 14h150v211H102z"></path>
+<path d="M255 146l-79 80m76-59-58 59m28-13 30-30" opacity=".62"></path>
+</g>
+<path d="M79 104h5v20h-5zM81 111H65v4h16" fill="#b9c3c0" stroke="#435152"></path>
+<path class="ps-ink ps-pane" d="M1 1h264v238H1z"></path>
+</g>
+<path class="ps-leader" d="M354 282 h105"></path>
+<circle cx="354" cy="282" fill="currentColor" r="4"></circle>
+</g><g class="ps-part" data-item="3" data-label="Aluminium sills"> <g class="ps-metal" transform="matrix(1 .2 0 1 79 430)">
+<path d="M0 0l66-42h272L272 0z"></path>
+<path class="ps-fold" d="M0 0h272v17H0zM66-42v-11h272v11z"></path>
+<path class="ps-edge" d="M0 0v-10l66-43v11zM272 0v-10l66-43v11zM0 17l-3 3h272l3-3z"></path>
+</g>
+<path class="ps-leader" d="M354 480 h105"></path>
+<circle cx="354" cy="480" fill="currentColor" r="4"></circle>
+</g></svg><label class="ps-choice"><input checked="" name="component" type="radio" value="1"/>
+<span><b>01 · 48.00 m</b>Head flashings</span></label><label class="ps-choice"><input name="component" type="radio" value="2"/>
+<span><b>02 · 86.40 m²</b>Window units</span></label><label class="ps-choice"><input name="component" type="radio" value="3"/>
+<span><b>03 · 24 nr</b>Aluminium sills</span></label>
+</fieldset>
+<div class="ps-elevations"><span>South 15   +   East 9</span><strong>24 openings</strong></div>
+</div>
+<div class="ps-paper">
+<div class="micro slash">Sample estimate   /   GBP</div>
+<div aria-atomic="true" class="ps-lines" role="status"> <div class="ps-calculation" data-item="1">
+<h3>01   Head flashings</h3>
+<p class="ps-basis">24 × 2.00 m = 48.00 m</p>
+<p class="ps-scope">Folded aluminium across the head of each opening. No allowance for side returns.</p>
+<dl>
+<div><dt>Materials</dt><dd>£24.00/m</dd></div>
+<div><dt>Labour</dt><dd>£16.00/m</dd></div>
+<div><dt>Unit rate</dt><dd>£40.00/m</dd></div>
+</dl>
+<div class="ps-result"><span>48.00 m × £40.00/m</span><strong>£1,920.00</strong></div>
+</div> <div class="ps-calculation" data-item="2">
+<h3>02   Window units</h3>
+<p class="ps-basis">24 × 2.00 m × 1.80 m = 86.40 m²</p>
+<p class="ps-scope">Frame and glass by opening area. Flashings and sills have separate bill items.</p>
+<dl>
+<div><dt>Materials</dt><dd>£180.00/m²</dd></div>
+<div><dt>Labour</dt><dd>£45.00/m²</dd></div>
+<div><dt>Unit rate</dt><dd>£225.00/m²</dd></div>
+</dl>
+<div class="ps-result"><span>86.40 m² × £225.00/m²</span><strong>£19,440.00</strong></div>
+</div> <div class="ps-calculation" data-item="3">
+<h3>03   Aluminium sills</h3>
+<p class="ps-basis">24 × 1 sill = 24 nr</p>
+<p class="ps-scope">One complete aluminium sill per opening, including both end caps.</p>
+<dl>
+<div><dt>Materials</dt><dd>£50.00/nr</dd></div>
+<div><dt>Labour</dt><dd>£20.00/nr</dd></div>
+<div><dt>Unit rate</dt><dd>£70.00/nr</dd></div>
+</dl>
+<div class="ps-result"><span>24 nr × £70.00/nr</span><strong>£1,680.00</strong></div>
+</div></div>
+<p class="ps-note">The drawings, quantities and prices are fictional. Rates exclude waste, overheads, profit and VAT.</p>
+<a class="folio-link no-external" href="../tender-winning.html#priced-scope">Check the quantities on both elevations <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+<script defer="" src="../js/priced-example.js"></script>
 <section class="folio-section">
 <div>
 <span aria-hidden="true" id="the-cost-of-outdated-estimation-methods"></span>
@@ -622,90 +666,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div>
 <p>At concept stage, we organise the estimate by element, show the information behind each allowance and identify the items that need design development. As the drawings or model develop, those allowances can become measured, priced packages.</p>
 <p>For tendering, we work to the contractor’s package structure or issued bill. We distinguish measured work, supplier quotations, preliminaries and project risk, and record the basis of each rate or allowance. We can work from 2D drawings, an IFC or Revit model, or a combination.</p>
-</div>
-</section>
-<section aria-labelledby="ps-title" class="ps-demo ps-rate" id="rate-example" tabindex="-1">
-<div class="ps-stage">
-<div class="ps-stamp">Fictional project</div>
-<div class="ps-views"><svg aria-label="Window detail" class="ps-detail" role="group" viewbox="0 0 760 530">
-<defs>
-<lineargradient id="ps-section" x2=".95" y2="1">
-<stop stop-color="#1b272d"></stop><stop offset=".58" stop-color="#62747b"></stop><stop offset="1" stop-color="#364349"></stop>
-</lineargradient>
-</defs>
-<path d="M94 41v382M363 94v396M151 20v369M418 74v385" opacity=".7" stroke="#b3b6b5" stroke-dasharray="4 6" stroke-width="1"></path>
-<g fill="none" stroke="#adb0aa" stroke-width="1.2" transform="matrix(1 .2 0 1 98 119)">
-<path d="M-19 0h-26m13-10v260m-12-10h25M-37 5l10-10m-10 250 10-10"></path>
-<path d="M0-3v-25m266 25v-25M-8-17h282M-5-12l10-10m256 10 10-10"></path>
-<g class="ps-dims">
-<text x="133" y="-11">2000 mm</text>
-<text transform="translate(-32 120) rotate(-90)" y="6">1800 mm</text>
-</g>
-</g><g class="ps-part" data-item="1" data-label="Head flashings"> <g class="ps-metal" transform="matrix(1 .2 0 1 90 42)">
-<path d="M0 22l54-30v-18l270 0v18l-54 30z"></path>
-<path class="ps-fold" d="M54-26v18h270v-18zM0 22h270v12H0z"></path>
-<path class="ps-edge" d="M0 34h270l6-3H6zM270 22l54-30"></path>
-</g>
-<path class="ps-leader" d="M354 82 h105"></path>
-<circle cx="354" cy="82" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="73">01</text>
-<text class="ps-part-name" fill="currentColor" x="475" y="104">Head flashings</text>
-<rect class="ps-hit" height="90" width="300" x="453" y="37"></rect>
-</g><g class="ps-part" data-item="2" data-label="Window units"> <g transform="matrix(1 .2 0 1 98 119)">
-<path d="M0 0l38-22h266L266 0zM266 0l38-22v240l-38 22z" fill="#797974" stroke="#cbccc6"></path>
-<path d="M0 0h266v240H0z" fill="#2f3231" stroke="#d4d1c6" stroke-width="2"></path>
-<path d="M11 11h75v218H11zM99 11h156v218H99z" fill="url(#ps-section)" stroke="#d4d1c6" stroke-width="2"></path>
-<path d="M12 12h72L12 89zm88 0h146L100 163zm155 206-11 11H129L255 97z" fill="#ced4cf" opacity=".13"></path>
-<path d="M13 21l63 198M13 219L76 21" fill="none" opacity=".65" stroke="#c1d0d5" stroke-dasharray="3 5"></path>
-<path d="M9 176h80m-80 5h80M271-3v239m10-245v240m10-245v242" fill="none" stroke="#272b2c" stroke-width="2"></path>
-<path class="ps-ink ps-pane" d="M1 1h264v238H1z"></path>
-</g>
-<path class="ps-leader" d="M354 282 h105"></path>
-<circle cx="354" cy="282" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="273">02</text>
-<text class="ps-part-name" fill="currentColor" x="475" y="304">Window units</text>
-<rect class="ps-hit" height="90" width="300" x="453" y="237"></rect>
-</g><g class="ps-part" data-item="3" data-label="Aluminium sills"> <g class="ps-metal" transform="matrix(1 .2 0 1 79 430)">
-<path d="M0 0l66-42h272L272 0z"></path>
-<path class="ps-fold" d="M0 0h272v17H0zM66-42v-11h272v11z"></path>
-<path class="ps-edge" d="M0 0v-10l66-43v11zM272 0v-10l66-43v11zM0 17l-3 3h272l3-3z"></path>
-</g>
-<path class="ps-leader" d="M354 464 h105"></path>
-<circle cx="354" cy="464" fill="currentColor" r="4"></circle>
-<text fill="currentColor" x="475" y="455">03</text>
-<text class="ps-part-name" fill="currentColor" x="475" y="486">Aluminium sills</text>
-<rect class="ps-hit" height="90" width="300" x="453" y="419"></rect>
-</g></svg></div>
-</div>
-<div class="ps-paper">
-<div class="micro slash">Sample bill   /   GBP</div>
-<h2 id="ps-title">What’s in the rate<span>?</span></h2>
-<div class="ps-calculation" data-item="1">
-<h3>01   Head flashings</h3>
-<p class="ps-basis">24 × 2.00 m = 48.00 m</p>
-<p class="ps-scope">Folded aluminium across the head of each opening. No allowance for side returns.</p>
-<dl>
-<div><dt>Materials</dt><dd>£24.00/m</dd></div>
-<div><dt>Labour</dt><dd>£16.00/m</dd></div>
-<div><dt>Unit rate</dt><dd>£40.00/m</dd></div>
-</dl>
-<div class="ps-result"><span>48.00 m × £40.00/m</span><strong>£1,920.00</strong></div>
-</div>
-<p class="ps-note">The drawings, quantities and prices are fictional. Rates exclude waste, overheads, profit and VAT.</p>
-<a class="folio-link no-external" href="../tender-winning.html#priced-scope">Find the flashings on both elevations <span aria-hidden="true">↗</span></a>
-</div>
-</section>
-<section class="folio-section folio-muted">
-<div>
-<div class="micro slash">Worked example</div>
-<h2>Where a cost plan earns its detail</h2>
-<figure aria-hidden="true" class="folio-sketch art-cost figure"></figure>
-</div>
-<div>
-<p>A warehouse extension needs a dock leveller and a pit. We measure the pit concrete from the structural details and price the leveller from the equipment specification. The estimate shows each item under the relevant work package.</p>
-<blockquote class="blockquote">
-<p><strong>Scope question.</strong> Who supplies the pit edge angles and casts in the fixings? We identify the interfaces between the equipment quotation and the builders’ work package before the estimates are totalled.</p>
-</blockquote>
+<p><a class="no-external" href="../case-studies/two-stage-tender.html">How we priced a façade before the design was complete <span aria-hidden="true">↗</span></a></p>
 </div>
 </section>
 <section class="folio-section">
@@ -753,7 +714,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </details>
 </div>
 </section>
-<section class="folio-end">
+<section class="folio-end cost-contact">
 <div>
 <span aria-hidden="true" id="ready-to-get-started"></span>
 <span aria-hidden="true" id="need-help-now"></span>
@@ -1186,7 +1147,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
 <script src="../js/scroll-effects.js"></script>
-<script src="../js/language-switcher.js?v=20260906"></script>
+<script src="../js/language-switcher.js?v=20261212c"></script>
 <!-- Polish Navbar Translation (activated only on /pl/ pages) -->
 <!-- Praevius Logo in Navbar -->
 <script src="../js/praevius-navbar.js"></script>

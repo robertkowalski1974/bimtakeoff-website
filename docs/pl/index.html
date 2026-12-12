@@ -83,7 +83,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="./../css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="./../css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="./../css/utility.css?v=20261212b" rel="stylesheet"/>
-<script defer="" src="./../js/home-nav.js?v=20261212b"></script>
+<script defer="" src="./../js/home-nav.js?v=20261212c"></script>
 <!-- Google Consent Mode v2 defaults (denied until the visitor chooses) -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -200,7 +200,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 <meta content="BIM Takeoff - Przedmiary robót i kosztorysy ofertowe dla wykonawców" property="og:title"/>
 <meta content="Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia." property="og:description"/>
-<meta content="https://www.bimtakeoff.com/pl/../images/BIM TAKEOFF V2-2.jpg" property="og:image"/>
+<meta content="https://www.bimtakeoff.com/images/BIM%20TAKEOFF%20V2-2.jpg" property="og:image"/>
 <meta content="BIM Takeoff" property="og:site_name"/>
 <meta content="pl_PL" property="og:locale"/>
 <link href="https://www.bimtakeoff.com/index.html" hreflang="en-GB" rel="alternate"/><link href="https://www.bimtakeoff.com/pl/index.html" hreflang="pl" rel="alternate"/><link href="https://www.bimtakeoff.com/index.html" hreflang="x-default" rel="alternate"/><script type="application/ld+json">
@@ -274,6 +274,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li class="nav-item">
 <a aria-current="page" class="nav-link active" href="./index.html">
 <span class="menu-text">Strona główna</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="./index.html#projects">
+<span class="menu-text">Realizacje</span></a>
 </li>
 <li class="nav-item dropdown">
 <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="nav-menu-usługi" role="button">
@@ -461,9 +465,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 <link href="../css/home-consent.css" rel="stylesheet"/>
 <link href="../css/practice.css" rel="stylesheet"/>
+<link href="../css/case-studies.css" rel="stylesheet"/>
 <div class="home-shortcuts">
 <a class="no-external" href="#example">Przykład</a>
-<a class="no-external" href="#case">Realizacje</a>
+<a class="no-external" href="#projects">Realizacje</a>
 <a class="no-external" href="#services">Usługi</a>
 <a class="no-external" href="#practice">O mnie</a>
 <a class="ask cta-primary no-external" href="kontakt.html">Wyślij projekt <i aria-hidden="true">↗</i></a>
@@ -620,29 +625,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="practice-copy">
 <div class="micro slash">Robert Kowalski   /   Kosztorysant</div>
 <h2>Sam przygotowuję przedmiar. Gdy dzwonisz z pytaniem o stawkę, rozmawiasz ze mną.</h2>
-<p>Od 20 lat przygotowuję przedmiary i wyceny w Polsce, Wielkiej Brytanii i Australii. Każdą ilość sprawdzam na rysunkach i wyjaśniam przyjęte założenia.</p>
+<p>Od 20 lat przygotowuję przedmiary i wyceny w Polsce, Wielkiej Brytanii i Australii. Od 15 lat współpracuję z jednym z brytyjskich wykonawców. Przygotowuję dla niego oferty przetargowe i kosztorysy remontów elewacji.</p>
 <a class="paper-link no-external" href="kontakt.html">Porozmawiajmy o wycenie ↗</a>
 </div>
 </section>
-<section class="home-section work">
-<div class="micro slash">Pozostałe realizacje</div>
-<h2>Pakiety ofertowe</h2>
-<article>
-<div>Sucha zabudowa i wylewki</div>
-<h3>Pakiet 7 mln GBP, wieżowiec mieszkalny, centrum Londynu</h3>
-<p>Ściany działowe, okładziny i sufity według typów przegród z rzutów; wylewki według stref. Przedmiar w formacie podwykonawcy.</p>
-</article>
-<article>
-<div>Remediacja elewacji · Gateway 2</div>
-<h3>Pakiet 15 mln GBP, Birmingham</h3>
-<p>Zakres i koszt z raportu FRAEW i inwentaryzacji, z dostępem i etapowaniem do wniosku Gateway 2 (brytyjski nadzór budowlany dla budynków wysokiego ryzyka).</p>
-</article>
-<article>
-<div>Konstrukcja · Australia</div>
-<h3>Projekt dla resortu obrony, 26 mln AUD, dziewięć budynków</h3>
-<p>Deskowanie, zbrojenie i beton według elementów z projektu konstrukcji, wycenione w formacie zestawienia wykonawcy.</p>
-</article>
-<p class="note">Zachowujemy poufność danych przetargowych.</p>
+<section aria-labelledby="projects-title" class="home-section portfolio" id="projects">
+<div class="micro slash">Realizacje</div>
+<div class="portfolio-heading">
+<h2 id="projects-title">Trzy zlecenia od środka<span>.</span></h2>
+<p>Opisujemy rzeczywiste zlecenia bez nazw klientów. Budynek, dokumenty i liczby w przykładach są fikcyjne.</p>
+</div>
+<div class="portfolio-grid">
+<a class="no-external project-link" href="realizacje/przetarg-dwuetapowy.html">
+<div class="project-image">
+<img alt="" height="1024" loading="lazy" src="../images/courtyard-elevation.webp" width="1536"/>
+</div>
+<span class="micro"><b>01</b>   /   Przetarg dwuetapowy</span>
+<h3>Oferta przed ukończeniem projektu</h3>
+<p>Oddzieliliśmy koszty projektowania od kosztów robót. Wykonawca wygrał przetarg.</p>
+<span class="project-more">Zobacz wycenę <i aria-hidden="true">↗</i></span>
+</a>
+<a class="no-external project-link" href="realizacje/kontrola-dokumentacji-bsr.html">
+<div class="project-image">
+<div aria-hidden="true" class="file-preview">
+<span><b>Plik A   /   R07</b><em>Badanie płyty</em><mark>TX-314</mark></span>
+<span><b>Plik B   /   R07</b><em>Badanie płyty</em><mark>TX-341</mark></span>
+</div>
+</div>
+<span class="micro"><b>02</b>   /   Odpowiedź dla BSR</span>
+<h3>Jedna rewizja, dwa różne raporty</h3>
+<p>Przed wysyłką wykryliśmy błędny numer badania oraz brakujące załączniki.</p>
+<span class="project-more">Porównaj pliki <i aria-hidden="true">↗</i></span>
+</a>
+<a class="no-external project-link" href="realizacje/przedmiar-lazienek.html">
+<div class="project-image">
+<img alt="" height="454" loading="lazy" src="../images/details/room-types.svg" width="536"/>
+</div>
+<span class="micro"><b>03</b>   /   Przedmiar hydroizolacji</span>
+<h3>Prawidłowa liczba, błędny typ łazienki</h3>
+<p>Podwykonawca poprawił zestawienie pomieszczeń przed wyceną hydroizolacji.</p>
+<span class="project-more">Sprawdź przedmiar <i aria-hidden="true">↗</i></span>
+</a>
+</div>
 </section>
 <section class="home-section pair" id="process">
 <div>
@@ -1112,7 +1136,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <!-- End Google Tag Manager (noscript) -->
 <!-- Scroll Effects & Animations -->
 <script src="./../js/scroll-effects.js"></script>
-<script src="./../js/language-switcher.js?v=20260906"></script>
+<script src="./../js/language-switcher.js?v=20261212c"></script>
 <!-- Praevius Logo in Navbar -->
 <script src="./../js/praevius-navbar.js"></script>
 <!-- Engagement Tracking (contact_intent, cta_click, outbound_click, language_switch) -->
