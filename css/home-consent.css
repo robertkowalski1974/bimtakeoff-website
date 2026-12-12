@@ -1,0 +1,79 @@
+#bimtakeoff-consent-banner.bimtakeoff-consent-opening {
+  position: static;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+  padding: 8px clamp(12px, 4vw, 48px);
+  border-radius: 0;
+  background: #f0f0f0;
+  color: #2c2c2c;
+  box-shadow: none;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-inner {
+  max-width: 1280px;
+  margin-inline: auto;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px 16px;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-text {
+  flex: 1 1 24rem;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-actions {
+  max-width: 100%;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-btn {
+  min-height: 44px;
+  width: auto;
+  white-space: normal;
+  background: #fff;
+  color: #2c2c2c;
+  border: 1px solid #757575;
+  border-radius: 2px;
+  padding: 6px 10px;
+  font-size: 0.8125rem;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-text,
+.bimtakeoff-consent-opening .bimtakeoff-consent-text a {
+  color: inherit;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-btn:hover {
+  background: #2c2c2c;
+  color: #fff;
+}
+
+.bimtakeoff-consent-opening .bimtakeoff-consent-btn:focus-visible {
+  outline: 2px solid #2c2c2c;
+}
+
+@media (max-width: 600px) {
+  .bimtakeoff-consent-opening .bimtakeoff-consent-inner {
+    align-items: stretch;
+  }
+
+  .bimtakeoff-consent-opening .bimtakeoff-consent-text {
+    flex-basis: 100%;
+  }
+
+  .bimtakeoff-consent-opening .bimtakeoff-consent-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    width: 100%;
+  }
+  .bimtakeoff-consent-opening .bimtakeoff-consent-btn {
+    padding: 4px;
+    line-height: 1.3;
+  }
+}

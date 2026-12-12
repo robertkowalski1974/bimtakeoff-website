@@ -132,7 +132,7 @@
     var wrapper = document.createElement('div');
     wrapper.id = 'bimtakeoff-consent-banner';
     wrapper.setAttribute('role', 'dialog');
-    wrapper.setAttribute('aria-label', pl ? 'Ustawienia plikow cookie' : 'Cookie settings');
+    wrapper.setAttribute('aria-label', pl ? 'Ustawienia plików cookie' : 'Cookie settings');
     wrapper.hidden = true;
 
     var inner = document.createElement('div');
@@ -151,7 +151,7 @@
       var consent = writeConsent(true, true);
       applyConsent(consent);
       pushBannerEvent('consent_accept_all');
-      hideBanner();
+      finishConsent();
     });
 
     var essentialBtn = document.createElement('button');
@@ -162,7 +162,7 @@
       var consent = writeConsent(false, false);
       applyConsent(consent);
       pushBannerEvent('consent_essential_only');
-      hideBanner();
+      finishConsent();
     });
 
     actions.appendChild(acceptBtn);
@@ -176,22 +176,37 @@
     return wrapper;
   }
 
-  function showBanner() {
+  function showBanner(initialVisit) {
     if (!banner) banner = buildBanner();
+
+    var opening = initialVisit && document.querySelector('.takeoff-opening');
+    var header = opening && document.getElementById('quarto-header');
+    if (header) {
+      banner.classList.add('bimtakeoff-consent-opening');
+      banner.setAttribute('role', 'region');
+      header.after(banner);
+    } else if (banner.classList.contains('bimtakeoff-consent-opening')) {
+      banner.classList.remove('bimtakeoff-consent-opening');
+      banner.setAttribute('role', 'dialog');
+      document.body.appendChild(banner);
+    }
+
     banner.hidden = false;
   }
 
-  function hideBanner() {
+  function finishConsent() {
     if (banner) banner.hidden = true;
+    window.dispatchEvent(new Event('bimtakeoff:consent-ready'));
   }
 
   function init() {
     var stored = readConsent();
     if (stored) {
       applyConsent(stored);
+      finishConsent();
       return;
     }
-    showBanner();
+    showBanner(true);
   }
 
   if (document.readyState === 'loading') {

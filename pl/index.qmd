@@ -2,279 +2,195 @@
 title: "Przedmiary robót i kosztorysy ofertowe dla wykonawców"
 description: "Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia."
 page-layout: full
+author-meta: Robert Kowalski
 ---
 
-::: {.hero-section .hero-readable}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/home-consent.css">
+<div class="home-shortcuts">
+  <a class="no-external" href="#example">Przykład</a>
+  <a class="no-external" href="#services">Usługi</a>
+  <a class="no-external" href="#practice">O mnie</a>
+  <a class="ask cta-primary no-external" href="kontakt.html">Wyślij projekt <i aria-hidden="true">↗</i></a>
 </div>
+<script src="../js/home-nav.js"></script>
 
-::: {.container}
-::: {.hero-title}
-<br>
+<div class="cutaway">
+<div class="takeoff-opening">
+  <section class="scene" aria-labelledby="home-title">
+    <div class="copy">
+      <div class="micro slash">Kosztorysowanie dla wykonawców</div>
+      <h1 id="home-title">Co obejmuje <br>przedmiar<span>?</span></h1>
+      <p>Przygotowujemy przedmiary i kosztorysy ofertowe. Zobacz, jak z jednego modułu elewacji powstają cztery pozycje przedmiaru.</p>
+      <a class="action cta-primary no-external" href="#example">Zobacz przedmiar <i aria-hidden="true">↘</i></a>
+    </div>
+    <div class="model">
+      <img class="visual" src="../images/facade-cutaway.webp" alt="Przekrój poglądowy budynku. Pomarańczowy kolor oznacza przykładowy moduł elewacji." width="1536" height="1024" loading="eager" fetchpriority="high">
+      <a class="pin cta-secondary no-external" href="#example"><b aria-hidden="true">+</b><span>Moduł F01 <small>21,60 m²</small></span></a>
+    </div>
+    <div class="base">
+      <div><strong>20</strong> lat doświadczenia</div>
+      <div><strong>≈ 2 500</strong> projektów</div>
+      <div class="micro">Polska &nbsp; / &nbsp; Wielka Brytania &nbsp; / &nbsp; Australia</div>
+    </div>
+  </section>
 
-::: {.hero-eyebrow}
-Kosztorysowanie dla wykonawców · Polska · Wielka Brytania · Australia
-:::
+  <section id="example" tabindex="-1" aria-labelledby="sample-heading">
+    <div class="drawing">
+      <div class="viewbar">
+        <span class="micro">F01 &nbsp; / &nbsp; Elewacja</span>
+        <span class="view-actions"><button id="detail" aria-pressed="false" hidden>Detal mocowania <i aria-hidden="true">⌕</i></button>
+        <button id="reset">Widok początkowy ↺</button></span>
+      </div>
+      <div id="space">
+        <canvas aria-label="Model elewacji. Obracaj strzałkami w lewo i w prawo." tabindex="0"></canvas>
+        <div class="measure" id="width">6,00 m</div>
+        <div class="measure" id="height">3,60 m</div>
+      </div>
+      <div class="modes">
+        <button aria-pressed="true" data-mode="0">Całość</button>
+        <button aria-pressed="false" data-mode="1">Elementy</button>
+        <button aria-pressed="false" data-mode="2">Elewacja</button>
+      </div>
+    </div>
+    <div class="takeoff">
+      <div class="micro slash">Przykładowy przedmiar &nbsp; / &nbsp; F01</div>
+      <h2 id="sample-heading">Jeden moduł. <br>Cztery pozycje.</h2>
+      <p>Obróć model, przeciągając go. Wybierz pozycję, aby podświetlić element.</p>
+      <div id="items"></div>
+      <div class="basis-label micro">Podstawa przedmiaru</div>
+      <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
+      <a id="export" download="F01-przedmiar.csv">Pobierz przedmiar <i aria-hidden="true">↓</i></a>
+      <noscript>
+        <p>Ściana osłonowa 21,60 m² (6,00 × 3,60 m), 12 lameli, 12 m szyn i 24 wsporniki.</p>
+        <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
+      </noscript>
+    </div>
+  </section>
+</div>
+<script defer src="../js/facade-bay.js"></script>
 
-# Przedmiary robót i kosztorysy ofertowe dla wykonawców
-:::
+<section class="home-section pair" id="services">
+  <div>
+    <div class="micro slash">Usługi</div>
+    <h2>Co liczymy<br>i wyceniamy?</h2>
+    <a class="paper-link no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny ↗</a>
+  </div>
+  <div>
+    <details open>
+      <summary>Przedmiar robót</summary>
+      <p>Ilości według elementów, kondygnacji i budynków z rysunków 2D, plików DWG lub modeli IFC. Z wykazem założeń.</p>
+      <p class="formats">KNR/KNNR · Norma PRO · Zuzia · Excel</p>
+      <a class="paper-link no-external" href="uslugi/automatyczny-przedmiar-obmiar.html">Szczegóły usługi ↗</a>
+    </details>
+    <details>
+      <summary>Kosztorys ofertowy</summary>
+      <p>Kosztorys z narzutami, zestawieniem RMS i tabelą elementów scalonych. Sprawdzony ze specyfikacją (STWiORB) przed złożeniem oferty.</p>
+      <p class="formats">Ceny wykonawcy lub Sekocenbud</p>
+      <a class="paper-link no-external" href="uslugi/kosztorysowanie-i-planowanie-budzetu.html">Szczegóły usługi ↗</a>
+    </details>
+    <details>
+      <summary>Kosztorys inwestorski</summary>
+      <p>Wartość zamówienia dla zamawiającego publicznego zgodnie z rozporządzeniem, z przedmiarem i założeniami wyjściowymi.</p>
+      <p class="formats">PZP · rozporządzenie w sprawie kosztorysu inwestorskiego</p>
+      <a class="paper-link no-external" href="uslugi/kosztorys-inwestorski-i-ofertowy.html">Szczegóły usługi ↗</a>
+    </details>
+    <details>
+      <summary>Hale stalowe i konstrukcje prefabrykowane</summary>
+      <p>Przedmiar i wycena konstrukcji, obudowy, posadzek i instalacji dla producentów hal. Model parametryczny do szybkiej wyceny.</p>
+      <p class="formats">KNR · własne normatywy producenta</p>
+      <a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html">Szczegóły usługi ↗</a>
+    </details>
+    <details>
+      <summary>Pakiety branżowe (UK i Australia)</summary>
+      <p>Elewacje, sucha zabudowa, zabezpieczenia ogniowe, konstrukcje. Dla polskich firm, które składają oferty za granicą.</p>
+      <p class="formats">NRM2 · AS 4000</p>
+      <a class="paper-link no-external" href="../">Szczegóły usługi ↗</a>
+    </details>
+  </div>
+</section>
 
-::: {.hero-subtitle}
-Prześlij rysunki PDF, pliki DWG lub model IFC do przetargu. Otrzymasz przedmiar robót lub kosztorys ofertowy w wymaganym formacie, z wykazem założeń.
-:::
+<section class="home-section" id="practice">
+  <div class="micro slash">Robert Kowalski &nbsp; / &nbsp; Kosztorysant</div>
+  <h2>„Osoba, która mierzy Twoje rysunki, odbiera telefon, gdy kierownik kontraktu pyta o cenę jednostkową.”</h2>
+  <p>Nie zlecam przedmiarów podwykonawcom. Gdy korzystam z oprogramowania, żeby przyspieszyć pomiar, mówię o tym wprost. Każdą ilość sprawdzam ręcznie na rysunkach.</p>
+  <a class="paper-link no-external" href="kontakt.html">Porozmawiajmy o wycenie ↗</a>
+</section>
 
-::: {.hero-actions}
-[Prześlij dokumentację](kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
+<section class="home-section work">
+  <div class="micro slash">Wybrane realizacje</div>
+  <h2>Pakiety ofertowe</h2>
+  <article>
+    <div>Sucha zabudowa i wylewki</div>
+    <h3>Pakiet 7 mln GBP, wieżowiec mieszkalny, centrum Londynu</h3>
+    <p>Ściany działowe, okładziny i sufity według typów przegród z rzutów; wylewki według stref. Przedmiar w formacie podwykonawcy.</p>
+  </article>
+  <article>
+    <div>Remediacja elewacji · Gateway 2</div>
+    <h3>Pakiet 15 mln GBP, Birmingham</h3>
+    <p>Zakres i koszt z raportu FRAEW i inwentaryzacji, z dostępem i etapowaniem do wniosku Gateway 2 (brytyjski nadzór budowlany dla budynków wysokiego ryzyka).</p>
+  </article>
+  <article>
+    <div>Generalny wykonawca · pełny przedmiar</div>
+    <h3>Budynek mieszkalny, Londyn</h3>
+    <p>Kompletny przedmiar do oferty generalnego wykonawcy: 32 kosztorysy branżowe z jednego kompletu rysunków, wydane w formacie działu ofertowego wraz z rejestrem pytań. Kosztorysy wydane w dwa tygodnie.</p>
+  </article>
+  <article>
+    <div>Konstrukcja · Australia</div>
+    <h3>Projekt dla resortu obrony, 26 mln AUD, dziewięć budynków</h3>
+    <p>Deskowanie, zbrojenie i beton według elementów z projektu konstrukcji, wycenione w formacie zestawienia wykonawcy.</p>
+  </article>
+  <p class="note">Nazwy klientów na życzenie. Większość naszych zleceń to wsparcie ofertowe, poufne do rozstrzygnięcia przetargu.</p>
+</section>
 
-::: {.proof-band}
-::: {.container}
-::: {.proof-band-head}
-::: {.proof-band-headline}
-20 lat przedmiarów i kosztorysów w Polsce, Wielkiej Brytanii i Australii.
-:::
+<section class="home-section pair" id="process">
+  <div>
+    <div class="micro slash">Jak to działa</div>
+    <h2>Od rysunków<br>do kosztorysu</h2>
+  </div>
+  <div>
+    <div class="step"><span>01</span><div><h3>Prześlij dokumentację</h3><p>Rysunki, specyfikację techniczną, przedmiar zamawiającego, jeśli jest, oraz termin składania ofert. Załącz plik do 20 MB lub podaj link do pobrania większej dokumentacji.</p></div></div>
+    <div class="step"><span>02</span><div><h3>Odpowiadamy w ciągu jednego dnia roboczego</h3><p>Dostajesz opis zakresu, który zmierzymy, cenę i datę wydania.</p></div></div>
+    <div class="step"><span>03</span><div><h3>Otrzymujesz przedmiar lub kosztorys w swoim formacie</h3><p>Z wykazem założeń.</p></div></div>
+  </div>
+</section>
 
-::: {.proof-band-sub}
-Przedmiary według KNR/KNNR, NRM2, SMM7 lub AS 4000, zależnie od tego, w jakiej podstawie napisany jest kosztorys.
-:::
-:::
+<section class="home-section pair" id="questions">
+  <div>
+    <div class="micro slash">Pytania i odpowiedzi</div>
+    <h2>Zanim wyślesz<br>dokumentację</h2>
+  </div>
+  <div>
+    <details class="faq-item">
+      <summary class="faq-question">Czego potrzebujecie, żeby zacząć?</summary>
+      <p class="faq-answer">Rysunków w PDF lub DWG, specyfikacji technicznej (STWiORB), przedmiaru zamawiającego, jeśli jest, oraz terminu składania ofert. Czytamy modele IFC z Revita, ArchiCAD-a i Tekli, ale model nie jest potrzebny — większość tego, co mierzymy, pochodzi z rysunków 2D. Jeśli w postępowaniu obowiązuje wadium, podaj też termin jego wniesienia: bywa wcześniejszy niż termin składania ofert i przesuwa datę, na którą kosztorys musi być gotowy.</p>
+    </details>
+    <details class="faq-item">
+      <summary class="faq-question">Czy mój pakiet jest za mały?</summary>
+      <p class="faq-answer">Nie. Większość naszych zleceń to pojedyncze pakiety branżowe.</p>
+    </details>
+    <details class="faq-item">
+      <summary class="faq-question">W jakim formacie wraca przedmiar albo kosztorys?</summary>
+      <p class="faq-answer">W Twoim. Norma PRO lub Zuzia, Excel w układzie Twojego działu ofertowego albo formularz cenowy, który wydał zamawiający. Powiedz, w czym pracuje Twój kosztorysant, a w tym wydamy.</p>
+    </details>
+    <details class="faq-item">
+      <summary class="faq-question">Ile to kosztuje?</summary>
+      <p class="faq-answer">Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.</p>
+    </details>
+    <details class="faq-item">
+      <summary class="faq-question">Jak dokładne są ilości?</summary>
+      <p class="faq-answer">Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.</p>
+    </details>
+  </div>
+</section>
 
-::: {.proof-cards}
-::: {.proof-card}
-::: {.proof-card-label}
-Generalny wykonawca · pełny przedmiar
-:::
-::: {.proof-card-title}
-Budynek mieszkalny, Londyn
-:::
-::: {.proof-card-text}
-Kompletny przedmiar do oferty generalnego wykonawcy: 32 kosztorysy branżowe z jednego kompletu rysunków, wydane w formacie działu ofertowego wraz z rejestrem pytań.
-:::
-::: {.proof-card-foot}
-Kosztorysy wydane w dwa tygodnie.
-:::
-:::
-
-::: {.proof-card}
-::: {.proof-card-label}
-Remediacja elewacji · Gateway 2
-:::
-::: {.proof-card-title}
-Pakiet 15 mln GBP, Birmingham
-:::
-::: {.proof-card-text}
-Zakres i koszt z raportu FRAEW i inwentaryzacji, z dostępem i etapowaniem do wniosku Gateway 2 (brytyjski nadzór budowlany dla budynków wysokiego ryzyka).
-:::
-:::
-
-::: {.proof-card}
-::: {.proof-card-label}
-Sucha zabudowa i wylewki
-:::
-::: {.proof-card-title}
-Pakiet 7 mln GBP, wieżowiec mieszkalny, centrum Londynu
-:::
-::: {.proof-card-text}
-Ściany działowe, okładziny i sufity według typów przegród z rzutów; wylewki według stref. Przedmiar w formacie podwykonawcy.
-:::
-:::
-
-::: {.proof-card}
-::: {.proof-card-label}
-Konstrukcja · Australia
-:::
-::: {.proof-card-title}
-Projekt dla resortu obrony, 26 mln AUD, dziewięć budynków
-:::
-::: {.proof-card-text}
-Deskowanie, zbrojenie i beton według elementów z projektu konstrukcji, wycenione w formacie zestawienia wykonawcy.
-:::
-:::
-:::
-
-::: {.proof-note}
-Nazwy klientów na życzenie. Większość naszych zleceń to wsparcie ofertowe, poufne do rozstrzygnięcia przetargu.
-:::
-:::
-:::
-
-::: {.container}
-
-## Co liczymy i wyceniamy
-
-Przedmiar (ilości robót z dokumentacji projektowej, przed budową) i kosztorys (ilości pomnożone przez ceny). Dla generalnych wykonawców, podwykonawców i inwestorów.
-
-<table class="comparison-table">
-  <thead>
-    <tr>
-      <th style="width: 28%;">Usługa</th>
-      <th style="width: 46%;">Co otrzymujesz</th>
-      <th>Podstawa i format</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong><a href="uslugi/automatyczny-przedmiar-obmiar.html">Przedmiar robót</a></strong></td>
-      <td>Ilości według elementów, kondygnacji i budynków z rysunków 2D, plików DWG lub modeli IFC. Z wykazem założeń.</td>
-      <td>KNR/KNNR · Norma PRO · Zuzia · Excel</td>
-    </tr>
-    <tr>
-      <td><strong><a href="uslugi/kosztorysowanie-i-planowanie-budzetu.html">Kosztorys ofertowy</a></strong></td>
-      <td>Kosztorys z narzutami, zestawieniem RMS i tabelą elementów scalonych. Sprawdzony ze specyfikacją (STWiORB) przed złożeniem oferty.</td>
-      <td>Ceny wykonawcy lub Sekocenbud</td>
-    </tr>
-    <tr>
-      <td><strong><a href="uslugi/kosztorys-inwestorski-i-ofertowy.html">Kosztorys inwestorski</a></strong></td>
-      <td>Wartość zamówienia dla zamawiającego publicznego zgodnie z rozporządzeniem, z przedmiarem i założeniami wyjściowymi.</td>
-      <td>PZP · rozporządzenie w sprawie kosztorysu inwestorskiego</td>
-    </tr>
-    <tr>
-      <td><strong><a href="uslugi/specjalistyczne-branzy-budowlane.html">Hale stalowe i konstrukcje prefabrykowane</a></strong></td>
-      <td>Przedmiar i wycena konstrukcji, obudowy, posadzek i instalacji dla producentów hal. Model parametryczny do szybkiej wyceny.</td>
-      <td>KNR · własne normatywy producenta</td>
-    </tr>
-    <tr>
-      <td><strong><a href="/">Pakiety branżowe (UK i Australia)</a></strong></td>
-      <td>Elewacje, sucha zabudowa, zabezpieczenia ogniowe, konstrukcje. Dla polskich firm, które składają oferty za granicą.</td>
-      <td>NRM2 · AS 4000</td>
-    </tr>
-  </tbody>
-</table>
-
-## Jak to działa
-
-::: {.process-steps}
-::: {.process-step}
-#### Prześlij dokumentację
-Rysunki, specyfikację techniczną, przedmiar zamawiającego, jeśli jest, oraz termin składania ofert.
-:::
-
-::: {.process-step}
-#### W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin
-Dostajesz opis zakresu, który zmierzymy, cenę i datę wydania.
-:::
-
-::: {.process-step}
-#### Otrzymujesz przedmiar lub kosztorys w swoim formacie
-Z wykazem założeń.
-:::
-:::
-
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-
-## Jak wygląda to, co dostajesz
-
-::: {.deliverable-figure}
-![](../images/deliverable-bill.webp){fig-alt="Kosztorys branżowy dla pakietu suchej zabudowy: numer pozycji, opis i ilość w formacie raportu wykonawcy" width=967 height=1397}
-
-::: {.deliverable-caption}
-Kosztorys branżowy w formacie raportu wykonawcy: pozycja, opis, ilość.
-:::
-:::
-
-::: {.deliverable-figure}
-![](../images/deliverable-summary.webp){fig-alt="Zestawienie płaszczyzn rusztowań do oferty remediacji elewacji: długość, wysokość do attyki, wysokość rusztowania i powierzchnia dla każdej elewacji wraz z uwagami o dostępie" width=1400 height=413}
-
-::: {.deliverable-caption}
-Zestawienie płaszczyzn rusztowań do oferty remediacji elewacji: długości, wysokości, powierzchnie i uwagi o dostępie dla każdej elewacji.
-:::
-:::
-
-## Kto wykonuje pracę
-
-Robert Kowalski. Dwadzieścia lat przedmiarów i kosztorysów w Polsce, Wielkiej Brytanii i Australii. Elewacje i ich remediacja, sucha zabudowa i wylewki, zabezpieczenia ogniowe, konstrukcje i roboty murowe.
-
-Kontaktujesz się bezpośrednio ze mną. Osoba, która mierzy Twoje rysunki, odbiera telefon, gdy kierownik kontraktu pyta o cenę jednostkową. Nie zlecam przedmiarów podwykonawcom i nie prowadzę więcej ofert naraz, niż jestem w stanie rzetelnie obsłużyć. Tam, gdzie oprogramowanie przyspiesza pomiar, mówię o tym wprost, a każda ilość, która stąd wychodzi, jest sprawdzona ręcznie z rysunkami.
-
-::: {.split-panel}
-::: {.two-col}
-::: {.split-panel-text}
-<h2>Co nam przesłać</h2>
-
-<p>Projekt (PDF lub DWG), specyfikację techniczną, przedmiar zamawiającego, jeśli jest, oraz termin składania ofert. Model IFC, jeśli istnieje; nie jest wymagany.</p>
-
-<p>Załącz plik do 20 MB przez formularz. Przy większej paczce użyj pola Link do pobrania dokumentacji lub poproś nas o link do przesłania plików.</p>
-:::
-
-::: {.split-panel-text}
-<h2>Co dzieje się dalej</h2>
-
-<p>W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin.</p>
-
-<p>Jeśli to nie jest zlecenie, które wykonamy dobrze, mówimy o tym wprost i wskazujemy, kto je wykona.</p>
-
-::: {.card-actions}
-[Prześlij dokumentację](kontakt.qmd){.cta-primary}
-:::
-:::
-:::
-:::
-
-## Najczęściej zadawane pytania
-
-::: {.faq-section}
-::: {.faq-item}
-::: {.faq-question}
-**P: Czego potrzebujecie, żeby zacząć?**
-:::
-::: {.faq-answer}
-O: Rysunków w PDF lub DWG, specyfikacji technicznej (STWiORB), przedmiaru zamawiającego, jeśli jest, oraz terminu składania ofert. Czytamy modele IFC z Revita, ArchiCAD-a i Tekli, ale model nie jest potrzebny — większość tego, co mierzymy, pochodzi z rysunków 2D. Jeśli w postępowaniu obowiązuje wadium, podaj też termin jego wniesienia: bywa wcześniejszy niż termin składania ofert i przesuwa datę, na którą kosztorys musi być gotowy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Czy mój pakiet jest za mały?**
-:::
-::: {.faq-answer}
-O: Nie. Większość naszych zleceń to pojedyncze pakiety branżowe.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: W jakim formacie wraca przedmiar albo kosztorys?**
-:::
-::: {.faq-answer}
-O: W Twoim. Norma PRO lub Zuzia, Excel w układzie Twojego działu ofertowego albo formularz cenowy, który wydał zamawiający. Powiedz, w czym pracuje Twój kosztorysant, a w tym wydamy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Ile to kosztuje?**
-:::
-::: {.faq-answer}
-O: Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-:::
-:::
-
-::: {.faq-item}
-::: {.faq-question}
-**P: Jak dokładne są ilości?**
-:::
-::: {.faq-answer}
-O: Ilości mierzymy z rysunków i specyfikacji, które otrzymujemy. Tam, gdzie dokumentacja jest niekompletna, wpisujemy założenie zamiast je ukrywać.
-:::
-:::
-:::
-
-## Prześlij dokumentację do najbliższego przetargu
-
-::: {.callout-box .text-center}
-Prześlij jeden pakiet i zobacz, co wraca. Jeśli termin składania ofert wypada w ciągu 72 godzin, zadzwoń.
-
-[Prześlij dokumentację](kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](kontakt.qmd#probny){.cta-secondary}
-
-**Kontakt:** [info@bimtakeoff.com](mailto:info@bimtakeoff.com) | [+48 508 209 313](tel:+48508209313)
-:::
-
-:::
+<section class="home-section enquiry">
+  <h2>Prześlij dokumentację.</h2>
+  <p>Podaj zakres robót, specyfikację i termin składania ofert.</p>
+  <a class="cta-primary action no-external" href="kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+  <a class="cta-secondary trial no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+  <p>Jeśli do terminu zostały mniej niż 72 godziny, zadzwoń pod numer <a class="trial cta-secondary" href="tel:+48508209313">+48 508 209 313</a>.</p>
+</section>
+</div>
+```
