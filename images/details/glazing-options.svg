@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" fill="none">
+  <defs>
+    <linearGradient id="glass" x2=".28" y2="1">
+      <stop stop-color="#f8f6f0"/><stop offset="1" stop-color="#bac6c7"/>
+    </linearGradient>
+    <g id="opening">
+      <g stroke="#676961" stroke-width="1">
+        <path d="M0 -10v-24M252 -10v-24M-6 -23h264M-4 -19l8 -8m244 8 8 -8"/>
+        <path d="M112 -25h28m-28 4h28" stroke="#f5f3ed" stroke-width="6"/>
+        <path d="M120 -26h12m-12 6h12" stroke-width="2"/>
+      </g>
+      <rect x="1" y="1" width="250" height="146" stroke="#242626" stroke-width="2" fill="#6c7576"/>
+      <path d="M8 8h236v132H8z" stroke="#212625" fill="url(#glass)" stroke-width="2"/>
+      <path d="M9 115L117 9h43L28 139H9zM54 139L186 9h9L63 139z" fill="#fff" opacity=".38"/>
+      <path d="M0 148l8-8m236 0 8 8M0 0l8 8m236 0 8-8" stroke="#262626"/>
+    </g>
+    <g id="mullion">
+      <path d="M-5 8H5v132H-5z" stroke="#473522" stroke-width="2" fill="#ff9900"/>
+      <path d="M-2 9v130" stroke="#ffce88" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="640" height="224" fill="#f5f3ed"/>
+  <g transform="translate(38 51)">
+    <use href="#opening"/><use href="#mullion" x="126"/>
+    <use href="#opening" x="312"/><use href="#mullion" x="398"/><use href="#mullion" x="478"/>
+    <path d="M270 74h24m-8-7 8 7-8 7" stroke="#434945" stroke-width="2"/>
+  </g>
+</svg>
