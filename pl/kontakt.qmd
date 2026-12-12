@@ -2,70 +2,37 @@
 title: "Prześlij dokumentację"
 description: "Prześlij BIM Takeoff dokumentację do najbliższego przetargu. Odpowiadamy w ciągu jednego dnia roboczego. Przedmiary robót i kosztorysy ofertowe — Polska, Wielka Brytania, Australia."
 page-layout: full
+anchor-sections: false
 ---
 
-::: {.page-banner}
-::: {.container}
-# Prześlij dokumentację
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/practice.css">
+<script defer src="../js/home-nav.js"></script>
 
-::: {.page-banner-lead}
-Odpowiadamy w ciągu jednego dnia roboczego, od poniedziałku do piątku. Jeśli termin składania ofert wypada w ciągu 72 godzin, zadzwoń.
-:::
-:::
-:::
-
-::: {.container}
-
-::: {.contact-layout}
-
-::: {#formularz .contact-form-col}
-Wybierz **Wycena** lub **Bezpłatny przedmiar próbny**, a następnie podaj zakres i termin składania ofert.
-
-**Paczka powyżej 20 MB?** Użyj pola **Link do pobrania dokumentacji**. Jeśli potrzebujesz od nas linku do przesłania plików, poproś o niego w wiadomości.
-
-<div id="pipedrive-form-container">
+<div class="cutaway">
+  <div class="send-page">
+    <div class="send-brief">
+      <div class="micro slash">BIM Takeoff &nbsp; / &nbsp; Kontakt</div>
+      <h1>Prześlij dokumentację<span>.</span></h1>
+      <p class="send-lead">W ciągu jednego dnia roboczego potwierdzimy zakres, stałą cenę i termin wykonania.</p>
+      <p>Prześlij rysunki PDF lub DWG, specyfikację i przedmiar zamawiającego, jeśli go masz. Możesz dołączyć model IFC.</p>
+      <p class="deadline">Do przetargu zostały mniej niż 72 godziny? Zadzwoń.</p>
+      <p class="direct-line">PL &nbsp; <a href="tel:+48508209313">+48 508 209 313</a></p>
+      <p class="direct-line">UK &nbsp; <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+      <p class="direct-line"><a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+      <p class="small-print">Od poniedziałku do piątku, 9.00–19.00 czasu polskiego.</p>
+    </div>
+    <section class="send-form" id="formularz" aria-labelledby="send-heading">
+      <h2 id="send-heading">Wycena lub próbny przedmiar</h2>
+      <p>Podaj zakres robót i termin składania ofert. Załącz plik do 20 MB. Przy większych plikach podaj link do pobrania lub poproś nas o link do przesłania dokumentacji.</p>
+      <p class="sample-note" id="probny">Wybierz <strong>Bezpłatny przedmiar próbny</strong> i prześlij rzut jednej kondygnacji, widok jednej elewacji lub projekt jednego typu lokalu. W ciągu dwóch dni roboczych odeślemy przedmiar w Twoim formacie.</p>
+      <p class="send-email">Możesz też wysłać dokumentację na adres <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a>.</p>
+      <div id="pipedrive-form-container">
 <div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/72rWXUuSJYQND6JNZwOBOUK1N2AlXahsjQzmAk5XZObXpDbjacZyRDAb35Co9FRA8H"><script src="https://webforms.pipedrive.com/f/loader"></script></div>
 </div>
-
-::: {.contact-note}
-Twoje dane wykorzystujemy wyłącznie po to, aby odpowiedzieć na to zapytanie. Zobacz [politykę prywatności](polityka-prywatnosci.qmd).
-:::
-:::
-
-::: {.contact-aside}
-## Co nam przesłać
-
-Projekt (PDF lub DWG), specyfikację techniczną, przedmiar zamawiającego, jeśli jest, oraz termin składania ofert. Model IFC, jeśli istnieje; nie jest wymagany.
-
-Załącz plik do 20 MB przez formularz lub użyj pola z linkiem do pobrania dokumentacji.
-
-## Co dzieje się dalej
-
-W ciągu jednego dnia roboczego potwierdzamy zakres, stałą cenę i termin. Jeśli to nie jest zlecenie, które wykonamy dobrze, mówimy o tym wprost i wskazujemy, kto je wykona.
-
-Wycena za pakiet, uzgodniona przed rozpoczęciem pracy. Bez rozliczeń godzinowych i bez opłat za zakres, którego nie uzgodniliśmy.
-
-## Wolisz porozmawiać
-
-**Polska** [+48 508 209 313](tel:+48508209313)
-
-**Wielka Brytania** [+44 (0) 20 3239 9967](tel:+442032399967)
-
-**E-mail** [info@bimtakeoff.com](mailto:info@bimtakeoff.com)
-
-Poniedziałek–piątek, 9:00–19:00 czasu polskiego.
-:::
-
-:::
-
-## Bezpłatny przedmiar próbny {#probny}
-
-::: {.callout-box}
-Prześlij jedną kondygnację, jedną elewację lub jeden typ lokalu. Zmierzymy i odeślemy w ciągu dwóch dni roboczych, w Twoim formacie, bez opłat. Jeśli wynik odpowiada, wyceniamy resztę.
-
-::: {.card-actions}
-[Prześlij dokumentację](#formularz){.cta-primary}
-:::
-:::
-
-:::
+      <p class="small-print">Dane wykorzystamy tylko do odpowiedzi na zapytanie. <a href="polityka-prywatnosci.html">Polityka prywatności</a></p>
+    </section>
+  </div>
+</div>
+```

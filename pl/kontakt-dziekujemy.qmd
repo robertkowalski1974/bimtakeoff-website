@@ -2,32 +2,31 @@
 title: "Dziękujemy"
 description: "Twoje zapytanie dotarło do BIM Takeoff. Robert odezwie się w ciągu jednego dnia roboczego, od poniedziałku do piątku."
 page-layout: full
-include-in-header:
-  text: |
-    <meta name="robots" content="noindex, follow">
+anchor-sections: false
+header-includes: |
+  <meta name="robots" content="noindex, follow">
 ---
 
-::: {.page-banner}
-::: {.container}
-# Dziękujemy
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/practice.css">
+<script defer src="../js/home-nav.js"></script>
 
-::: {.page-banner-lead}
-Twoje zapytanie jest u nas.
-:::
-:::
-:::
-
-::: {.container}
-
-::: {.callout-box}
-Dokumentacja i dane kontaktowe dotarły. Robert odezwie się w ciągu jednego dnia roboczego, od poniedziałku do piątku.
-
-Jeśli termin składania ofert wypada w ciągu 72 godzin, zadzwoń na [+48 508 209 313](tel:+48508209313), żebyśmy mogli zacząć od razu.
-
-[Wróć na stronę główną](index.qmd)
-:::
-
-:::
+<div class="cutaway">
+  <div class="send-page received">
+    <div class="send-brief">
+      <div class="micro slash">BIM Takeoff &nbsp; / &nbsp; Kontakt</div>
+      <h1>Dziękujemy<span>.</span></h1>
+      <p class="send-lead">Dokumentacja i dane kontaktowe dotarły. Robert odpowie w ciągu jednego dnia roboczego, od poniedziałku do piątku.</p>
+      <p class="deadline">Do przetargu zostały mniej niż 72 godziny? Zadzwoń.</p>
+      <p class="direct-line">PL &nbsp; <a href="tel:+48508209313">+48 508 209 313</a></p>
+      <p class="direct-line">UK &nbsp; <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+      <a class="action cta-primary no-external" href="./">Strona główna <i aria-hidden="true">↗</i></a>
+    </div>
+    <div class="study-image detail-cost" aria-hidden="true"></div>
+  </div>
+</div>
+```
 
 ```{=html}
 <script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'contact_form_submitted',lead_source:'contact_form',page_language:'pl'});</script>

@@ -5,40 +5,21 @@ keywords: "specialist estimating, drylining estimator, fire protection costing, 
 page-layout: full
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/practice.css">
+<script defer src="../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+  <div>
+    <div class="micro slash">Trade packages</div>
+    <h1>Specialist trade estimating<span>.</span></h1>
+    <p>We measure and price drylining, fire protection, façades and structural works. Each bill follows your trade’s scope and the tender drawings.</p>
+    <a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
+    <a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+  </div>
+  <div class="study-image detail-frame" aria-hidden="true"></div>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Specialist Trade Estimating & Cost Management
-### 20 Years EU, UK & Australian Expertise in High-Complexity Trades
-:::
-
-::: {.hero-subtitle}
-From drylining to fire protection, facades to structural works—
-precision costing for the trades that matter most.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Specialist trade project experience</strong> across EU, UK & Australia</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Deep expertise</strong> in Drylining, Fire Protection, Facades & Structural</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Both supply-only</strong> and install packages covered</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Compliance</strong> with international standards</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Send us your drawings](../contact.qmd){.cta-primary}
-[Free sample takeoff](../contact.qmd#sample){.cta-secondary}
-:::
-:::
-:::
+```
 
 ::: {.container}
 
@@ -94,6 +75,8 @@ Specialists who've worked IN the trades, not just estimated FOR them:
 ::: {.specialist-card}
 ### <i class="bi bi-grid-3x3-gap-fill" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Drylining & Partitions
 
+<div class="study-image detail-dry" aria-hidden="true"></div>
+
 #### What We Cover
 - Metal stud framing systems (Knauf, Gyproc, Siniat)
 - Plasterboard installation (standard, fire-rated, acoustic, moisture-resistant)
@@ -129,6 +112,8 @@ For how this package is measured by wall type and priced into the main contracto
 
 ::: {.specialist-card}
 ### <i class="bi bi-fire" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Fire Protection Systems
+
+<div class="study-image detail-fire" aria-hidden="true"></div>
 
 #### What We Cover
 - Passive fire protection (compartmentation, fire stopping, intumescent coatings)
@@ -166,6 +151,8 @@ For how this package is measured by wall type and priced into the main contracto
 ::: {.specialist-card}
 ### <i class="bi bi-building" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Facades & Cladding
 
+<div class="study-image detail-facade" aria-hidden="true"></div>
+
 #### What We Cover
 - Rainscreen cladding systems (terracotta, fiber cement, metal panels)
 - Curtain wall systems (unitized, stick-built)
@@ -201,6 +188,8 @@ For how this package is measured by wall type and priced into the main contracto
 
 ::: {.specialist-card}
 ### <i class="bi bi-diagram-3" style="color: var(--bim-orange); margin-right: 12px;" aria-hidden="true"></i>Structural Works
+
+<div class="study-image detail-frame" aria-hidden="true"></div>
 
 #### What We Cover
 - Structural steel (frames, trusses, bracing)

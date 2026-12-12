@@ -29,3 +29,50 @@ $border-radius: 4px;
 .navbar .nav-link.active {
   border-bottom: 3px solid #FF9900;
 }
+
+// The same three groups in both Quarto projects.
+footer.footer .nav-footer {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  gap: 4vw;
+  padding: clamp(40px, 5vw, 100px) 5vw;
+  border-top: 1px solid #585858;
+  font-family: "Inter Home", Inter, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+  align-items: start;
+
+  > div {
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    padding: 0;
+    text-align: left;
+    font-size: inherit;
+  }
+  p { margin: 0; }
+  strong {
+    display: inline-block;
+    font-weight: 550;
+    color: #ff9900;
+    margin-bottom: 10px;
+  }
+  a {
+    display: inline-block;
+    text-underline-offset: 4px;
+    text-decoration: none;
+  }
+  .nav-footer-left { color: #ccc; }
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+    padding-inline: 5.6vw;
+    gap: 26px;
+    line-height: 2.2;
+    .nav-footer-left {
+      order: 3;
+      border-top: 1px solid #585858;
+      padding-top: 20px;
+      font-size: 13px;
+    }
+  }
+}

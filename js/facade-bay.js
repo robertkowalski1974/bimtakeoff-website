@@ -14,11 +14,14 @@
   const modeButtons = [...modes.querySelectorAll('[data-mode]')];
   const reset = find('#reset');
   const detail = find('#detail');
+  const drawing = find('.drawing');
   const instructions = find('.takeoff > p');
   const modelInstructions = instructions.textContent;
   const items = find('#items');
   const calculation = find('#calc');
   const method = find('#method');
+  const basis = calculation.closest('[aria-live]');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const polish = document.documentElement.lang.toLowerCase().startsWith('pl');
   const decimal = new Intl.NumberFormat(polish ? 'pl-PL' : 'en-GB', {
     minimumFractionDigits: 2,
@@ -70,6 +73,39 @@
   let selected = 0;
   let update = () => {};
   let resize = () => {};
+  let introRequest;
+  let startIntro;
+  let introPlayed = false;
+
+  function releaseIntro() {
+    introRequest?.listeners.abort();
+    introRequest = null;
+  }
+
+  const marker = document.querySelector('.scene .pin');
+  function requestIntro(event) {
+    if (introPlayed || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    introPlayed = true;
+    // Measure the bay before the link moves the page. The native anchor still handles navigation.
+    const listeners = new AbortController();
+    const options = {capture: true, passive: true, signal: listeners.signal};
+    introRequest = {source: marker?.getBoundingClientRect(), listeners, cancel: releaseIntro};
+    const interrupt = () => introRequest?.cancel();
+    for (const type of ['pointerdown', 'wheel', 'keydown', 'click']) {
+      document.addEventListener(type, interrupt, options);
+    }
+    example.addEventListener('focusin', (event) => {
+      if (event.target !== example) interrupt();
+    }, options);
+    window.addEventListener('pagehide', interrupt, options);
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash !== '#example') interrupt();
+    }, options);
+    reducedMotion.addEventListener('change', interrupt, options);
+    if (startIntro) startIntro();
+    else loadModel();
+  }
+
   const itemButtons = rows.map(([name, quantity, unit], index) => {
     const button = document.createElement('button');
     const number = document.createElement('span');
@@ -431,13 +467,16 @@
 
     // Camera yaw, pitch, layer separation and joint magnification.
     const views = [[.55, .22, 0, 0], [-.78, .31, 1, 0], [0, 0, 0, 0], [-.99, .32, 0, 1]];
+    const offsets = [0, 2.35, .68, 1.5];
     const joint = new T.Vector3(2.75, 1.55, .35);
     const pivot = new T.Vector3();
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const controlListeners = new AbortController();
+    const controls = {signal: controlListeners.signal};
     let mode = 0;
     let [angle, tilt, spread, zoom] = views[mode];
     let goal = views[mode];
     let frame = 0;
+    let introLayers;
     function placeLabel(label, x, y) {
       const point = bay.localToWorld(new T.Vector3(x, y, .06)).project(camera);
       label.style.left = `${(1 + point.x) * 50}%`;
@@ -472,13 +511,11 @@
       camera.bottom = -camera.top;
       camera.position.set(0, 0, 15);
       camera.updateProjectionMatrix();
-      layers[1].position.z = spread * 2.35;
-      layers[2].position.z = spread * .68;
-      layers[3].position.z = spread * 1.5;
+      layers.forEach((layer, i) => { layer.position.z = (introLayers?.[i] ?? spread) * offsets[i]; });
       bay.rotation.set(tilt, angle, 0, 'XYZ');
       pivot.set(0, 0, spread * 1.05).lerp(joint, zoom);
       bay.position.copy(pivot.negate().applyEuler(bay.rotation));
-      dimensions.visible = spread < .1 && zoom < .04;
+      dimensions.visible = !introLayers && spread < .1 && zoom < .04;
       widthLabel.hidden = !dimensions.visible;
       heightLabel.hidden = !dimensions.visible;
       renderer.render(scene, camera);
@@ -492,16 +529,25 @@
       }
     }
     // Use real elapsed time so a camera move also finishes promptly on low-power GPUs.
+    const ease = (value) => {
+      const t = Math.min(1, Math.max(0, value));
+      return t * t * (3 - 2 * t);
+    };
+    function stopFrame() {
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+    }
+
     let startTime, origin;
     function tick(now) {
       const t = reducedMotion.matches ? 1 : Math.min(1, (now - startTime) / 760);
-      const progress = t * t * (3 - 2 * t);
+      const progress = ease(t);
       [angle, tilt, spread, zoom] = goal.map((value, i) => T.MathUtils.lerp(origin[i], value, progress));
       draw();
       frame = t < 1 ? requestAnimationFrame(tick) : 0;
     }
     function move(...next) {
-      if (frame) cancelAnimationFrame(frame);
+      stopFrame();
       origin = [angle, tilt, spread, zoom];
       goal = next;
       startTime = performance.now();
@@ -519,10 +565,13 @@
         }
       }
     }
-    function setMode(index) {
+    function markMode(index) {
       mode = index;
       modeButtons.forEach((button) => button.setAttribute('aria-pressed', Number(button.dataset.mode) === index));
       detail.setAttribute('aria-pressed', index === 3);
+    }
+    function setMode(index) {
+      markMode(index);
       move(...views[index]);
     }
     detail.addEventListener('click', () => {
@@ -531,41 +580,88 @@
         setMode(3);
         choose(3);
       }
-    });
+    }, controls);
 
-    // The moving object is the live WebGL canvas. Leave the architectural image in place.
-    const drawing = find('.drawing');
-    const marker = document.querySelector('.scene .pin b');
-    function isolate(event) {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0 ||
-          reducedMotion.matches || !canvas.isConnected || !marker || drawing.classList.contains('extracting')) return;
-      const point = marker.getBoundingClientRect();
-      if (point.bottom < 0 || point.top > innerHeight) return;
-      const fromX = point.left + point.width / 2;
-      const fromY = point.top + point.height / 2;
-      const initialScale = Math.min(.38, marker.closest('.pin').offsetWidth * 1.35 / space.clientWidth);
-      if (frame) cancelAnimationFrame(frame);
-      angle = .04; tilt = .015; zoom = spread = 0;
-      setMode(0);
-      choose(0);
-      drawing.classList.add('extracting');
-      const started = performance.now();
-      function transfer(now) {
-        const t = Math.min(1, (now - started) / 900);
-        const remaining = 1 - t * t * (3 - 2 * t);
-        const target = space.getBoundingClientRect();
-        const dx = (fromX - target.left - target.width / 2) * remaining;
-        const dy = (fromY - target.top - target.height / 2) * remaining;
-        canvas.style.transform = `translate(${dx}px,${dy}px) scale(${1 - (1 - initialScale) * remaining})`;
-        if (t < 1) requestAnimationFrame(transfer);
-        else {
-          canvas.style.removeProperty('transform');
-          drawing.classList.remove('extracting');
-        }
-      }
-      transfer(started);
+    function clearTransfer() {
+      canvas.style.removeProperty('transform');
+      drawing.classList.remove('extracting');
     }
-    document.querySelectorAll('.scene a[href$="#example"]').forEach(link => link.addEventListener('click', isolate));
+
+    function settleIntro(render = true) {
+      stopFrame();
+      releaseIntro();
+      introLayers = null;
+      clearTransfer();
+      itemButtons.forEach((button) => {
+        button.style.removeProperty('opacity');
+        button.style.removeProperty('transform');
+      });
+      basis.setAttribute('aria-live', 'polite');
+      markMode(1);
+      goal = views[mode];
+      [angle, tilt, spread, zoom] = goal;
+      if (render) draw();
+    }
+
+    function playIntro() {
+      if (!introRequest) return;
+      const {source} = introRequest;
+      if (reducedMotion.matches || !source?.width || !space.clientWidth) {
+        settleIntro();
+        return;
+      }
+
+      stopFrame();
+      introRequest.cancel = settleIntro;
+      introLayers = [0, 0, 0, 0];
+      basis.setAttribute('aria-live', 'off');
+      markMode(1);
+      choose(0);
+      zoom = 0;
+
+      const fromX = source.left + source.width / 2;
+      const fromY = Math.min(innerHeight - source.height / 2, Math.max(source.height / 2, source.top + source.height / 2));
+      const initialScale = Math.min(.55, source.width * 8.65 / (space.clientWidth * width));
+      const cues = [500, 785, 1050, 1320];
+      const separationStarts = [0, 615, 875, 1140];
+      const started = performance.now();
+      drawing.classList.add('extracting');
+
+      function reveal(now) {
+        const elapsed = now - started;
+        const progress = (at, duration) => ease((elapsed - at) / duration);
+        const remaining = 1 - progress(0, 650);
+        // Move the live model out of the bay while the link takes the reader to the drawing.
+        if (remaining > 0) {
+          const target = space.getBoundingClientRect();
+          const dx = (fromX - target.left - target.width / 2) * remaining;
+          const dy = (fromY - target.top - target.height / 2) * remaining;
+          canvas.style.transform = `translate(${dx}px,${dy}px) scale(${1 - (1 - initialScale) * remaining})`;
+        } else if (drawing.classList.contains('extracting')) {
+          clearTransfer();
+        }
+
+        angle = .13 + .40 * progress(0, 460) - 1.31 * progress(420, 1010);
+        tilt = .035 + .275 * progress(0, 1430);
+        spread = progress(615, 1000);
+        let visibleRow = 0;
+        itemButtons.forEach((button, i) => {
+          if (i) introLayers[i] = progress(separationStarts[i], 490);
+          const rowProgress = progress(cues[i], 190);
+          button.style.opacity = String(rowProgress);
+          button.style.transform = `translateX(${8 * (1 - rowProgress)}px)`;
+          if (rowProgress > .15) visibleRow = i;
+        });
+        if (selected !== visibleRow) choose(visibleRow);
+        if (elapsed >= 1780) {
+          settleIntro();
+          return;
+        }
+        draw();
+        frame = requestAnimationFrame(reveal);
+      }
+      reveal(started);
+    }
 
     elevationCanvas.replaceWith(canvas);
     resize = () => {
@@ -574,6 +670,7 @@
     };
     update = () => {
       highlight();
+      if (introLayers) return;
       if (mode === 3 && selected !== 3) setMode(selected === 2 ? 1 : 0);
       else if (selected >= 2 && mode !== 1 && mode !== 3) setMode(1);
       else draw();
@@ -585,34 +682,40 @@
     modes.style.removeProperty('display');
     detail.hidden = reset.hidden = false;
 
-    modeButtons.forEach((button) => button.addEventListener('click', () => setMode(Number(button.dataset.mode))));
+    modeButtons.forEach((button) => button.addEventListener('click', () => setMode(Number(button.dataset.mode)), controls));
     reset.addEventListener('click', () => {
       choose(0);
       setMode(0);
-    });
+    }, controls);
     const bound = (value) => Math.min(1.15, Math.max(-1.15, value));
     let start;
-    canvas.addEventListener('pointerdown', (event) => {
+    space.addEventListener('pointerdown', (event) => {
+      if (event.button !== 0 || !event.isPrimary) return;
       canvas.setPointerCapture(event.pointerId);
       start = [event.clientX, angle];
-    });
+    }, controls);
     canvas.addEventListener('pointermove', (event) => {
       if (!start) return;
-      if (frame) cancelAnimationFrame(frame);
+      stopFrame();
       angle = bound(start[1] + (event.clientX - start[0]) * .009);
       goal = [angle, tilt, spread, zoom];
       draw();
-    });
-    canvas.addEventListener('lostpointercapture', () => { start = null; });
+    }, controls);
+    canvas.addEventListener('lostpointercapture', () => { start = null; }, controls);
     canvas.addEventListener('keydown', (event) => {
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
       move(bound(goal[0] + (event.key === 'ArrowLeft' ? -.18 : .18)), goal[1], goal[2], goal[3]);
-    });
+    }, controls);
     canvas.addEventListener('webglcontextlost', () => {
-      if (frame) cancelAnimationFrame(frame);
+      if (introLayers) settleIntro(false);
+      stopFrame();
+      controlListeners.abort();
+      startIntro = releaseIntro;
       showElevation();
     }, {once: true});
+
+    return playIntro;
   }
 
   showElevation();
@@ -629,14 +732,20 @@
     const script = document.createElement('script');
     script.src = '/js/vendor/three.min.js';
     script.addEventListener('load', () => {
-      if (!window.THREE) return;
       try {
-        createModel(window.THREE);
+        startIntro = (window.THREE && createModel(window.THREE)) || releaseIntro;
+        startIntro();
       } catch {
+        startIntro = releaseIntro;
+        releaseIntro();
         showElevation();
       }
     }, {once: true});
-    script.addEventListener('error', () => script.remove(), {once: true});
+    script.addEventListener('error', () => {
+      startIntro = releaseIntro;
+      releaseIntro();
+      script.remove();
+    }, {once: true});
     document.head.appendChild(script);
   }
 
@@ -645,10 +754,11 @@
     loadModel();
     // With motion off, Quarto adds its own header offset on hash changes.
     // Land the static bay at the same position as the animated one.
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (reducedMotion.matches) {
       requestAnimationFrame(() => example.scrollIntoView({block: 'start', behavior: 'instant'}));
     }
   }
+  document.querySelectorAll('.scene a[href$="#example"]').forEach((link) => link.addEventListener('click', requestIntro));
   window.addEventListener('hashchange', checkAnchor);
   checkAnchor();
   if (!requested && 'IntersectionObserver' in window) {

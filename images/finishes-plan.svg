@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#deddd7" stroke-width=".75"/></pattern>
+    <pattern id="insulation" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1L1-1M0 6L6 0M5 7L7 5" stroke="#83837e" stroke-width=".8"/></pattern>
+    <pattern id="treads" width="84" height="15" patternUnits="userSpaceOnUse"><path d="M0 .5H84" stroke="#979690"/></pattern>
+    <g id="tick" stroke="#41423d" stroke-width="2"><path d="M-4 4L4-4"/></g>
+    <g id="wc" stroke="#a9a9a0"><rect width="29" height="7" rx="1"/><path d="M3 7v20a11.5 11.5 0 0 0 23 0V7M6 17h17v9a8.5 8.5 0 0 1-17 0z"/></g>
+    <g id="door" stroke="#8b8b85"><path d="M0 0V-54H3V0Z"/><path stroke-dasharray="3 2" d="M54 0A54 54 0 0 0 0-54"/></g>
+  </defs>
+  <rect width="720" height="480" fill="#faf9f5"/><rect width="720" height="480" fill="url(#grid)"/>
+  <g stroke="#c6c6bf" stroke-dasharray="12 4 2 4">
+    <path d="M40 0v480M174 0v480M365 0v480M546 0v480M681 0v480M0 94h720M0 226h720M0 358h720M0 461h720"/>
+  </g>
+  <!-- Adjoining rooms and the stair beyond the party wall. -->
+  <g stroke="#a4a59e" stroke-width="1.2">
+    <path d="M0 86H166v13H0M0 214H166v10H0M0 352H82v12H0M136 352H166v12H136ZM36 99v115H26V99M0 150H26M36 160h65V99M36 165h70V99M0 281h27v71M0 287h21v65M34 224v128"/>
+    <path d="M554 86h166M554 99h166M554 352h94v12h-94M702 352h18v12h-18M661 100v251M667 100v251"/>
+    <path d="M557 133h83v184h-83z" fill="url(#treads)"/><path d="M564 130v190m69-190v190m-35-9V140l-6 15m6-15 6 15M559 248l81-40m-81 46 81-40"/>
+    <path d="M0 440H50v9H0M104 440h194v9H104zM352 440h368v9H352zM201 449v31M210 449v31M575 449v31M586 449v31"/>
+    <path d="M36 225h49v89H36zM41 230l39 79M80 230l-39 79M106 100h60v61h-60zM110 105l50 51m-50 0 50-51M0 20H80v66M0 24h76v62M666 0v86M675 0v86M688 100v252"/>
+    <use href="#wc" x="54" y="101"/><use href="#wc" x="53" y="168"/><use href="#door" x="82" y="352"/><use href="#door" x="648" y="352"/>
+    <use href="#door" transform="translate(104 449) rotate(180)"/><use href="#door" transform="translate(352 449) rotate(180)"/>
+  </g>
+  <g fill="#c6c5bd" stroke="#797a73" stroke-width="1.5"><rect x="25" y="84" width="20" height="20"/><rect x="666" y="84" width="20" height="20"/><rect x="25" y="348" width="20" height="20"/><rect x="666" y="348" width="20" height="20"/></g>
+  <!-- Internal dimensions of the selected room are 6000 by 4200 mm at 60 px/m. -->
+  <g fill="url(#insulation)" stroke="#464742" stroke-width="1.8">
+    <path d="M166 86H236V100H180V352H422V364H166Z"/>
+    <path d="M476 352H540V100H485V86H554V364H476Z"/>
+    <path d="M347 86H374V100H347Z"/>
+  </g>
+  <g stroke="#454644" stroke-width="1.2">
+    <path d="M236 87H347M236 93H347M236 97H347M374 87H485M374 93H485M374 97H485M291 86v14M294 86v14M430 86v14M433 86v14M422 352V298H425V352Z"/>
+    <path stroke-dasharray="3 2" d="M476 352A54 54 0 0 0 422 298M422 358H476"/>
+    <path d="M180 80V40M540 80V40M165 52H555M158 100H115M158 352H115M129 86V366M422 371V412M476 371V412M409 398H489"/>
+  </g>
+  <use href="#tick" x="180" y="52"/><use href="#tick" x="540" y="52"/><use href="#tick" x="129" y="100"/><use href="#tick" x="129" y="352"/><use href="#tick" x="422" y="398"/><use href="#tick" x="476" y="398"/>
+  <g fill="#faf9f5"><rect x="322" y="37" width="76" height="30"/><rect x="115" y="189" width="28" height="74"/><rect x="425" y="385" width="48" height="26"/></g>
+  <g fill="#292a28" font-size="21" font-family="monospace" text-anchor="middle">
+    <text x="360" y="59">6000</text><text transform="translate(136 226) rotate(-90)">4200</text><text x="449" y="405">900</text>
+  </g>
+</svg>

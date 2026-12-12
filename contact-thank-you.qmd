@@ -2,32 +2,31 @@
 title: "Thank you"
 description: "Your enquiry has reached BIM Takeoff. Robert will come back to you within one working day, Monday to Friday."
 page-layout: full
-include-in-header:
-  text: |
-    <meta name="robots" content="noindex, follow">
+anchor-sections: false
+header-includes: |
+  <meta name="robots" content="noindex, follow">
 ---
 
-::: {.page-banner}
-::: {.container}
-# Thank you
+```{=html}
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/practice.css">
+<script defer src="js/home-nav.js"></script>
 
-::: {.page-banner-lead}
-Your enquiry is with us.
-:::
-:::
-:::
-
-::: {.container}
-
-::: {.callout-box}
-Your drawings and details have arrived. You will hear from Robert within one working day, Monday to Friday.
-
-If your return date is inside 72 hours, ring [+44 (0) 20 3239 9967](tel:+442032399967) so we can start straight away.
-
-[Back to the homepage](index.qmd)
-:::
-
-:::
+<div class="cutaway">
+  <div class="send-page received">
+    <div class="send-brief">
+      <div class="micro slash">BIM Takeoff &nbsp; / &nbsp; Contact</div>
+      <h1>Thank you<span>.</span></h1>
+      <p class="send-lead">We’ve received your enquiry. Robert will reply within one working day, Monday to Friday.</p>
+      <p class="deadline">Tender due within 72 hours? Call us.</p>
+      <p class="direct-line">UK &nbsp; <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+      <p class="direct-line">PL &nbsp; <a href="tel:+48508209313">+48 508 209 313</a></p>
+      <a class="action cta-primary no-external" href="./">Back to the homepage <i aria-hidden="true">↗</i></a>
+    </div>
+    <div class="study-image detail-cost" aria-hidden="true"></div>
+  </div>
+</div>
+```
 
 ```{=html}
 <script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'contact_form_submitted',lead_source:'contact_form',page_language:'en'});</script>

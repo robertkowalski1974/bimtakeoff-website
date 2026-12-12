@@ -2,8 +2,34 @@
 (() => {
   const bar = document.querySelector('#quarto-header .navbar');
   const brand = bar?.querySelector('.navbar-brand-container');
-  const links = document.querySelector('.home-shortcuts');
-  if (!brand || !links) return;
+  if (!brand) return;
+  let links = document.querySelector('.home-shortcuts');
+  if (!links) {
+    // All secondary pages use the same local home and enquiry destinations.
+    const pl = document.documentElement.lang.startsWith('pl');
+    const home = new URL(pl ? '../pl/' : '../', document.currentScript.src);
+    const titles = pl ? ['Przykład', 'Realizacje', 'Usługi', 'O mnie']
+      : ['Sample takeoff', 'Projects', 'Services', 'Practice'];
+    links = document.createElement('div');
+    links.className = 'home-shortcuts';
+    ['example', 'case', 'services', 'practice'].forEach((id, i) => {
+      const link = document.createElement('a');
+      link.className = 'no-external';
+      link.href = home + '#' + id;
+      link.textContent = titles[i];
+      links.append(link);
+    });
+    const action = document.createElement('a');
+    action.className = 'ask cta-primary no-external';
+    action.href = document.querySelector('.send-form') ? (pl ? '#formularz' : '#enquiry-form')
+      : new URL(pl ? 'kontakt.html' : 'contact.html', home);
+    action.textContent = pl ? 'Wyślij projekt ' : 'Send drawings ';
+    const arrow = document.createElement('i');
+    arrow.setAttribute('aria-hidden', 'true');
+    arrow.textContent = '↗';
+    action.append(arrow);
+    links.append(action);
+  }
   bar.classList.remove('navbar-expand-lg');
   bar.classList.add('home-bar');
   bar.dataset.bsTheme = 'light';

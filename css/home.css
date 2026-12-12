@@ -1,4 +1,4 @@
-/* English and Polish homepages. Quarto provides the navigation and page grid. */
+/* Shared navigation and full-width layouts. Quarto provides the page grid. */
 @font-face {
   font-family: "Inter Home";
   src: url(fonts/inter.woff2) format("woff2");
@@ -19,7 +19,7 @@
   --home-type: "Inter Home", Inter, Arial, sans-serif;
   --bar-height: 88px;
 }
-#quarto-document-content {
+#quarto-document-content:has(.cutaway) {
   grid-column: screen-start / screen-end;
   padding: 0;
   margin-bottom: 0;
@@ -613,5 +613,5 @@
 
 /* Only the real 3D assembly crosses the edge of the drawing during extraction. */
 #example .drawing.extracting { overflow: visible; z-index: 4; }
-.extracting :is(.measure,.modes,.viewbar) { visibility: hidden; }
+.extracting .measure { visibility: hidden; }
 .extracting canvas { pointer-events: none; will-change: transform; }

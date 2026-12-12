@@ -4,37 +4,21 @@ description: "Cost estimation and budget planning for construction projects, mea
 page-layout: full
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/practice.css">
+<script defer src="../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+  <div>
+    <div class="micro slash">Tender pricing</div>
+    <h1>Cost estimation and budget planning<span>.</span></h1>
+    <p>We measure from your drawings or BIM model and check quantities against the specification. You get a priced bill for the agreed package.</p>
+    <a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
+    <a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+  </div>
+  <div class="study-image detail-cost" aria-hidden="true"></div>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Professional Cost Estimation & Budget Planning
-### 20 Years UK & Australian Excellence, Now in Poland
-:::
-
-::: {.hero-subtitle}
-Cost estimation and budget planning from your BIM model or drawings, checked by hand against the specification.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Quantity Surveyors with international standards</strong></p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>5D BIM Technology</strong> - quantities extracted from the model and checked against the drawings</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Send us your drawings](../contact.qmd){.cta-primary}
-[Free sample takeoff](../contact.qmd#sample){.cta-secondary}
-:::
-:::
-:::
+```
 
 ::: {.container}
 

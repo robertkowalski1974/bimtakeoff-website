@@ -4,39 +4,21 @@ page-layout: full
 description: "Building remediation cost estimation for cladding replacement and fire safety upgrades. 3-8 day turnaround. Specialists in Building Safety Act compliance."
 ---
 
-::: {.hero-section}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../images/header-background.jpg" preload="none">
-    <source data-src="../images/hero-video.webm" type="video/webm">
-    <source data-src="../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/practice.css">
+<script defer src="../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+  <div>
+    <div class="micro slash">Remediation</div>
+    <h1>Building remediation cost estimates<span>.</span></h1>
+    <p>From cladding replacement to fire safety and structural repairs, we measure each part of the work and allow for access and phasing.</p>
+    <a class="action cta-primary no-external" href="../contact.html">Send your drawings <i aria-hidden="true">↗</i></a>
+    <a class="paper-link no-external" href="../contact.html#sample">Free sample takeoff</a>
+  </div>
+  <div class="study-image detail-facade" aria-hidden="true"></div>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Building Remediation Cost Estimation
-### Expert Costing for Cladding Replacement, Fire Safety & Structural Repairs
-:::
-
-::: {.hero-subtitle}
-From single-issue defects to comprehensive building upgrades.
-Delivered in 3-8 days.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Post-Grenfell Expertise</strong> - Cladding & fire safety compliance</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Building Safety Act Knowledge</strong> - BSR/HRB requirements</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Experience:</strong> Proven track record across UK, EU & Australia</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Send us your drawings](../contact.qmd){.cta-primary}
-[Free sample takeoff](../contact.qmd#sample){.cta-secondary}
-:::
-:::
-:::
+```
 
 ::: {.container}
 

@@ -2,14 +2,17 @@
 title: "Przedmiary robót i kosztorysy ofertowe dla wykonawców"
 description: "Przedmiary robót, kosztorysy ofertowe i inwestorskie oraz wyceny przetargowe dla wykonawców. Polska, Wielka Brytania i Australia."
 page-layout: full
+anchor-sections: false
 author-meta: Robert Kowalski
 ---
 
 ```{=html}
 <link rel="stylesheet" href="../css/home.css">
 <link rel="stylesheet" href="../css/home-consent.css">
+<link rel="stylesheet" href="../css/practice.css">
 <div class="home-shortcuts">
   <a class="no-external" href="#example">Przykład</a>
+  <a class="no-external" href="#case">Realizacje</a>
   <a class="no-external" href="#services">Usługi</a>
   <a class="no-external" href="#practice">O mnie</a>
   <a class="ask cta-primary no-external" href="kontakt.html">Wyślij projekt <i aria-hidden="true">↗</i></a>
@@ -64,7 +67,7 @@ author-meta: Robert Kowalski
     <div class="takeoff">
       <div class="micro slash">Przykładowy przedmiar &nbsp; / &nbsp; F01</div>
       <h2 id="sample-heading">Jeden moduł. <br>Cztery pozycje.</h2>
-      <p>Obróć model, przeciągając go. Wybierz pozycję, aby podświetlić element.</p>
+      <p>Przeciągnij model, aby go obrócić. Wybierz pozycję i sprawdź obmiar.</p>
       <div id="items"></div>
       <div class="basis-label micro">Podstawa przedmiaru</div>
       <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
@@ -81,55 +84,103 @@ author-meta: Robert Kowalski
 </div>
 <script defer src="../js/facade-bay.js"></script>
 
-<section class="home-section pair" id="services">
-  <div>
-    <div class="micro slash">Usługi</div>
-    <h2>Co liczymy<br>i wyceniamy?</h2>
-    <a class="paper-link no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny ↗</a>
+<section id="case" class="home-section case-study" aria-labelledby="case-title">
+  <div class="case-copy">
+    <div class="micro slash">Realizacje &nbsp; / &nbsp; Generalny wykonawca</div>
+    <h2 id="case-title">32 przedmiary.<br>Dwa tygodnie<span>.</span></h2>
+    <p>Z jednego kompletu rysunków opracowaliśmy 32 przedmiary branżowe w formacie generalnego wykonawcy. Dołączyliśmy rejestr pytań.</p>
+    <p>Z rzutu znamy szerokość drzwi. Czy listwa kończy się przy otworze, czy wchodzi w ościeże? Zobacz, jak zapisujemy to pytanie.</p>
+    <a class="paper-link cta-secondary no-external" href="kontakt.html#probny">Zamów próbny przedmiar ↗</a>
   </div>
-  <div>
-    <details open>
-      <summary>Przedmiar robót</summary>
-      <p>Ilości według elementów, kondygnacji i budynków z rysunków 2D, plików DWG lub modeli IFC. Z wykazem założeń.</p>
-      <p class="formats">KNR/KNNR · Norma PRO · Zuzia · Excel</p>
-      <a class="paper-link no-external" href="uslugi/automatyczny-przedmiar-obmiar.html">Szczegóły usługi ↗</a>
+  <div class="case-sheet">
+    <div class="sheet-caption micro"><span>Przykład poglądowy</span><span>Wykończenie &nbsp; / &nbsp; mm</span></div>
+    <div class="sheet-plate" aria-hidden="true">
+      <img src="../images/finishes-plan.svg" width="720" height="480" loading="lazy" alt="">
+      <svg viewBox="0 0 720 480" focusable="false">
+        <path class="area-fill" d="M180 100h360v252H180Z"/>
+        <path class="trim-line" d="M422 352H180V100H540V352H476"/>
+        <g class="door-check"><path d="M422 364v-12m54 0v12"/><circle cx="449" cy="358" r="44"/></g>
+      </svg>
+      <span class="area-value">25,20 m²</span>
+      <span class="length-value">19,50 m</span>
+      <span class="door-value">Otwór drzwiowy</span>
+    </div>
+    <fieldset class="room-controls">
+      <legend class="visually-hidden">Wybierz pozycję przedmiaru lub pytanie</legend>
+      <label><input type="radio" name="room" value="area" checked><span>Posadzka</span></label>
+      <label><input type="radio" name="room" value="length"><span>Listwy</span></label>
+      <label><input type="radio" name="room" value="query"><span>Pytanie</span></label>
+    </fieldset>
+    <div class="room-readout" aria-live="polite">
+      <p class="area-reading"><b>6,00 m × 4,20 m = 25,20 m²</b>Mierzymy między wykończonymi ścianami. Powierzchnia nie obejmuje progu.</p>
+      <p class="length-reading"><b>20,40 m − 0,90 m = 19,50 m</b>Od obwodu odejmujemy szerokość otworu drzwiowego. Pomiar kończy się na krawędzi otworu.</p>
+      <p class="door-reading"><b>Czy listwy wchodzą w ościeże?</b>Przed doliczeniem odcinków w ościeżu prosimy o detal drzwi. Pytanie dołączamy do przedmiaru.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section trade-studies" id="services" aria-labelledby="service-heading">
+  <div class="trade-choices">
+    <div class="micro slash">Usługi</div>
+    <h2 id="service-heading">Co obejmuje wycena?</h2>
+    <details class="trade-dry" name="trade-study" open>
+      <summary><span class="micro">01</span>Sucha zabudowa i posadzki</summary>
+      <div class="study-image detail-dry" aria-hidden="true"></div>
+      <p>Mierzymy osobno każdy typ ściany, okładziny i sufitu. Wylewki dzielimy według stref i grubości.</p>
+      <div class="trade-links"><a class="paper-link no-external" href="uslugi/automatyczny-przedmiar-obmiar.html">Przedmiary robót ↗</a></div>
     </details>
-    <details>
-      <summary>Kosztorys ofertowy</summary>
-      <p>Kosztorys z narzutami, zestawieniem RMS i tabelą elementów scalonych. Sprawdzony ze specyfikacją (STWiORB) przed złożeniem oferty.</p>
-      <p class="formats">Ceny wykonawcy lub Sekocenbud</p>
-      <a class="paper-link no-external" href="uslugi/kosztorysowanie-i-planowanie-budzetu.html">Szczegóły usługi ↗</a>
+    <details class="trade-frame" name="trade-study">
+      <summary><span class="micro">02</span>Konstrukcje i hale</summary>
+      <div class="study-image detail-frame" aria-hidden="true"></div>
+      <p>Rozdzielamy beton, zbrojenie i deskowanie według elementów. Dla producentów hal wyceniamy konstrukcję, obudowę i posadzki.</p>
+      <div class="trade-links"><a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html#roboty-konstrukcyjne">Konstrukcje ↗</a></div>
     </details>
-    <details>
-      <summary>Kosztorys inwestorski</summary>
-      <p>Wartość zamówienia dla zamawiającego publicznego zgodnie z rozporządzeniem, z przedmiarem i założeniami wyjściowymi.</p>
-      <p class="formats">PZP · rozporządzenie w sprawie kosztorysu inwestorskiego</p>
-      <a class="paper-link no-external" href="uslugi/kosztorys-inwestorski-i-ofertowy.html">Szczegóły usługi ↗</a>
+    <details class="trade-fire" name="trade-study">
+      <summary><span class="micro">03</span>Zabezpieczenia przeciwpożarowe</summary>
+      <div class="study-image detail-fire" aria-hidden="true"></div>
+      <p>Zestawiamy przejścia według rodzaju instalacji i wielkości otworu. Wskazujemy brakujące detale i zakres do uzgodnienia między branżami.</p>
+      <div class="trade-links"><a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html#systemy-ochrony-przeciwpożarowej">Ochrona przeciwpożarowa ↗</a></div>
     </details>
-    <details>
-      <summary>Hale stalowe i konstrukcje prefabrykowane</summary>
-      <p>Przedmiar i wycena konstrukcji, obudowy, posadzek i instalacji dla producentów hal. Model parametryczny do szybkiej wyceny.</p>
-      <p class="formats">KNR · własne normatywy producenta</p>
-      <a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html">Szczegóły usługi ↗</a>
+    <details class="trade-facade" name="trade-study">
+      <summary><span class="micro">04</span>Elewacje i okładziny</summary>
+      <div class="study-image detail-facade" aria-hidden="true"></div>
+      <p>Mierzymy okładziny i otwory na każdej elewacji. Przy wymianie okładzin uwzględniamy sposób dostępu do budynku i etapowanie prac.</p>
+      <div class="trade-links"><a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html#elewacje-i-okładziny">Elewacje ↗</a></div>
     </details>
-    <details>
-      <summary>Pakiety branżowe (UK i Australia)</summary>
-      <p>Elewacje, sucha zabudowa, zabezpieczenia ogniowe, konstrukcje. Dla polskich firm, które składają oferty za granicą.</p>
-      <p class="formats">NRM2 · AS 4000</p>
-      <a class="paper-link no-external" href="../">Szczegóły usługi ↗</a>
+    <details class="trade-cost" name="trade-study">
+      <summary><span class="micro">05</span>Przedmiary i kosztorysy</summary>
+      <div class="study-image detail-cost" aria-hidden="true"></div>
+      <p>Z plików PDF, DWG lub IFC przygotowujemy przedmiary i kosztorysy w formacie zamawiającego. Pracujemy w programach Norma PRO, Zuzia i Excel.</p>
+      <div class="trade-links"><a class="paper-link no-external" href="uslugi/kosztorysowanie-i-planowanie-budzetu.html">Kosztorys ofertowy ↗</a><a class="paper-link no-external" href="uslugi/kosztorys-inwestorski-i-ofertowy.html">Kosztorys inwestorski ↗</a></div>
     </details>
+    <div class="trade-links">
+      <a class="paper-link no-external" href="uslugi/specjalistyczne-branzy-budowlane.html">Branże budowlane ↗</a>
+      <a class="paper-link no-external" href="../">Oferty w Wielkiej Brytanii i Australii ↗</a>
+    </div>
+  </div>
+  <div class="trade-picture" aria-hidden="true">
+    <div class="study-image detail-dry"></div>
+    <div class="study-image detail-frame"></div>
+    <div class="study-image detail-fire"></div>
+    <div class="study-image detail-facade"></div>
+    <div class="study-image detail-cost"></div>
   </div>
 </section>
 
 <section class="home-section" id="practice">
-  <div class="micro slash">Robert Kowalski &nbsp; / &nbsp; Kosztorysant</div>
-  <h2>„Osoba, która mierzy Twoje rysunki, odbiera telefon, gdy kierownik kontraktu pyta o cenę jednostkową.”</h2>
-  <p>Nie zlecam przedmiarów podwykonawcom. Gdy korzystam z oprogramowania, żeby przyspieszyć pomiar, mówię o tym wprost. Każdą ilość sprawdzam ręcznie na rysunkach.</p>
-  <a class="paper-link no-external" href="kontakt.html">Porozmawiajmy o wycenie ↗</a>
+  <div class="portrait">
+    <img src="../images/robert-kowalski.webp" alt="Robert Kowalski" width="1260" height="1890" loading="lazy">
+  </div>
+  <div class="practice-copy">
+    <div class="micro slash">Robert Kowalski &nbsp; / &nbsp; Kosztorysant</div>
+    <h2>Sam przygotowuję przedmiar. Gdy dzwonisz z pytaniem o stawkę, rozmawiasz ze mną.</h2>
+    <p>Od 20 lat przygotowuję przedmiary i wyceny w Polsce, Wielkiej Brytanii i Australii. Każdą ilość sprawdzam na rysunkach i wyjaśniam przyjęte założenia.</p>
+    <a class="paper-link no-external" href="kontakt.html">Porozmawiajmy o wycenie ↗</a>
+  </div>
 </section>
 
 <section class="home-section work">
-  <div class="micro slash">Wybrane realizacje</div>
+  <div class="micro slash">Pozostałe realizacje</div>
   <h2>Pakiety ofertowe</h2>
   <article>
     <div>Sucha zabudowa i wylewki</div>
@@ -142,22 +193,17 @@ author-meta: Robert Kowalski
     <p>Zakres i koszt z raportu FRAEW i inwentaryzacji, z dostępem i etapowaniem do wniosku Gateway 2 (brytyjski nadzór budowlany dla budynków wysokiego ryzyka).</p>
   </article>
   <article>
-    <div>Generalny wykonawca · pełny przedmiar</div>
-    <h3>Budynek mieszkalny, Londyn</h3>
-    <p>Kompletny przedmiar do oferty generalnego wykonawcy: 32 kosztorysy branżowe z jednego kompletu rysunków, wydane w formacie działu ofertowego wraz z rejestrem pytań. Kosztorysy wydane w dwa tygodnie.</p>
-  </article>
-  <article>
     <div>Konstrukcja · Australia</div>
     <h3>Projekt dla resortu obrony, 26 mln AUD, dziewięć budynków</h3>
     <p>Deskowanie, zbrojenie i beton według elementów z projektu konstrukcji, wycenione w formacie zestawienia wykonawcy.</p>
   </article>
-  <p class="note">Nazwy klientów na życzenie. Większość naszych zleceń to wsparcie ofertowe, poufne do rozstrzygnięcia przetargu.</p>
+  <p class="note">Zachowujemy poufność danych przetargowych.</p>
 </section>
 
 <section class="home-section pair" id="process">
   <div>
     <div class="micro slash">Jak to działa</div>
-    <h2>Od rysunków<br>do kosztorysu</h2>
+    <h2>Od rysunków do kosztorysu</h2>
   </div>
   <div>
     <div class="step"><span>01</span><div><h3>Prześlij dokumentację</h3><p>Rysunki, specyfikację techniczną, przedmiar zamawiającego, jeśli jest, oraz termin składania ofert. Załącz plik do 20 MB lub podaj link do pobrania większej dokumentacji.</p></div></div>
@@ -196,11 +242,14 @@ author-meta: Robert Kowalski
 </section>
 
 <section class="home-section enquiry">
-  <h2>Prześlij dokumentację.</h2>
-  <p>Wystarczą rysunki w formacie PDF lub DWG. Dołącz specyfikację, podaj zakres robót i termin składania ofert.</p>
-  <a class="cta-primary action no-external" href="kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
-  <a class="cta-secondary trial no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
-  <p>Jeśli do terminu zostały mniej niż 72 godziny, zadzwoń pod numer <a class="trial cta-secondary" href="tel:+48508209313">+48 508 209 313</a>.</p>
+  <div>
+    <h2>Prześlij dokumentację.</h2>
+    <p>Wystarczą rysunki w formacie PDF lub DWG. Dołącz specyfikację, podaj zakres robót i termin składania ofert.</p>
+    <a class="cta-primary action no-external" href="kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+    <a class="cta-secondary trial no-external" href="kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+    <p>Jeśli do terminu zostały mniej niż 72 godziny, zadzwoń pod numer <a class="trial cta-secondary" href="tel:+48508209313">+48 508 209 313</a>.</p>
+  </div>
+  <div class="study-image detail-cost" aria-hidden="true"></div>
 </section>
 </div>
 ```

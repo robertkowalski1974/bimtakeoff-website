@@ -4,38 +4,21 @@ description: "Przedmiary robót z modeli IFC, plików DWG i rysunków 2D. Ekspor
 page-layout: full
 ---
 
-::: {.hero-section .hero-readable}
-<div class="hero-video-bg">
-  <video autoplay muted loop playsinline poster="../../images/header-background.jpg" preload="none">
-    <source data-src="../../images/hero-video.webm" type="video/webm">
-    <source data-src="../../images/hero-video.mp4" type="video/mp4">
-  </video>
+```{=html}
+<link rel="stylesheet" href="../../css/home.css">
+<link rel="stylesheet" href="../../css/practice.css">
+<script defer src="../../js/home-nav.js"></script>
+<div class="cutaway trade-opening">
+  <div>
+    <div class="micro slash">Przedmiary robót</div>
+    <h1>Przedmiar z rysunków PDF, DWG i modeli IFC<span>.</span></h1>
+    <p>Sprawdzamy ilości na rysunkach i zapisujemy przyjęte założenia. Otrzymasz plik ATH do Normy PRO lub Zuzi, arkusz Excel albo PDF. Model BIM jest opcjonalny.</p>
+    <a class="action cta-primary no-external" href="../kontakt.html">Prześlij dokumentację <i aria-hidden="true">↗</i></a>
+    <a class="paper-link no-external" href="../kontakt.html#probny">Bezpłatny przedmiar próbny</a>
+  </div>
+  <div class="study-image detail-dry" aria-hidden="true"></div>
 </div>
-
-::: {.container}
-::: {.hero-title}
-# Przedmiar robót z rysunków PDF, DWG i modeli IFC
-### Ilości, które da się sprawdzić pozycja po pozycji
-:::
-
-::: {.hero-subtitle}
-Prześlij rysunki PDF, pliki DWG lub model IFC. Otrzymasz sprawdzone ilości w formacie Twojego programu kosztorysowego, z wykazem założeń. Model BIM nie jest wymagany.
-:::
-
-::: {style="margin: 32px 0 24px 0; max-width: 800px; margin-left: auto; margin-right: auto;"}
-::: {style="display: grid; grid-template-columns: 1fr; gap: 12px; text-align: left;"}
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Model IFC albo rysunki 2D</strong> — model przyspiesza pomiar, ale nie jest wymagany</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Każda ilość sprawdzona z rysunkami</strong> — ręcznie, przed wydaniem</p>
-<p style="color: var(--bim-white); font-size: 18px; margin: 0; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);"><i class="bi bi-check-circle-fill" style="color: var(--bim-orange); margin-right: 8px;" aria-hidden="true"></i> <strong>Eksport do Normy PRO i Zuzi</strong> — plik ATH, Excel lub PDF</p>
-:::
-:::
-
-::: {style="margin-top: 32px; display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;"}
-[Prześlij dokumentację](../kontakt.qmd){.cta-primary}
-[Bezpłatny przedmiar próbny](../kontakt.qmd#probny){.cta-secondary}
-:::
-:::
-:::
+```
 
 ::: {.container}
 

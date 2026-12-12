@@ -2,70 +2,37 @@
 title: "Send Us Your Drawings"
 description: "Send BIM Takeoff the drawings for your next tender. Enquiries answered within one working day. UK, Australia and Poland quantity takeoffs and priced bills."
 page-layout: full
+anchor-sections: false
 ---
 
-::: {.page-banner}
-::: {.container}
-# Send us your drawings
+```{=html}
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/practice.css">
+<script defer src="js/home-nav.js"></script>
 
-::: {.page-banner-lead}
-Enquiries answered within one working day, Monday to Friday. If your return date is inside 72 hours, ring instead.
-:::
-:::
-:::
-
-::: {.container}
-
-::: {.contact-layout}
-
-::: {#enquiry-form .contact-form-col}
-Choose **Quote** or **Free sample takeoff**, then describe the package and your return date.
-
-**Pack over 20 MB?** Use the **Document download link** field. If you need an upload link from us, ask in your message.
-
-<div id="pipedrive-form-container">
+<div class="cutaway">
+  <div class="send-page">
+    <div class="send-brief">
+      <div class="micro slash">BIM Takeoff &nbsp; / &nbsp; Contact</div>
+      <h1>Send your drawings<span>.</span></h1>
+      <p class="send-lead">Within one working day, we’ll confirm the scope, a fixed fee and a delivery date.</p>
+      <p>Send PDF or DWG drawings, the specification or NBS output and the tender bill if there is one. Include an IFC or Revit model if you have one.</p>
+      <p class="deadline">Tender due within 72 hours? Call us.</p>
+      <p class="direct-line">UK &nbsp; <a href="tel:+442032399967">+44 (0) 20 3239 9967</a></p>
+      <p class="direct-line">PL &nbsp; <a href="tel:+48508209313">+48 508 209 313</a></p>
+      <p class="direct-line"><a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a></p>
+      <p class="small-print">Monday to Friday, 08:00–18:00 UK time. We answer Australian enquiries the next UK morning.</p>
+    </div>
+    <section class="send-form" id="enquiry-form" aria-labelledby="send-heading">
+      <h2 id="send-heading">Quote or free sample</h2>
+      <p>Tell us the trade and your return date. Attach up to 20 MB. For larger files, include a download link or ask us for an upload link.</p>
+      <p class="sample-note" id="sample">Choose <strong>Free sample takeoff</strong> and send one floor, one elevation or one unit type. We’ll return the takeoff in your bill format within two working days, free of charge.</p>
+      <p class="send-email">You can also email your drawings to <a href="mailto:info@bimtakeoff.com">info@bimtakeoff.com</a>.</p>
+      <div id="pipedrive-form-container">
 <div class="pipedriveWebForms" data-pd-webforms="https://webforms.pipedrive.com/f/6zn50nAGFqDMqCePDIwHF7k5vGVVyG206yALEygYrIPgUGFlmheoEO3qDFf8ZmXd7B"><script src="https://webforms.pipedrive.com/f/loader"></script></div>
 </div>
-
-::: {.contact-note}
-We use your details only to answer this enquiry. See our [privacy policy](privacy-policy.qmd).
-:::
-:::
-
-::: {.contact-aside}
-## What to send us
-
-Drawings (PDF or DWG), the specification or NBS output, the tender bill if there is one, and your return date. IFC or Revit if you have a model. We do not need one.
-
-Attach a file up to 20 MB, or use the document download link field.
-
-## What happens next
-
-We read the pack and come back within one working day with the scope we would measure, a fixed fee and a delivery date. If it is not a package we can do well, we say so and tell you who does.
-
-Priced per package, quoted before we start. No hourly billing and no fee for scope we did not agree.
-
-## Prefer to talk
-
-**UK** [+44 (0) 20 3239 9967](tel:+442032399967)
-
-**Poland** [+48 508 209 313](tel:+48508209313)
-
-**Email** [info@bimtakeoff.com](mailto:info@bimtakeoff.com)
-
-Monday to Friday, 08:00 to 18:00 UK time. Australian enquiries answered the next UK morning.
-:::
-
-:::
-
-## Free sample takeoff {#sample}
-
-::: {.callout-box}
-Send one floor, one elevation or one unit type. We measure it and send it back within two working days, in your bill format, at no charge. If it is right, we quote for the rest.
-
-::: {.card-actions}
-[Send us your drawings](#enquiry-form){.cta-primary}
-:::
-:::
-
-:::
+      <p class="small-print">We use your details only to reply to this enquiry. <a href="privacy-policy.html">Privacy policy</a></p>
+    </section>
+  </div>
+</div>
+```
