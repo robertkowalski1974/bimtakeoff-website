@@ -81,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- Cookie Consent Banner styles -->
 <link href="./css/consent-banner.css?v=20260906" rel="stylesheet"/>
 <!-- Local typography, navigation and page layouts -->
-<link href="./css/home.css?v=20261212b" rel="stylesheet"/>
+<link href="./css/home.css?v=20261212c" rel="stylesheet"/>
 <link href="./css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/utility.css?v=20261212b" rel="stylesheet"/>
@@ -573,8 +573,8 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="drawing">
 <div class="viewbar">
 <span class="micro">F01   /   Façade</span>
-<span class="view-actions"><button aria-pressed="false" hidden="" id="detail">Joint detail</button>
-<button id="reset">Reset view ↺</button></span>
+<span class="view-actions"><button aria-pressed="false" hidden="" id="detail"><span>Joint detail</span><span>Back to bay</span></button>
+<button aria-label="Reset view" hidden="" id="reset" title="Reset view"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="18"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 .7 6"></path></svg></button></span>
 </div>
 <div id="space">
 <canvas aria-label="Interactive façade bay. Use left and right arrow keys to rotate." tabindex="0"></canvas>
@@ -582,10 +582,18 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="measure" id="height">3.60 m</div>
 <div aria-hidden="true" class="joint-notes" hidden="">
 <svg height="100%" width="100%"><path></path><circle r="3"></circle><path></path><circle r="3"></circle></svg>
-<span class="count-note"></span>
-<span class="bolt-note">Bolts not counted</span>
+<span class="count-note">1 bracket</span>
+<span class="bolt-note">Bolt excluded</span>
 </div>
 </div>
+<button class="joint-count" hidden="" type="button">
+<svg aria-hidden="true" fill="none" height="62" stroke="currentColor" viewbox="0 0 37 62" width="37">
+<path d="M5 8h13v6H5zm0 40h13v6H5zM24 2h7v58h-7zM5 2v58"></path>
+<path d="M18 11h10M18 51h10" stroke-width="3"></path>
+<circle cx="23" cy="11" r="8"></circle><circle cx="23" cy="11" r="4"></circle><circle cx="23" cy="51" r="4"></circle>
+</svg>
+<span><strong class="mobile-count"></strong><span class="show-pair">Show both brackets</span><span class="show-joint">Zoom in on top bracket</span></span>
+</button>
 <div class="modes">
 <button aria-pressed="true" data-mode="0">Assembly</button>
 <button aria-pressed="false" data-mode="1">Exploded</button>
@@ -605,13 +613,13 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
 </div>
 <noscript>
-<p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets.</p>
+<p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets. Each fin has one bracket at the top and one at the bottom. Bolts and anchors are excluded.</p>
 <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
 </noscript>
 </div>
 </section>
 </div>
-<script defer="" src="js/facade-bay.js"></script>
+<script defer="" src="js/facade-bay.js?v=20261212c"></script>
 <section aria-labelledby="case-title" class="home-section case-study" id="case">
 <div class="case-copy">
 <div class="micro slash">Selected work   /   Main contractor</div>

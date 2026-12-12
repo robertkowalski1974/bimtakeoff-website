@@ -135,7 +135,7 @@
 .scene .copy .micro { font-weight: 600; }
 .scene .copy p { max-width: min(33vw,35ch); color: #f3f2ef; text-wrap: balance; }
 
-.cutaway .micro, .measure, .pin .bay-name, .cutaway .viewbar button {
+.cutaway .micro, .measure, .pin .bay-name {
   font: 500 12px/1.4 Monaco,Consolas,monospace;
   letter-spacing: .075em;
   text-transform: uppercase;
@@ -287,7 +287,7 @@
 }
 .drawing {
   position: relative;
-  min-height: 640px;
+  min-height: clamp(590px,100svh - var(--bar-height),980px);
   background: radial-gradient(ellipse at 45% 44%,#4c4c4c,#222 80%);
   color: white;
   overflow: hidden;
@@ -297,12 +297,12 @@
   align-items: center;
   justify-content: space-between;
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   inset: 28px 28px auto;
 }
 .cutaway .viewbar button {
-  text-transform: none;
-  letter-spacing: 0;
+  font: 550 14px/1.35 var(--home-type);
+  min-height: 44px;
   padding: 8px;
 }
 #space,#space canvas {
@@ -320,6 +320,7 @@
 }
 .measure {
   position: absolute;
+  text-transform: none;
   color: #fff;
   pointer-events: none;
   background: #2c2c2ce0;
@@ -349,7 +350,7 @@
   background: white;
 }
 .takeoff {
-  padding: clamp(44px,4.2vw,88px) var(--pad);
+  padding: clamp(28px,10svh - 48px,76px) var(--pad);
   align-self: center;
 }
 .takeoff h2,.home-section h2 {
@@ -359,28 +360,75 @@
 .takeoff h2 { font-size: clamp(40px,4vw,76px); }
 .basis strong { font-weight: 550; font-size: 21px; letter-spacing: -.03em; }
 #example:focus { outline: none; }
-#example .view-actions { display: flex; align-items: center; gap: 10px; }
-#detail { border: 1px solid #ffffff82; padding: 8px 12px; }
+#example .view-actions { display: flex; align-items: center; gap: 6px; }
+#reset { min-width: 44px; }
+#reset:hover { color: var(--orange); }
+#detail { border: 1px solid #ffffff82; padding: 8px 14px; }
 #detail:hover, #detail[aria-pressed=true] { background: white; color: var(--ink); }
-/* Both leaders follow points on the actual joint as the camera moves. */
+#detail[aria-pressed=true] span:first-child, #detail[aria-pressed=false] span:last-child,
+.in-detail #reset, .in-detail .modes { display: none; }
+#detail[aria-pressed=true] span::before { content: '←'; padding-right: 8px; }
+/* Keep the controls and caption clear of the joint, leaving the model draggable. */
+.in-detail #space::before, #space::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.in-detail #space::before {
+  background: linear-gradient(#151719d9, transparent 22%, transparent 68%, #151719e8 100%);
+}
+#space::after {
+  background: linear-gradient(90deg, #17191cde 0%, #17191caa 41%, transparent 48%, transparent 55%, #17191c77 63%);
+  opacity: 0;
+  transition: opacity .16s;
+}
+.one-fin #space::after { opacity: 1; }
+.joint-count:not([hidden]) {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 550 16px/1.4 var(--home-type);
+  text-align: left;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.joint-count .mobile-count, .show-joint, .one-fin .show-pair { display: none; }
+.one-fin .show-joint { display: inline; }
+.joint-count :is(.show-pair,.show-joint) {
+  border-bottom: 1px solid var(--orange);
+  padding-bottom: 3px;
+}
+.joint-count:hover :is(.show-pair,.show-joint) { color: var(--orange); }
+.joint-count svg { stroke-width: 1.5; }
+.joint-count svg :not(:first-child) { stroke: var(--orange); }
+.joint-count svg circle[r="4"] { fill: var(--orange); }
+.one-fin .joint-count svg circle[r="8"] { display: none; }
+/* Both leaders follow the model as it rotates. */
 .joint-notes, .joint-notes svg { position: absolute; inset: 0; pointer-events: none; }
+.joint-notes { z-index: 2; }
 .joint-notes span {
   position: absolute;
-  font: 550 clamp(11px,1vw,15px)/1.4 var(--home-type);
-  padding: 7px 10px;
-  background: #191b1e;
+  font: 550 clamp(13px,1vw,16px)/1.4 var(--home-type);
+  padding: 7px 11px;
+  background: var(--ink);
   color: white;
 }
-.joint-notes .count-note { left: 6%; top: 25%; color: #ffb33f; }
-.joint-notes .bolt-note { right: 6%; bottom: 25%; }
+.joint-notes .count-note { left: 6%; top: 22%; color: var(--orange); }
+.joint-notes .bolt-note { right: 6%; bottom: 24%; }
 .joint-notes path { stroke: #fff; fill: none; stroke-width: 1.2; }
 .joint-notes circle { fill: white; stroke: #2c2c2c; }
-.joint-notes path:first-child { stroke: #ffbb52; }
-.joint-notes circle:first-of-type { fill: #ffbb52; }
-.viewbar:has(#detail[aria-pressed=true]) {
-  background: #2c2c2cee;
-  padding: 4px 8px;
-}
+.joint-notes path:first-child, .one-fin .joint-notes path { stroke: var(--orange); }
+.joint-notes circle:first-of-type, .one-fin .joint-notes circle { fill: var(--orange); }
+.one-fin .joint-notes span { color: var(--orange); left: auto; right: 6%; }
+.one-fin .joint-notes circle { r: 5px; stroke: white; stroke-width: 2; }
 #example .modes { background: #2c2c2ce8; }
 .takeoff>p {
   font-size: 17px;
@@ -485,10 +533,33 @@
 .enquiry .trial { color: white; text-decoration: underline; text-underline-offset: 5px; padding-block: 12px; }
 .enquiry p:last-child { margin-top: 20px; font-size: 15px; }
 
+/* A wrapped bill may be taller than the viewport. Keep the whole model in view. */
+@media (min-width: 901px) and (min-height: 520px) and (max-height: 900px) {
+  #example .drawing {
+    position: sticky;
+    top: var(--bar-height);
+    align-self: start;
+    min-height: 0;
+    height: calc(100svh - var(--bar-height));
+  }
+}
+@media (min-width: 901px) and (max-height: 820px), (min-width: 901px) and (max-width: 1100px) {
+  .takeoff { padding: 24px 3.2vw; }
+  .takeoff h2 { font-size: clamp(40px,3.55vw,48px); margin: 14px 0 12px; }
+  .takeoff>p { font-size: 16px; max-width: none; }
+  #items, .basis-label { margin-top: 16px; }
+  .cutaway .item { min-height: 46px; }
+  .basis { min-height: 86px; }
+  .basis p { margin-top: 5px; }
+  .bill-links { margin-top: 6px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  #example { grid-template-columns: 53fr 47fr; }
+  .takeoff { padding-inline: 2.8vw; }
+  .viewbar { inset: 18px 16px auto; }
+  .basis strong { font-size: 19px; }
+}
 @media (max-width: 1100px) {
-  #example { grid-template-columns: 1fr; }
-  .drawing { min-height: 500px; }
-  .takeoff { padding-block: 52px; }
   .copy h1 { font-size: 7vw; }
   :lang(pl) .copy h1 { font-size: 6vw; }
   .copy p { width: 35vw; }
@@ -500,16 +571,30 @@
   .base { font-size: 13px; gap: 3vw; }
   .pin .bay-name { font-size: 10px; padding: 8px; gap: 7px; }
 }
-@media (max-width: 1100px) and (min-height: 740px) {
+@media (max-width: 900px) {
+  #example { grid-template-columns: 1fr; }
+  .drawing { min-height: 500px; }
+  .takeoff { padding-block: 32px; }
+  .joint-count:not([hidden]) { font-size: 12px; bottom: 3%; }
+  .joint-count .mobile-count {
+    display: block;
+    font-weight: 550;
+    font-size: clamp(14px,4.1vw,20px);
+    letter-spacing: -.02em;
+    margin-bottom: 2px;
+  }
+  .joint-count svg { height: 46px; width: 28px; }
+}
+@media (max-width: 900px) and (min-height: 740px) {
   #example { display: block; }
   #example .drawing {
     position: sticky;
     top: var(--bar-height);
     z-index: 3;
-    height: min(45svh, 510px);
+    height: clamp(min(47vw,440px),45svh,510px);
     min-height: 0;
   }
-  #example .item { scroll-margin-top: calc(46svh + var(--bar-height)); }
+  #example .item { scroll-margin-top: calc(clamp(min(47vw,440px),45svh,510px) + var(--bar-height) + 10px); }
 }
 @media (max-width: 900px) {
   .home-shortcuts a:not(.ask) { display: none; }
@@ -550,12 +635,14 @@
   .base .micro { display: none; }
   .base { gap: 4px; justify-content: space-between; font-size: 12px; }
   .base strong { font-size: clamp(24px,6.7vw,34px); }
-  .cutaway .view-actions #detail { padding: 7px; }
-  .joint-notes span { padding: 5px 7px; }
+  .cutaway .view-actions #detail { padding: 7px 11px; }
+  .joint-notes span { padding: 5px 7px; font-size: 12px; }
+  .joint-notes .count-note { top: 20%; }
+  .joint-notes .bolt-note { bottom: 22%; }
   #example .view-actions { gap: 3px; }
   .viewbar .micro { font-size: 0; }
   .viewbar .micro::before { content: "F01"; font-size: 12px; }
-  .cutaway .viewbar button { font-size: 11px; }
+  .cutaway .viewbar button { font-size: 13px; }
   .takeoff h2 br { display: none; }
   .takeoff h2 { font-size: clamp(27px,7.8vw,45px); letter-spacing: -.055em; }
   /* Let the height of the space below the copy set the image scale.
@@ -578,16 +665,19 @@
   .model::after { background: linear-gradient(#17191c, transparent 10%, transparent 76%, #17191c); }
   .scene .model .pin { transform: none; }
   .drawing { min-height: clamp(338px,93vw,480px); }
-  .takeoff h2 { margin: 16px 0 12px; }
-  #items { margin-top: 20px; }
-  .cutaway .item { min-height: 51px; }
+  .takeoff h2 { margin: 12px 0; }
+  .takeoff>p { font-size: 15px; }
+  #items { margin-top: 14px; }
+  .cutaway .item { min-height: 46px; }
   .viewbar { inset: 12px 14px auto; }
-  .modes { bottom: 14px; }
-  .cutaway .modes button { font-size: 12px; padding: 11px 10px; }
-  .measure { font-size: 10px; }
-  .takeoff { padding: 28px var(--pad); }
+  .modes { bottom: 10px; padding: 2px; }
+  .cutaway .modes button { font-size: 12px; padding: 9px 10px; min-height: 40px; }
+  .measure { font-size: 11px; }
+  .takeoff { padding: 20px var(--pad) 28px; }
   .cutaway .item { gap: 10px; font-size: 14px; }
   .item span { font-size: 11px; }
+  .basis-label { margin-top: 16px; }
+  .basis strong { font-size: clamp(16px,4.6vw,21px); }
   .basis { min-height: 0; }
   .pair { grid-template-columns: 1fr; }
   .home-section { padding: 50px var(--pad); }
@@ -600,13 +690,12 @@
   .home-bar .navbar-brand { margin: 0; }
   .home-shortcuts .ask { gap: 4px; font-size: 12px; }
   .home-shortcuts .ask i { width: 22px; height: 22px; }
-  .cutaway .viewbar button { font-size: 10px; }
   .base div:not(.micro) { display: grid; gap: 3px; }
   .scene { padding-top: 26px; }
   .plate { margin-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pin b, .pin .bay-frame, .pin .bay-frame::after { transition: none; }
+  .pin b, .pin .bay-frame, .pin .bay-frame::after, #space::after { transition: none; }
   html { scroll-behavior: auto !important; }
 }
 
