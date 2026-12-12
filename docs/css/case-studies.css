@@ -226,8 +226,17 @@
   letter-spacing: -.025em;
   padding: .2em .4em;
 }
-.courtyard :is(.exposed,.reclad) { opacity: .94; clip-path: inset(0 100% 0 0); }
-.story-tender:has([value="2"]:checked) .exposed,
+/* The two material layers occupy the same rectangle in the 1536 × 1024 view.
+   Leave the frame behind the new finish so a change of state never flashes rust. */
+.courtyard .wall-layer {
+  position: absolute;
+  left: calc(100% * 564 / 1536);
+  top: calc(100% * 104 / 1024);
+  width: calc(100% * 876 / 1536);
+  height: calc(100% * 608 / 1024);
+  clip-path: inset(0 100% 0 0);
+}
+.story-tender:has([value="2"]:checked, [value="3"]:checked) .exposed,
 .story-tender:has([value="3"]:checked) .reclad { clip-path: inset(0); }
 .story-tender:not(:has([value="1"]:checked)) :is(.panel-measure,.panel-tag) { opacity: 0; }
 
@@ -337,7 +346,9 @@
   .file-list { grid-row: 3; }
 }
 @media (prefers-reduced-motion:no-preference) {
-  .courtyard use { transition: clip-path .65s cubic-bezier(.22,.72,.28,1), opacity .3s; }
+  .courtyard .wall-layer { transition: clip-path .62s cubic-bezier(.33,.04,.18,1); }
+  .courtyard :is(.panel-measure,.panel-tag) { transition: opacity .16s; }
+  .story-tender:has([value="1"]:checked) :is(.panel-measure,.panel-tag) { transition-delay: .34s; }
   .room-board :is(.east,.membrane,.change,.extension) { transition: transform .42s ease, opacity .28s ease; }
 }
 
