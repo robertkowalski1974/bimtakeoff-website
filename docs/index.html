@@ -81,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- Cookie Consent Banner styles -->
 <link href="./css/consent-banner.css?v=20260906" rel="stylesheet"/>
 <!-- Local typography, navigation and page layouts -->
-<link href="./css/home.css?v=20261212c" rel="stylesheet"/>
+<link href="./css/home.css?v=20261222a" rel="stylesheet"/>
 <link href="./css/folio.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/reading.css?v=20261212b" rel="stylesheet"/>
 <link href="./css/utility.css?v=20261212b" rel="stylesheet"/>
@@ -554,7 +554,7 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 <div class="copy">
 <div class="micro slash">Quantity surveying for subcontractors</div>
 <h1 id="home-title">See what’s <br/>in your bill<span>.</span></h1>
-<p>We turn drawings into takeoffs and priced bills. See how one façade bay becomes four bill items.</p>
+<p>We turn drawings into takeoffs and priced bills. See what we measure and what we ask before you price.</p>
 <a class="action cta-primary no-external" href="#example">Explore the takeoff <i aria-hidden="true">↘</i></a>
 </div>
 <div class="plate">
@@ -571,55 +571,47 @@ if (window.location.pathname === '/' || window.location.pathname === '/index.htm
 </section>
 <section aria-labelledby="sample-heading" id="example" tabindex="-1">
 <div class="drawing">
-<div class="viewbar">
-<span class="micro">F01   /   Façade</span>
-<span class="view-actions"><button aria-pressed="false" hidden="" id="detail"><span>Joint detail</span><span>Back to bay</span></button>
-<button aria-label="Reset view" hidden="" id="reset" title="Reset view"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="18"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 .7 6"></path></svg></button></span>
-</div>
-<div id="space">
-<canvas aria-label="Interactive façade bay. Use left and right arrow keys to rotate." tabindex="0"></canvas>
-<div class="measure" id="width">6.00 m</div>
-<div class="measure" id="height">3.60 m</div>
-<div aria-hidden="true" class="joint-notes" hidden="">
-<svg height="100%" width="100%"><path></path><circle r="3"></circle><path></path><circle r="3"></circle></svg>
-<span class="count-note">1 bracket</span>
-<span class="bolt-note">Bolt excluded</span>
-</div>
-</div>
-<button class="joint-count" hidden="" type="button">
-<svg aria-hidden="true" fill="none" height="62" stroke="currentColor" viewbox="0 0 37 62" width="37">
-<path d="M5 8h13v6H5zm0 40h13v6H5zM24 2h7v58h-7zM5 2v58"></path>
-<path d="M18 11h10M18 51h10" stroke-width="3"></path>
-<circle cx="23" cy="11" r="8"></circle><circle cx="23" cy="11" r="4"></circle><circle cx="23" cy="51" r="4"></circle>
+<div aria-label="Façade bay F01 at dusk, seen straight on. Twelve vertical fins stand at 500 mm centres, as on the drawing. Dashed lines mark the ten positions at 600 mm centres in the specification." class="bay-view" role="img">
+<img alt="" height="1614" loading="lazy" src="images/fins-500.webp" width="1600"/>
+<video aria-hidden="true" height="1614" muted="" playsinline="" preload="none" src="images/fins-500-600.mp4" tabindex="-1" width="1600"></video>
+<svg aria-hidden="true" focusable="false" viewbox="-4.15 -4.186 8.3 8.372">
+<g class="line-500"><path d="M-3-2.42H3M-3-2.55v.63M3-2.55v.63"></path><path class="tick" d="M0-2.5v.16" transform="translate(-2.75 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(-2.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(-1.75 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(-1.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(-0.75 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(-0.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(0.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(0.75 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(1.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(1.75 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(2.25 0)"></path><path class="tick" d="M0-2.5v.16" transform="translate(2.75 0)"></path><text x="-2.5" y="-2.55">500</text></g>
+<text class="live-600" x="-2.4" y="-2.55">600</text>
+<g class="line-600"><path d="M-3 2.42H3M-3 2.55v-.63M3 2.55v-.63"></path><path class="set-out" d="M-2.7 2.49V-1.86M-2.1 2.49V-1.86M-1.5 2.49V-1.86M-0.9 2.49V-1.86M-0.3 2.49V-1.86M0.3 2.49V-1.86M0.9 2.49V-1.86M1.5 2.49V-1.86M2.1 2.49V-1.86M2.7 2.49V-1.86"></path><text x="-2.4" y="2.68">600</text></g>
 </svg>
-<span><strong class="mobile-count"></strong><span class="show-pair">Show both brackets</span><span class="show-joint">Zoom in on top bracket</span></span>
-</button>
-<div class="modes">
-<button aria-pressed="true" data-mode="0">Assembly</button>
-<button aria-pressed="false" data-mode="1">Exploded</button>
-<button aria-pressed="false" data-mode="2">Elevation</button>
+</div>
+<p class="source-tag source-drawing"><span>Fins at 500 mm</span><span class="micro">Drawing</span></p>
+<p class="source-tag source-spec"><span>Fins at 600 mm</span><span class="micro">Specification</span></p>
+<div aria-label="Fin spacing" class="modes" hidden="" role="group">
+<button aria-pressed="true" data-spacing="500" type="button">Drawing</button>
+<button aria-pressed="false" data-spacing="600" type="button">Specification</button>
 </div>
 </div>
 <div class="takeoff">
-<div class="micro slash">Illustrative takeoff   /   F01</div>
-<h2 id="sample-heading">One bay. <br/>Four items.</h2>
-<p>Drag to rotate. Select a bill item to check the measurement.</p>
-<div id="items"></div>
-<div class="basis-label micro">Measurement basis</div>
-<div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
+<div class="micro slash">Illustrative tender   /   F01</div>
+<h2 id="sample-heading">Which one did <br/>you price?</h2>
+<p class="conflict">The drawing shows fins at 500 mm centres. The specification says 600 mm.</p>
+<table class="compare" data-csv="Illustrative bay F01|Drawing (500 mm)|Specification (600 mm)|Unit|Basis" data-quarto-disable-processing="true" data-query="Query">
+<thead><tr><th scope="col">One bay</th><th scope="col">Drawing</th><th scope="col">Specification</th></tr></thead>
+<tbody>
+<tr data-basis="6.00 × 3.60 m. Gross area to the frame perimeter. Includes glazing and framing. No openings deducted."><th scope="row">Curtain wall</th><td>21.60 m²</td><td>21.60 m²</td></tr>
+<tr class="differs" data-basis="3.60 m long. First fin half a space from the edge."><th scope="row">Vertical fins</th><td>12 nr</td><td>10 nr</td></tr>
+<tr data-basis="2 runs × 6.00 m. No allowance for laps or waste."><th scope="row">Support rails</th><td>12.00 m</td><td>12.00 m</td></tr>
+<tr class="differs" data-basis="2 per fin. Excludes bolts and anchors."><th scope="row">Fin brackets</th><td>24 nr</td><td>20 nr</td></tr>
+</tbody>
+</table>
+<p class="basis">First fin half a space from the edge. Two brackets per fin. Bolts and anchors excluded.</p>
+<p class="difference">Over 40 bays, the difference is 80 fins and 160 brackets.</p>
+<p class="query">We record the conflict beside the item and ask before you price.</p>
 <div class="bill-links">
 <a class="paper-link price-link no-external" href="tender-winning.html#priced-scope">See a priced example <i aria-hidden="true">↗</i></a>
-<a download="F01-sample-bill.csv" id="export">Download F01 quantities (CSV) <i aria-hidden="true">↓</i></a>
+<a download="F01-sample-bill.csv" hidden="" id="export">Download F01 quantities (CSV) <i aria-hidden="true">↓</i></a>
 <a class="paper-link no-external" href="contact.html#sample">Free sample from your drawings <i aria-hidden="true">↗</i></a>
 </div>
-<noscript>
-<p>Curtain wall 21.60 m² (6.00 × 3.60 m), 12 fins, 12 m of rails and 24 brackets. Each fin has one bracket at the top and one at the bottom. Bolts and anchors are excluded.</p>
-<style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
-</noscript>
 </div>
 </section>
 </div>
-<script defer="" src="js/facade-bay.js?v=20261212c"></script>
+<script defer="" src="js/fin-spacing.js?v=20261222a"></script>
 <section aria-labelledby="case-title" class="home-section case-study" id="case">
 <div class="case-copy">
 <div class="micro slash">Selected work   /   Main contractor</div>
