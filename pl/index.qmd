@@ -24,7 +24,7 @@ author-meta: Robert Kowalski
     <div class="copy">
       <div class="micro slash">Kosztorysowanie dla wykonawców</div>
       <h1 id="home-title">Co obejmuje <br>przedmiar<span>?</span></h1>
-      <p>Przygotowujemy przedmiary i kosztorysy ofertowe. Zobacz, jak z jednego modułu elewacji powstają cztery pozycje przedmiaru.</p>
+      <p>Przygotowujemy przedmiary i kosztorysy ofertowe. Zobacz, co mierzymy i&nbsp;o&nbsp;co pytamy przed wyceną.</p>
       <a class="action cta-primary no-external" href="#example">Zobacz przedmiar <i aria-hidden="true">↘</i></a>
     </div>
     <div class="plate">
@@ -42,55 +42,47 @@ author-meta: Robert Kowalski
 
   <section id="example" tabindex="-1" aria-labelledby="sample-heading">
     <div class="drawing">
-      <div class="viewbar">
-        <span class="micro">F01 &nbsp; / &nbsp; Elewacja</span>
-        <span class="view-actions"><button id="detail" aria-pressed="false" hidden><span>Detal mocowania</span><span>Wróć do modułu</span></button>
-        <button id="reset" aria-label="Widok początkowy" title="Widok początkowy" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 .7 6"/></svg></button></span>
-      </div>
-      <div id="space">
-        <canvas aria-label="Model elewacji. Obracaj strzałkami w lewo i w prawo." tabindex="0"></canvas>
-        <div class="measure" id="width">6,00 m</div>
-        <div class="measure" id="height">3,60 m</div>
-        <div class="joint-notes" aria-hidden="true" hidden>
-          <svg width="100%" height="100%"><path/><circle r="3"/><path/><circle r="3"/></svg>
-          <span class="count-note">1 wspornik</span>
-          <span class="bolt-note">Śruba poza przedmiarem</span>
-        </div>
-      </div>
-      <button type="button" class="joint-count" hidden>
-        <svg aria-hidden="true" width="37" height="62" viewBox="0 0 37 62" fill="none" stroke="currentColor">
-          <path d="M5 8h13v6H5zm0 40h13v6H5zM24 2h7v58h-7zM5 2v58"/>
-          <path d="M18 11h10M18 51h10" stroke-width="3"/>
-          <circle cx="23" cy="11" r="8"/><circle cx="23" cy="11" r="4"/><circle cx="23" cy="51" r="4"/>
+      <div class="bay-view" role="img" aria-label="Moduł elewacji F01 o zmierzchu, widok na wprost. Dwanaście pionowych lameli w rozstawie osiowym 500 mm, jak na rysunku. Linie przerywane pokazują dziesięć osi co 600 mm według specyfikacji.">
+        <img src="../images/fins-500.webp" width="1600" height="1614" loading="lazy" alt="">
+        <video src="../images/fins-500-600.mp4" width="1600" height="1614" muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+        <svg viewBox="-4.15 -4.186 8.3 8.372" aria-hidden="true" focusable="false">
+          <g class="line-500"><path d="M-3-2.42H3M-3-2.55v.63M3-2.55v.63"/><path class="tick" d="M0-2.5v.16" transform="translate(-2.75 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(-2.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(-1.75 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(-1.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(-0.75 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(-0.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(0.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(0.75 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(1.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(1.75 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(2.25 0)"/><path class="tick" d="M0-2.5v.16" transform="translate(2.75 0)"/><text x="-2.5" y="-2.55">500</text></g>
+          <text class="live-600" x="-2.4" y="-2.55">600</text>
+          <g class="line-600"><path d="M-3 2.42H3M-3 2.55v-.63M3 2.55v-.63"/><path class="set-out" d="M-2.7 2.49V-1.86M-2.1 2.49V-1.86M-1.5 2.49V-1.86M-0.9 2.49V-1.86M-0.3 2.49V-1.86M0.3 2.49V-1.86M0.9 2.49V-1.86M1.5 2.49V-1.86M2.1 2.49V-1.86M2.7 2.49V-1.86"/><text x="-2.4" y="2.68">600</text></g>
         </svg>
-        <span><strong class="mobile-count"></strong><span class="show-pair">Pokaż oba mocowania</span><span class="show-joint">Zbliż górny wspornik</span></span>
-      </button>
-      <div class="modes">
-        <button aria-pressed="true" data-mode="0">Całość</button>
-        <button aria-pressed="false" data-mode="1">Elementy</button>
-        <button aria-pressed="false" data-mode="2">Elewacja</button>
+      </div>
+      <p class="source-tag source-drawing"><span>Lamele co 500 mm</span><span class="micro">Rysunek</span></p>
+      <p class="source-tag source-spec"><span>Lamele co 600 mm</span><span class="micro">Specyfikacja</span></p>
+      <div class="modes" role="group" aria-label="Rozstaw lameli" hidden>
+        <button type="button" aria-pressed="true" data-spacing="500">Rysunek</button>
+        <button type="button" aria-pressed="false" data-spacing="600">Specyfikacja</button>
       </div>
     </div>
     <div class="takeoff">
-      <div class="micro slash">Przykładowy przedmiar &nbsp; / &nbsp; F01</div>
-      <h2 id="sample-heading">Jeden moduł. <br>Cztery pozycje.</h2>
-      <p>Obróć model. Wybierz pozycję i sprawdź obliczenia.</p>
-      <div id="items"></div>
-      <div class="basis-label micro">Podstawa przedmiaru</div>
-      <div aria-live="polite" class="basis"><strong id="calc"></strong><p id="method"></p></div>
+      <div class="micro slash">Przykładowy przetarg &nbsp; / &nbsp; F01</div>
+      <h2 id="sample-heading">Który rozstaw <br>wyceniasz?</h2>
+      <p class="conflict">Na rysunku rozstaw osiowy lameli wynosi 500&nbsp;mm. W&nbsp;specyfikacji podano 600&nbsp;mm.</p>
+      <table class="compare" data-quarto-disable-processing="true" data-csv="Przykładowy moduł elewacji F01|Rysunek (500 mm)|Specyfikacja (600 mm)|Jednostka|Podstawa przedmiaru" data-query="Pytanie">
+        <thead><tr><th scope="col">Jeden moduł</th><th scope="col">Rysunek</th><th scope="col">Specyfikacja</th></tr></thead>
+        <tbody>
+          <tr data-basis="6,00 × 3,60 m. Powierzchnia brutto według zewnętrznego obrysu ramy. Obejmuje przeszklenie i profile. Bez odliczania otworów."><th scope="row">Ściana osłonowa</th><td>21,60 m²</td><td>21,60 m²</td></tr>
+          <tr class="differs" data-basis="Długość 3,60 m. Oś pierwszej lameli w połowie rozstawu od krawędzi."><th scope="row">Lamele pionowe</th><td>12 szt.</td><td>10 szt.</td></tr>
+          <tr data-basis="2 × 6,00 m. Bez zakładów i odpadu."><th scope="row">Szyny wsporcze</th><td>12,00 m</td><td>12,00 m</td></tr>
+          <tr class="differs" data-basis="Po 2 na lamelę. Bez śrub i kotew."><th scope="row">Wsporniki lameli</th><td>24 szt.</td><td>20 szt.</td></tr>
+        </tbody>
+      </table>
+      <p class="basis">Oś pierwszej lameli w połowie rozstawu od krawędzi. Dwa wsporniki na lamelę. Bez śrub i kotew.</p>
+      <p class="difference">Przy 40 modułach różnica wynosi 80&nbsp;lameli i&nbsp;160&nbsp;wsporników.</p>
+      <p class="query">Rozbieżność zapisujemy przy pozycji i&nbsp;pytamy o&nbsp;nią przed wyceną.</p>
       <div class="bill-links">
         <a class="paper-link price-link no-external" href="wygrywanie-przetargow.html#priced-scope">Zobacz przykładową wycenę <i aria-hidden="true">↗</i></a>
-        <a id="export" download="F01-przedmiar.csv">Pobierz przedmiar F01 (CSV) <i aria-hidden="true">↓</i></a>
+        <a id="export" download="F01-przedmiar.csv" hidden>Pobierz przedmiar F01 (CSV) <i aria-hidden="true">↓</i></a>
         <a class="paper-link no-external" href="kontakt.html#probny">Zamów bezpłatny przedmiar próbny <i aria-hidden="true">↗</i></a>
       </div>
-      <noscript>
-        <p>Ściana osłonowa 21,60 m² (6,00 × 3,60 m), 12 lameli, 12 m szyn i 24 wsporniki. Każda lamela ma dwa wsporniki, po jednym u góry i u dołu. Śruby i kotwy są poza przedmiarem.</p>
-        <style>#example .drawing,#example .basis,#example .takeoff>p,#export{display:none}#example{display:block}</style>
-      </noscript>
     </div>
   </section>
 </div>
-<script defer src="../js/facade-bay.js?v=20261212c"></script>
+<script defer src="../js/fin-spacing.js?v=20261222a"></script>
 
 <section id="case" class="home-section case-study" aria-labelledby="case-title">
   <div class="case-copy">
