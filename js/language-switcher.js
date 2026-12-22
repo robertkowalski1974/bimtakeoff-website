@@ -88,6 +88,12 @@
     return null;
   }
 
+  // Quarto drops "index.html" from links on the page. Language links must do the same,
+  // or the first section link on a homepage reloads the page.
+  function toHref(path) {
+    return path.replace(/\/index\.html$/, "/");
+  }
+
   function isLangLink(el) {
     var text = (el.textContent || "").trim();
     return text === "PL" || text === "EN";
@@ -104,7 +110,7 @@
       if (isLangLink(link)) {
         var language = link.textContent.trim();
         var isCurrent = language === currentLanguage;
-        link.setAttribute("href", isCurrent ? currentPath : (counterpart || (language === "PL" ? "/pl/" : "/")));
+        link.setAttribute("href", toHref(isCurrent ? currentPath : (counterpart || (language === "PL" ? "/pl/" : "/"))));
         link.setAttribute("hreflang", language === "PL" ? "pl" : "en");
         if (isCurrent) {
           link.setAttribute("aria-current", "page");
