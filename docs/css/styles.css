@@ -1998,30 +1998,6 @@ h3 {
   margin: 24px 0;
 }
 
-/* Pipedrive web form embed. Same treatment as the ROI calculator modal,
-   here at page level so the form does not collapse before it loads. */
-#pipedrive-form-container {
-  min-height: 400px;
-}
-
-#pipedrive-form-container iframe {
-  border: none !important;
-  width: 100% !important;
-  min-height: 640px;
-}
-
-.pipedriveWebForms {
-  font-family: var(--font-body) !important;
-}
-
-#pipedrive-form-container:empty::before {
-  content: "Loading form...";
-  display: block;
-  text-align: center;
-  padding: 40px;
-  color: var(--bim-medium-gray);
-}
-
 /* --- Positioning blocks: tablet --- */
 @media (max-width: 1024px) {
   .proof-cards {
@@ -2071,9 +2047,5 @@ h3 {
 
   .deliverable-figure img {
     max-height: 420px;
-  }
-
-  #pipedrive-form-container iframe {
-    min-height: 760px;
   }
 }

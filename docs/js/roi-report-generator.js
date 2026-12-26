@@ -1,4 +1,4 @@
-// The calculator stores the visitor's scenario before the enquiry form opens.
+// The calculator stores the visitor's scenario before the report opens.
 // Use that snapshot for the report. Never substitute sample amounts for a missing result.
 (() => {
   const root = document.querySelector('.roi-report');
