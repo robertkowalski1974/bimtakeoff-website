@@ -162,17 +162,14 @@
 .send-form h2 { font-size: clamp(32px,3vw,60px); line-height: 1.05; letter-spacing: -.043em; }
 .send-form .sample-note { padding-left: 18px; border-left: 3px solid var(--orange); scroll-margin-top: calc(var(--bar-height) + 32px); }
 .send-form .sample-note:target { padding: 16px; background: #fff3da; }
-.send-page .small-print, .send-form .send-email { color: #585857; font-size: 14px; }
-.send-form #pipedrive-form-container { min-height: 0; margin-top: 20px; }
-.send-form iframe { max-width: 100%; }
-.send-form:has(iframe) .send-email { display: none; }
+.send-page .small-print { color: #585857; font-size: 14px; }
 .received { align-items: center; }
 .received .study-image { aspect-ratio: 1.25; }
 .trade-opening { padding-left: var(--pad); grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); margin-bottom: clamp(32px,4vw,85px); }
 .trade-opening > div:first-child { padding-block: 4.5vw; max-width: 78ch; }
 .trade-opening h1, :lang(pl) .trade-opening h1 { font-size: clamp(38px,4.7vw,100px); }
 .trade-opening .action { margin-right: 22px; }
-.trade-opening .action:hover, .received .action:hover { background: #ffb13c; }
+.trade-opening .action:hover, .send-form .action:hover, .received .action:hover { background: #ffb13c; }
 .trade-opening .study-image { aspect-ratio: 1; }
 .trade-opening ~ .container { font-family: var(--home-type); }
 .trade-opening ~ .container :is(h2,h3) { font-family: var(--home-type); font-weight: 560; letter-spacing: -.035em; text-wrap: pretty; }
