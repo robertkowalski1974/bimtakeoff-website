@@ -88,7 +88,7 @@ Use BIM Orange `#FF9900`, charcoal `#2C2C2C`, and Inter. Keep readable contrast 
 
 There is no web form, chat or CRM on the site. [contact.qmd](contact.qmd) and [pl/kontakt.qmd](pl/kontakt.qmd) show `info@bimtakeoff.com` as text and as `mailto:` links with a prefilled subject and body, plus the phone numbers. The ROI calculators open the report page directly.
 
-The contact and ROI thank-you pages are kept but nothing links to them.
+The contact and ROI thank-you pages are kept. No page links to them, but the site search can still find them. They send no form event.
 
 ## Release checks
 
